@@ -48,4 +48,8 @@ Les sorties de référence obtenues lors des calculs originaux sont conservées 
 
 ## Licence
 
-À préciser par l'auteur.
+Le code et la documentation sont distribués sous licence MIT (fichier `LICENSE`). Les fichiers de `donnees/` sont des copies de publications tierces et restent soumis aux conditions de leurs sources : citer les articles d'origine (`donnees/SOURCES.md`).
+
+## Citation
+
+Voir `CITATION.cff`.

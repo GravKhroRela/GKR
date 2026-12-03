@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Si vous utilisez ces codes, citez l'article et ce dépôt."
+title: "GKR — codes de calcul de l'article « Gravitation khronodynamique relativiste »"
+authors:
+  - family-names: Korenblum
+    given-names: D.
+license: MIT
+repository-code: "https://github.com/GravKhroRela/gkr"
+date-released: 2026-12-03

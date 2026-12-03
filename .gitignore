@@ -1,2 +1,6 @@
 __pycache__/
 *.pyc
+# sorties régénérées par les scripts
+*.png
+*.npz
+*.npy
