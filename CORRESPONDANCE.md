@@ -107,6 +107,7 @@ Commande type, depuis la racine : `python lancer.py <script> [arguments]`. `lanc
 | Défaut de verrouillage dans les halos virialisés | C | — | à reconstruire |
 | Seuil de croisement et valeurs de $\alpha$ correspondantes | D, C | — | à reconstruire |
 | Barres : densité de condensat disponible jusqu'à la corotation | C, Ca | — | à reconstruire |
+| Barres : couple du condensat libre, 0,07–0,17 du couple ΛCDM, ℛ ≈ 1,24 à 5 Gyr (sous l'hypothèse adiabatique) | Ca | `calculs/932_barres_couple/E/e_932_sim.py 300000` puis `e_932_analyse.py` | nouveau (dossier 932), V à faire |
 
 ## Secteur primordial (annexe C)
 

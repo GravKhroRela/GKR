@@ -1,0 +1,20 @@
+tranche (R_b)   couple ΛCDM (fraction)   rho_dispo/rho_ph   w libre
+  0.0-    0.5   -0.058     2.87   0.00
+  0.5-    1.0   +0.665     2.14   0.00
+  1.0-    1.5   +0.177     1.67   0.00
+  1.5-    2.0   -0.138     1.46   0.00
+  2.0-    3.0   +0.116     1.30   0.00
+  3.0-    4.0   -0.023     1.19   0.09
+  4.0-    6.0   +0.050     1.11   0.32
+  6.0-   10.0   +0.058     1.00   0.50
+ 10.0-   20.0   +0.155     0.83   0.83
+ 20.0-   50.0   +0.001     0.54   1.00
+ 50.0-10000.0   -0.002     0.37   1.00
+couple total ΛCDM : 7.490e+10 M_sun kpc^2/Gyr^2 ; L_barre = 1.459e+12 ; temps de freinage L/T = 19.48 Gyr
+couple GKR (condensat libre) : 1.275e+10 ; rapport T_GKR/T_ΛCDM = 0.170
+t = 0 Gyr : ℛ_ΛCDM = 1.20   ℛ_GKR = 1.20
+t = 1 Gyr : ℛ_ΛCDM = 1.27   ℛ_GKR = 1.21
+t = 2 Gyr : ℛ_ΛCDM = 1.34   ℛ_GKR = 1.22
+t = 3 Gyr : ℛ_ΛCDM = 1.43   ℛ_GKR = 1.23
+t = 4 Gyr : ℛ_ΛCDM = 1.52   ℛ_GKR = 1.25
+t = 5 Gyr : ℛ_ΛCDM = 1.63   ℛ_GKR = 1.26
