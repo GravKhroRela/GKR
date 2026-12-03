@@ -8,12 +8,19 @@ L'article marque **C** (calculé puis recalculé par un second code indépendant
 - **données manquantes** : le script est présent, mais la table d'entrée n'a pas été conservée ;
 - **à reconstruire** : le code d'origine n'a pas été conservé et doit être réécrit.
 
+Passe de validation complète (3 déc. 2026) : 139 scripts, 123 sans erreur au premier passage ; 9 des 16 échecs étaient des questions d'ordre ou d'arguments, réglées ci-dessous et relancées sans erreur ; restent RC100 (données), 812 (données), 880 (durée) et un fragment.
+
 Commande type, depuis la racine : `python lancer.py <script> [arguments]`. `lancer.py` exécute le script depuis la racine et retrouve les fichiers voisins qu'il ouvre par un nom simple, y compris ceux d'un script qu'il lit lui-même.
 
 **Arguments et ordre d'exécution.**
 - `882_cgm_sz` (E et V) prend les quatre f_CGM par tranche de Mistele : `0.30 0.36 0.52 0.49` (valeurs centrales, Das et al. 2023 et Bregman et al. 2022).
 - `879_sparc_halo_baryonique/e_879b.py` lit la sortie de `e_879.py` : lancer `e_879.py` d'abord.
-- Dans `817_banc_GKR0` et `833_critere_epoque`, les scripts V lisent les fichiers `.npz` écrits par les scripts voisins : lancer les scripts E d'abord.
+- `817_banc_GKR0/V` : lancer `sB_fit.py` (Ud = 0,5 par défaut) puis `sB_fit.py 0.6`, ensuite `sB_tenue.py`, `sB_convergence.py`, `sI_degenerescence.py`, `sI_info.py`.
+- `833_critere_epoque/V` : lancer `v833_zones.py` avant `v833_detail.py`, `v833_kids.py` et `v833_tests.py`.
+- `881_lentilles_cov_cgm/E/e_881c.py` prend f_CGM, β et le facteur sur b_e : `0.3 0.45 1.0` (cas de référence, Δχ² = +11,9).
+- `880_lentilles_dispersion/e_880.py` dépasse 20 minutes.
+- `850d_selection/E/bord_exact.py` est un fragment lu par un autre script du même dossier ; il ne se lance pas seul.
+- `812_super_spirales_bis/E/e_812.py` attend la table d'Ogle et al. au format de l'époque (colonne `logjs`), qui n'est pas dans le dépôt.
 - `795_rc100` attend la table de Nestor et al. 2023, qui n'est pas dans le dépôt.
 - Les figures et fichiers intermédiaires (`.png`, `.npz`, `.npy`) sont écrits à côté des scripts et ne sont pas suivis par git.
 
