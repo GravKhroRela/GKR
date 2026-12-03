@@ -1,0 +1,2 @@
+F2 selection exacte, f_ret = 0.2 : eps(z=0) = +0.023 ; sigma8 1.016 ; fsigma8 1.028 / 1.026 -> OK
+F2 selection exacte, f_ret = 0.3 : eps(z=0) = +0.061 ; sigma8 1.035 ; fsigma8 1.064 / 1.058 -> OK

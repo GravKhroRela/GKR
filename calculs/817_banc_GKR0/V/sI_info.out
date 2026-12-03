@@ -1,0 +1,31 @@
+=== (1) eta = M_b,last / (f_b M200), ajustements B (Ud = 0,5) ===
+  175                              n = 175 : mediane = 0.250 ; 16/84 % = 0.056 / 0.757 ; fraction eta > 1 = 0.13 ; eta < 0,1 : 0.27
+  Q = 1                            n =  99 : mediane = 0.238 ; 16/84 % = 0.057 / 0.648 ; fraction eta > 1 = 0.07 ; eta < 0,1 : 0.26
+  couvertes                        n =  66 : mediane = 0.693 ; 16/84 % = 0.287 / 3.839 ; fraction eta > 1 = 0.33 ; eta < 0,1 : 0.08
+  non couvertes                    n = 109 : mediane = 0.172 ; 16/84 % = 0.039 / 0.320 ; fraction eta > 1 = 0.00 ; eta < 0,1 : 0.39
+  Q = 1 hors bornes log M200 = 8   n =  99 : mediane = 0.238 ; 16/84 % = 0.057 / 0.648 ; fraction eta > 1 = 0.07 ; eta < 0,1 : 0.26
+
+=== (2) f_cov (principal) et eta median par tranche de log M_b,last ===
+  [7 ; 8.5) : n =  15 ; f_cov = 0.40 ; eta median = 0.123 ; Q=1 : n = 1, f_cov = 0.00
+  [8.5 ; 9.5) : n =  52 ; f_cov = 0.25 ; eta median = 0.132 ; Q=1 : n = 23, f_cov = 0.04
+  [9.5 ; 10.5) : n =  56 ; f_cov = 0.32 ; eta median = 0.283 ; Q=1 : n = 36, f_cov = 0.19
+  [10.5 ; 11) : n =  29 ; f_cov = 0.48 ; eta median = 0.344 ; Q=1 : n = 20, f_cov = 0.45
+  [11 ; 12) : n =  23 ; f_cov = 0.65 ; eta median = 0.593 ; Q=1 : n = 19, f_cov = 0.68
+
+=== (3) Elliptique (halo Moster, M* = M_b) contre disque (relation SPARC), l_w = 100 pc, delta = 1, R in [3 R_M ; 30 R200] ===
+ log M_b | ellip. : log M200  marge  R_eq(kpc) | disque : log M200  marge  R_eq(kpc)
+   9.00  |  10.997  0.638      0.0 |  10.878  0.702      0.0
+   9.50  |  11.228  0.675      0.0 |  11.187  0.701      0.0
+  10.00  |  11.499  0.709      0.0 |  11.496  0.711      0.0
+  10.50  |  11.949  0.630      0.0 |  11.805  0.736      0.0
+  10.75  |  12.415  0.462      0.0 |  11.959  0.755      0.0
+  11.00  |  13.029  0.299      0.0 |  12.114  0.898      0.0
+  11.25  |  13.666  0.195      0.0 |  12.268  1.089    566.9
+  11.50  |  14.303  0.131      0.0 |  12.423  1.342   1095.4
+
+=== (4) Partie A : borne de l'effet de Delta L_self sur une planete ===
+  rho_c <= 0,01 Msun/pc^3 = 6.770e-22 kg/m^3
+  Terre    r =   1.00 UA : g_c = 2.83e-20 m/s^2 (g_c/g_sol = 4.8e-18) ; |Phi_c|/c^2 = 2.4e-26 ; |g_c|^2/8piG = 4.78e-31 J/m^3 = 7.9e-27 rho_c c^2 ; acceleration induite = 2.2e-46 m/s^2 (3.7e-44 g_sol)
+  Saturne  r =   9.58 UA : g_c = 2.71e-19 m/s^2 (g_c/g_sol = 4.2e-15) ; |Phi_c|/c^2 = 2.2e-24 ; |g_c|^2/8piG = 4.39e-29 J/m^3 = 7.2e-25 rho_c c^2 ; acceleration induite = 2.0e-43 m/s^2 (3.0e-39 g_sol)
+  Neptune  r =  30.10 UA : g_c = 8.52e-19 m/s^2 (g_c/g_sol = 1.3e-13) ; |Phi_c|/c^2 = 2.1e-23 ; |g_c|^2/8piG = 4.33e-28 J/m^3 = 7.1e-24 rho_c c^2 ; acceleration induite = 6.1e-42 m/s^2 (9.3e-37 g_sol)
+  100 UA   r = 100.00 UA : g_c = 2.83e-18 m/s^2 (g_c/g_sol = 4.8e-12) ; |Phi_c|/c^2 = 2.4e-22 ; |g_c|^2/8piG = 4.78e-27 J/m^3 = 7.9e-23 rho_c c^2 ; acceleration induite = 2.2e-40 m/s^2 (3.7e-34 g_sol)

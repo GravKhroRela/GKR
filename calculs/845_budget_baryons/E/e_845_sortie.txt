@@ -1,0 +1,18 @@
+f_ret constant :
+  f_ret = 0.05 : eps0 +0.039 ; sigma8 0.957 ; fsigma8 0.925 / 0.923 -> OK
+  f_ret = 0.10 : eps0 +0.086 ; sigma8 0.987 ; fsigma8 0.972 / 0.968 -> OK
+  f_ret = 0.15 : eps0 +0.135 ; sigma8 1.012 ; fsigma8 1.016 / 1.007 -> OK
+  f_ret = 0.20 : eps0 +0.185 ; sigma8 1.036 ; fsigma8 1.057 / 1.044 -> OK
+  f_ret = 0.25 : eps0 +0.236 ; sigma8 1.058 ; fsigma8 1.096 / 1.079 -> OK
+  f_ret = 0.30 : eps0 +0.288 ; sigma8 1.079 ; fsigma8 1.135 / 1.113 -> non
+  f_ret = 0.40 : eps0 +0.393 ; sigma8 1.119 ; fsigma8 1.211 / 1.180 -> non
+  f_ret = 0.50 : eps0 +0.485 ; sigma8 1.154 ; fsigma8 1.279 / 1.238 -> non
+  f_ret = 0.70 : eps0 +0.637 ; sigma8 1.212 ; fsigma8 1.392 / 1.336 -> non
+  f_ret = 1.00 : eps0 +0.814 ; sigma8 1.280 ; fsigma8 1.526 / 1.451 -> non
+f_ret(M) = f12 (M/1e12)^0,3 :
+  f12 = 0.05 : eps0 +0.002 ; sigma8 0.924 ; fsigma8 0.878 / 0.878 -> non
+  f12 = 0.10 : eps0 +0.033 ; sigma8 0.939 ; fsigma8 0.903 / 0.901 -> OK
+  f12 = 0.20 : eps0 +0.109 ; sigma8 0.965 ; fsigma8 0.952 / 0.945 -> OK
+  f12 = 0.30 : eps0 +0.187 ; sigma8 0.990 ; fsigma8 1.000 / 0.987 -> OK
+  f12 = 0.50 : eps0 +0.346 ; sigma8 1.037 ; fsigma8 1.095 / 1.068 -> OK
+  f12 = 1.00 : eps0 +0.580 ; sigma8 1.116 ; fsigma8 1.249 / 1.201 -> non

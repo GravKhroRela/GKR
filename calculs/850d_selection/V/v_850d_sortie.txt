@@ -1,0 +1,4 @@
+1e10 : volume ou le ressort F2 bat la selection (forme quadratique, Jeans) = 54.3% | r=0.05Rsp: x=0.59 sel=8.1e-13 ress=1.4e-12 | r=0.20Rsp: x=0.55 sel=5.9e-14 ress=2.6e-14 | r=0.61Rsp: x=0.35 sel=1.2e-15 ress=6.6e-16
+1e11 : volume ou le ressort F2 bat la selection (forme quadratique, Jeans) = 0.0% | r=0.05Rsp: x=0.75 sel=2.3e-12 ress=5.1e-12 | r=0.20Rsp: x=0.77 sel=2.9e-13 ress=1.2e-13 | r=0.61Rsp: x=0.51 sel=1.1e-14 ress=3.4e-15
+1e12 : volume ou le ressort F2 bat la selection (forme quadratique, Jeans) = 0.1% | r=0.05Rsp: x=0.95 sel=6.6e-12 ress=1.9e-11 | r=0.20Rsp: x=1.07 sel=1.3e-12 ress=5.7e-13 | r=0.61Rsp: x=0.76 sel=6.6e-14 ress=1.8e-14
+1e13 : volume ou le ressort F2 bat la selection (forme quadratique, Jeans) = 0.2% | r=0.05Rsp: x=1.22 sel=1.9e-11 ress=6.9e-11 | r=0.20Rsp: x=1.49 sel=4.8e-12 ress=2.6e-12 | r=0.61Rsp: x=1.13 sel=3.4e-13 ress=9.4e-14

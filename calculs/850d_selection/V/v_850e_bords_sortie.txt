@@ -1,0 +1,4 @@
+log M* = 9.4 : R200 = 104 kpc ; bord = 66 kpc
+log M* = 10.45 : R200 = 179 kpc ; bord = 159 kpc
+log M* = 10.7 : R200 = 247 kpc ; bord = 277 kpc
+log M* = 10.9 : R200 = 357 kpc ; bord = 504 kpc

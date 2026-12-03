@@ -1,0 +1,5 @@
+w = 1 - lambda^2 : courbure en u = 0 (naissance) et minimum global
+  1e10 : 0.03: u_min=1.00 U''(0)=-4.7e-12 barriere=0.0e+00 | 0.1: u_min=1.00 U''(0)=+8.5e-13 barriere=7.2e-15 | 0.3: u_min=0.00 U''(0)=+1.3e-12 barriere=0.0e+00 | 0.6: u_min=0.00 U''(0)=+1.4e-12 barriere=0.0e+00
+  1e11 : 0.03: u_min=1.00 U''(0)=-1.2e-11 barriere=0.0e+00 | 0.1: u_min=1.00 U''(0)=+2.5e-13 barriere=1.9e-16 | 0.3: u_min=1.00 U''(0)=+1.2e-12 barriere=3.4e-14 | 0.6: u_min=0.00 U''(0)=+1.3e-12 barriere=0.0e+00
+  1e12 : 0.03: u_min=1.00 U''(0)=-2.8e-11 barriere=0.0e+00 | 0.1: u_min=1.00 U''(0)=-1.0e-12 barriere=0.0e+00 | 0.3: u_min=1.00 U''(0)=+1.1e-12 barriere=1.4e-14 | 0.6: u_min=1.00 U''(0)=+1.3e-12 barriere=4.2e-14
+  1e13 : 0.03: u_min=1.00 U''(0)=-6.7e-11 barriere=0.0e+00 | 0.1: u_min=1.00 U''(0)=-3.8e-12 barriere=0.0e+00 | 0.3: u_min=1.00 U''(0)=+8.2e-13 barriere=2.6e-15 | 0.6: u_min=1.00 U''(0)=+1.2e-12 barriere=2.3e-14

@@ -1,0 +1,101 @@
+m = 3.4 eV = 6.0607e-36 kg ; s*(m) = 2,612 m^4/((2pi)^1,5 hbar^3) = 1.9080e-40 SI
+  controle : n lam^3 a rho/sig^3 = s* : 2.6120 (attendu 2,612)
+  variante m = 3.2 eV : s* = 1.497e-40
+  variante m = 3.33 eV : s* = 1.756e-40
+  variante m = 3.42 eV : s* = 1.953e-40
+  variante m = 4.67 eV : s* = 6.791e-40
+
+=== PARTIE B ===
+[m = 3.4 eV, s* = 1.908e-40] SPARC (3391) : frac degeneree = 1.00000 (sigma potentiel total : 1.00000) ; min (rho/s3)/s* = 4.19
+[m = 3.2 eV, s* = 1.497e-40] SPARC (3391) : frac degeneree = 1.00000 (sigma potentiel total : 1.00000) ; min (rho/s3)/s* = 5.33
+[m = 4.67 eV, s* = 6.791e-40] SPARC (3391) : frac degeneree = 1.00000 (sigma potentiel total : 1.00000) ; min (rho/s3)/s* = 1.18
+KiDS Gam=1.5 (R200,R_sp kpc [(113, 173), (193, 298), (267, 413), (384, 596)]) : r<R_sp 32/60, r>R_sp 28/60
+   m=3.4: r<R_sp frac degeneree conv.832 = 1.000 ; Jeans prolonge = 0.906 ; r<=R200 seul = 1.000 ; (info) r>R_sp Jeans prolonge degeneres = 0.321
+   m=3.2: r<R_sp frac degeneree conv.832 = 1.000 ; Jeans prolonge = 0.906 ; r<=R200 seul = 1.000 ; (info) r>R_sp Jeans prolonge degeneres = 0.321
+   m=4.67: r<R_sp frac degeneree conv.832 = 0.875 ; Jeans prolonge = 0.719 ; r<=R200 seul = 0.840 ; (info) r>R_sp Jeans prolonge degeneres = 0.071
+   r<R_sp, 5 plus petits (rho/s3)/s* (Jeans prolonge) : [0.295 0.549 0.768 1.024 1.424]  r [kpc] : [561. 413. 413. 304. 304.]
+KiDS Gam=0.5 (R200,R_sp kpc [(113, 204), (193, 351), (267, 486), (384, 701)]) : r<R_sp 33/60, r>R_sp 27/60
+   m=3.4: r<R_sp frac degeneree conv.832 = 1.000 ; Jeans prolonge = 0.909 ; r<=R200 seul = 1.000 ; (info) r>R_sp Jeans prolonge degeneres = 0.296
+   m=3.2: r<R_sp frac degeneree conv.832 = 1.000 ; Jeans prolonge = 0.909 ; r<=R200 seul = 1.000 ; (info) r>R_sp Jeans prolonge degeneres = 0.296
+   m=4.67: r<R_sp frac degeneree conv.832 = 0.879 ; Jeans prolonge = 0.697 ; r<=R200 seul = 0.840 ; (info) r>R_sp Jeans prolonge degeneres = 0.074
+KiDS Gam=3.0 (R200,R_sp kpc [(113, 143), (193, 246), (267, 340), (384, 490)]) : r<R_sp 29/60, r>R_sp 31/60
+   m=3.4: r<R_sp frac degeneree conv.832 = 1.000 ; Jeans prolonge = 0.966 ; r<=R200 seul = 1.000 ; (info) r>R_sp Jeans prolonge degeneres = 0.323
+   m=3.2: r<R_sp frac degeneree conv.832 = 1.000 ; Jeans prolonge = 0.966 ; r<=R200 seul = 1.000 ; (info) r>R_sp Jeans prolonge degeneres = 0.323
+   m=4.67: r<R_sp frac degeneree conv.832 = 0.862 ; Jeans prolonge = 0.759 ; r<=R200 seul = 0.840 ; (info) r>R_sp Jeans prolonge degeneres = 0.097
+P1 univers lineaire : 244 points, sigma = 0 partout : True -> rang 0, fige (100 %)
+P2 Lyman-alpha (points 832) : 3465 points ; z = [2.  2.5 3.  3.5 4.  4.5 5. ]
+P3 X-COP (26) m=3.4: frac NON degeneree = 1.000 (max (rho/s3)/s* = 0.780) ; variante rho_c derive : 1.000 (max 0.752)
+P4 groupes (14) m=3.4: frac NON degeneree = 1.000 (max (rho/s3)/s* = 0.921) ; variante rho_c derive : 1.000 (max 0.717)
+   m=3.2: X-COP non deg 1.000 ; groupes non deg 0.929
+   m=4.67: X-COP non deg 1.000 ; groupes non deg 1.000
+
+--- M_deg(z) : masse ou le halo cesse d'etre degenere (sigma = v_c(R200)/sqrt2) ---
+  z = 0: log M_deg moy(200rho_c(z)) = 12.941 ; bord rho_NFW(R200) = 12.247 ; rho(r_s) = 14.021 ; halo sur rho_c(0) = 12.941
+  z = 0.5: log M_deg moy(200rho_c(z)) = 13.062 ; bord rho_NFW(R200) = 12.408 ; rho(r_s) = 13.997 ; halo sur rho_c(0) = 12.941
+  z = 1: log M_deg moy(200rho_c(z)) = 13.194 ; bord rho_NFW(R200) = 12.577 ; rho(r_s) = 13.989 ; halo sur rho_c(0) = 12.941
+  z = 2: log M_deg moy(200rho_c(z)) = 13.422 ; bord rho_NFW(R200) = 12.852 ; rho(r_s) = 14.062 ; halo sur rho_c(0) = 12.941
+  z = 3: log M_deg moy(200rho_c(z)) = 13.600 ; bord rho_NFW(R200) = 13.046 ; rho(r_s) = 14.219 ; halo sur rho_c(0) = 12.941
+  z = 4: log M_deg moy(200rho_c(z)) = 13.742 ; bord rho_NFW(R200) = 13.188 ; rho(r_s) = 14.427 ; halo sur rho_c(0) = 12.941
+  z = 5: log M_deg moy(200rho_c(z)) = 13.859 ; bord rho_NFW(R200) = 13.297 ; rho(r_s) = 14.668 ; halo sur rho_c(0) = 12.941
+
+--- Foret Lyman-alpha : fraction de masse en halos (Sheth-Tormen, BBKS, sigma8 = 0,811) ---
+  z = 2: | Mmin=1e+08 f_halos=0.3413 deg[moy] masse 0.98635 nombre 1.000000 | Mmin=1e+08 f_halos=0.3413 deg[bord] masse 0.94249 nombre 0.999994 -> rang<=2 fige : 0.6587 | Mmin=1e+09 f_halos=0.2834 deg[moy] masse 0.98356 nombre 0.999996 | Mmin=1e+09 f_halos=0.2834 deg[bord] masse 0.93074 nombre 0.999952 -> rang<=2 fige : 0.7166
+  z = 2.5: | Mmin=1e+08 f_halos=0.2950 deg[moy] masse 0.99723 nombre 1.000000 | Mmin=1e+08 f_halos=0.2950 deg[bord] masse 0.97948 nombre 0.999998 -> rang<=2 fige : 0.7050 | Mmin=1e+09 f_halos=0.2358 deg[moy] masse 0.99653 nombre 0.999999 | Mmin=1e+09 f_halos=0.2358 deg[bord] masse 0.97432 nombre 0.999986 -> rang<=2 fige : 0.7642
+  z = 3: | Mmin=1e+08 f_halos=0.2534 deg[moy] masse 0.99960 nombre 1.000000 | Mmin=1e+08 f_halos=0.2534 deg[bord] masse 0.99402 nombre 1.000000 -> rang<=2 fige : 0.7466 | Mmin=1e+09 f_halos=0.1942 deg[moy] masse 0.99948 nombre 1.000000 | Mmin=1e+09 f_halos=0.1942 deg[bord] masse 0.99220 nombre 0.999997 -> rang<=2 fige : 0.8058
+  z = 3.5: | Mmin=1e+08 f_halos=0.2163 deg[moy] masse 0.99996 nombre 1.000000 | Mmin=1e+08 f_halos=0.2163 deg[bord] masse 0.99860 nombre 1.000000 -> rang<=2 fige : 0.7837 | Mmin=1e+09 f_halos=0.1584 deg[moy] masse 0.99995 nombre 1.000000 | Mmin=1e+09 f_halos=0.1584 deg[bord] masse 0.99809 nombre 0.999999 -> rang<=2 fige : 0.8416
+  z = 4: | Mmin=1e+08 f_halos=0.1834 deg[moy] masse 1.00000 nombre 1.000000 | Mmin=1e+08 f_halos=0.1834 deg[bord] masse 0.99975 nombre 1.000000 -> rang<=2 fige : 0.8166 | Mmin=1e+09 f_halos=0.1279 deg[moy] masse 1.00000 nombre 1.000000 | Mmin=1e+09 f_halos=0.1279 deg[bord] masse 0.99964 nombre 1.000000 -> rang<=2 fige : 0.8721
+  z = 4.5: | Mmin=1e+08 f_halos=0.1545 deg[moy] masse 1.00000 nombre 1.000000 | Mmin=1e+08 f_halos=0.1545 deg[bord] masse 0.99996 nombre 1.000000 -> rang<=2 fige : 0.8455 | Mmin=1e+09 f_halos=0.1021 deg[moy] masse 1.00000 nombre 1.000000 | Mmin=1e+09 f_halos=0.1021 deg[bord] masse 0.99995 nombre 1.000000 -> rang<=2 fige : 0.8979
+  z = 5: | Mmin=1e+08 f_halos=0.1292 deg[moy] masse 1.00000 nombre 1.000000 | Mmin=1e+08 f_halos=0.1292 deg[bord] masse 1.00000 nombre 1.000000 -> rang<=2 fige : 0.8708 | Mmin=1e+09 f_halos=0.0806 deg[moy] masse 1.00000 nombre 1.000000 | Mmin=1e+09 f_halos=0.0806 deg[bord] masse 0.99999 nombre 1.000000 -> rang<=2 fige : 0.9194
+  controle : fraction totale effondree ST (>1e6) z=2 : 0.4317 ; z=5 : 0.2249
+
+=== PARTIE C ===
+eps(M, z), principal (convention 839 : Moster z=0, DM, rho_c(0) ; Mb = 1,3 M* ; Gam = 1,5)
+  z=0: logM=8: -0.959  logM=9: -0.866  logM=10: -0.561  logM=10.5: -0.211  logM=11: +0.377  logM=11.5: +0.960  logM=12: +0.663  logM=12.5: +0.032  logM=13: -0.399
+  z=0.5: logM=8: -0.967  logM=9: -0.891  logM=10: -0.641  logM=10.5: -0.352  logM=11: +0.136  logM=11.5: +0.621  logM=12: +0.384  logM=12.5: -0.135  logM=13: -0.492
+  z=1: logM=8: -0.972  logM=9: -0.906  logM=10: -0.690  logM=10.5: -0.437  logM=11: -0.010  logM=11.5: +0.418  logM=12: +0.218  logM=12.5: -0.232  logM=13: -0.546
+  z=2: logM=8: -0.978  logM=9: -0.925  logM=10: -0.748  logM=10.5: -0.538  logM=11: -0.179  logM=11.5: +0.185  logM=12: +0.031  logM=12.5: -0.338  logM=13: -0.601
+  z=3: logM=8: -0.981  logM=9: -0.935  logM=10: -0.778  logM=10.5: -0.590  logM=11: -0.263  logM=11.5: +0.071  logM=12: -0.055  logM=12.5: -0.379  logM=13: -0.617
+  z=5: logM=8: -0.984  logM=9: -0.945  logM=10: -0.805  logM=10.5: -0.629  logM=11: -0.319  logM=11.5: +0.000  logM=12: -0.090  logM=12.5: -0.368  logM=13: -0.589
+eps(M, z), variante halo a z (Moster 2013(z), DM14(z), rho_c(z))
+  z=0: logM=8: -0.959  logM=9: -0.866  logM=10: -0.561  logM=10.5: -0.211  logM=11: +0.377  logM=11.5: +0.960  logM=12: +0.663  logM=12.5: +0.032  logM=13: -0.399
+  z=0.5: logM=8: -0.949  logM=9: -0.879  logM=10: -0.711  logM=10.5: -0.554  logM=11: -0.318  logM=11.5: -0.008  logM=12: +0.127  logM=12.5: -0.189  logM=13: -0.536
+  z=1: logM=8: -0.945  logM=9: -0.887  logM=10: -0.770  logM=10.5: -0.673  logM=11: -0.535  logM=11.5: -0.356  logM=12: -0.224  logM=12.5: -0.364  logM=13: -0.627
+  z=2: logM=8: -0.946  logM=9: -0.906  logM=10: -0.837  logM=10.5: -0.784  logM=11: -0.716  logM=11.5: -0.630  logM=12: -0.552  logM=12.5: -0.587  logM=13: -0.741
+  z=3: logM=8: -0.952  logM=9: -0.922  logM=10: -0.874  logM=10.5: -0.839  logM=11: -0.796  logM=11.5: -0.742  logM=12: -0.691  logM=12.5: -0.702  logM=13: -0.804
+  z=5: logM=8: -0.963  logM=9: -0.944  logM=10: -0.914  logM=10.5: -0.894  logM=11: -0.870  logM=11.5: -0.840  logM=12: -0.810  logM=12.5: -0.810  logM=13: -0.868
+ebar(z) [principal] : z=0: -0.0025 (poids 0.467, <eps> -0.005)  z=0.5: -0.0894 (poids 0.434, <eps> -0.206)  z=1: -0.1280 (poids 0.383, <eps> -0.334)  z=2: -0.1268 (poids 0.249, <eps> -0.510)  z=3: -0.0962 (poids 0.149, <eps> -0.645)  z=5: -0.0436 (poids 0.053, <eps> -0.829)
+ebar(z) [Mmin=1e9] : z=0: +0.0445 (poids 0.415, <eps> +0.107)  z=0.5: -0.0417 (poids 0.383, <eps> -0.109)  z=1: -0.0803 (poids 0.332, <eps> -0.242)  z=2: -0.0827 (poids 0.203, <eps> -0.408)  z=3: -0.0590 (poids 0.110, <eps> -0.534)  z=5: -0.0221 (poids 0.030, <eps> -0.726)
+ebar(z) [Gam=0,5] : z=0: +0.0457 (poids 0.500, <eps> +0.091)  z=0.5: -0.0643 (poids 0.470, <eps> -0.137)  z=1: -0.1180 (poids 0.418, <eps> -0.282)  z=2: -0.1315 (poids 0.275, <eps> -0.478)  z=3: -0.1043 (poids 0.167, <eps> -0.626)  z=5: -0.0492 (poids 0.060, <eps> -0.822)
+ebar(z) [Gam=3] : z=0: -0.0448 (poids 0.427, <eps> -0.105)  z=0.5: -0.1086 (poids 0.393, <eps> -0.277)  z=1: -0.1326 (poids 0.342, <eps> -0.387)  z=2: -0.1183 (poids 0.219, <eps> -0.541)  z=3: -0.0859 (poids 0.129, <eps> -0.664)  z=5: -0.0372 (poids 0.045, <eps> -0.834)
+ebar(z) [deg bord] : z=0: +0.0034 (poids 0.357, <eps> +0.009)  z=0.5: -0.0636 (poids 0.351, <eps> -0.181)  z=1: -0.1036 (poids 0.331, <eps> -0.313)  z=2: -0.1206 (poids 0.239, <eps> -0.505)  z=3: -0.0958 (poids 0.148, <eps> -0.645)  z=5: -0.0436 (poids 0.053, <eps> -0.829)
+ebar(z) [halo a z] : z=0: -0.0025 (poids 0.467, <eps> -0.005)  z=0.5: -0.1965 (poids 0.496, <eps> -0.396)  z=1: -0.2967 (poids 0.511, <eps> -0.580)  z=2: -0.3409 (poids 0.447, <eps> -0.762)  z=3: -0.2916 (poids 0.343, <eps> -0.850)  z=5: -0.1692 (poids 0.183, <eps> -0.925)
+ebar(z) [Mb=f_b M200] : z=0: +1.8653 (poids 0.467, <eps> +3.998)  z=0.5: +1.3571 (poids 0.434, <eps> +3.125)  z=1: +1.0259 (poids 0.383, <eps> +2.681)  z=2: +0.5855 (poids 0.249, <eps> +2.354)  z=3: +0.3378 (poids 0.149, <eps> +2.266)  z=5: +0.1118 (poids 0.053, <eps> +2.127)
+ebar(z) [sans coupure deg (Mmax=1e15)] : z=0: -0.2271 (poids 0.780, <eps> -0.291)  z=0.5: -0.1982 (poids 0.580, <eps> -0.342)  z=1: -0.1683 (poids 0.435, <eps> -0.387)  z=2: -0.1291 (poids 0.252, <eps> -0.513)  z=3: -0.0962 (poids 0.149, <eps> -0.645)  z=5: -0.0436 (poids 0.053, <eps> -0.829)
+ebar principal a z = 7, 10, 15 : -0.0158, -0.0026, -0.0001
+ebar principal grille fine : z=0: -0.0025, z=0.25: -0.0540, z=0.5: -0.0894, z=0.75: -0.1134, z=1: -0.1280, z=1.5: -0.1355, z=2: -0.1268, z=2.5: -0.1120, z=3: -0.0962, z=4: -0.0669, z=5: -0.0436
+
+Croissance, mu(z) = 1 + ebar(z) (interpolation lineaire en z ; mu = 1 au-dela de z = 5 sauf mention)
+  principal                                    : s8/s8L = 0.9320 (-0.068) ; fs8 z=0,3 : 0.8821 (-0.118) ; z=0,5 : 0.8833 (-0.117) ; C VIOLE
+  Mmin=1e9                                     : s8/s8L = 0.9590 (-0.041) ; fs8 z=0,3 : 0.9305 (-0.069) ; z=0,5 : 0.9285 (-0.072) ; C TENU
+  Gam=0,5                                      : s8/s8L = 0.9329 (-0.067) ; fs8 z=0,3 : 0.8893 (-0.111) ; z=0,5 : 0.8869 (-0.113) ; C VIOLE
+  Gam=3                                        : s8/s8L = 0.9334 (-0.067) ; fs8 z=0,3 : 0.8796 (-0.120) ; z=0,5 : 0.8838 (-0.116) ; C VIOLE
+  deg bord                                     : s8/s8L = 0.9382 (-0.062) ; fs8 z=0,3 : 0.8974 (-0.103) ; z=0,5 : 0.8969 (-0.103) ; C VIOLE
+  halo a z                                     : s8/s8L = 0.8212 (-0.179) ; fs8 z=0,3 : 0.7092 (-0.291) ; z=0,5 : 0.7084 (-0.292) ; C VIOLE
+  Mb=f_b M200                                  : s8/s8L = 1.5169 (+0.517) ; fs8 z=0,3 : 2.1528 (+1.153) ; z=0,5 : 1.9490 (+0.949) ; C VIOLE
+  sans coupure deg (Mmax=1e15)                 : s8/s8L = 0.9156 (-0.084) ; fs8 z=0,3 : 0.8361 (-0.164) ; z=0,5 : 0.8524 (-0.148) ; C VIOLE
+  principal, grille fine                       : s8/s8L = 0.9312 (-0.069) ; fs8 z=0,3 : 0.8801 (-0.120) ; z=0,5 : 0.8816 (-0.118) ; C VIOLE
+  principal, ebar(5) maintenu jusqu a z=10     : s8/s8L = 0.9173 (-0.083) ; fs8 z=0,3 : 0.8677 (-0.132) ; z=0,5 : 0.8687 (-0.131) ; C VIOLE
+  principal, prolonge z=7,10,15                : s8/s8L = 0.9252 (-0.075) ; fs8 z=0,3 : 0.8754 (-0.125) ; z=0,5 : 0.8764 (-0.124) ; C VIOLE
+  principal, seulement z<=1 (mu=1 au-dela)     : s8/s8L = 0.9878 (-0.012) ; fs8 z=0,3 : 0.9601 (-0.040) ; z=0,5 : 0.9667 (-0.033) ; C TENU
+  temoin ebar=0 : s8r = 1.000000, fs8 1.000000 1.000000
+
+=== PARTIE D ===
+colonnes : ['nom', 'gamma', 'gamma_plus', 'gamma_moins', 'rho150', 'Mstar_1e6', 'b_pc', 'D_kpc', 'sigma_kms']
+  Draco      sig_obs=  9.1 b= 214pc M*=2.90e+05 | deg: rho150/s3/s*=1.11e+08 rho(b)/s3/s*=7.67e+07 rhoWolf/s3/s*=7.97e+07 | sig_pred(M*)= 3.83 (Y*x2:  4.55) km/s, obs/pred=2.38 | gN(r1/2)/a0=0.002
+  UrsaMinor  sig_obs=  9.5 b= 407pc M*=2.90e+05 | deg: rho150/s3/s*=9.85e+07 rho(b)/s3/s*=3.09e+07 rhoWolf/s3/s*=2.11e+07 | sig_pred(M*)= 3.83 (Y*x2:  4.55) km/s, obs/pred=2.48 | gN(r1/2)/a0=0.001
+  Carina     sig_obs=  6.6 b= 308pc M*=3.80e+05 | deg: rho150/s3/s*=1.35e+08 rho(b)/s3/s*=7.73e+07 rhoWolf/s3/s*=5.31e+07 | sig_pred(M*)= 4.10 (Y*x2:  4.87) km/s, obs/pred=1.61 | gN(r1/2)/a0=0.001
+  Sextans    sig_obs=  7.9 b= 413pc M*=4.40e+05 | deg: rho150/s3/s*=3.74e+07 rho(b)/s3/s*=1.79e+07 rhoWolf/s3/s*=2.47e+07 | sig_pred(M*)= 4.25 (Y*x2:  5.06) km/s, obs/pred=1.86 | gN(r1/2)/a0=0.001
+  LeoI       sig_obs=  9.2 b= 270pc M*=5.50e+06 | deg: rho150/s3/s*=1.20e+08 rho(b)/s3/s*=5.44e+07 rhoWolf/s3/s*=4.95e+07 | sig_pred(M*)= 7.99 (Y*x2:  9.51) km/s, obs/pred=1.15 | gN(r1/2)/a0=0.026
+  LeoII      sig_obs=  6.6 b= 171pc M*=7.40e+05 | deg: rho150/s3/s*=2.49e+08 rho(b)/s3/s*=2.19e+08 rhoWolf/s3/s*=1.72e+08 | sig_pred(M*)= 4.84 (Y*x2:  5.76) km/s, obs/pred=1.36 | gN(r1/2)/a0=0.009
+  Sculptor   sig_obs=  9.2 b= 280pc M*=2.30e+06 | deg: rho150/s3/s*=9.75e+07 rho(b)/s3/s*=7.36e+07 rhoWolf/s3/s*=4.61e+07 | sig_pred(M*)= 6.43 (Y*x2:  7.64) km/s, obs/pred=1.43 | gN(r1/2)/a0=0.010
+  Fornax     sig_obs= 11.7 b= 838pc M*=2.00e+07 | deg: rho150/s3/s*=2.70e+07 rho(b)/s3/s*=1.27e+07 rhoWolf/s3/s*=4.04e+06 | sig_pred(M*)=11.04 (Y*x2: 13.13) km/s, obs/pred=1.06 | gN(r1/2)/a0=0.010

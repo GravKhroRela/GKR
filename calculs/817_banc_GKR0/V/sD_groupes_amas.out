@@ -1,0 +1,37 @@
+=== Groupes de Gastaldello (813, mu = 0), l_w = 100 pc ===
+ nom          M_loi/M_D sel | fige | min p_c/g_D  min p_c/g_c* | cause | [l_w -> 0 : fige ?]
+ NGC5044       0.605  oui | oui  |    1.787      2.643  | p_c > g_D partout | oui
+ NGC1550       0.534  oui | oui  |    2.084      3.072  | p_c > g_D partout | oui
+ NGC2563       0.476  oui | oui  |    2.011      2.647  | p_c > g_D partout | oui
+ A262          0.454  oui | oui  |    2.509      3.248  | p_c > g_D partout | oui
+ NGC533        0.772  oui | oui  |    1.429      2.110  | p_c > g_D partout | oui
+ MKW4          0.660  oui | oui  |    1.665      2.453  | p_c > g_D partout | oui
+ IC1860        0.597  oui | oui  |    1.827      2.692  | p_c > g_D partout | oui
+ NGC5129       0.877  NON | oui  |    1.255      1.854  | p_c > g_D partout | oui
+ NGC4325       0.467  oui | oui  |    2.392      3.534  | p_c > g_D partout | oui
+ ESO5520200    0.494  oui | oui  |    2.093      2.517  | p_c > g_D partout | oui
+ AWM4          0.470  oui | oui  |    2.369      3.398  | p_c > g_D partout | oui
+ ESO3060170    0.378  oui | oui  |    2.927      3.568  | p_c > g_D partout | oui
+ RGH80         1.240  NON | oui  |    0.802      1.184  | mixte : p_c>g_D sur 3598, f<=0 sur 402 | oui
+ MS0116        0.407  oui | oui  |    1.758      2.182  | p_c > g_D partout | oui
+ A2717         0.723  oui | oui  |    1.462      2.158  | p_c > g_D partout | oui
+ RXJ1159       0.734  oui | oui  |    1.447      2.140  | p_c > g_D partout | oui
+  groupes selectionnes : 14 ; figes : 14/14
+
+=== Amas X-COP (816, f_gas = 0,15), l_w = 100 pc ===
+ nom       c200  R200[kpc] M200[1e14] | fige | min p_c/g_D  min p_c/g_c* | cause | g_b/a0 en R200
+ A1644      1.46     1778     6.69    | oui  |    1.208      1.778  | p_c > g_D partout | 0.0391
+ A1795      4.55     1755     6.53    | oui  |    1.209      1.780  | p_c > g_D partout | 0.0392
+ A2029      4.26     2173    12.25    | oui  |    1.349      1.980  | p_c > g_D partout | 0.0479
+ A2142      3.14     2224    13.64    | oui  |    1.394      2.046  | p_c > g_D partout | 0.0509
+ A2255      1.37     2033    10.33    | oui  |    1.322      1.942  | p_c > g_D partout | 0.0462
+ A2319      4.86     2040    10.18    | oui  |    1.306      1.920  | p_c > g_D partout | 0.0452
+ A3158      2.88     1766     6.63    | oui  |    1.211      1.782  | p_c > g_D partout | 0.0393
+ A3266      2.04     2325    15.12    | oui  |    1.405      2.061  | p_c > g_D partout | 0.0517
+ A644       5.58     1847     7.67    | oui  |    1.248      1.836  | p_c > g_D partout | 0.0415
+ A85        3.31     1921     8.50    | oui  |    1.265      1.859  | p_c > g_D partout | 0.0426
+ RXC1825    3.35     1719     6.15    | oui  |    1.197      1.762  | p_c > g_D partout | 0.0384
+ ZW1215     2.11     2200    13.03    | oui  |    1.376      2.020  | p_c > g_D partout | 0.0497
+  amas figes : 12/12
+
+CRITERE D (14/14 et 12/12 figes) : SATISFAIT

@@ -1,0 +1,10 @@
+== lecture fgas_de_Mdyn  groupes sigma_MOND<sigma_obs : 9 / 10
+  sigma: S [29,508] med 62.6 ; F [195,1.18e+03] ; marge -0.42 dex ; N_S,ok=153/175
+  Q: S [1.16e-39,8.55e-35] med 7.04e-37 ; F [1.04e-42,1.07e-39] ; marge +0.04 dex ; N_S,ok=175/175
+  groupes sigma: [195, 228, 244, 245, 276, 291, 303, 404, 426]
+  nu S med 2.44 [0.63,15.50] ; F [0.64,4.90]
+== lecture fgas_de_Mb  groupes sigma_MOND<sigma_obs : 9 / 10
+  sigma: S [29,508] med 62.6 ; F [195,1.18e+03] ; marge -0.42 dex ; N_S,ok=153/175
+  Q: S [1.16e-39,8.55e-35] med 7.04e-37 ; F [1.04e-42,1.11e-39] ; marge +0.02 dex ; N_S,ok=175/175
+  groupes sigma: [195, 228, 244, 245, 276, 291, 303, 404, 426]
+  nu S med 2.44 [0.63,15.50] ; F [2.02,9.32]

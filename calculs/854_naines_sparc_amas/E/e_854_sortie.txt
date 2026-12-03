@@ -1,0 +1,27 @@
+SPARC : 175 galaxies ; log M* : min 6.78 mediane 9.29
+B (Gamma = 0.05) : fraction attendue nee souple = 0.974 ; Q<3 : 0.972 ; galaxies avec P < 0,5 : 3
+B (Gamma = 0.1) : fraction attendue nee souple = 0.988 ; Q<3 : 0.987 ; galaxies avec P < 0,5 : 2
+B (Gamma = 0.2) : fraction attendue nee souple = 0.995 ; Q<3 : 0.995 ; galaxies avec P < 0,5 : 0
+A (occupation actuelle, borne basse) : 0.867
+Galaxies SPARC les plus faibles (B, Gamma = 0,1) :
+  UGCA444    M* = 6.00e+06 ; P_B = 0.40 ; P_A = 0.45
+  UGC04483   M* = 6.50e+06 ; P_B = 0.43 ; P_A = 0.46
+  NGC3741    M* = 1.40e+07 ; P_B = 0.70 ; P_A = 0.53
+  D564-8     M* = 1.65e+07 ; P_B = 0.76 ; P_A = 0.55
+  UGC07577   M* = 2.25e+07 ; P_B = 0.86 ; P_A = 0.58
+  DDO154     M* = 2.65e+07 ; P_B = 0.90 ; P_A = 0.60
+  ESO444-G084 M* = 3.55e+07 ; P_B = 0.95 ; P_A = 0.62
+  CamB       M* = 3.75e+07 ; P_B = 0.96 ; P_A = 0.63
+  UGC05764   M* = 4.25e+07 ; P_B = 0.97 ; P_A = 0.64
+  KK98-251   M* = 4.25e+07 ; P_B = 0.97 ; P_A = 0.64
+  NGC6789    M* = 5.00e+07 ; P_B = 0.99 ; P_A = 0.66
+  UGC07559   M* = 5.45e+07 ; P_B = 0.99 ; P_A = 0.66
+Naines classiques (Read et al. 2019, M* en 1e6) :
+  Draco     P_B(0,1) = 0.02 ; P_B(0,2) = 0.05 ; P_A = 0.20
+  UMi       P_B(0,1) = 0.02 ; P_B(0,2) = 0.05 ; P_A = 0.20
+  Sextans   P_B(0,1) = 0.04 ; P_B(0,2) = 0.07 ; P_A = 0.22
+  LeoII     P_B(0,1) = 0.06 ; P_B(0,2) = 0.12 ; P_A = 0.26
+  Carina    P_B(0,1) = 0.03 ; P_B(0,2) = 0.06 ; P_A = 0.21
+  Sculptor  P_B(0,1) = 0.18 ; P_B(0,2) = 0.33 ; P_A = 0.36
+  LeoI      P_B(0,1) = 0.38 ; P_B(0,2) = 0.61 ; P_A = 0.44
+  Fornax    P_B(0,1) = 0.98 ; P_B(0,2) = 1.00 ; P_A = 0.64

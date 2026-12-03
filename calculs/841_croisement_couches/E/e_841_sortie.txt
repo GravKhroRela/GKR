@@ -1,0 +1,34 @@
+m = 3,4 eV -> s* = 1.908e-40 kg m^-3 (m/s)^-3
+  SPARC    : fraction degeneree = 1.000 -> OK
+  X-COP    : fraction degeneree = 0.000 -> OK
+  groupes  : fraction degeneree = 0.000 -> OK
+  KiDS r<=R200 : fraction degeneree = 1.000
+  z=0 : masse maximale degeneree M200 = 10^13.07 Msun
+  z=0.5 : masse maximale degeneree M200 = 10^13.20 Msun
+  z=1 : masse maximale degeneree M200 = 10^13.33 Msun
+  z=2 : masse maximale degeneree M200 = 10^13.56 Msun
+  z=3 : masse maximale degeneree M200 = 10^13.74 Msun
+  z=5 : masse maximale degeneree M200 = 10^14.01 Msun
+
+Foret Lyman-alpha : fraction de masse en halos (rang 3)
+  z=2 : M>1e8 : 0.342 (dont degeneres 0.339) ; M>1e9 : 0.284
+  z=3 : M>1e8 : 0.254 (dont degeneres 0.254) ; M>1e9 : 0.195
+  z=4 : M>1e8 : 0.184 (dont degeneres 0.184) ; M>1e9 : 0.128
+  z=5 : M>1e8 : 0.129 (dont degeneres 0.129) ; M>1e9 : 0.081
+  z=0 : halos 1e8 a 10^13.0 : fraction de masse 0.479 ; eps_barre = -0.0070 ; eps min/max = -0.96/+0.98
+  z=0.5 : halos 1e8 a 10^13.1 : fraction de masse 0.440 ; eps_barre = -0.0924 ; eps min/max = -0.97/+0.64
+  z=1 : halos 1e8 a 10^13.3 : fraction de masse 0.391 ; eps_barre = -0.1333 ; eps min/max = -0.97/+0.44
+  z=2 : halos 1e8 a 10^13.5 : fraction de masse 0.250 ; eps_barre = -0.1275 ; eps min/max = -0.98/+0.20
+  z=3 : halos 1e8 a 10^13.7 : fraction de masse 0.191 ; eps_barre = -0.1129 ; eps min/max = -0.98/+0.20
+  z=5 : halos 1e8 a 10^14.0 : fraction de masse 0.100 ; eps_barre = -0.0759 ; eps min/max = -0.98/+0.20
+  croissance : sigma8(0)/LCDM = 0.9244 ; fsigma8 z=0,3 : 0.8724 ; z=0,5 : 0.8736 -> ECHEC
+
+Partie D -- naines spheroidales
+  Draco      : n lambda^3 = 2.89e+08 ; sigma MOND profond =   3.8 km/s ; observe =  9.1
+  UrsaMinor  : n lambda^3 = 2.57e+08 ; sigma MOND profond =   3.8 km/s ; observe =  9.5
+  Carina     : n lambda^3 = 3.51e+08 ; sigma MOND profond =   4.1 km/s ; observe =  6.6
+  Sextans    : n lambda^3 = 9.77e+07 ; sigma MOND profond =   4.3 km/s ; observe =  7.9
+  LeoI       : n lambda^3 = 3.14e+08 ; sigma MOND profond =   8.0 km/s ; observe =  9.2
+  LeoII      : n lambda^3 = 6.51e+08 ; sigma MOND profond =   4.8 km/s ; observe =  6.6
+  Sculptor   : n lambda^3 = 2.55e+08 ; sigma MOND profond =   6.4 km/s ; observe =  9.2
+  Fornax     : n lambda^3 = 7.06e+07 ; sigma MOND profond =  11.0 km/s ; observe = 11.7

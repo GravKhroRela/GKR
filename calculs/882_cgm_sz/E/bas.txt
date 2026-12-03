@@ -1,0 +1,2 @@
+chk bin0 G [124, 121, 118, 116, 112, 107, 101, 94]
+f=[0.21, 0.05, 0.27, 0.3] beta=0.45 be*1.0: All cov G-loi +15.9 (diag +27.0; LCDM-loi cov +63.5; chi2 loi cov 50.5) | LTG cov G-loi +12.4 (diag +21.5; LCDM-loi cov +25.8; chi2 loi cov 31.1) | ETG cov G-loi +8.2 (diag +9.9; LCDM-loi cov +34.8; chi2 loi cov 48.6)

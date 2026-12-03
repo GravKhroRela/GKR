@@ -1,0 +1,20 @@
+# Di Teodoro et al. 2023, MNRAS 518, 6340 (arXiv 2207.02906). 2e extraction independante (ar5iv via WebFetch, 1er dec 2026), NON FIABLE par principe.
+# Table 1 : logMs_W1 (Upsilon_W1=0.6), logMgas (=1.36 M_HI). Table 3 : Vflat, logjs, logjbar, logMs (decomposition), logMh, logc. Erreurs typiques table 1 : 0.2 dex (M*), 0.1 dex (gaz).
+# Legende table 3 (d'apres la page) : decompositions de NGC5635 et UGC12591 "extremement incertaines", exclues des SHMR par les auteurs.
+# Composante spheroidale (bulbe) dans la decomposition pour : NGC1167 NGC1324 NGC2713 NGC5635 UGC08179.
+name,logMs_W1,logMgas,Vflat,eVflat,logjs,elogjs,logjbar,logMs_dec,elogMs_dec,logMh,elogMh,logc,bulbe
+NGC0338,11.2,10.3,234,21,3.41,0.11,3.51,11.2,0.1,12.1,0.3,0.9,0
+NGC1167,11.3,10.3,291,28,3.35,0.10,3.44,11.2,0.1,12.7,0.3,0.9,1
+NGC1324,11.2,10.2,261,20,3.50,0.09,3.54,11.2,0.1,12.6,0.4,0.9,1
+NGC2599,11.1,10.1,176,36,3.36,0.11,3.43,10.9,0.1,11.7,0.2,1.0,0
+NGC2713,11.4,10.2,276,26,3.70,0.11,3.73,11.5,0.1,12.2,0.3,0.9,1
+NGC2862,11.1,10.2,260,18,3.44,0.09,3.60,11.3,0.1,12.4,0.2,0.9,0
+NGC5440,11.1,10.5,303,25,3.50,0.08,3.75,11.2,0.1,12.6,0.1,1.0,0
+NGC5533,11.0,10.4,223,17,3.29,0.10,3.54,10.9,0.1,12.2,0.1,1.0,0
+NGC5635,11.1,10.2,354,18,3.53,0.11,3.57,11.2,0.1,13.4,0.5,0.8,1
+NGC5790,11.3,10.3,292,27,3.66,0.11,3.72,11.5,0.1,12.7,0.3,0.9,0
+UGC02849,11.2,10.4,231,36,3.63,0.10,3.71,11.2,0.2,12.3,0.3,1.0,0
+UGC02885,11.2,10.6,278,16,3.61,0.10,3.70,11.2,0.2,12.5,0.2,0.9,0
+UGC08179,11.6,10.8,318,25,3.82,0.11,3.89,11.4,0.1,12.6,0.4,0.9,1
+UGC12591,11.7,10.0,450,47,3.81,0.11,3.82,11.6,0.1,14.0,0.8,0.9,0
+UGC12811,11.4,10.3,346,24,3.83,0.11,3.88,11.6,0.2,12.8,0.2,0.9,0

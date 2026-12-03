@@ -1,0 +1,4 @@
+eps_b = W0p    f_ret = 0.2 : eps_barre(z=0) = +0.035 ; sigma8/LCDM = 1.028 ; fsigma8 z=0,3 : 1.044 ; z=0,5 : 1.042 -> OK
+eps_b = W0p    f_ret = 0.4 : eps_barre(z=0) = +0.159 ; sigma8/LCDM = 1.103 ; fsigma8 z=0,3 : 1.179 ; z=0,5 : 1.166 -> ECHEC
+eps_b = W0p/3  f_ret = 0.2 : eps_barre(z=0) = +0.109 ; sigma8/LCDM = 1.062 ; fsigma8 z=0,3 : 1.103 ; z=0,5 : 1.096 -> ECHEC
+eps_b = W0p/3  f_ret = 0.4 : eps_barre(z=0) = +0.302 ; sigma8/LCDM = 1.204 ; fsigma8 z=0,3 : 1.359 ; z=0,5 : 1.334 -> ECHEC

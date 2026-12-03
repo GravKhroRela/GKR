@@ -1,0 +1,43 @@
+Dossier 847 -- naines spheroidales sous R841 (phase souple)
+  controle loi : g/sqrt(gN a0) a gN = 1e-4 a0 : 1.0063
+
+A/B. Viriel exact, loi isolee (cas le plus favorable)
+  nom        sig_obs   sig_iso(ML=1/2/3)       verdict A    f_req (M/L=2)
+  Draco       9.55±0.26    3.92  4.69  5.21   ECHEC         14.1
+  UrsaMinor   8.86±0.27    3.91  4.67  5.18   ECHEC         11.3
+  Carina      6.60±1.20    4.48  5.35  5.95   succes         2.2
+  Sextans     7.90±1.30    3.75  4.47  4.96   ECHEC          9.2
+  LeoI        9.29±0.26    7.97  9.64 10.81   succes         0.9
+  LeoII       7.53±0.39    4.57  5.49  6.12   ECHEC          3.2
+  Sculptor    9.20±1.10    6.16  7.41  8.27   succes         2.2
+  Fornax     12.10±0.20   11.30 13.60 15.18   succes         0.6
+
+C. Hypothese H-T (marees, hors equilibre)
+  nom        dGC(calc/LVDB)  peri(calc/Pace)  t_depuis_peri(Gyr)  t_cr(Myr)  rt/rh(iso)  rt/rh(EFE)  H-T viable
+  Draco        81.5/  81.5     45.7/ 58.0        1.22             19.8       5.92        4.54      non
+  UrsaMinor    72.1/  72.1     39.2/ 55.7        0.95             27.6       4.83        3.37      non
+  Carina      107.2/ 107.2     95.8/ 77.9        1.20             36.8       6.66        5.56      non
+  Sextans      88.9/  88.9     73.4/ 82.2        0.31             60.1       3.91        2.42      non
+  LeoI        262.0/ 262.0     47.0/ 47.5        0.96             24.1       7.52        7.52      non
+  LeoII       211.5/ 211.5     65.5/ 61.4        1.39             19.2       8.19        7.59      non
+  Sculptor     84.0/  84.0     54.3/ 44.9        0.44             23.7       6.17        5.55      non
+  Fornax      144.6/ 144.6     63.3/ 76.7        1.41             56.2       6.20        6.20      non
+
+D. Lecture figee (GR + poussiere), information
+  Draco      M_wolf = 2.19e+07 ; M_dyn/M_b(M/L=2) =   36.3 ; NFW : M200 = 10^10.04, c = 17.0, Vmax = 43.7 km/s
+  UrsaMinor  M_wolf = 2.44e+07 ; M_dyn/M_b(M/L=2) =   40.5 ; NFW : M200 = 10^9.43, c = 19.5, Vmax = 28.3 km/s
+  Carina     M_wolf = 1.34e+07 ; M_dyn/M_b(M/L=2) =   13.1 ; NFW : M200 = 10^8.65, c = 23.2, Vmax = 16.4 km/s
+  Sextans    M_wolf = 3.76e+07 ; M_dyn/M_b(M/L=2) =   71.6 ; NFW : M200 = 10^8.71, c = 23.0, Vmax = 17.1 km/s
+  LeoI       M_wolf = 2.45e+07 ; M_dyn/M_b(M/L=2) =    2.7 ; NFW : M200 = 10^9.69, c = 18.4, Vmax = 34.0 km/s
+  LeoII      M_wolf = 1.04e+07 ; M_dyn/M_b(M/L=2) =    9.7 ; NFW : M200 = 10^9.60, c = 18.8, Vmax = 32.0 km/s
+  Sculptor   M_wolf = 2.34e+07 ; M_dyn/M_b(M/L=2) =    6.8 ; NFW : M200 = 10^9.69, c = 18.4, Vmax = 34.1 km/s
+  Fornax     M_wolf = 1.26e+08 ; M_dyn/M_b(M/L=2) =    3.2 ; NFW : M200 = 10^9.41, c = 19.6, Vmax = 28.0 km/s
+
+E. Separateurs (I, n = 8)
+  rt/rh        : rho = -0.64 (p = 0.086) ; valeurs = 4.54, 3.37, 5.56, 2.42, 7.52, 7.59, 5.55, 6.2
+  Sigma_b      : rho = -0.81 (p = 0.015) ; valeurs = 2.57, 1.53, 2.65, 0.354, 27.7, 7.82, 11.1, 12.8
+  g_ext/g_int  : rho = +0.69 (p = 0.058) ; valeurs = 1.75, 2.6, 1.31, 4.46, 0.15, 0.375, 0.781, 0.419
+  r_peri       : rho = -0.02 (p = 0.955) ; valeurs = 58, 55.7, 77.9, 82.2, 47.5, 61.4, 44.9, 76.7
+  log(sig_obs/sig_iso(M/L=2)) = Draco:+0.31, UrsaMinor:+0.28, Carina:+0.09, Sextans:+0.25, LeoI:-0.02, LeoII:+0.14, Sculptor:+0.09, Fornax:-0.05
+
+VERDICT : NAINES-ECHEC (A : 4/8 ; echecs : Draco [H-T non viable], UrsaMinor [H-T non viable], Sextans [H-T non viable], LeoII [H-T non viable])

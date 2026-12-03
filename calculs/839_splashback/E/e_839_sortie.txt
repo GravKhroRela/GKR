@@ -1,0 +1,32 @@
+R_sp/R200c (galaxie KiDS moyenne, Gamma=0.5) = 1.82
+R_sp/R200c (galaxie KiDS moyenne, Gamma=1.5) = 1.54
+R_sp/R200c (galaxie KiDS moyenne, Gamma=3) = 1.27
+
+Partie A
+ Gamma=1.5 b=ST | D1 f_sat=1.0: L=  20.7 S=  17.9 d=  -2.8 | D1 f_sat=1.3: L=  27.9 S=  16.9 d= -11.0 | D2 f_sat=1.0: L= 105.4 S= 182.6 d= +77.2 | D2 f_sat=1.3: L=  91.1 S=  96.2 d=  +5.0 | D3 f_sat=1.0: L= 249.2 S= 277.9 d= +28.7 | D3 f_sat=1.3: L= 252.1 S= 218.7 d= -33.4
+ Gamma=1.5 b=0  | D1 f_sat=1.0: L=  18.6 S=  20.8 d=  +2.3 | D1 f_sat=1.3: L=  20.7 S=  18.3 d=  -2.4 | D2 f_sat=1.0: L= 128.0 S= 272.0 d=+144.0 | D2 f_sat=1.3: L=  61.1 S= 179.2 d=+118.1 | D3 f_sat=1.0: L= 258.2 S= 349.5 d= +91.3 | D3 f_sat=1.3: L= 193.5 S= 266.0 d= +72.5
+ Gamma=0.5 b=ST | D1 f_sat=1.0: L=  20.7 S=  17.8 d=  -2.9 | D1 f_sat=1.3: L=  27.9 S=  18.1 d=  -9.9 | D2 f_sat=1.0: L= 105.4 S= 158.7 d= +53.3 | D2 f_sat=1.3: L=  91.1 S=  83.2 d=  -7.9 | D3 f_sat=1.0: L= 249.2 S= 265.6 d= +16.4 | D3 f_sat=1.3: L= 252.1 S= 209.1 d= -43.0
+ Gamma=0.5 b=0  | D1 f_sat=1.0: L=  18.6 S=  20.4 d=  +1.8 | D1 f_sat=1.3: L=  20.7 S=  18.7 d=  -2.0 | D2 f_sat=1.0: L= 128.0 S= 242.8 d=+114.8 | D2 f_sat=1.3: L=  61.1 S= 157.2 d= +96.1 | D3 f_sat=1.0: L= 258.2 S= 333.4 d= +75.2 | D3 f_sat=1.3: L= 193.5 S= 249.9 d= +56.5
+ Gamma=3 b=ST | D1 f_sat=1.0: L=  20.7 S=  18.0 d=  -2.7 | D1 f_sat=1.3: L=  27.9 S=  16.2 d= -11.7 | D2 f_sat=1.0: L= 105.4 S= 207.2 d=+101.7 | D2 f_sat=1.3: L=  91.1 S= 115.6 d= +24.4 | D3 f_sat=1.0: L= 249.2 S= 294.8 d= +45.5 | D3 f_sat=1.3: L= 252.1 S= 229.6 d= -22.5
+ Gamma=3 b=0  | D1 f_sat=1.0: L=  18.6 S=  21.3 d=  +2.8 | D1 f_sat=1.3: L=  20.7 S=  18.2 d=  -2.5 | D2 f_sat=1.0: L= 128.0 S= 301.4 d=+173.4 | D2 f_sat=1.3: L=  61.1 S= 206.8 d=+145.6 | D3 f_sat=1.0: L= 258.2 S= 369.9 d=+111.7 | D3 f_sat=1.3: L= 193.5 S= 282.8 d= +89.3
+
+Partie B : eps(M) = M_ph(R_sp)/M_LCDM(R_sp) - 1 (Gamma = 1,5)
+  log M200 = 10.50 : M_b = 9.07e+07, R_sp =   122 kpc (1.82 R200c), eps = -0.211
+  log M200 = 10.75 : M_b = 3.51e+08, R_sp =   148 kpc (1.83 R200c), eps = +0.051
+  log M200 = 11.00 : M_b = 1.32e+09, R_sp =   180 kpc (1.83 R200c), eps = +0.377
+  log M200 = 11.25 : M_b = 4.56e+09, R_sp =   218 kpc (1.83 R200c), eps = +0.724
+  log M200 = 11.50 : M_b = 1.30e+10, R_sp =   265 kpc (1.84 R200c), eps = +0.960
+  log M200 = 11.75 : M_b = 2.77e+10, R_sp =   322 kpc (1.84 R200c), eps = +0.928
+  log M200 = 12.00 : M_b = 4.46e+10, R_sp =   391 kpc (1.85 R200c), eps = +0.663
+  log M200 = 12.25 : M_b = 6.14e+10, R_sp =   474 kpc (1.85 R200c), eps = +0.331
+  log M200 = 12.50 : M_b = 7.95e+10, R_sp =   576 kpc (1.85 R200c), eps = +0.032
+  log M200 = 12.75 : M_b = 1.01e+11, R_sp =   699 kpc (1.86 R200c), eps = -0.210
+  log M200 = 13.00 : M_b = 1.27e+11, R_sp =   850 kpc (1.86 R200c), eps = -0.399
+  z = 0.0 : fraction de masse dans les R_sp de ces halos = 0.321 ; eps_barre = +0.1041
+  z = 0.25 : fraction de masse dans les R_sp de ces halos = 0.297 ; eps_barre = +0.0601
+  z = 0.5 : fraction de masse dans les R_sp de ces halos = 0.273 ; eps_barre = +0.0317
+  z = 1.0 : fraction de masse dans les R_sp de ces halos = 0.219 ; eps_barre = -0.0006
+  z = 2.0 : fraction de masse dans les R_sp de ces halos = 0.116 ; eps_barre = -0.0158
+  croissance : sigma8(0)/LCDM = 1.0023 ; fsigma8/LCDM z=0,3 : 1.0088 ; z=0,5 : 1.0027
+
+Partie C : points SPARC dans R_sp = 3391/3391 = 1.0000

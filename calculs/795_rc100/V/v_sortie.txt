@@ -1,0 +1,9 @@
+lignes: 100
+anomalies: []
+g croissante sur grille 1e-6..1e6: True
+1 mediane f_S   = 0.3234
+2 mediane fDM   = 0.2900
+3 mediane r     = -0.0549
+4 chi2_nu       = 5.0069
+5 r>2: 13  r<-2: 16
+min/max f_S = 0.0635 0.7687

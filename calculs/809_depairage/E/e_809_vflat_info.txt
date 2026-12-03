@@ -1,0 +1,4 @@
+175 Vflat>0: 135  max 332.0
+sigma*= 195  galaxies Vflat/sqrt2 >= s : 6 ['ESO563-G021', 'NGC2841', 'NGC5985', 'UGC02487', 'UGC02885', 'UGC11914']
+sigma*= 228  galaxies Vflat/sqrt2 >= s : 1 ['UGC02487']
+sigma*= 244  galaxies Vflat/sqrt2 >= s : 0 []

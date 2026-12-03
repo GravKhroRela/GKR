@@ -1,0 +1,6 @@
+Q* : {'moy': '0.01719', 'loc': '0.009128', 'jeans': '0.02245'}
+principal: r_s amas max 40 kpc ; groupes [319, 217, 294, 419, 295, 354, 440, 330, 318] ; verdict ECHOUE
+V1 Q*bas: r_s amas max 41 kpc ; groupes [327, 222, 302, 429, 302, 362, 450, 341, 325] ; verdict ECHOUE
+V2 local: r_s amas max 45 kpc ; groupes [282, 212, 263, 354, 254, 294, 355, 323, 265] ; verdict ECHOUE
+V3 Jeans: r_s amas max 49 kpc ; groupes [70, 52, 70, 70, 82, 92, 92, 41, 91] ; verdict ECHOUE
+V4 r_s,gal kpc : min 80 med 206 p90 211 max 213

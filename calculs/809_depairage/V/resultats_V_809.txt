@@ -1,0 +1,71 @@
+N_S=175  N_F1=24 points  N_F2=10 (dont 9 avec sigma_MOND<sigma_obs)
+xm (Vmax NFW) = 2.16258
+
+GROUPES : name alias R sig_obs sig_MOND ok | Mstar Mdyn fgas | MbA MbB | kvir=G Mdyn/(sig^2 R) | QA QB | nuA nuB | sigMOND recalc A(a0th,1.2) B(a0th,1.2)
+  NGC 4472  Virgo B/M49   696  291  216 True | 2.75e+12 1.38e+14 0.085 | 3.01e+12 1.45e+13 | 10.08 | 3.880e-03 3.550e-03 | 4.55 0.95 | 217 221 322 327
+  NGC 3311  Hydra I       520  426  225 True | 3.24e+12 1.95e+14 0.105 | 3.62e+12 2.37e+13 | 8.89 | 4.203e-03 3.762e-03 | 6.07 0.93 | 228 231 364 370
+  NGC 4696  Centaurus     690  303  224 True | 3.16e+12 1.35e+14 0.090 | 3.48e+12 1.53e+13 | 9.16 | 3.433e-03 3.124e-03 | 4.24 0.96 | 225 229 326 331
+  NGC 1316  Fornax        454  244  200 True | 2.00e+12 8.71e+13 0.065 | 2.13e+12 7.66e+12 | 13.86 | 1.492e-02 1.395e-02 | 2.94 0.82 | 199 202 275 279
+  NGC 4261  NGC 4261      358  276  168 True | 9.77e+11 5.01e+13 0.060 | 1.04e+12 3.98e+12 | 7.91 | 1.215e-02 1.142e-02 | 6.10 1.59 | 167 169 233 237
+  NGC 5846  NGC 5846      395  228  150 True | 6.31e+11 4.37e+13 0.065 | 6.75e+11 3.47e+12 | 9.15 | 1.405e-02 1.313e-02 | 7.07 1.38 | 150 152 225 229
+  NGC 3992  Ursa Major    452  120  140 False| 4.79e+11 2.14e+13 0.010 | 4.83e+11 6.92e+11 | 14.13 | 3.126e-02 3.095e-02 | 3.13 2.19 | 138 140 151 153
+  NGC 5371  NGC 5371      455  195  175 True | 1.17e+12 4.90e+13 0.030 | 1.21e+12 2.64e+12 | 12.18 | 1.633e-02 1.584e-02 | 3.32 1.52 | 173 176 210 214
+  NGC 3223  Antlia        368  404  181 True | 1.35e+12 2.04e+14 0.100 | 1.50e+12 2.18e+13 | 14.62 | 1.472e-02 1.325e-02 | 9.31 0.64 | 183 185 356 362
+  NGC 5044  NGC 5044      480  245  164 True | 9.12e+11 5.25e+13 0.075 | 9.86e+11 4.85e+12 | 7.84 | 7.559e-03 6.992e-03 | 6.79 1.38 | 164 167 245 249
+
+AMAS : name R_kpc sigma rho Q nu
+  A1644@R500     1054    900 6.102e+04 8.380e-05 4.07
+  A1644@R200     1778    900 2.455e+04 3.372e-05 3.68
+  A1795@R500     1153    895 6.122e+04 8.551e-05 3.07
+  A1795@R200     1755    895 2.440e+04 3.408e-05 3.25
+  A2029@R500     1423   1101 6.070e+04 4.546e-05 3.03
+  A2029@R200     2173   1101 2.388e+04 1.789e-05 3.09
+  A2142@R500     1424   1149 6.142e+04 4.053e-05 2.87
+  A2142@R200     2224   1149 2.433e+04 1.606e-05 2.81
+  A2255@R500     1196   1045 6.129e+04 5.364e-05 3.50
+  A2255@R200     2033   1045 2.477e+04 2.168e-05 3.21
+  A2319@R500     1346   1036 5.718e+04 5.142e-05 2.29
+  A2319@R200     2040   1036 2.156e+04 1.938e-05 2.02
+  A3158@R500     1123    899 6.054e+04 8.342e-05 3.15
+  A3158@R200     1766    899 2.400e+04 3.307e-05 3.03
+  A3266@R500     1430   1183 6.150e+04 3.717e-05 3.67
+  A3266@R200     2325   1183 2.533e+04 1.531e-05 4.24
+  A644@R500      1230    945 6.216e+04 7.363e-05 3.13
+  A644@R200      1847    945 2.473e+04 2.929e-05 3.36
+  A85@R500       1235    976 6.001e+04 6.463e-05 2.99
+  A85@R200       1921    976 2.379e+04 2.562e-05 2.96
+  RXC1825@R500   1105    877 6.172e+04 9.143e-05 3.34
+  RXC1825@R200   1719    877 2.413e+04 3.575e-05 3.03
+  ZW1215@R500    1358   1129 6.440e+04 4.479e-05 4.45
+  ZW1215@R200    2200   1129 2.623e+04 1.824e-05 4.90
+
+SPARC : sigma min/med/max 29.0 62.6 508.1 ; Q min/med/max 1.719e-02 1.040e+01 1.263e+03 ; nu min/med/max(nan exclus) 0.63 2.44 15.50 ; nu nan: []
+SPARC sigma >= 195 : [('UGC02487', 508), ('UGC02885', 434), ('NGC6195', 423), ('UGC11455', 408), ('NGC5371', 378), ('NGC2955', 359), ('NGC0801', 353), ('ESO563-G021', 352), ('UGC09133', 326), ('UGC02953', 304), ('NGC7331', 295), ('NGC3992', 273), ('NGC6674', 261), ('NGC5985', 255), ('NGC2841', 235), ('IC4202', 226), ('NGC5005', 225), ('NGC5907', 222), ('UGC05253', 218), ('NGC5055', 199), ('NGC2998', 197), ('UGC11914', 196)]
+
+E1 (Q en Msun kpc^-3 (km/s)^-3)
+  F1(R500+R200)   F2 lecture A           sigma  S[29,508] F[195,1.18e+03] ecart -0.416 dex disj(0.05)=False  N_S,ok=153 (avec marge 150)  passe=False
+  F1(R500+R200)   F2 lecture A           Q      S[0.0172,1.26e+03] F[1.53e-05,0.0163] ecart +0.022 dex disj(0.05)=False  N_S,ok=175 (avec marge 174)  passe=True
+  F1(R500+R200)   F2 lecture B           sigma  S[29,508] F[195,1.18e+03] ecart -0.416 dex disj(0.05)=False  N_S,ok=153 (avec marge 150)  passe=False
+  F1(R500+R200)   F2 lecture B           Q      S[0.0172,1.26e+03] F[1.53e-05,0.0158] ecart +0.036 dex disj(0.05)=False  N_S,ok=175 (avec marge 174)  passe=True
+  F1(R500+R200)   F2 sans exclusion, A   sigma  S[29,508] F[120,1.18e+03] ecart -0.627 dex disj(0.05)=False  N_S,ok=133 (avec marge 126)  passe=False
+  F1(R500+R200)   F2 sans exclusion, A   Q      S[0.0172,1.26e+03] F[1.53e-05,0.0313] ecart -0.260 dex disj(0.05)=False  N_S,ok=172 (avec marge 172)  passe=True
+  F1 R500 seul    F2 lecture A           sigma  S[29,508] F[195,1.18e+03] ecart -0.416 dex disj(0.05)=False  N_S,ok=153 (avec marge 150)  passe=False
+  F1 R500 seul    F2 lecture A           Q      S[0.0172,1.26e+03] F[3.72e-05,0.0163] ecart +0.022 dex disj(0.05)=False  N_S,ok=175 (avec marge 174)  passe=True
+  F1 R500 seul    F2 lecture B           sigma  S[29,508] F[195,1.18e+03] ecart -0.416 dex disj(0.05)=False  N_S,ok=153 (avec marge 150)  passe=False
+  F1 R500 seul    F2 lecture B           Q      S[0.0172,1.26e+03] F[3.72e-05,0.0158] ecart +0.036 dex disj(0.05)=False  N_S,ok=175 (avec marge 174)  passe=True
+  F1 R500 seul    F2 sans exclusion, A   sigma  S[29,508] F[120,1.18e+03] ecart -0.627 dex disj(0.05)=False  N_S,ok=133 (avec marge 126)  passe=False
+  F1 R500 seul    F2 sans exclusion, A   Q      S[0.0172,1.26e+03] F[3.72e-05,0.0313] ecart -0.260 dex disj(0.05)=False  N_S,ok=172 (avec marge 172)  passe=True
+  F1 R200 seul    F2 lecture A           sigma  S[29,508] F[195,1.18e+03] ecart -0.416 dex disj(0.05)=False  N_S,ok=153 (avec marge 150)  passe=False
+  F1 R200 seul    F2 lecture A           Q      S[0.0172,1.26e+03] F[1.53e-05,0.0163] ecart +0.022 dex disj(0.05)=False  N_S,ok=175 (avec marge 174)  passe=True
+  F1 R200 seul    F2 lecture B           sigma  S[29,508] F[195,1.18e+03] ecart -0.416 dex disj(0.05)=False  N_S,ok=153 (avec marge 150)  passe=False
+  F1 R200 seul    F2 lecture B           Q      S[0.0172,1.26e+03] F[1.53e-05,0.0158] ecart +0.036 dex disj(0.05)=False  N_S,ok=175 (avec marge 174)  passe=True
+  F1 R200 seul    F2 sans exclusion, A   sigma  S[29,508] F[120,1.18e+03] ecart -0.627 dex disj(0.05)=False  N_S,ok=133 (avec marge 126)  passe=False
+  F1 R200 seul    F2 sans exclusion, A   Q      S[0.0172,1.26e+03] F[1.53e-05,0.0313] ecart -0.260 dex disj(0.05)=False  N_S,ok=172 (avec marge 172)  passe=True
+
+INFO paires
+  sigma S vs F1   S[29,508] F[877,1.18e+03] ecart +0.237 dex N_S,ok=175
+  Q S vs F1       S[0.0172,1.26e+03] F[1.53e-05,9.14e-05] ecart +2.274 dex N_S,ok=175
+  sigma S vs F2   S[29,508] F[195,426] ecart -0.416 dex N_S,ok=153
+  Q S vs F2(A)    S[0.0172,1.26e+03] F[0.00343,0.0163] ecart +0.022 dex N_S,ok=175
+SPARC avec Q <= max F (A): 0
+nu F1 2.02..4.90 ; F2(A) 2.94..9.31

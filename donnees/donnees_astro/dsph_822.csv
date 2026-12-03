@@ -1,0 +1,12 @@
+# Naines spheroidales classiques. Sources (non fiables par principe) :
+# gamma, rho150 (1e7 Msun/kpc3), Mstar (1e6 Msun), b (pc, demi-lumiere projete grand axe), D (kpc) : Hayashi et al. 2020 (ApJ 904, 45 ; arXiv 2007.13780), tables 1-2, via WebFetch.
+# sigma (km/s) : McConnachie 2012 (valeurs de memoire, a verifier).
+nom,gamma,gamma_plus,gamma_moins,rho150,Mstar_1e6,b_pc,D_kpc,sigma_kms
+Draco,1.03,0.14,0.15,23.5,0.29,214,76,9.1
+UrsaMinor,1.16,0.44,0.66,23.8,0.29,407,76,9.5
+Carina,0.77,0.23,0.27,10.9,0.38,308,106,6.6
+Sextans,0.73,0.44,0.45,5.2,0.44,413,86,7.9
+LeoI,1.35,0.32,0.61,26.4,5.5,270,254,9.2
+LeoII,0.99,0.38,0.48,20.2,0.74,171,233,6.6
+Sculptor,0.45,0.41,0.31,21.4,2.3,280,86,9.2
+Fornax,0.44,0.40,0.29,12.2,20,838,147,11.7

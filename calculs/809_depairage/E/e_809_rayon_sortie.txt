@@ -1,0 +1,5 @@
+R= R_last  Q gal min 0.0172 med 10.4 ; N au-dessus de 1.63e-2 (groupe le plus haut) : 175/175
+R= 50  Q gal min 0.0325 med 0.537 ; N au-dessus de 1.63e-2 (groupe le plus haut) : 175/175
+R= 100  Q gal min 0.0125 med 0.105 ; N au-dessus de 1.63e-2 (groupe le plus haut) : 174/175
+R= 200  Q gal min 0.00415 med 0.0186 ; N au-dessus de 1.63e-2 (groupe le plus haut) : 122/175
+R= 400  Q gal min 0.00115 med 0.00306 ; N au-dessus de 1.63e-2 (groupe le plus haut) : 0/175

@@ -1,0 +1,84 @@
+=== Partie A : halo 838 (M*=Mb/1,3, Moster z=0, c DM, R200 sur rho_c(0)) ===
+KiDS moyenne logMgal=10,69: log Mb=10.690 log M200=12.0658 c=8.235 R200=222.5 kpc | signe interieur +1, exterieur +1 | passages : 17.5 kpc (0.0787 R200, signe apres -1), 137.2 kpc (0.6168 R200, signe apres +1)
+     => R_G = 137.2 kpc, R_G/R200 = 0.6168
+       r= 0.01 R200 : M_ph/M_reel = 1.0247
+       r= 0.10 R200 : M_ph/M_reel = 0.9571
+       r= 0.30 R200 : M_ph/M_reel = 0.8784
+       r= 0.50 R200 : M_ph/M_reel = 0.9478
+       r= 1.00 R200 : M_ph/M_reel = 1.1826
+       r= 2.00 R200 : M_ph/M_reel = 1.6446
+KiDS 10.49: log Mb=10.490 log M200=11.7982 c=8.764 R200=181.2 kpc | signe interieur +1, exterieur +1 | passages : 31.5 kpc (0.1739 R200, signe apres -1), 45.3 kpc (0.2499 R200, signe apres +1)
+     => R_G = 45.3 kpc, R_G/R200 = 0.2499
+       r= 0.01 R200 : M_ph/M_reel = 1.0323
+       r= 0.10 R200 : M_ph/M_reel = 1.0553
+       r= 0.30 R200 : M_ph/M_reel = 1.0140
+       r= 0.50 R200 : M_ph/M_reel = 1.1105
+       r= 1.00 R200 : M_ph/M_reel = 1.4063
+       r= 2.00 R200 : M_ph/M_reel = 1.9758
+KiDS 10.89: log Mb=10.890 log M200=12.4758 c=7.486 R200=304.8 kpc | signe interieur +1, exterieur +1 | passages : 10.2 kpc (0.0335 R200, signe apres -1), 504.0 kpc (1.6533 R200, signe apres +1)
+     => R_G = 504.0 kpc, R_G/R200 = 1.6533
+       r= 0.01 R200 : M_ph/M_reel = 1.0155
+       r= 0.10 R200 : M_ph/M_reel = 0.7499
+       r= 0.30 R200 : M_ph/M_reel = 0.6282
+       r= 0.50 R200 : M_ph/M_reel = 0.6608
+       r= 1.00 R200 : M_ph/M_reel = 0.8045
+       r= 2.00 R200 : M_ph/M_reel = 1.1003
+log M*=9: log Mb=9.114 log M200=10.9973 c=10.558 R200=98.0 kpc | signe interieur +1, exterieur +1 | passages : 3.9 kpc (0.0393 R200, signe apres -1), 96.3 kpc (0.9823 R200, signe apres +1)
+     => R_G = 96.3 kpc, R_G/R200 = 0.9823
+       r= 0.01 R200 : M_ph/M_reel = 1.1760
+       r= 0.10 R200 : M_ph/M_reel = 0.7398
+       r= 0.30 R200 : M_ph/M_reel = 0.6966
+       r= 0.50 R200 : M_ph/M_reel = 0.7767
+       r= 1.00 R200 : M_ph/M_reel = 1.0081
+       r= 2.00 R200 : M_ph/M_reel = 1.4437
+log M*=10: log Mb=10.114 log M200=11.4990 c=9.395 R200=144.0 kpc | signe interieur +1, exterieur +1 | passages : 27.0 kpc (0.1877 R200, signe apres -1), 30.5 kpc (0.2119 R200, signe apres +1)
+     => R_G = 30.5 kpc, R_G/R200 = 0.2119
+       r= 0.01 R200 : M_ph/M_reel = 1.0547
+       r= 0.10 R200 : M_ph/M_reel = 1.0575
+       r= 0.30 R200 : M_ph/M_reel = 1.0241
+       r= 0.50 R200 : M_ph/M_reel = 1.1318
+       r= 1.00 R200 : M_ph/M_reel = 1.4493
+       r= 2.00 R200 : M_ph/M_reel = 2.0532
+log M*=10.5: log Mb=10.614 log M200=11.9489 c=8.462 R200=203.4 kpc | signe interieur +1, exterieur +1 | passages : 21.3 kpc (0.1047 R200, signe apres -1), 89.8 kpc (0.4412 R200, signe apres +1)
+     => R_G = 89.8 kpc, R_G/R200 = 0.4412
+       r= 0.01 R200 : M_ph/M_reel = 1.0274
+       r= 0.10 R200 : M_ph/M_reel = 1.0071
+       r= 0.30 R200 : M_ph/M_reel = 0.9460
+       r= 0.50 R200 : M_ph/M_reel = 1.0279
+       r= 1.00 R200 : M_ph/M_reel = 1.2913
+       r= 2.00 R200 : M_ph/M_reel = 1.8042
+log M*=11: log Mb=11.114 log M200=13.0295 c=6.582 R200=466.2 kpc | signe interieur -1, exterieur +1 | passages : 2285.3 kpc (4.9015 R200, signe apres +1)
+     => R_G = 2285.3 kpc, R_G/R200 = 4.9015
+       r= 0.01 R200 : M_ph/M_reel = 0.9900
+       r= 0.10 R200 : M_ph/M_reel = 0.4946
+       r= 0.30 R200 : M_ph/M_reel = 0.3731
+       r= 0.50 R200 : M_ph/M_reel = 0.3807
+       r= 1.00 R200 : M_ph/M_reel = 0.4497
+       r= 2.00 R200 : M_ph/M_reel = 0.6022
+
+--- balayage R_G/R200 (Mb = 1,3 M*) ---
+ log M*= 7.00 log M200=10.144 R_G/R200=5.0017 R_G=   254.6 kpc  n_passages=2 signes in/out +1/+1
+ log M*= 7.20 log M200=10.228 R_G/R200=4.3460 R_G=   236.0 kpc  n_passages=2 signes in/out +1/+1
+ log M*= 7.40 log M200=10.313 R_G/R200=3.7643 R_G=   218.1 kpc  n_passages=2 signes in/out +1/+1
+ log M*= 7.60 log M200=10.397 R_G/R200=3.2488 R_G=   200.8 kpc  n_passages=2 signes in/out +1/+1
+ log M*= 7.80 log M200=10.482 R_G/R200=2.7924 R_G=   184.2 kpc  n_passages=2 signes in/out +1/+1
+ log M*= 8.00 log M200=10.566 R_G/R200=2.3887 R_G=   168.2 kpc  n_passages=2 signes in/out +1/+1
+ log M*= 8.20 log M200=10.651 R_G/R200=2.0320 R_G=   152.7 kpc  n_passages=2 signes in/out +1/+1
+ log M*= 8.40 log M200=10.737 R_G/R200=1.7173 R_G=   137.8 kpc  n_passages=2 signes in/out +1/+1
+ log M*= 8.60 log M200=10.823 R_G/R200=1.4401 R_G=   123.4 kpc  n_passages=2 signes in/out +1/+1
+ log M*= 8.80 log M200=10.909 R_G/R200=1.1963 R_G=   109.6 kpc  n_passages=2 signes in/out +1/+1
+ log M*= 9.00 log M200=10.997 R_G/R200=0.9823 R_G=    96.3 kpc  n_passages=2 signes in/out +1/+1
+ log M*= 9.20 log M200=11.087 R_G/R200=0.7948 R_G=    83.5 kpc  n_passages=2 signes in/out +1/+1
+ log M*= 9.40 log M200=11.180 R_G/R200=0.6308 R_G=    71.1 kpc  n_passages=2 signes in/out +1/+1
+ log M*= 9.60 log M200=11.277 R_G/R200=0.4870 R_G=    59.2 kpc  n_passages=2 signes in/out +1/+1
+ log M*= 9.80 log M200=11.382 R_G/R200=0.3588 R_G=    47.2 kpc  n_passages=2 signes in/out +1/+1
+ log M*=10.00 log M200=11.499 R_G/R200=0.2119 R_G=    30.5 kpc  n_passages=2 signes in/out +1/+1
+ log M*=10.20 log M200=11.639 R_G/R200=nan R_G=     nan kpc  n_passages=0 signes in/out +1/+1
+ log M*=10.40 log M200=11.824 R_G/R200=0.2859 R_G=    52.8 kpc  n_passages=2 signes in/out +1/+1
+ log M*=10.60 log M200=12.107 R_G/R200=0.6892 R_G=   158.3 kpc  n_passages=2 signes in/out +1/+1
+ log M*=10.80 log M200=12.533 R_G/R200=1.8661 R_G=   594.2 kpc  n_passages=2 signes in/out +1/+1
+ log M*=11.00 log M200=13.029 R_G/R200=4.9015 R_G=  2285.3 kpc  n_passages=1 signes in/out -1/+1
+ log M*=11.20 log M200=13.538 R_G/R200=11.8392 R_G=  8156.9 kpc  n_passages=1 signes in/out -1/+1
+ log M*=11.40 log M200=14.048 R_G/R200=27.0944 R_G= 27612.6 kpc  n_passages=1 signes in/out -1/+1
+ log M*=11.60 log M200=14.559 R_G/R200=60.0453 R_G= 90525.5 kpc  n_passages=1 signes in/out -1/+1
+ log M*=11.80 log M200=15.069 R_G/R200=nan R_G=     nan kpc  n_passages=0 signes in/out -1/-1

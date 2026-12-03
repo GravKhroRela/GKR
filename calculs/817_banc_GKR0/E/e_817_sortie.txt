@@ -1,0 +1,49 @@
+=== B : SPARC, convention principale (halo ajuste, Yd=0,5, l_w=100 pc)
+  f_cov = 66/175 = 0.377 ; Q=1 : 30/99 = 0.303
+  R_eq/R200 mediane 1.09 ; R_eq mediane 54 kpc
+  eta = M_b/(f_b M200) : mediane 0.210, quartiles 0.081-0.452
+  non couvertes (109) : D512-2 D564-8 D631-7 DDO064 DDO154 DDO161 DDO168 ESO079-G014 ESO116-G012 ESO444-G084 ESO563-G021 F563-1 F563-V2 F565-V2 F568-1 F568-3 F568-V1 F571-8 F571-V1 F574-1 F579-V1 F583-1 F583-4 IC4202 NGC0024 NGC0100 NGC0247 NGC0300 NGC0891 NGC1003 NGC1705 NGC2366 NGC2403 NGC2903 NGC2915 NGC3109 NGC3521 NGC3726 NGC3741 NGC3769 NGC3893 NGC3917 NGC3972 NGC4010 NGC4013 NGC4138 NGC4157 NGC4183 NGC4214 NGC5005 NGC5055 NGC5585 NGC6015 NGC6503 NGC6789 NGC6946 NGC7331 NGC7793 NGC7814 UGC00128 UGC00191 UGC00634 UGC00731 UGC00891 UGC01281 UGC02259 UGC02916 UGC03546 UGC03580 UGC04278 UGC04325 UGC04483 UGC04499 UGC05253 UGC05716 UGC05721 UGC05764 UGC05918 UGC05986 UGC06399 UGC06446 UGC06614 UGC06667 UGC06786 UGC06787 UGC06818 UGC06917 UGC06923 UGC06930 UGC06983 UGC07151 UGC07232 UGC07261 UGC07399 UGC07524 UGC07603 UGC07608 UGC07690 UGC08286 UGC08490 UGC08550 UGC08699 UGC10310 UGC11455 UGC11820 UGC12732 UGCA281 UGCA442 UGCA444
+  CRITERE B : NON SATISFAIT
+  V1 Moster : f_cov = 9/175 = 0.051 ; Q=1 : 6/99
+  V2 l_w=30 : f_cov = 81/175 = 0.463 ; Q=1 : 38/99
+  V3 Yd=0,6 : f_cov = 80/175 = 0.457 ; Q=1 : 40/99
+  relation (Q=1) : log M200 = 5.678 + 0.593 log M_b ; residu median -0.056, dispersion 0.43 dex
+
+=== C : super-spirales (Di Teodoro 2023)
+  NGC0338   V= 234 logMh=12.1 eta=0.90 : tient R_eq=729 kpc
+  NGC1167   V= 291 logMh=12.7 eta=0.23 : ECHEC
+  NGC1324   V= 261 logMh=12.6 eta=0.28 : ECHEC
+  NGC2599   V= 176 logMh=11.7 eta=1.17 : tient R_eq=468 kpc
+  NGC2713   V= 276 logMh=12.2 eta=1.33 : tient R_eq=1303 kpc
+  NGC2862   V= 260 logMh=12.4 eta=0.55 : tient R_eq=500 kpc
+  NGC5440   V= 303 logMh=12.6 eta=0.30 : ECHEC
+  NGC5533   V= 223 logMh=12.2 eta=0.42 : ECHEC
+  NGC5635   V= 354 logMh=13.4 eta=0.04 : ECHEC
+  NGC5790   V= 292 logMh=12.7 eta=0.43 : ECHEC
+  UGC02849  V= 231 logMh=12.3 eta=0.59 : tient R_eq=582 kpc
+  UGC02885  V= 278 logMh=12.5 eta=0.40 : ECHEC
+  UGC08179  V= 318 logMh=12.6 eta=0.50 : ECHEC
+  UGC12591  V= 450 logMh=14.0 eta=0.03 : ECHEC
+  UGC12811  V= 346 logMh=12.8 eta=0.42 : ECHEC
+  5/15 tiennent -> CRITERE C : NON SATISFAIT
+
+=== D : groupes et amas, l_w = 100 pc
+  groupes : 14/14 figes ; X-COP : 12/12 figes -> CRITERE D : SATISFAIT
+
+=== E : KiDS (Brouwer 2021, fig. 3)
+  halo SPARC  : R_eq (kpc) = [0, 0, 0, 0] ; chi2 loi = 257.4 ; chi2 GKR-0 = 704.8 ; delta = +447.4 / N=60
+  halo Moster : R_eq (kpc) = [0, 0, 0, 0] ; chi2 loi = 257.4 ; chi2 GKR-0 = 716.8 ; delta = +459.4 / N=60
+  CRITERE E : NON SATISFAIT
+
+=== F : cosmologie (GSMF Baldry 2012, halo relation SPARC, l_w = 100 pc)
+  M_b=1.0M* delta= 1 : R_eq (Mpc)  8.0: 0.00  8.5: 0.00  9.0: 0.00  9.5: 0.00 10.0: 0.00 10.5: 0.00 11.0: 0.00 11.5: 1.06 -> Q = 0.000 ; dsigma8/sigma8 = 0.0000
+  M_b=1.0M* delta=10 : R_eq (Mpc)  8.0: 0.00  8.5: 0.00  9.0: 0.00  9.5: 0.00 10.0: 0.00 10.5: 0.00 11.0: 0.00 11.5: 1.01 -> Q = 0.000 ; dsigma8/sigma8 = 0.0000
+  M_b=1.5M* delta= 1 : R_eq (Mpc)  8.0: 0.00  8.5: 0.00  9.0: 0.00  9.5: 0.00 10.0: 0.00 10.5: 0.00 11.0: 0.00 11.5: 1.58 -> Q = 0.001 ; dsigma8/sigma8 = 0.0000
+  M_b=1.5M* delta=10 : R_eq (Mpc)  8.0: 0.00  8.5: 0.00  9.0: 0.00  9.5: 0.00 10.0: 0.00 10.5: 0.00 11.0: 0.00 11.5: 1.37 -> Q = 0.001 ; dsigma8/sigma8 = 0.0000
+  CRITERE F : SATISFAIT
+
+=== Information : elliptique (halo Moster) contre disque (halo SPARC), R_eq en kpc
+  logMb=10.0 : disque fige ; elliptique fige
+  logMb=10.5 : disque fige ; elliptique fige
+  logMb=11.0 : disque fige ; elliptique fige
+  logMb=11.5 : disque 1065 ; elliptique fige

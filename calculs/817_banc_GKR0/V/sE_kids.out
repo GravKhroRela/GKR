@@ -1,0 +1,51 @@
+# K = 4G Msun/pc^2 = 5.57665e-13 ; sqrt(diag C)/error in [1.0000, 1.0000] ; diag(bias_cov)/bias^2 in [1.0000, 1.0000] ; tranches (min) [np.float64(8.5), np.float64(10.3), np.float64(10.6), np.float64(10.8)]
+
+=== Relation M200(M_b) : regression mediane sur SPARC Q = 1 (N = 99) ===
+  log M200 = 5.3168 + 0.6179 log M_b,last    [M_b,last de 3.04e+08 a 3.64e+11 Msun]
+  residus : mediane = -0.0000 ; ecart absolu median = 0.270 dex ; 16-84 % = -0.331 / +0.441
+  points au-dessus / au-dessous de la droite : 49 / 48
+    tranche log M_b [7.5;9) : n =  9 ; mediane log M200 = 10.967 ; droite au centre median = 10.720
+    tranche log M_b [9;10) : n = 37 ; mediane log M200 = 11.182 ; droite au centre median = 11.210
+    tranche log M_b [10;10.5) : n = 14 ; mediane log M200 = 11.503 ; droite au centre median = 11.551
+    tranche log M_b [10.5;11) : n = 20 ; mediane log M200 = 11.979 ; droite au centre median = 11.978
+    tranche log M_b [11;11.8) : n = 19 ; mediane log M200 = 12.401 ; droite au centre median = 12.263
+  (info) moindres carres : log M200 = 5.7775 + 0.5784 log M_b ; (info) Q = 1,2,3 : (np.float64(3.9597483066333248), np.float64(0.7418397062628583))
+  (info) M_b total = 0,5 L + 1,33 M_HI : log M200 = 5.0684 + 0.6454 log M_b
+
+=== Halo SPARC ===
+ log M*  log M_b  log M200    c    R200(kpc) eta | couvert  R1(kpc)  R_eq(kpc) | marge max  R_opt(kpc)
+   9.40   9.514   11.195   10.08     114.1  0.13 | NON       0.0       0.0  |   0.701       6.0   [R mesures : 35 - 2604 kpc ; 0 pts sous R_eq]
+  10.45  10.564   11.844    8.67     187.7  0.33 | NON       0.0       0.0  |   0.740      20.2   [R mesures : 35 - 2604 kpc ; 0 pts sous R_eq]
+  10.70  10.814   11.999    8.36     211.4  0.42 | NON       0.0       0.0  |   0.788     171.6   [R mesures : 35 - 2604 kpc ; 0 pts sous R_eq]
+  10.90  11.014   12.122    8.13     232.4  0.50 | NON       0.0       0.0  |   0.907     259.1   [R mesures : 35 - 2604 kpc ; 0 pts sous R_eq]
+  chi2_L = 257.39 (p = 2.81e-26) ; chi2_GKR0 = 749.07 (p = 1.15e-119) ; difference = +491.68 -> > 10 : NON SATISFAIT
+     tranche 1 (blocs, info) : chi2_L =   92.86 ; chi2_GKR0 =  132.11
+     tranche 2 (blocs, info) : chi2_L =   58.61 ; chi2_GKR0 =  174.68
+     tranche 3 (blocs, info) : chi2_L =   54.49 ; chi2_GKR0 =  229.90
+     tranche 4 (blocs, info) : chi2_L =   66.41 ; chi2_GKR0 =  298.91
+
+=== Halo Moster ===
+ log M*  log M_b  log M200    c    R200(kpc) eta | couvert  R1(kpc)  R_eq(kpc) | marge max  R_opt(kpc)
+   9.40   9.514   11.180   10.12     112.7  0.14 | NON       0.0       0.0  |   0.711       6.0   [R mesures : 35 - 2604 kpc ; 0 pts sous R_eq]
+  10.45  10.564   11.883    8.59     193.4  0.31 | NON       0.0       0.0  |   0.709      20.2   [R mesures : 35 - 2604 kpc ; 0 pts sous R_eq]
+  10.70  10.814   12.304    7.79     267.2  0.21 | NON       0.0       0.0  |   0.541      26.9   [R mesures : 35 - 2604 kpc ; 0 pts sous R_eq]
+  10.90  11.014   12.778    6.98     384.3  0.11 | NON       0.0       0.0  |   0.381      33.8   [R mesures : 35 - 2604 kpc ; 0 pts sous R_eq]
+  chi2_L = 257.39 (p = 2.81e-26) ; chi2_GKR0 = 716.82 (p = 3.24e-113) ; difference = +459.43 -> > 10 : NON SATISFAIT
+     tranche 1 (blocs, info) : chi2_L =   92.86 ; chi2_GKR0 =  134.12
+     tranche 2 (blocs, info) : chi2_L =   58.61 ; chi2_GKR0 =  165.37
+     tranche 3 (blocs, info) : chi2_L =   54.49 ; chi2_GKR0 =  157.19
+     tranche 4 (blocs, info) : chi2_L =   66.41 ; chi2_GKR0 =  300.60
+
+=== Halo SPARC_Mbtot ===
+ log M*  log M_b  log M200    c    R200(kpc) eta | couvert  R1(kpc)  R_eq(kpc) | marge max  R_opt(kpc)
+   9.40   9.514   11.209   10.05     115.3  0.13 | NON       0.0       0.0  |   0.693       6.0   [R mesures : 35 - 2604 kpc ; 0 pts sous R_eq]
+  10.45  10.564   11.886    8.59     193.9  0.30 | NON       0.0       0.0  |   0.706      20.2   [R mesures : 35 - 2604 kpc ; 0 pts sous R_eq]
+  10.70  10.814   12.048    8.27     219.4  0.37 | NON       0.0       0.0  |   0.722     168.2   [R mesures : 35 - 2604 kpc ; 0 pts sous R_eq]
+  10.90  11.014   12.177    8.03     242.3  0.44 | NON       0.0       0.0  |   0.820     255.6   [R mesures : 35 - 2604 kpc ; 0 pts sous R_eq]
+  chi2_L = 257.39 (p = 2.81e-26) ; chi2_GKR0 = 700.92 (p = 4.82e-110) ; difference = +443.53 -> > 10 : NON SATISFAIT
+     tranche 1 (blocs, info) : chi2_L =   92.86 ; chi2_GKR0 =  130.40
+     tranche 2 (blocs, info) : chi2_L =   58.61 ; chi2_GKR0 =  164.57
+     tranche 3 (blocs, info) : chi2_L =   54.49 ; chi2_GKR0 =  215.50
+     tranche 4 (blocs, info) : chi2_L =   66.41 ; chi2_GKR0 =  273.05
+
+CRITERE E (halo SPARC, principal) : chi2_GKR0 - chi2_L = +491.68 -> NON SATISFAIT

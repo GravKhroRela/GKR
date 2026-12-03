@@ -1,0 +1,11 @@
+lignes: 100
+Re min 1.57 nb <= 0 : 0
+Vc min 89 nb <= 0 : 0
+efDM min 0.04 nb <= 0 : 0
+fDM hors ]0,1[ : []
+g_obs/a0 médiane : 2.3533
+1 médiane f_S  : 0.3234
+2 médiane fDM  : 0.2900
+3 médiane r    : -0.0549
+4 chi2_nu      : 5.0069
+5 r>2 : 13 ; r<-2 : 16

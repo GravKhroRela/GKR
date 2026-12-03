@@ -1,0 +1,44 @@
+=== Controle Freeman : pic V/sqrt(GM/Rd) attendu 0,6232 a r=2,15 Rd
+  pic = 0.6221 a r = 2.150 Rd
+=== Controle loi : asymptote V^4 = G M a0 pour masse ponctuelle 1e11 Msun a 1 Mpc
+  V_loi^4/(G M a0) = 1.01393
+
+=== Convention principale (M1, R x1, B/T=0,2, fenetre [4;8] Rd)
+nom       cl  V    Rd   logMb  Vloi  VF_M  logM_M  dL     dF     sL    sF    issueF      lMreq  lMh(t3)  classement
+NGC0338   L  234  5.49 11.251 271.1 355.3  13.54 -0.064 -0.181 0.050 0.112 capable      12.18  12.1+-0.3  decrit par la loi
+NGC1167   L  291  3.85 11.251 282.7 338.1  13.54 +0.013 -0.065 0.052 0.113 capable      12.88  12.7+-0.3  decrit par la loi
+NGC1324   L  261  6.06 11.241 263.6 359.3  13.54 -0.004 -0.139 0.046 0.110 capable      12.59  12.6+-0.4  decrit par la loi
+NGC2599   L  176  6.51 10.964 217.9 259.4  12.78 -0.093 -0.168 0.094 0.137 capable      11.88  11.7+-0.2  decrit par la loi
+NGC2713   L  276  9.08 11.521 307.1 528.7  14.30 -0.046 -0.282 0.053 0.113 capable      12.52  12.2+-0.3  decrit par la loi
+NGC2862   L  260  5.30 11.333 289.5 387.9  13.79 -0.047 -0.174 0.044 0.109 capable      12.36  12.4+-0.2  decrit par la loi
+NGC5440   L  303  5.22 11.279 277.9 354.9  13.54 +0.038 -0.069 0.046 0.110 capable      12.99  12.6+-0.1  fige
+NGC5533   L  223  4.37 11.019 235.0 256.2  12.78 -0.023 -0.060 0.043 0.109 capable      12.33  12.2+-0.1  decrit par la loi
+NGC5635   H  354  4.79 11.241 271.5 345.7  13.54 +0.115 +0.010 0.039 0.107 capable      13.63  13.4+-0.5  passe en fige
+NGC5790   L  292  7.83 11.527 316.7 509.2  14.30 -0.035 -0.242 0.052 0.113 capable      12.59  12.7+-0.3  decrit par la loi
+UGC02849  L  231  9.23 11.264 258.9 391.6  13.54 -0.050 -0.229 0.083 0.130 capable      12.34  12.3+-0.3  decrit par la loi
+UGC02885  L  278  7.33 11.297 270.1 376.7  13.54 +0.013 -0.132 0.051 0.112 capable      12.72  12.5+-0.2  decrit par la loi
+UGC08179  L  318 10.39 11.497 297.0 500.9  14.05 +0.030 -0.197 0.044 0.109 capable      12.92  12.6+-0.4  decrit par la loi
+UGC12591  H  450  7.17 11.611 341.1 542.6  14.56 +0.120 -0.081 0.057 0.115 capable      13.87  14.0+-0.8  passe en fige
+UGC12811  H  346  9.77 11.621 330.1 593.3  14.56 +0.020 -0.234 0.061 0.117 capable      13.01  12.8+-0.2  decrit par la loi
+T1 : moyenne dL(L) = -0.0149 +- 0.0147 -> OUI
+T2 : 2/3 H passent en fige ; H decrits par la loi : 1
+T3 : 11/12 L decrits par la loi
+VERDICT PRINCIPAL : SOUTENU
+Controle de chaine : 14/15 avec |logM_req - logMh| <= 2 sigma (seuil 12/15) -> OK
+
+=== Robustesse (un facteur a la fois)
+M2         T1 -0.0107+-0.0147 OUI | T2 2/3 | T3 10/12 | SOUTENU | NGC5635:passe en fige(dL+0.14/dF+0.05), UGC12591:passe en fige(dL+0.09/dF-0.12), UGC12811:decrit par la loi(dL+0.08/dF-0.15)
+M3         T1 -0.0608+-0.0150 NON | T2 1/3 | T3 9/12 | REFUTE | NGC5635:passe en fige(dL+0.09/dF-0.02), UGC12591:decrit par la loi(dL+0.03/dF-0.18), UGC12811:decrit par la loi(dL+0.03/dF-0.22)
+R x1,4     T1 +0.0005+-0.0147 OUI | T2 2/3 | T3 11/12 | SOUTENU | NGC5635:passe en fige(dL+0.13/dF-0.01), UGC12591:passe en fige(dL+0.14/dF-0.12), UGC12811:decrit par la loi(dL+0.03/dF-0.28)
+B/T=0      T1 -0.0164+-0.0147 OUI | T2 2/3 | T3 11/12 | SOUTENU | NGC5635:passe en fige(dL+0.11/dF+0.01), UGC12591:passe en fige(dL+0.12/dF-0.08), UGC12811:decrit par la loi(dL+0.02/dF-0.23)
+B/T=0,4    T1 -0.0133+-0.0147 OUI | T2 2/3 | T3 11/12 | SOUTENU | NGC5635:passe en fige(dL+0.12/dF+0.01), UGC12591:passe en fige(dL+0.12/dF-0.08), UGC12811:decrit par la loi(dL+0.02/dF-0.23)
+fen [3;6]  T1 -0.0293+-0.0147 OUI | T2 2/3 | T3 9/12 | SOUTENU | NGC5635:passe en fige(dL+0.10/dF+0.03), UGC12591:passe en fige(dL+0.10/dF-0.05), UGC12811:decrit par la loi(dL+0.00/dF-0.20)
+fen [6;12] T1 +0.0078+-0.0147 OUI | T2 2/3 | T3 10/12 | SOUTENU | NGC5635:passe en fige(dL+0.14/dF-0.02), UGC12591:passe en fige(dL+0.15/dF-0.13), UGC12811:decrit par la loi(dL+0.04/dF-0.29)
+
+=== Information : sans NGC5635 ni UGC12591
+  T1 -0.0149+-0.0147 | T2 0/1 | T3 11/12 | NON SOUTENU
+=== Information : dL en fonction de log V_flat (objets L), extrapolation au-dessus du seuil
+  ajustement L : dL = +0.036 (+-0.032) + 0.45 (+-0.26) * log(V/Vseuil)
+  NGC5635 : dL = +0.115, extrapolation de la tendance L = +0.041, residu = +0.074 (+1.9 sigma_L)
+  UGC12591 : dL = +0.120, extrapolation de la tendance L = +0.088, residu = +0.032 (+0.6 sigma_L)
+  UGC12811 : dL = +0.020, extrapolation de la tendance L = +0.037, residu = -0.016 (-0.3 sigma_L)

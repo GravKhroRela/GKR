@@ -1,0 +1,12 @@
+Galaxies: 175 ; points amas: 24
+Amas gb/a0 : 0.0338-0.0999 ; pc/a0 : 0.214-0.454 ; y : 2.26-5.11
+G1 gal gb/a0 : 0.00735-1.08 (med 0.0506) ; pc/a0 : 0.0464-0.997 ; y med 2.10
+S1 G1 : N_sep = 115 / 175
+G2 gal gb/a0 : 0.00184-1.08 (med 0.0608) ; pc/a0 : 0.0837-0.997 ; y med 3.16
+S1 G2 : N_sep = 66 / 175
+S2 G1 : N_sep2 = 154 / 175 ; galaxies dans une tranche contenant un amas : 107
+S3 : k_min (gal) = 10.718 ; k_max (amas) = 2.257 ; separable: False ; galaxies sauvées a k=k_max : 101/175
+C2 S1 : N_sep = 157 / 175 ; y med C2 0.95
+Souples deja (y1<1) : 0/175 ; amas figes (y>1) : 24/24
+sigma gal : 29-508 km/s ; sigma amas : 877-1183 km/s ; separe: True
+S1 G1 Q=1 : 61 / 99

@@ -1,0 +1,13 @@
+galaxies sans bord : 59 ; min sur [1 kpc ; 10 Mpc] de (M_ph/M_reel) : min 1.0030 mediane 1.0418 max 1.1608
+ fraction avec min ratio < 1,05 : 33 ; < 1,10 : 49
+  NGC0289      min ratio 1.0030 a 0.005 R200 ; ratio au dernier point 1.150 ; logMb 10.92 logM* 10.56 (Mb/M* = 2.31)
+  UGC09037     min ratio 1.0041 a 0.005 R200 ; ratio au dernier point 1.061 ; logMb 10.80 logM* 10.54 (Mb/M* = 1.84)
+  UGC10310     min ratio 1.0068 a 0.182 R200 ; ratio au dernier point 1.095 ; logMb 9.45 logM* 8.94 (Mb/M* = 3.27)
+  NGC3198      min ratio 1.0077 a 0.006 R200 ; ratio au dernier point 1.268 ; logMb 10.63 logM* 10.28 (Mb/M* = 2.24)
+  ESO079-G014  min ratio 1.0082 a 0.005 R200 ; ratio au dernier point 1.083 ; logMb 10.56 logM* 10.41 (Mb/M* = 1.40)
+  UGC00731     min ratio 1.1264 a 0.013 R200 ; ratio au dernier point 1.524 ; logMb 9.54 logM* 8.21 (Mb/M* = 21.36)
+  DDO161       min ratio 1.1443 a 0.012 R200 ; ratio au dernier point 1.273 ; logMb 9.43 logM* 8.44 (Mb/M* = 9.82)
+  UGC05716     min ratio 1.1491 a 0.012 R200 ; ratio au dernier point 1.225 ; logMb 9.40 logM* 8.47 (Mb/M* = 8.62)
+  DDO170       min ratio 1.1570 a 0.161 R200 ; ratio au dernier point 1.158 ; logMb 9.32 logM* 8.43 (Mb/M* = 7.73)
+  UGC05829     min ratio 1.1608 a 0.012 R200 ; ratio au dernier point 1.229 ; logMb 9.35 logM* 8.45 (Mb/M* = 7.98)
+variante M_b = 1,3 M* : dedans (sans bord compte dedans) 99.88 % ; sans bord : 7 gal., 131 pts ; strict 96.02 %

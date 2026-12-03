@@ -1,0 +1,41 @@
+--- balayage fin : log M*, passages (R/R200), min M_ph/M_reel sur [0,01 ; 3] R200 ---
+ log M*= 9.900 passages=[0.1327, 0.2965] min ratio=0.9773 a r=0.201 R200
+ log M*= 9.920 passages=[0.1391, 0.2835] min ratio=0.9822 a r=0.200 R200
+ log M*= 9.940 passages=[0.1464, 0.2699] min ratio=0.9869 a r=0.200 R200
+ log M*= 9.960 passages=[0.1551, 0.2552] min ratio=0.9913 a r=0.200 R200
+ log M*= 9.980 passages=[0.1666, 0.2381] min ratio=0.9955 a r=0.199 R200
+ log M*=10.000 passages=[0.1877, 0.2119] min ratio=0.9995 a r=0.199 R200
+ log M*=10.020 passages=[] min ratio=1.0032 a r=0.199 R200
+ log M*=10.040 passages=[] min ratio=1.0066 a r=0.199 R200
+ log M*=10.060 passages=[] min ratio=1.0097 a r=0.199 R200
+ log M*=10.080 passages=[] min ratio=1.0124 a r=0.199 R200
+ log M*=10.100 passages=[] min ratio=1.0149 a r=0.199 R200
+ log M*=10.120 passages=[] min ratio=1.0169 a r=0.199 R200
+ log M*=10.140 passages=[] min ratio=1.0185 a r=0.199 R200
+ log M*=10.160 passages=[] min ratio=1.0198 a r=0.199 R200
+ log M*=10.180 passages=[] min ratio=1.0205 a r=0.200 R200
+ log M*=10.200 passages=[] min ratio=1.0208 a r=0.200 R200
+ log M*=10.220 passages=[] min ratio=1.0205 a r=0.201 R200
+ log M*=10.240 passages=[] min ratio=1.0197 a r=0.201 R200
+ log M*=10.260 passages=[] min ratio=1.0183 a r=0.202 R200
+ log M*=10.280 passages=[] min ratio=1.0162 a r=0.203 R200
+ log M*=10.300 passages=[] min ratio=1.0134 a r=0.204 R200
+ log M*=10.320 passages=[] min ratio=1.0099 a r=0.205 R200
+ log M*=10.340 passages=[] min ratio=1.0056 a r=0.206 R200
+ log M*=10.360 passages=[] min ratio=1.0004 a r=0.208 R200
+ log M*=10.380 passages=[0.1697, 0.2564] min ratio=0.9943 a r=0.209 R200
+ log M*=10.400 passages=[0.1535, 0.2859] min ratio=0.9872 a r=0.211 R200
+ log M*=10.420 passages=[0.1412, 0.3137] min ratio=0.9791 a r=0.214 R200
+ log M*=10.440 passages=[0.1307, 0.3423] min ratio=0.9698 a r=0.215 R200
+ log M*=10.460 passages=[0.1213, 0.3726] min ratio=0.9593 a r=0.219 R200
+ log M*=10.480 passages=[0.1127, 0.4054] min ratio=0.9475 a r=0.221 R200
+ log M*=10.500 passages=[0.1047, 0.4412] min ratio=0.9344 a r=0.224 R200
+ log M*=10.520 passages=[0.0973, 0.4807] min ratio=0.9199 a r=0.227 R200
+ log M*=10.540 passages=[0.0903, 0.5246] min ratio=0.9039 a r=0.231 R200
+ log M*=10.560 passages=[0.0838, 0.5734] min ratio=0.8865 a r=0.235 R200
+ log M*=10.580 passages=[0.0776, 0.628] min ratio=0.8676 a r=0.239 R200
+ log M*=10.600 passages=[0.0717, 0.6892] min ratio=0.8473 a r=0.244 R200
+D3 logM*=9.4: passages R/R200 = [0.0612, 0.6308], en kpc [6.9, 71.1]
+D3 logM*=10.45: passages R/R200 = [0.1258, 0.3572], en kpc [24.3, 69.1]
+D3 logM*=10.7: passages R/R200 = [0.0473, 1.1242], en kpc [12.6, 300.4]
+D3 logM*=10.9: passages R/R200 = [0.0013, 0.0163, 3.0596], en kpc [0.5, 6.3, 1175.8]
