@@ -20,7 +20,7 @@ Commande type, depuis la racine : `python lancer.py <script> [arguments]`. `lanc
 - `881_lentilles_cov_cgm/E/e_881c.py` prend f_CGM, β et le facteur sur b_e : `0.3 0.45 1.0` (cas de référence, Δχ² = +11,9).
 - `880_lentilles_dispersion/e_880.py` dépasse 20 minutes.
 - `850d_selection/E/bord_exact.py` est un fragment lu par un autre script du même dossier ; il ne se lance pas seul.
-- `812_super_spirales_bis/E/e_812.py` attend la table d'Ogle et al. au format de l'époque (colonne `logjs`), qui n'est pas dans le dépôt.
+- `812_super_spirales_bis/E/e_812.py` attend une table de super-spirales au format de l'époque (avec une colonne `logjs`) que le dépôt ne contient pas ; la table de Di Teodoro et al. 2023 du dépôt n'a pas ce format.
 - `795_rc100` attend la table de Nestor et al. 2023, qui n'est pas dans le dépôt.
 - Les figures et fichiers intermédiaires (`.png`, `.npz`, `.npy`) sont écrits à côté des scripts et ne sont pas suivis par git.
 
