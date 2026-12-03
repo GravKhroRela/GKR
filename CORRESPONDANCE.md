@@ -37,7 +37,7 @@ Commande type, depuis la racine : `python lancer.py <script> [arguments]`. `lanc
 |---|---|---|---|
 | Énergie normale de l'Étage II dans des disques exponentiels ($\max|P_{vac}|/|P|$, $\varepsilon_{II} \ge 0{,}55\,U_u$ ou jusqu'à $-0{,}35\,U_u$) | C | — | à reconstruire |
 | Densité normale totale positive dans ces disques (facteur > 1e9) | C | — | à reconstruire |
-| Trou noir statique : $N(r_s) = 0{,}3439$, $r_{UH} = 0{,}7095\,r_s$ | C | `calculs/930_reconstructions/trou_noir_sonde.py` | voir `calculs/930_reconstructions/SORTIES.md` |
+| Trou noir statique : $N(r_s) = 0{,}3439$, $r_{UH} = 0{,}7095\,r_s$ | C | `calculs/930_reconstructions/trou_noir_sonde.py` | reproduit (0,343889 ; 0,70955) |
 | Raccord à profil d'écoulement prescrit, déplacement de $N(r_s)$, branches selles | C | — | à reconstruire |
 | Adjoint du lagrangien local à poids gelés (6e-9) | C | `calculs/925_verifications/adjoint_positivite.py` | reproduit |
 
@@ -73,6 +73,7 @@ Commande type, depuis la racine : `python lancer.py <script> [arguments]`. `lanc
 |---|---|---|---|
 | Croissance linéaire : taux de poussière pour $\gamma$ de $10^{-7}$ à 0,5 | C | `calculs/925_verifications/croissance_lineaire.py` | reproduit |
 | Redistribution : signal supprimé par $(kR_G)^2$ | Ca | `calculs/886_lss_cov/` | script présent |
+| Spectres du fond diffus et P(k) : GKR = ΛCDM à ~1e-8 près (Y ≤ 1e-9), CLASS confronté à Planck 2018 | C | `calculs/931_class/` | reproduit (nouveau, dossier 931) |
 
 ## Confrontations (section 10)
 

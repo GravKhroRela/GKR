@@ -18,3 +18,8 @@ Les tables qui ne sont pas des fichiers originaux ont été recontrôlées le 3 
 | `donnees_astro/contenu/07_amas_groupes_xcop/auteur_*.csv` | Tables préparées par l'auteur à partir des publications citées | à documenter |
 
 Local Volume Database : https://github.com/apace7/local_volume_database (commit 8f4f4b4, 1er décembre 2026).
+
+## Planck 2018 (PR3) — dossier 931
+Non copiés dans le dépôt (redistribution réservée à l'ESA/IRSA) ; à télécharger sur https://irsa.ipac.caltech.edu/data/Planck/release_3/ancillary-data/cosmoparams/ :
+`COM_PowerSpect_CMB-TT-binned_R3.01.txt`, `COM_PowerSpect_CMB-TE-binned_R3.02.txt`, `COM_PowerSpect_CMB-EE-binned_R3.02.txt`,
+`COM_PowerSpect_CMB-base-plikHM-TTTEEE-lowl-lowE-lensing-minimum-theory_R3.01.txt`. Le script E attend ces noms sans le préfixe `COM_`.
