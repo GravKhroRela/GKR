@@ -91,11 +91,11 @@ Croissance, mu(z) = 1 + ebar(z) (interpolation lineaire en z ; mu = 1 au-dela de
 
 === PARTIE D ===
 colonnes : ['nom', 'gamma', 'gamma_plus', 'gamma_moins', 'rho150', 'Mstar_1e6', 'b_pc', 'D_kpc', 'sigma_kms']
-  Draco      sig_obs=  9.1 b= 214pc M*=2.90e+05 | deg: rho150/s3/s*=1.11e+08 rho(b)/s3/s*=7.67e+07 rhoWolf/s3/s*=7.97e+07 | sig_pred(M*)= 3.83 (Y*x2:  4.55) km/s, obs/pred=2.38 | gN(r1/2)/a0=0.002
-  UrsaMinor  sig_obs=  9.5 b= 407pc M*=2.90e+05 | deg: rho150/s3/s*=9.85e+07 rho(b)/s3/s*=3.09e+07 rhoWolf/s3/s*=2.11e+07 | sig_pred(M*)= 3.83 (Y*x2:  4.55) km/s, obs/pred=2.48 | gN(r1/2)/a0=0.001
+  Draco      sig_obs=  9.6 b= 214pc M*=2.90e+05 | deg: rho150/s3/s*=9.57e+07 rho(b)/s3/s*=6.64e+07 rhoWolf/s3/s*=7.60e+07 | sig_pred(M*)= 3.83 (Y*x2:  4.55) km/s, obs/pred=2.49 | gN(r1/2)/a0=0.002
+  UrsaMinor  sig_obs=  8.9 b= 407pc M*=2.90e+05 | deg: rho150/s3/s*=1.21e+08 rho(b)/s3/s*=3.81e+07 rhoWolf/s3/s*=2.26e+07 | sig_pred(M*)= 3.83 (Y*x2:  4.55) km/s, obs/pred=2.31 | gN(r1/2)/a0=0.001
   Carina     sig_obs=  6.6 b= 308pc M*=3.80e+05 | deg: rho150/s3/s*=1.35e+08 rho(b)/s3/s*=7.73e+07 rhoWolf/s3/s*=5.31e+07 | sig_pred(M*)= 4.10 (Y*x2:  4.87) km/s, obs/pred=1.61 | gN(r1/2)/a0=0.001
   Sextans    sig_obs=  7.9 b= 413pc M*=4.40e+05 | deg: rho150/s3/s*=3.74e+07 rho(b)/s3/s*=1.79e+07 rhoWolf/s3/s*=2.47e+07 | sig_pred(M*)= 4.25 (Y*x2:  5.06) km/s, obs/pred=1.86 | gN(r1/2)/a0=0.001
-  LeoI       sig_obs=  9.2 b= 270pc M*=5.50e+06 | deg: rho150/s3/s*=1.20e+08 rho(b)/s3/s*=5.44e+07 rhoWolf/s3/s*=4.95e+07 | sig_pred(M*)= 7.99 (Y*x2:  9.51) km/s, obs/pred=1.15 | gN(r1/2)/a0=0.026
-  LeoII      sig_obs=  6.6 b= 171pc M*=7.40e+05 | deg: rho150/s3/s*=2.49e+08 rho(b)/s3/s*=2.19e+08 rhoWolf/s3/s*=1.72e+08 | sig_pred(M*)= 4.84 (Y*x2:  5.76) km/s, obs/pred=1.36 | gN(r1/2)/a0=0.009
+  LeoI       sig_obs=  9.3 b= 270pc M*=5.50e+06 | deg: rho150/s3/s*=1.17e+08 rho(b)/s3/s*=5.28e+07 rhoWolf/s3/s*=4.91e+07 | sig_pred(M*)= 7.99 (Y*x2:  9.51) km/s, obs/pred=1.16 | gN(r1/2)/a0=0.026
+  LeoII      sig_obs=  7.5 b= 171pc M*=7.40e+05 | deg: rho150/s3/s*=1.68e+08 rho(b)/s3/s*=1.47e+08 rhoWolf/s3/s*=1.51e+08 | sig_pred(M*)= 4.84 (Y*x2:  5.76) km/s, obs/pred=1.56 | gN(r1/2)/a0=0.009
   Sculptor   sig_obs=  9.2 b= 280pc M*=2.30e+06 | deg: rho150/s3/s*=9.75e+07 rho(b)/s3/s*=7.36e+07 rhoWolf/s3/s*=4.61e+07 | sig_pred(M*)= 6.43 (Y*x2:  7.64) km/s, obs/pred=1.43 | gN(r1/2)/a0=0.010
-  Fornax     sig_obs= 11.7 b= 838pc M*=2.00e+07 | deg: rho150/s3/s*=2.70e+07 rho(b)/s3/s*=1.27e+07 rhoWolf/s3/s*=4.04e+06 | sig_pred(M*)=11.04 (Y*x2: 13.13) km/s, obs/pred=1.06 | gN(r1/2)/a0=0.010
+  Fornax     sig_obs= 12.1 b= 838pc M*=2.00e+07 | deg: rho150/s3/s*=2.44e+07 rho(b)/s3/s*=1.15e+07 rhoWolf/s3/s*=3.91e+06 | sig_pred(M*)=11.04 (Y*x2: 13.13) km/s, obs/pred=1.10 | gN(r1/2)/a0=0.010
