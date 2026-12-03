@@ -1,0 +1,8 @@
+k=0.1 h/Mpc  Y=0.001  masse  dP/P = 2.5529e-03
+k=0.1 h/Mpc  Y=0.001  sans masse  dP/P = 8.4930e-03
+k=0.1 h/Mpc  Y=0.01  masse  dP/P = 7.7404e-03
+k=0.1 h/Mpc  Y=0.01  sans masse  dP/P = 8.8919e-02
+k=1.0 h/Mpc  Y=0.001  masse  dP/P = 6.8449e-03
+k=1.0 h/Mpc  Y=0.001  sans masse  dP/P = 9.6107e-03
+k=1.0 h/Mpc  Y=0.01  masse  dP/P = 4.8949e-02
+k=1.0 h/Mpc  Y=0.01  sans masse  dP/P = 1.0113e-01

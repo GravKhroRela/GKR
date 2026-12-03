@@ -73,7 +73,7 @@ Commande type, depuis la racine : `python lancer.py <script> [arguments]`. `lanc
 |---|---|---|---|
 | Croissance linéaire : taux de poussière pour $\gamma$ de $10^{-7}$ à 0,5 | C | `calculs/925_verifications/croissance_lineaire.py` | reproduit |
 | Redistribution : signal supprimé par $(kR_G)^2$ | Ca | `calculs/886_lss_cov/` | script présent |
-| Spectres du fond diffus et P(k) : GKR = ΛCDM à ~1e-8 près (Y ≤ 1e-9), CLASS confronté à Planck 2018 | C | `calculs/931_class/` | reproduit (nouveau, dossier 931) |
+| Spectres du fond diffus et P(k) : GKR = ΛCDM à ≲ 2e-8 près (Y ≤ 1e-9, α = 1e-7), CLASS confronté à Planck 2018 | C | `calculs/931_class/` | reproduit (nouveau, dossier 931) |
 
 ## Confrontations (section 10)
 

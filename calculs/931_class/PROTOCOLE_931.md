@@ -42,3 +42,13 @@ Après lecture de l'article d'Audren et al. (PDF déposé, copié dans `untruste
 2. **α.** Le « α = 1e-7 » de la version initiale confondait deux constantes. Dans le cadre d'Audren et al., α est le couplage du khronon à la gravité. En GKR, α_T = 0 : l'horloge ne couple à la métrique que par la charge, si bien que G_cos = G_N au premier ordre (modèle de référence) et que les termes en α des équations (22)–(23) sont de l'ordre de la fraction d'énergie de l'horloge, γΔ∞² ≲ 1e-11. Ils sont omis dans l'implémentation (ordre dominant en α), ce qui est déclaré.
 3. **Paramètres de l'équation du khronon.** c_χ² = 2Δ∞ (vitesse de l'horloge, D) ; β/α et B ne sont pas fixés par GKR : on prend les valeurs khronométriques avec condition PN (β/α = 1/2, B = 3c_χ² − 1) et on teste β/α = 0, B = 0 comme variante. Terme de masse c_χ²k_{Y,0}² : nul (variante) et 10³ H0² (variante) pour encadrer.
 Les runs amplifiés (Y = 1e-3, 1e-2, 1e-1) restent ceux du protocole ; l'extrapolation se fait à Y = 1e-9.
+
+## Avenant 2 (après les runs de l'avenant 1, avant ceux-ci ; 3 déc. 2026)
+Erreur de correspondance relevée en relisant l'action de l'article (§ Action, bloc khronométrique) : GKR **a** un bloc khronométrique,
+L_kh = (P/2)(α a² − λ_kh K²), β = 0, λ_kh = α/(1 − 2α), α = 1e-7 (fenêtre [2e-8, 1e-6]). L'avenant 1 s'appuyait sur un modèle de référence
+antérieur (α_T = 0) et sur Δ∞ pour c_χ. Correspondance correcte avec Audren et al. (λ ≡ c2, β ≡ c1 + c3, α ≡ c4 + c1) :
+α = 1e-7, β = 0, λ ≈ α ⇒ c_χ² = (β + λ)/α = 1/(1 − 2α) ≈ 1 ; β/α = 0 ; B = (β + 3λ)/α ≈ 3 ;
+G_N/G_cos − 1 = (α + β + 3λ)/2 ≈ 2α = 2e-7 ; terme de masse c_χ² k_{Y,0}² = 3 Y Ω_dm H0²/(α(1 − Y)).
+Les termes en α omis dans (22)–(23) sont donc d'ordre 1e-7 (et non 1e-11) : toujours quatre ordres sous les critères.
+Runs ajoutés (même code, mêmes critères) : c_χ² = 1, β/α = 0, B = 3, terme de masse cohérent avec α = 1e-7, Y = 1e-3, 1e-2, 1e-1 ;
+et, pour isoler l'effet du terme de masse, les mêmes avec terme de masse nul. Les runs de l'avenant 1 restent rapportés comme variantes.
