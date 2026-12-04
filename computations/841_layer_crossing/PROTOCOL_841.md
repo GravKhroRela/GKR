@@ -1,35 +1,35 @@
-# Protocole 841 — Détecter le croisement des couches : règle « rang 3 + dégénérescence » (étude ; l'action n'est pas modifiée)
+# Protocol 841 — Detecting the crossing of the layers: the “rank 3 + degeneracy” rule (study; the action is not modified)
 
-Écrit le 2 déc. 2026, avant tout calcul. Les critères ne changent pas après.
+Written on 2 Dec. 2026, before any computation. The criteria do not change afterwards.
 
-## Règle candidate
-Le condensat est en phase souple si et seulement si :
-- (R) son écoulement a croisé ses couches selon les trois axes : tenseur de dispersion des vitesses σ_ij de rang 3. Le rang vaut 0 en flux unique, 1 dans un mur, 2 dans un filament et 3 dans un halo (classification ORIGAMI de Falck, Neyrinck & Szalay 2012). Le bord extérieur de la région de rang 3 autour d'un halo est la dernière caustique, c'est-à-dire le rayon de splashback ;
-- (B) il est dégénéré : n λ_th³ ≥ ζ(3/2), avec m = 3,4 eV (840).
+## Candidate rule
+The condensate is in the soft phase if and only if:
+- (R) its flow has crossed its layers along all three axes: velocity dispersion tensor σ_ij of rank 3. The rank is 0 in single-stream flow, 1 in a wall, 2 in a filament and 3 in a halo (ORIGAMI classification of Falck, Neyrinck & Szalay 2012). The outer edge of the rank-3 region around a halo is the last caustic, i.e. the splashback radius;
+- (B) it is degenerate: n λ_th³ ≥ ζ(3/2), with m = 3.4 eV (840).
 
-Les deux seuils sont des nombres purs (rang 3 ; 2,612) ; la seule constante est m.
+Both thresholds are pure numbers (rank 3; 2.612); the only constant is m.
 
-## Partie A — Énoncés (démonstration ou référence)
-A1 : rang de σ_ij et nombre d'axes croisés. A2 : bord de la région de rang 3 = rayon de splashback. A3 : un écoulement à flux unique a σ_ij = 0, donc rang 0 et phase figée, quel que soit ρ/σ³. Chaque énoncé reçoit un statut (D, I, O).
+## Part A — Statements (proof or reference)
+A1: rank of σ_ij and number of crossed axes. A2: edge of the rank-3 region = splashback radius. A3: a single-stream flow has σ_ij = 0, hence rank 0 and frozen phase, whatever ρ/σ³. Each statement gets a status (D, I, O).
 
-## Partie B — Zones de 832 (points et conventions inchangés)
-- SPARC, KiDS r < R_sp : rang 3 par construction ; fraction dégénérée pour m = 3,4 eV.
-- KiDS r > R_sp : rang 0, figé (cas de 839).
-- Univers linéaire : rang 0, figé.
-- Forêt Lyman-α (z = 2 à 5) : la masse en halos (rang 3) est la fraction de Sheth–Tormen au-dessus de M_min = 1e8 M☉ (variante 1e9) ; le reste (filaments, murs, vides, rang ≤ 2) est figé. Donner cette fraction et la fraction de ces halos qui est dégénérée (σ du halo par v_circ(R200)/√2).
-- Amas X-COP, groupes : fraction non dégénérée.
-- **Critère B** : SPARC dégénéré à ≥ 99 % ; X-COP non dégénéré à ≥ 95 % ; groupes non dégénérés à ≥ 80 %.
+## Part B — Zones of 832 (points and conventions unchanged)
+- SPARC, KiDS r < R_sp: rank 3 by construction; degenerate fraction for m = 3.4 eV.
+- KiDS r > R_sp: rank 0, frozen (case of 839).
+- Linear universe: rank 0, frozen.
+- Lyman-α forest (z = 2 to 5): the mass in haloes (rank 3) is the Sheth–Tormen fraction above M_min = 1e8 M☉ (variant 1e9); the rest (filaments, walls, voids, rank ≤ 2) is frozen. Give this fraction and the fraction of these haloes that is degenerate (halo σ from v_circ(R200)/√2).
+- X-COP clusters, groups: non-degenerate fraction.
+- **Criterion B**: SPARC degenerate at ≥ 99 %; X-COP non-degenerate at ≥ 95 %; groups non-degenerate at ≥ 80 %.
 
-## Partie C — Croissance
-Les halos souples (rang 3, dégénérés) agissent vers l'extérieur avec M_ph(R_sp) au lieu de M_ΛCDM(R_sp). Calculer ε(M, z) comme en 839 (Γ = 1,5) pour tous les halos dégénérés de 1e8 M☉ à la masse où la dégénérescence cesse, à z = 0 ; 0,5 ; 1 ; 2 ; 3 ; 5. Former ε̄(z) pondéré par la fonction de masse et intégrer la croissance avec μ(z) = 1 + ε̄(z).
-- **Critère C** : |σ8(0)/σ8,ΛCDM − 1| ≤ 0,10 et |fσ8/fσ8,ΛCDM − 1| ≤ 0,10 à z = 0,3 et 0,5 (critères de 837).
+## Part C — Growth
+Soft haloes (rank 3, degenerate) act outwards with M_ph(R_sp) instead of M_ΛCDM(R_sp). Compute ε(M, z) as in 839 (Γ = 1.5) for all degenerate haloes from 1e8 M☉ up to the mass where degeneracy ceases, at z = 0; 0.5; 1; 2; 3; 5. Form ε̄(z) weighted by the mass function and integrate the growth with μ(z) = 1 + ε̄(z).
+- **Criterion C**: |σ8(0)/σ8,ΛCDM − 1| ≤ 0.10 and |fσ8/fσ8,ΛCDM − 1| ≤ 0.10 at z = 0.3 and 0.5 (criteria of 837).
 
-## Partie D — Naines sphéroïdales (information)
-Pour les 8 naines de 822 (σ, rayon de demi-lumière), dégénérescence pour m = 3,4 eV et prédiction de la loi pour σ (formule isotherme de MOND profond, σ⁴ = (4/81) G M a0) comparée à σ observé.
+## Part D — Dwarf spheroidals (information)
+For the 8 dwarfs of 822 (σ, half-light radius), degeneracy for m = 3.4 eV and the law's prediction for σ (isothermal deep-MOND formula, σ⁴ = (4/81) G M a0) compared with the observed σ.
 
 ## Verdicts
-- **COHÉRENT** : B et C tenus. La règle « rang 3 + dégénérescence » forme un cahier des charges complet, aux seuils purs, avec la seule constante m. Le mécanisme dans l'action reste à construire (O).
-- **INCOHÉRENT** : B ou C violé ; dire lequel et pourquoi.
+- **CONSISTENT**: B and C hold. The “rank 3 + degeneracy” rule forms a complete specification, with pure thresholds and the single constant m. The mechanism in the action remains to be built (O).
+- **INCONSISTENT**: B or C violated; say which and why.
 
-## Méthode
-E calcule (`E/e_841.py`). V refait tout indépendamment à partir de ce protocole et des protocoles 832, 839 et 840, en réutilisant son propre code V, sans lire aucun E/. Python 3 -I -B, numpy/scipy seulement.
+## Method
+E computes (`E/e_841.py`). V redoes everything independently from this protocol and protocols 832, 839 and 840, reusing its own V code, without reading any E/. Python 3 -I -B, numpy/scipy only.

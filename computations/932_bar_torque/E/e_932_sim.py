@@ -5,7 +5,7 @@ import numpy as np, sys, os
 from scipy.optimize import brentq
 from scipy.interpolate import interp1d
 from scipy.integrate import cumulative_trapezoid
-rng = np.random.default_rng(int(os.environ.get('GRAINE', '932')))
+rng = np.random.default_rng(int(os.environ.get('SEED', '932')))
 G = 4.4985e-6
 Mb, ab = 6e10, 3.0
 M200, c = 1.2e12, 10.0

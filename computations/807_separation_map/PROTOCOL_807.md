@@ -1,73 +1,73 @@
-# Protocole 807 — Carte (g_b, p_c) : bords des disques SPARC et amas X-COP (κ = 0)
+# Protocol 807 — Map (g_b, p_c): edges of SPARC discs and X-COP clusters (κ = 0)
 
-Écrit le 1er décembre 2026, avant tout calcul. Les critères ne seront pas modifiés ensuite ; tout écart sera déclaré « hors protocole ».
+Written on 1 December 2026, before any computation. The criteria will not be changed afterwards; any departure will be declared “outside the protocol”.
 
 ## Question
 
-Les galaxies de champ, qui doivent être souples, et les amas, qui doivent être figés, occupent-ils des régions séparables du plan (g_b, p_c) ? Si ce n'est pas le cas, aucun critère de phase local de la forme E(g_b, p_c) ne peut les traiter correctement tous les deux.
+Do field galaxies, which must be soft, and clusters, which must be frozen, occupy separable regions of the (g_b, p_c) plane? If not, no local phase criterion of the form E(g_b, p_c) can treat both correctly.
 
-## Données et conventions (reprises de 801)
+## Data and conventions (taken from 801)
 
-**Galaxies : SPARC, 175 objets.**
-- Fichiers : `data/sparc/` (rotmod et MRT).
-- g_b(r) = V_bar²/r, avec Υ_disque = 0,5, Υ_bulbe = 0,7 et un gaz ×1.
+**Galaxies: SPARC, 175 objects.**
+- Files: `data/sparc/` (rotmod and MRT).
+- g_b(r) = V_bar²/r, with Υ_disc = 0.5, Υ_bulge = 0.7 and gas ×1.
 
-**Halo de condensat au niveau ΛCDM.**
-- NFW avec M200 donné par Moster 2013 (M* = 0,5 L[3,6]) et c donné par Dutton–Macciò 2014.
-- h = 0,674, f_c = 0,84.
+**Condensate halo at the ΛCDM level.**
+- NFW with M200 from Moster 2013 (M* = 0.5 L[3.6]) and c from Dutton–Macciò 2014.
+- h = 0.674, f_c = 0.84.
 
-**Amas : X-COP, 12 objets.**
-- Fichier : `data/astro/content/07_clusters_groups_xcop/xcop_eckert19.csv`.
-- Points pris en R500 et en R200.
-- M_b = (f_gas + f_*) M_HSE, avec f_* = 0,012 en R500 et 0,010 en R200.
+**Clusters: X-COP, 12 objects.**
+- File: `data/astro/content/07_clusters_groups_xcop/xcop_eckert19.csv`.
+- Points taken at R500 and at R200.
+- M_b = (f_gas + f_*) M_HSE, with f_* = 0.012 at R500 and 0.010 at R200.
 - g_b = G M_b / R².
 
-**Champ du condensat** (convention principale « masse enclose »).
-- Galaxies : p_c = f_c G M_NFW(<r) / r².
-- Amas : p_c = G (M_HSE − M_b) / R².
-- Le fond ρ̄ est négligé et ce choix est déclaré.
+**Field of the condensate** (main convention “enclosed mass”).
+- Galaxies: p_c = f_c G M_NFW(<r) / r².
+- Clusters: p_c = G (M_HSE − M_b) / R².
+- The background ρ̄ is neglected and this choice is declared.
 
-**Seuil.** g_c*(g_b) défini par E_eff(1; g_b, g_c*) = 0, à κ = 0 (formule de 801). On note y = p_c / g_c*.
+**Threshold.** g_c*(g_b) defined by E_eff(1; g_b, g_c*) = 0, at κ = 0 (formula of 801). We write y = p_c / g_c*.
 
-**Points des galaxies.**
-- (G1) principal : r = R_last.
-- (G2) variante : le point r ≤ R_last où y est maximal (point le plus contraignant du disque).
+**Points of the galaxies.**
+- (G1) main: r = R_last.
+- (G2) variant: the point r ≤ R_last where y is largest (most constraining point of the disc).
 
-**Variante de convention** (C2, informative) : pour les galaxies, la convention 801-C « champ local » p_c = (4π/3) G f_c ρ_NFW(r) r.
+**Convention variant** (C2, informative): for galaxies, the 801-C “local field” convention p_c = (4π/3) G f_c ρ_NFW(r) r.
 
-## Critères
+## Criteria
 
-**S1 (séparation monotone).** On considère toute règle de la forme « souple ⇔ p_c < F(g_b) », avec F non décroissante. C'est la forme physique attendue, puisque le gain ΔP_pol croît avec g_b.
-- Une galaxie G est **incompatible** s'il existe un point d'amas A (R500 ou R200) tel que g_b(G) ≥ g_b(A) et p_c(G) ≥ p_c(A).
-- N_sep est le nombre de galaxies compatibles. Il est calculé en G1 et en G2.
+**S1 (monotone separation).** Consider any rule of the form “soft ⇔ p_c < F(g_b)”, with F non-decreasing. This is the expected physical form, since the gain ΔP_pol increases with g_b.
+- A galaxy G is **incompatible** if there is a cluster point A (R500 or R200) such that g_b(G) ≥ g_b(A) and p_c(G) ≥ p_c(A).
+- N_sep is the number of compatible galaxies. It is computed for G1 and for G2.
 
-**S2 (séparation sans monotonie, par tranches).** Tranches de 0,2 dex en log g_b. Une galaxie est incompatible si sa tranche contient un point d'amas avec p_c ≤ p_c(G). On note N_sep2.
+**S2 (separation without monotonicity, by bins).** Bins of 0.2 dex in log g_b. A galaxy is incompatible if its bin contains a cluster point with p_c ≤ p_c(G). We write N_sep2.
 
-**S3 (famille naturelle).** On cherche une règle p_c < k · g_c*(g_b), avec un seul facteur k.
-- k_min = max sur les galaxies (G1) de y.
-- k_max = min sur les 24 points d'amas de y.
-- La famille est séparable si k_min < k_max. On indique aussi la fraction de galaxies sauvées pour k = k_max.
+**S3 (natural family).** We look for a rule p_c < k · g_c*(g_b), with a single factor k.
+- k_min = max over the galaxies (G1) of y.
+- k_max = min over the 24 cluster points of y.
+- The family is separable if k_min < k_max. The fraction of galaxies saved for k = k_max is also given.
 
-## Verdict (sur G1, convention principale)
+## Verdict (on G1, main convention)
 
-| Valeur de N_sep (S1) | Verdict |
+| Value of N_sep (S1) | Verdict |
 |---|---|
-| ≥ 158 (90 %) | **SÉPARABLES** : chercher le terme d'action qui produit F |
-| ≤ 88 (50 %) | **RECOUVREMENT** : impossibilité pour toute règle locale monotone en (g_b, p_c) ; il manque une variable |
-| entre les deux | **PARTIEL** |
+| ≥ 158 (90 %) | **SEPARABLE**: look for the action term that produces F |
+| ≤ 88 (50 %) | **OVERLAP**: impossible for any local rule monotone in (g_b, p_c); a variable is missing |
+| in between | **PARTIAL** |
 
-G2, S2, S3 et C2 servent à vérifier que le verdict est robuste ; ils ne le remplacent pas.
+G2, S2, S3 and C2 serve to check that the verdict is robust; they do not replace it.
 
-## Information complémentaire (sans critère)
+## Additional information (no criterion)
 
-Pour chaque point, on relève la dispersion de vitesses du condensat.
-- Galaxies : σ ≈ V_max,NFW / √2.
-- Amas : σ = √(G M200 / (2 R200)).
+For each point, the velocity dispersion of the condensate is recorded.
+- Galaxies: σ ≈ V_max,NFW / √2.
+- Clusters: σ = √(G M200 / (2 R200)).
 
-On vérifie si σ sépare là où (g_b, p_c) échoue. C'est la candidate « état cinétique ».
+We check whether σ separates where (g_b, p_c) fails. This is the “kinetic state” candidate.
 
 ## Organisation
 
-- E et V travaillent chacun dans leur dossier, 807/E et 807/V.
-- V dérive de façon indépendante et ne lit pas E.
-- Contrôle visuel : figure du plan (log g_b, log p_c).
+- E and V each work in their own folder, 807/E and 807/V.
+- V derives independently and does not read E.
+- Visual check: figure of the (log g_b, log p_c) plane.

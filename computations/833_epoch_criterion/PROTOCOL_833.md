@@ -1,37 +1,37 @@
-# Protocole 833 — Conditions physiques entre z ≈ 2 et z ≈ 0,2 : un critère local remplace-t-il l'horloge de 832 ?
+# Protocol 833 — Physical conditions between z ≈ 2 and z ≈ 0.2: does a local criterion replace the clock of 832?
 
-Écrit le 2 déc. 2026, avant tout calcul. Les critères ne changent pas après.
+Written on 2 Dec. 2026, before any computation. The criteria do not change afterwards.
 
-## Point de départ (832, E = V)
-Seule la paire (ρ_c/σ_c³, z) sépare les zones A (condensat absent exigé : SPARC, KiDS isolées) des zones P (présent exigé : linéaire, Lyman-α, X-COP, groupes), avec une bascule entre z* ≈ 2 et z* ≈ 0,2. L'obstacle à une règle locale est la zone KiDS au-delà de R200 (froide, non virialisée) face au gaz de Lyman-α.
+## Starting point (832, E = V)
+Only the pair (ρ_c/σ_c³, z) separates the A zones (condensate absence required: SPARC, isolated KiDS) from the P zones (presence required: linear, Lyman-α, X-COP, groups), with a switch between z* ≈ 2 and z* ≈ 0.2. The obstacle to a local rule is the KiDS zone beyond R200 (cold, not virialised) against the Lyman-α gas.
 
-## Partie I — Inventaire (avant les tests)
-Recenser, avec valeurs à z = 5, 2, 1, 0,63, 0,3, 0,2, 0 (Planck 2018 : H0 = 67,4, Ω_m = 0,315, Ω_Λ = 0,685, Ω_b = 0,049) :
-1. H(z), c·H(z) comparé à a0 (a0 ≈ cH0/2π ?), ρ_crit(z), ρ̄_m(z).
-2. Ω_Λ(z), époque d'égalité matière–Λ, passage décélération → accélération (q = 0).
-3. Taux de croissance f(z) ≈ Ω_m(z)^0,55 et arrêt de la croissance linéaire.
-4. Événements baryoniques : pic de formation stellaire et d'activité AGN (z ≈ 2), réionisation de He II (z ≈ 3), température de l'IGM.
-Pour chaque item, dire si un condensat sans collision peut y être sensible directement (gravitation, expansion) ou seulement via les baryons.
+## Part I — Inventory (before the tests)
+List, with values at z = 5, 2, 1, 0.63, 0.3, 0.2, 0 (Planck 2018: H0 = 67.4, Ω_m = 0.315, Ω_Λ = 0.685, Ω_b = 0.049):
+1. H(z), c·H(z) compared with a0 (a0 ≈ cH0/2π?), ρ_crit(z), ρ̄_m(z).
+2. Ω_Λ(z), epoch of matter–Λ equality, transition from deceleration to acceleration (q = 0).
+3. Growth rate f(z) ≈ Ω_m(z)^0.55 and end of linear growth.
+4. Baryonic events: peak of star formation and AGN activity (z ≈ 2), He II reionisation (z ≈ 3), IGM temperature.
+For each item, say whether a collisionless condensate can be sensitive to it directly (gravitation, expansion) or only through the baryons.
 
-## Partie II — Variables candidates (liste fermée)
-Évaluées sur les mêmes zones et points que 832 (mêmes conventions ; chaque point garde son z) :
-- **L1** ρ_c/ρ_Λ (ρ_Λ constante : variable locale).
-- **L2** ρ_c/ρ_crit(z) (équivaut à t_dyn·H).
-- **L3** ρ_c/ρ̄_m(z) (surdensité).
-- **L4** g_N/(c H(z)) ; **L5** g_b/(c H(z)) ; **L6** g_c/(c H(z)), avec g_c = g_N − g_b.
-- **L7** σ_c/(H(z) r), rapport vitesse interne / flot de Hubble au rayon r (0 si froid).
-- **G1** Ω_Λ(z) ; **G2** q(z) (globales : horloges physiques, comptées comme z).
+## Part II — Candidate variables (closed list)
+Evaluated on the same zones and points as 832 (same conventions; each point keeps its z):
+- **L1** ρ_c/ρ_Λ (ρ_Λ constant: local variable).
+- **L2** ρ_c/ρ_crit(z) (equivalent to t_dyn·H).
+- **L3** ρ_c/ρ̄_m(z) (overdensity).
+- **L4** g_N/(c H(z)); **L5** g_b/(c H(z)); **L6** g_c/(c H(z)), with g_c = g_N − g_b.
+- **L7** σ_c/(H(z) r), ratio of internal velocity to Hubble flow at radius r (0 if cold).
+- **G1** Ω_Λ(z); **G2** q(z) (global: physical clocks, counted as z).
 
-## Tests (identiques à 832)
-- Une variable sépare si un seuil laisse toutes les zones A d'un côté et toutes les zones P de l'autre (étendues 5–95 % ; complètes pour P1 et P2).
-- Une paire sépare si une règle ET ou OU (sens libres), testée sur les points rognés 5–95 %, ne classe mal aucun point.
-- Paires testées : toutes les paires parmi {L1…L7} et les variables locales de 832 (ρ_c, σ_c, g_b, g_N, M_b/M_c, |Φ|/c², ρ_c/σ_c³, virialisé).
+## Tests (identical to 832)
+- A variable separates if a threshold leaves all A zones on one side and all P zones on the other (5–95 % ranges; full ranges for P1 and P2).
+- A pair separates if an AND or OR rule (free directions), tested on the 5–95 % trimmed points, misclassifies no point.
+- Pairs tested: all pairs among {L1…L7} and the local variables of 832 (ρ_c, σ_c, g_b, g_N, M_b/M_c, |Φ|/c², ρ_c/σ_c³, virialised).
 
 ## Verdicts
-- **T1 — CRITÈRE LOCAL ÉMERGENT** : une variable ou une paire sans G1, G2 ni z sépare, **et** s'écrit avec les champs GKR (g_b, g_c, g_D, a0) et des constantes cosmologiques déjà présentes (H, Λ, c), sans constante nouvelle autre qu'un nombre d'ordre unité.
-- **T2 — CRITÈRE LOCAL NON ÉMERGENT** : une séparation locale existe mais demande une constante nouvelle (ex. seuil en ρ/σ³).
-- **T3 — HORLOGE PHYSIQUE** : seule une paire avec G1 ou G2 sépare ; nommer l'horloge (Λ ou accélération) et l'époque de bascule qu'elle impose, et la comparer à l'intervalle 0,2–2.
-- **T4 — RIEN** : aucune séparation sans z brut.
+- **T1 — EMERGENT LOCAL CRITERION**: a variable or a pair without G1, G2 or z separates, **and** can be written with the GKR fields (g_b, g_c, g_D, a0) and cosmological constants already present (H, Λ, c), with no new constant other than a number of order unity.
+- **T2 — NON-EMERGENT LOCAL CRITERION**: a local separation exists but requires a new constant (e.g. a threshold in ρ/σ³).
+- **T3 — PHYSICAL CLOCK**: only a pair with G1 or G2 separates; name the clock (Λ or acceleration) and the switch epoch it imposes, and compare it with the 0.2–2 interval.
+- **T4 — NOTHING**: no separation without raw z.
 
-## Méthode
-E calcule (`E/e_833.py`). V refait tout indépendamment à partir de ce protocole, du protocole 832 et des données, sans lire aucun E/. Python 3 -I -B, numpy/scipy.
+## Method
+E computes (`E/e_833.py`). V redoes everything independently from this protocol, protocol 832 and the data, without reading any E/. Python 3 -I -B, numpy/scipy.

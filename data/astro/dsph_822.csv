@@ -1,6 +1,6 @@
-# Naines spheroidales classiques.
-# gamma, rho150 (1e7 Msun/kpc3), Mstar (1e6 Msun), b (pc, demi-lumiere projete grand axe), D (kpc) : Hayashi et al. 2020 (ApJ 904, 45 ; arXiv 2007.13780), tables 1-2.
-# sigma (km/s) : Local Volume Database (Pace), data/dwarf_mw.csv, colonne vlos_sigma, commit 8f4f4b4 (1 dec. 2026) ; remplace une saisie de memoire (3 dec. 2026).
+# Classical dwarf spheroidals.
+# gamma, rho150 (1e7 Msun/kpc3), Mstar (1e6 Msun), b (pc, projected half-light, major axis), D (kpc): Hayashi et al. 2020 (ApJ 904, 45; arXiv 2007.13780), tables 1-2.
+# sigma (km/s): Local Volume Database (Pace), data/dwarf_mw.csv, column vlos_sigma, commit 8f4f4b4 (1 Dec. 2026); replaces an entry from memory (3 Dec. 2026).
 nom,gamma,gamma_plus,gamma_moins,rho150,Mstar_1e6,b_pc,D_kpc,sigma_kms
 Draco,1.03,0.14,0.15,23.5,0.29,214,76,9.55
 UrsaMinor,1.16,0.44,0.66,23.8,0.29,407,76,8.86

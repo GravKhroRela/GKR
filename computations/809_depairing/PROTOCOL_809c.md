@@ -1,59 +1,59 @@
-# Protocole 809c — σ observé : un seuil σ* garde-t-il souples les galaxies SPARC et figés les groupes X et les amas, au cœur compris ?
+# Protocol 809c — Observed σ: does a threshold σ* keep SPARC galaxies soft and X-ray groups and clusters frozen, cores included?
 
-Ce protocole a été écrit le 1er décembre 2026, avant tout calcul. Les critères ne seront pas modifiés ; tout écart sera déclaré « hors protocole ».
+This protocol was written on 1 December 2026, before any computation. The criteria will not be changed; any departure will be declared “outside the protocol”.
 
-## Données
+## Data
 
-**Galaxies SPARC (175), population S.**
-- σ_S = V_flat/√2, avec V_flat lu dans la table MRT, champ 16 (index 15).
-- Si V_flat = 0, on prend σ_S = max(V_obs)/√2 (déclaré).
+**SPARC galaxies (175), population S.**
+- σ_S = V_flat/√2, with V_flat read from the MRT table, field 16 (index 15).
+- If V_flat = 0, we take σ_S = max(V_obs)/√2 (declared).
 
-**Groupes X, population F_g.** Gastaldello et al. 2007, tableau 4, fichier `data/web/gastaldello07_table4.csv`.
-- Ces données sont non fiables : extraction web, et les colonnes du deuxième lot ont été lues dans l'ordre.
-- Pour chaque groupe :
-  - on construit un profil NFW de concentration c_Δ et de rayon r_Δ, normalisé par M_Δ (masse totale) ;
-  - H0 = 70 pour r_Δ, sans conversion.
+**X-ray groups, population F_g.** Gastaldello et al. 2007, table 4, file `data/web/gastaldello07_table4.csv`.
+- These data are untrusted: web extraction, and the columns of the second batch were read in order.
+- For each group:
+  - an NFW profile of concentration c_Δ and radius r_Δ is built, normalised by M_Δ (total mass);
+  - H0 = 70 for r_Δ, without conversion.
 
-**Amas X-COP (12), population F_a.** NFW (c200, MHSE200, R200), conventions 807.
+**X-COP clusters (12), population F_a.** NFW (c200, MHSE200, R200), conventions of 807.
 
-**Fichier « milgrom10 ».** Il n'est plus utilisé : il est non fiable et incohérent (gaz trop faible, M_dyn trop élevées, NGC 5371 en double).
+**File “milgrom10”.** No longer used: it is untrusted and inconsistent (gas too low, M_dyn too high, NGC 5371 listed twice).
 
-## Contrôle « figé requis » pour les groupes
+## “Frozen required” check for the groups
 
-- On calcule la masse MOND enclose en r_Δ :
-  - M_b = f_gas,Δ M_Δ + M*, avec M* = 1,0 × L_K (en M☉) ;
-  - g = glaw(G M_b / r_Δ²) ;
+- The enclosed MOND mass at r_Δ is computed:
+  - M_b = f_gas,Δ M_Δ + M*, with M* = 1.0 × L_K (in M☉);
+  - g = glaw(G M_b / r_Δ²);
   - M_MOND = g r_Δ² / G.
-- Un groupe « exige le figé » si M_MOND/M_Δ < 0,8.
-- Les autres groupes sont exclus de F_g et déclarés.
+- A group “requires the frozen phase” if M_MOND/M_Δ < 0.8.
+- The other groups are excluded from F_g and declared.
 
-## Dispersion du condensat dans les objets figés
+## Dispersion of the condensate in the frozen objects
 
-- σ_J(r) est la dispersion de Jeans isotrope du NFW total, prolongé sans troncature jusqu'à 100 r_Δ.
-- Elle est évaluée sur r ∈ [10 kpc ; r_Δ] pour les groupes et sur [10 kpc ; R500] pour les amas.
-- **Variante (information) :** on ajoute la galaxie centrale, modélisée par un profil de Hernquist de masse M* = 1,0 L_K et de paramètre a = 5 kpc ; la Jeans est calculée dans le potentiel total.
+- σ_J(r) is the isotropic Jeans dispersion of the total NFW, extended without truncation up to 100 r_Δ.
+- It is evaluated over r ∈ [10 kpc; r_Δ] for the groups and over [10 kpc; R500] for the clusters.
+- **Variant (information):** the central galaxy is added, modelled by a Hernquist profile of mass M* = 1.0 L_K and parameter a = 5 kpc; the Jeans dispersion is computed in the total potential.
 
-## Critère
+## Criterion
 
-1. **Valeur figée la plus basse.** σ*_F = min sur F_g ∪ F_a de min_{r ∈ [10 kpc ; R]} σ_J(r).
-2. **Galaxies compatibles.** N_S,ok = nombre de galaxies avec σ_S < σ*_F × 10^(−0,02).
-3. **Si N_S,ok ≥ 158 :** **PASSE**. Tous les objets figés restent au-dessus du seuil hors du cœur de 10 kpc.
-4. **Sinon,** on prend σ* = le 158ᵉ σ_S par ordre croissant, multiplié par 10^0,02. On compte alors :
-   - N_a : nombre d'amas dont r_s > 10 kpc, où r_s est le plus grand r tel que σ_J(r) < σ* ;
-   - N_g : nombre de groupes dont r_s > 10 kpc.
+1. **Lowest frozen value.** σ*_F = min over F_g ∪ F_a of min_{r ∈ [10 kpc; R]} σ_J(r).
+2. **Compatible galaxies.** N_S,ok = number of galaxies with σ_S < σ*_F × 10^(−0.02).
+3. **If N_S,ok ≥ 158:** **PASSES**. All frozen objects stay above the threshold outside the 10 kpc core.
+4. **Otherwise,** we take σ* = the 158th σ_S in increasing order, multiplied by 10^0.02. We then count:
+   - N_a: number of clusters with r_s > 10 kpc, where r_s is the largest r such that σ_J(r) < σ*;
+   - N_g: number of groups with r_s > 10 kpc.
 
-**Verdicts (convention principale, NFW seul) :**
+**Verdicts (main convention, NFW only):**
 
 | Verdict | Condition |
 |---|---|
-| **PASSE** | point 3 rempli |
-| **PARTIEL** | N_a = 0 et N_g ≤ 2 |
-| **ÉCHOUE (critère d'abandon de la piste σ locale)** | dans tous les autres cas |
+| **PASSES** | point 3 satisfied |
+| **PARTIAL** | N_a = 0 and N_g ≤ 2 |
+| **FAILS (criterion for abandoning the local-σ lead)** | in all other cases |
 
-**Information :** on donne les 6 galaxies et les objets figés qui fixent les seuils, ainsi que les r_s.
+**Information:** the 6 galaxies and the frozen objects that set the thresholds are given, together with the r_s.
 
 ## Organisation
 
-- E et V travaillent indépendamment, dans 809_depairing/E et 809_depairing/V, avec des fichiers suffixés _c.
-- python3 -I -B, numpy et scipy.
-- Rien n'est écrit dans /tmp ; aucun processus n'est tué.
+- E and V work independently, in 809_depairing/E and 809_depairing/V, with files suffixed _c.
+- python3 -I -B, numpy and scipy.
+- Nothing is written in /tmp; no process is killed.

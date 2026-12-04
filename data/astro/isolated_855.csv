@@ -1,4 +1,4 @@
-# LVDB (Pace), dwarf_local_field.csv, via WebFetch le 2 dec. 2026 (non fiable par principe). logMs : log10 M* (M/L_V = 2) ; logMHI ; rh (pc, circularise) ; sigma (km/s)
+# LVDB (Pace), dwarf_local_field.csv, via WebFetch on 2 Dec. 2026 (unreliable on principle). logMs: log10 M* (M/L_V = 2); logMHI; rh (pc, circularised); sigma (km/s)
 nom,logMs,logMHI,rh,sig,em,ep
 AntliaB,6.15,5.49,235.7,8.0,1.4,1.6
 Aquarius,6.42,6.54,319.63,7.8,1.1,1.8

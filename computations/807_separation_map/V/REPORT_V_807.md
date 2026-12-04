@@ -1,110 +1,110 @@
-# Dossier 807 — Rapport du vérificateur V (dérivation indépendante)
+# Study 807 — Report of checker V (independent derivation)
 
-Le 1er décembre 2026. J'ai travaillé uniquement dans `807_separation_map/V/` et je n'ai rien lu dans `E/`.
-Fichiers : `map807.py` (calcul complet), `calib.py` (choix de ΔP_pol), `results_V.txt` (sortie brute), `points_V.npz`, `plane_gb_pc_807V.png` (figure).
+1 December 2026. I worked only in `807_separation_map/V/` and read nothing in `E/`.
+Files: `map807.py` (full computation), `calib.py` (choice of ΔP_pol), `results_V.txt` (raw output), `points_V.npz`, `plane_gb_pc_807V.png` (figure).
 
-## 1. ΔP_pol dérivé de la loi, et calibration
+## 1. ΔP_pol derived from the law, and calibration
 
-La loi donne g_D = g − g_N = B·D(y). J'ai essayé deux définitions.
-- **(a)** ΔP_pol = ∫₀^{g_b} g_D dg_N, en prenant g_b = g_N.
+The law gives g_D = g − g_N = B·D(y). I tried two definitions.
+- **(a)** ΔP_pol = ∫₀^{g_b} g_D dg_N, taking g_b = g_N.
 - **(b)** ∫₀^{g} g_D dg_T.
 
-Seule (a) passe la calibration. (b) donne des rapports compris entre 0,84 et 0,99, ce qui est rejeté.
+Only (a) passes the calibration. (b) gives ratios between 0.84 and 0.99, which is rejected.
 
-La forme fermée de (a) est :
-ΔP_pol = 2B² [ ((1+9y²)^{3/2} − 1)/27 − y³ − D²/2 ], avec g_N(y) = g_b.
-Elle s'écrit aussi 2B²[G(y) − D²/2], où G = ∫D dy. L'écart entre cette forme fermée et une quadrature numérique est inférieur à 1e-8. E_eff(1; g_b, g_c*) vaut 0 à la précision machine.
+The closed form of (a) is:
+ΔP_pol = 2B² [ ((1+9y²)^{3/2} − 1)/27 − y³ − D²/2 ], with g_N(y) = g_b.
+It can also be written 2B²[G(y) − D²/2], where G = ∫D dy. The gap between this closed form and a numerical quadrature is below 1e-8. E_eff(1; g_b, g_c*) equals 0 to machine precision.
 
-| g_b/a0 | attendu | V | écart |
+| g_b/a0 | expected | V | gap |
 |---|---|---|---|
-| 1e-3 | 0,177 | 0,1773 | +0,19 % |
-| 0,01 | 0,284 | 0,2842 | +0,07 % |
-| 0,1 | 0,430 | 0,4295 | −0,12 % |
-| 1 | 0,614 | 0,6140 | +0,01 % |
-| 10 | 0,854 | 0,8543 | +0,03 % |
-| 100 | 0,979 | 0,9793 | +0,03 % |
+| 1e-3 | 0.177 | 0.1773 | +0.19 % |
+| 0.01 | 0.284 | 0.2842 | +0.07 % |
+| 0.1 | 0.430 | 0.4295 | −0.12 % |
+| 1 | 0.614 | 0.6140 | +0.01 % |
+| 10 | 0.854 | 0.8543 | +0.03 % |
+| 100 | 0.979 | 0.9793 | +0.03 % |
 
-Contrôle analytique en régime MOND profond. On a g_D² = a0 g_N, donc ΔP = (2/3) g_D³/a0, d'où g_c*/g_D → √(4g_D/3a0). Le rapport converge bien vers cette limite quand g_b → 0.
+Analytic check in the deep-MOND regime. We have g_D² = a0 g_N, hence ΔP = (2/3) g_D³/a0, so g_c*/g_D → √(4g_D/3a0). The ratio does converge to this limit when g_b → 0.
 
-## 2. Données
+## 2. Data
 
-- **Galaxies.** Les 175 galaxies SPARC sont toutes prises, sans coupure sur Q (une variante Q < 3 est donnée à titre d'information). Le MRT a 19 champs, L = champ 8 × 1e9 Lsun et M* = 0,5 L. M200 est obtenu en inversant Moster 2013 numériquement, et c vient de Dutton–Macciò 200c. ρ_crit est calculé avec H0 = 67,4.
-- **Amas.** Les 12 amas X-COP donnent 24 points. Les masses utilisées sont les M_HSE.
+- **Galaxies.** All 175 SPARC galaxies are used, without a cut on Q (a Q < 3 variant is given for information). The MRT has 19 fields, L = field 8 × 1e9 Lsun and M* = 0.5 L. M200 is obtained by inverting Moster 2013 numerically, and c comes from Dutton–Macciò 200c. ρ_crit is computed with H0 = 67.4.
+- **Clusters.** The 12 X-COP clusters give 24 points. The masses used are the M_HSE.
 
-### Résultats
+### Results
 
-- **G1.** Aux points R_last, g_b/a0 va de 7e-3 à 1,08 et p_c/a0 de 0,046 à 1,0. y va de 1,05 à 10,7, avec une médiane de 2,10.
-- **Galaxies au-dessus du seuil.** Les 175 galaxies ont y > 1 en G1. À κ = 0 et sous la convention masse enclose, aucune galaxie n'est sous le seuil g_c*.
-- **Amas.** g_b/a0 va de 0,034 à 0,100 et p_c/a0 de 0,21 à 0,45. y va de 2,26 à 5,11 ; aucun amas n'a y < 1.
+- **G1.** At the R_last points, g_b/a0 ranges from 7e-3 to 1.08 and p_c/a0 from 0.046 to 1.0. y ranges from 1.05 to 10.7, with a median of 2.10.
+- **Galaxies above the threshold.** All 175 galaxies have y > 1 in G1. At κ = 0 and under the enclosed-mass convention, no galaxy is below the threshold g_c*.
+- **Clusters.** g_b/a0 ranges from 0.034 to 0.100 and p_c/a0 from 0.21 to 0.45. y ranges from 2.26 to 5.11; no cluster has y < 1.
 
-## 3. Critères
+## 3. Criteria
 
-### S1 — ambiguïté de définition, déterminante pour le verdict
+### S1 — ambiguity of definition, decisive for the verdict
 
-Le texte du protocole déclare une galaxie incompatible s'il existe un amas A tel que g_b(G) ≥ g_b(A) et p_c(G) ≥ p_c(A).
+The text of the protocol declares a galaxy incompatible if there is a cluster A such that g_b(G) ≥ g_b(A) and p_c(G) ≥ p_c(A).
 
-Pour une règle « souple ⇔ p_c < F(g_b) » avec F non décroissante, l'obstruction logique est différente. Elle demande g_b(G) **≤** g_b(A) et p_c(G) ≥ p_c(A), car on aurait alors F(g_bG) ≤ F(g_bA) ≤ p_c(A) ≤ p_c(G).
+For a rule “soft ⇔ p_c < F(g_b)” with F non-decreasing, the logical obstruction is different. It requires g_b(G) **≤** g_b(A) and p_c(G) ≥ p_c(A), since one would then have F(g_bG) ≤ F(g_bA) ≤ p_c(A) ≤ p_c(G).
 
-Avec l'inégalité du texte (≥), aucune contradiction n'apparaît : F peut monter entre g_b(A) et g_b(G). Je donne donc les deux computations.
-- **S1-texte** applique le protocole à la lettre.
-- **S1-logique** est hors protocole et déclaré comme tel.
+With the inequality of the text (≥), no contradiction arises: F can rise between g_b(A) and g_b(G). I therefore give both computations.
+- **S1-text** applies the protocol literally.
+- **S1-logic** is outside the protocol and declared as such.
 
-Pour S1-logique, j'ai vérifié que la borne est atteinte simultanément. La règle F(g) = min{p_c(A) : g_b(A) ≥ g} est non décroissante, fige les 24 points d'amas et rend souples toutes les galaxies compatibles en même temps.
+For S1-logic, I checked that the bound is reached simultaneously. The rule F(g) = min{p_c(A) : g_b(A) ≥ g} is non-decreasing, freezes the 24 cluster points and makes all compatible galaxies soft at the same time.
 
-| Configuration | S1-texte | S1-logique (hors protocole) | S2 (bords à 0,2k dex) | S2 (bords décalés de 0,1 dex, info) |
+| Configuration | S1-text | S1-logic (outside the protocol) | S2 (edges at 0.2k dex) | S2 (edges shifted by 0.1 dex, info) |
 |---|---|---|---|---|
-| G1, principal | **115** | **160** | 154 | 158 |
+| G1, main | **115** | **160** | 154 | 158 |
 | G2 | 66 | 101 | 111 | 123 |
 | C2-G1 | 157 | 172 | 170 | 171 |
 | C2-G2 | 114 | 157 | 158 | 161 |
 
-**Galaxies incompatibles en S1-logique G1 (15) :** NGC0801, NGC2841, NGC3992, NGC5033, NGC5055, NGC5907, NGC6674, UGC02487, UGC02885, UGC02953, UGC03205, UGC05253, UGC06787, UGC09133, UGCA281. Ce sont des spirales massives : à g_b comparable à celui des amas, leur p_c dépasse celui des amas.
+**Incompatible galaxies in S1-logic G1 (15):** NGC0801, NGC2841, NGC3992, NGC5033, NGC5055, NGC5907, NGC6674, UGC02487, UGC02885, UGC02953, UGC03205, UGC05253, UGC06787, UGC09133, UGCA281. These are massive spirals: at a g_b comparable to that of the clusters, their p_c exceeds that of the clusters.
 
-**Les 60 incompatibles en S1-texte** sont presque tous à g_b > g_b des amas, c'est-à-dire à droite du nuage d'amas sur la figure. Dans la logique monotone, ce sont des faux incompatibles.
+**The 60 incompatible galaxies in S1-text** are almost all at g_b > g_b of the clusters, that is, to the right of the cluster cloud in the figure. In the monotone logic, they are false incompatibilities.
 
-**Sous-échantillon Q < 3 (163 galaxies, information) :** 107 en S1-texte et 149 en S1-logique.
+**Q < 3 subsample (163 galaxies, information):** 107 in S1-text and 149 in S1-logic.
 
-### S3 — famille naturelle p_c < k·g_c*
+### S3 — natural family p_c < k·g_c*
 
-- k_min = 10,71 (atteint par UGC02487) et k_max = 2,259 (atteint par A2319 en R200).
-- **Non séparable**, puisque k_min > k_max.
-- À k = k_max, 102 galaxies sur 175 sont sauvées (58,3 %). En G2, ce n'est que 24,6 % (k_min = 36,4). En C2, c'est 92,0 % (k_min = 5,69).
+- k_min = 10.71 (reached by UGC02487) and k_max = 2.259 (reached by A2319 at R200).
+- **Not separable**, since k_min > k_max.
+- At k = k_max, 102 galaxies out of 175 are saved (58.3 %). In G2, only 24.6 % (k_min = 36.4). In C2, 92.0 % (k_min = 5.69).
 
-### C2 — champ local (information)
+### C2 — local field (information)
 
-Cette convention est nettement plus favorable : S1-texte donne 157 en G1 et S1-logique 172. 83 galaxies ont y > 1 en C2-G1.
+This convention is clearly more favourable: S1-text gives 157 in G1 and S1-logic 172. 83 galaxies have y > 1 in C2-G1.
 
-### σ — information, sans critère
+### σ — information, no criterion
 
-- Les galaxies ont σ = V_max,NFW/√2 entre 29 et 508 km/s, avec une médiane de 63 km/s. Le maximum est UGC02487.
-- Les amas ont σ = √(G M200/2R200) entre 877 et 1183 km/s.
-- **σ sépare complètement les deux populations**, avec un écart d'un facteur de 1,7 au minimum. Aucune galaxie n'a σ supérieur au σ minimal des amas.
-- L'« état cinétique » sépare donc là où (g_b, p_c) n'est que partiel ou marginal.
+- Galaxies have σ = V_max,NFW/√2 between 29 and 508 km/s, with a median of 63 km/s. The maximum is UGC02487.
+- Clusters have σ = √(G M200/2R200) between 877 and 1183 km/s.
+- **σ fully separates the two populations**, with a gap of at least a factor of 1.7. No galaxy has σ above the minimum σ of the clusters.
+- The “kinetic state” therefore separates where (g_b, p_c) is only partial or marginal.
 
-## 4. Verdict (G1, convention principale, seuils inchangés)
+## 4. Verdict (G1, main convention, thresholds unchanged)
 
-- **Selon le texte du protocole : N_sep = 115, soit PARTIEL** (88 < 115 < 158).
-- Selon la lecture logique, hors protocole : N_sep = 160, soit SÉPARABLES, mais de 2 objets seulement au-dessus du seuil de 158. Ce verdict n'est pas robuste :
-  - G2 donne 101 (PARTIEL) ;
-  - S2 donne 154 (PARTIEL), ou 158 si l'on décale les bords des tranches ;
-  - S3 échoue, avec 58 % des galaxies sauvées ;
-  - seule C2 rendrait le résultat confortable.
+- **According to the text of the protocol: N_sep = 115, i.e. PARTIAL** (88 < 115 < 158).
+- According to the logical reading, outside the protocol: N_sep = 160, i.e. SEPARABLE, but only 2 objects above the threshold of 158. This verdict is not robust:
+  - G2 gives 101 (PARTIAL);
+  - S2 gives 154 (PARTIAL), or 158 if the bin edges are shifted;
+  - S3 fails, with 58 % of the galaxies saved;
+  - only C2 would make the result comfortable.
 
-**En synthèse.** Une règle locale monotone en (g_b, p_c) peut tout juste séparer les deux populations aux points R_last. Elle exige pour cela une frontière F fortement non naturelle : un creux sous les amas à g_b ≈ 0,03–0,1 a0, puis une montée jusqu'à p_c ≈ a0. Elle échoue dès qu'on prend le point le plus contraignant du disque (G2). La famille naturelle k·g_c* ne sépare pas. σ sépare nettement.
+**In summary.** A local rule monotone in (g_b, p_c) can just barely separate the two populations at the R_last points. To do so it requires a strongly unnatural boundary F: a dip below the clusters at g_b ≈ 0.03–0.1 a0, then a rise up to p_c ≈ a0. It fails as soon as the most constraining point of the disc is taken (G2). The natural family k·g_c* does not separate. σ separates clearly.
 
-**Recommandation : arbitrer l'inégalité de S1 avant de conclure.** Si le texte (≥) est maintenu, le verdict est PARTIEL. S'il est corrigé (≤), le verdict est SÉPARABLES de justesse, et ce point devra être déclaré hors protocole.
+**Recommendation: settle the inequality of S1 before concluding.** If the text (≥) is kept, the verdict is PARTIAL. If it is corrected (≤), the verdict is SEPARABLE by a narrow margin, and this point will have to be declared outside the protocol.
 
-## 5. Choix déclarés et ambiguïtés
+## 5. Declared choices and ambiguities
 
-1. **ΔP_pol.** J'ai retenu ∫₀^{g_b} g_D dg_N, en prenant g_b = g_N. C'est la seule définition qui passe la calibration.
-2. **S1.** Le sens de l'inégalité est discuté en §3. Le verdict officiel suit le texte.
-3. **V_bar².** J'ai utilisé V_bar² = Vg|Vg| + 0,5 Vd|Vd| + 0,7 Vb|Vb|. Une galaxie a g_b ≤ 0 sur un point intérieur ; ce point est exclu de G2. Aucune galaxie n'a g_b ≤ 0 à R_last.
+1. **ΔP_pol.** I kept ∫₀^{g_b} g_D dg_N, taking g_b = g_N. It is the only definition that passes the calibration.
+2. **S1.** The direction of the inequality is discussed in §3. The official verdict follows the text.
+3. **V_bar².** I used V_bar² = Vg|Vg| + 0.5 Vd|Vd| + 0.7 Vb|Vb|. One galaxy has g_b ≤ 0 at an inner point; this point is excluded from G2. No galaxy has g_b ≤ 0 at R_last.
 4. **Masses.**
-   - M200 de Moster et de Dutton–Macciò est interprété comme M200c.
-   - ρ_crit est pris à z = 0.
-   - Le fond ρ̄ est négligé, comme le prévoit le protocole.
-   - G = 6,6743e-11, Msun = 1,98892e30 kg, kpc = 3,0857e19 m.
-5. **Amas.** M_HSE est utilisé, et non M_tot. f_* vaut 0,012 en R500 et 0,010 en R200. σ des amas est calculé avec M_HSE200 et R200 tirés du fichier.
-6. **σ des galaxies.** J'ai pris le V_max du NFW total, sans facteur f_c, avec x_max = 2,1626. Avec f_c, σ serait plus bas d'un facteur √0,84, ce qui ne change pas la séparation.
-7. **Tranches S2.** Leurs bords sont aux multiples de 0,2 en log10(g_b/a0). Le décalage de 0,1 dex n'est donné qu'à titre d'information.
-8. **Figure.** Elle a été faite avec matplotlib, que j'ai utilisé seulement pour le tracé ; tous les computations sont en numpy/scipy.
+   - M200 from Moster and from Dutton–Macciò is interpreted as M200c.
+   - ρ_crit is taken at z = 0.
+   - The background ρ̄ is neglected, as the protocol provides.
+   - G = 6.6743e-11, Msun = 1.98892e30 kg, kpc = 3.0857e19 m.
+5. **Clusters.** M_HSE is used, not M_tot. f_* is 0.012 at R500 and 0.010 at R200. The σ of the clusters is computed with M_HSE200 and R200 taken from the file.
+6. **σ of the galaxies.** I took the V_max of the total NFW, without the factor f_c, with x_max = 2.1626. With f_c, σ would be lower by a factor √0.84, which does not change the separation.
+7. **S2 bins.** Their edges are at multiples of 0.2 in log10(g_b/a0). The 0.1 dex shift is given for information only.
+8. **Figure.** It was made with matplotlib, used only for plotting; all computations are in numpy/scipy.

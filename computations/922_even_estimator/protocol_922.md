@@ -1,30 +1,30 @@
-# Protocole 922 — Refonte du cœur du secteur tardif sans particule (3 déc. 2026)
+# Protocol 922 — Overhaul of the core of the late sector without a particle (3 Dec. 2026)
 
-Demande de l'auteur : examiner une refonte du verrouillage et de la lecture de la variance,
-hors des familles fermées en 921. Aucune modification de l'article (changement d'action = décision de l'auteur).
+Request of the author: examine an overhaul of the locking and of the reading of the variance,
+outside the families closed in 921. No change to the paper (a change of action is the author's decision).
 
-## Pistes
-R1. Estimateur pair sous conjugaison de charge (C : Psi -> Psi*), bâti sur le tenseur cinétique
-    S^{mu nu} = Re(d^mu Psi* d^nu Psi) lu dans le repère de l'horloge et lissé par W
-    (le bilinéaire mixte Re(d_T Psi* D Psi), densité d'impulsion, absent de 921(a)).
-R2. Verrouillage : classer toutes les formes locales quadratiques du premier ordre selon
-    (i) verrouillage du rythme de phase, (ii) principe d'équivalence pour les deux branches.
-R3. Si R1 passe et R2 ne le permet pas : nouvelle exigence sur f- fixée par le principe
-    d'équivalence (et non plus par l'estimateur), à confronter aux bornes publiées.
+## Leads
+R1. Estimator even under charge conjugation (C : Psi -> Psi*), built on the kinetic tensor
+    S^{mu nu} = Re(d^mu Psi* d^nu Psi) read in the frame of the clock and smoothed by W
+    (the mixed bilinear Re(d_T Psi* D Psi), a momentum density, absent from 921(a)).
+R2. Locking: classify all local quadratic first-order forms according to
+    (i) locking of the phase rate, (ii) equivalence principle for both branches.
+R3. If R1 passes and R2 does not allow it: new requirement on f- set by the equivalence
+    principle (and no longer by the estimator), to be confronted with the published bounds.
 
-## Critères (fixés avant calcul)
-E-C1 Positivité exacte : sigma^2 >= 0 pour tout Psi (pas seulement à O(sigma^4/c^2)).
-E-C2 Nul pour un flot unique stationnaire, quel que soit l'écart Q_T - rythme de phase.
-E-C3 Insensible à la branche : sigma inchangé sous Psi -> Psi* et pour tout mélange f-.
-E-C4 Interférences particule/antiparticule : résidu lissé < 1e-6 sigma^2 dans un halo
-     (ou nul) ; mode homogène : contribution nulle.
-E-C5 Limite une branche : égal à l'estimateur actuel à O(sigma^2/c^2) relatif => SPARC inchangé.
-E-C6 Premier ordre en temps, local avant lissage, aucun champ nouveau.
-L-C1 Verrouillage : force du premier ordre nulle au verrouillage pour la branche verrouillée.
-L-C2 Principe d'équivalence : énergie au repos = inertie pour chaque branche présente.
-SOLUTION si E-C1..6 passent et si f- requis (via L-C2) est atteint par une voie déjà connue ;
-PARTIEL si E passe mais f- requis reste hors d'atteinte ; ÉCHEC si E échoue.
+## Criteria (fixed before computation)
+E-C1 Exact positivity: sigma^2 >= 0 for every Psi (not only at O(sigma^4/c^2)).
+E-C2 Zero for a single stationary flow, whatever the gap Q_T - phase rate.
+E-C3 Insensitive to the branch: sigma unchanged under Psi -> Psi* and for any mixture f-.
+E-C4 Particle/antiparticle interference: smoothed residual < 1e-6 sigma^2 in a halo
+     (or zero); homogeneous mode: zero contribution.
+E-C5 One-branch limit: equal to the current estimator at relative O(sigma^2/c^2) => SPARC unchanged.
+E-C6 First order in time, local before smoothing, no new field.
+L-C1 Locking: zero first-order force at locking for the locked branch.
+L-C2 Equivalence principle: rest energy = inertia for each branch present.
+SOLUTION if E-C1..6 pass and if the f- required (through L-C2) is reached by an already known route;
+PARTIAL if E passes but the required f- remains out of reach; FAILURE if E fails.
 
-## Vérification
-E : analytique (ce dossier). V : réseau numérique indépendant (champ 3D lissé, mélanges de flots),
-écrit sans lire les formules de E au-delà de la définition de l'estimateur.
+## Verification
+E: analytic (this study). V: independent numerical lattice (smoothed 3D field, mixtures of flows),
+written without reading the formulas of E beyond the definition of the estimator.

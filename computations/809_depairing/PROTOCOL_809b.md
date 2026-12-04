@@ -1,54 +1,54 @@
-# Protocole 809b — Q(r) au cœur des amas et des groupes : le critère « souple si Q > Q* » laisse-t-il figés les centres ?
+# Protocol 809b — Q(r) in the cores of clusters and groups: does the criterion “soft if Q > Q*” leave the centres frozen?
 
-Rédigé le 1er décembre 2026, avant tout calcul. Les critères ne seront pas modifiés ; tout écart sera déclaré « hors protocole ». Les conventions sont celles de l'étape 1 de 809, sauf mention contraire.
+Written on 1 December 2026, before any computation. The criteria will not be changed; any departure will be declared “outside the protocol”. The conventions are those of step 1 of 809, unless stated otherwise.
 
-## Définitions
+## Definitions
 
-- **Q(r)** = ρ̄_c(<r) / σ³. Unités : M☉ kpc⁻³ (km/s)⁻³.
+- **Q(r)** = ρ̄_c(<r) / σ³. Units: M☉ kpc⁻³ (km/s)⁻³.
 
-**Seuil Q\*.** On prend la plus petite valeur de Q à R_last parmi les 175 galaxies SPARC, en convention principale. On l'abaisse de 0,02 dex (Q*_bas) pour tenir compte de la marge.
+**Threshold Q\*.** We take the smallest value of Q at R_last among the 175 SPARC galaxies, in the main convention. It is lowered by 0.02 dex (Q*_low) to allow for the margin.
 
-**Galaxies.** Halo NFW de 807/809, σ constant = V_max,NFW/√2 (M200 total, sans f_c).
+**Galaxies.** NFW halo of 807/809, constant σ = V_max,NFW/√2 (total M200, without f_c).
 
-**Amas X-COP (12).**
-- NFW de masse M200 = MHSE200 et de concentration c200, toutes deux tirées du fichier.
-- Condensat : ρ̄_c = (1 − f_b) ρ̄_NFW, avec f_b = f_gas200 + 0,010.
+**X-COP clusters (12).**
+- NFW of mass M200 = MHSE200 and concentration c200, both taken from the file.
+- Condensate: ρ̄_c = (1 − f_b) ρ̄_NFW, with f_b = f_gas200 + 0.010.
 - σ = √(G M200 / 2R200), constant.
 
-**Groupes (les 9 retenus en 809, Ursa Major exclu).**
-- NFW dont M200 est fixé par la condition (1 − f_b) M_NFW(<R_proj) = M_dyn − M_b (lecture A de 809).
-- Concentration : Dutton–Macciò 2014, avec h = 0,674.
-- f_b = M_b / M_NFW(<R_proj) est pris constant sur tout le profil.
+**Groups (the 9 kept in 809, Ursa Major excluded).**
+- NFW whose M200 is set by the condition (1 − f_b) M_NFW(<R_proj) = M_dyn − M_b (reading A of 809).
+- Concentration: Dutton–Macciò 2014, with h = 0.674.
+- f_b = M_b / M_NFW(<R_proj) is taken constant over the whole profile.
 - σ = σ_obs, constant.
 
-## Calcul
+## Computation
 
-Pour chaque amas et chaque groupe :
-- évaluer Q(r) sur r ∈ [5 kpc ; R500] (amas) ou [5 kpc ; R_proj] (groupes) ;
-- en déduire r_s, le plus grand rayon où Q(r) ≥ Q\*. On pose r_s = 0 si Q < Q\* partout.
+For each cluster and each group:
+- evaluate Q(r) over r ∈ [5 kpc; R500] (clusters) or [5 kpc; R_proj] (groups);
+- deduce r_s, the largest radius where Q(r) ≥ Q\*. We set r_s = 0 if Q < Q\* everywhere.
 
-## Critère (convention principale, avec Q\*)
+## Criterion (main convention, with Q\*)
 
-On note :
-- r_s,max(amas) : le plus grand r_s parmi les amas ;
-- r_s,max(groupes) : le plus grand r_s parmi les groupes ;
-- N_g,30 : le nombre de groupes avec r_s > 30 kpc.
+We write:
+- r_s,max(clusters): the largest r_s among the clusters;
+- r_s,max(groups): the largest r_s among the groups;
+- N_g,30: the number of groups with r_s > 30 kpc.
 
 | Verdict | Condition |
 |---|---|
-| **PASSE** | r_s ≤ 10 kpc pour tous les amas et tous les groupes : le cœur souple éventuel reste dans la galaxie centrale, là où les baryons dominent. |
-| **PARTIEL** | Les amas respectent r_s ≤ 10 kpc et N_g,30 ≤ 2. |
-| **ÉCHOUE** | Dans tous les autres cas. |
+| **PASSES** | r_s ≤ 10 kpc for all clusters and all groups: any soft core stays within the central galaxy, where baryons dominate. |
+| **PARTIAL** | The clusters satisfy r_s ≤ 10 kpc and N_g,30 ≤ 2. |
+| **FAILS** | In all other cases. |
 
-## Variantes (information, sans changer le verdict)
+## Variants (information, without changing the verdict)
 
-1. Seuil abaissé à Q*_bas.
-2. Densité locale ρ_c(r) au lieu de la moyenne ρ̄_c(<r). Q\* est alors recalculé de la même façon sur les galaxies.
-3. Profil σ(r) de Jeans isotrope NFW pour toutes les populations. Q\* est alors recalculé sur les galaxies.
-4. Rayon souple des galaxies r_s,gal, défini par Q(r_s,gal) = Q\*, donné en distribution. C'est la prédiction de taille des domaines souples.
+1. Threshold lowered to Q*_low.
+2. Local density ρ_c(r) instead of the mean ρ̄_c(<r). Q\* is then recomputed in the same way on the galaxies.
+3. Isotropic NFW Jeans profile σ(r) for all populations. Q\* is then recomputed on the galaxies.
+4. Soft radius of the galaxies r_s,gal, defined by Q(r_s,gal) = Q\*, given as a distribution. This is the predicted size of the soft domains.
 
 ## Organisation
 
-- E et V travaillent indépendamment, dans 809_depairing/E et 809_depairing/V. Les fichiers portent le suffixe _b.
-- Outils : python3 -I -B, numpy et scipy.
-- Interdits : écrire dans /tmp, tuer un processus.
+- E and V work independently, in 809_depairing/E and 809_depairing/V. The files carry the suffix _b.
+- Tools: python3 -I -B, numpy and scipy.
+- Forbidden: writing in /tmp, killing a process.

@@ -1,7 +1,7 @@
-# 931 — Cosmologie linéaire dans CLASS
+# 931 — Linear cosmology in CLASS
 
-1. Récupérer CLASS v3.4.4 (`git clone https://github.com/lesgourg/class_public`, commit 3ad9caf), le copier, puis `python E/patch_lvdm.py <copie>` et `make class` dans la copie.
-2. Étape A (validation ΛCDM) : lancer la copie non modifiée sur `base_2018_plikHM_TTTEEE_lowl_lowE_lensing.ini` et comparer au spectre théorique de Planck 2018 (fichiers PR3 sur le miroir IRSA, voir `data/SOURCES.md`).
-3. Étape B : `python E/e_931_runs.py <binaire modifié> <ini de l'étape A> <répertoire des fichiers Planck> <répertoire de travail>`.
-4. Correspondance correcte (avenant 2) : `python E/e_931_runs_amend2.py` (mêmes arguments ; `AV2_Y=1e-4,1e-5` pour d autres valeurs).
-5. Contrôle : `python V/v_931b.py` puis `python V/v_931c.py` (indépendants de CLASS).
+1. Get CLASS v3.4.4 (`git clone https://github.com/lesgourg/class_public`, commit 3ad9caf), copy it, then run `python E/patch_lvdm.py <copy>` and `make class` in the copy.
+2. Stage A (ΛCDM validation): run the unmodified copy on `base_2018_plikHM_TTTEEE_lowl_lowE_lensing.ini` and compare with the theoretical Planck 2018 spectrum (PR3 files on the IRSA mirror, see `data/SOURCES.md`).
+3. Stage B: `python E/e_931_runs.py <modified binary> <ini of stage A> <folder of the Planck files> <working folder>`.
+4. Correct mapping (amendment 2): `python E/e_931_runs_amend2.py` (same arguments; `AM2_Y=1e-4,1e-5` for other values).
+5. Check: `python V/v_931b.py`, then `python V/v_931c.py` (independent of CLASS).

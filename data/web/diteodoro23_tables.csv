@@ -1,4 +1,4 @@
-# Di Teodoro et al. 2023 MNRAS 518, 6340 (arXiv 2207.02906), Tables 1 et 3, extraction WebFetch NON FIABLE. M_gas = 1.36 M_HI. Erreur logMstar_dec : table 3.
+# Di Teodoro et al. 2023 MNRAS 518, 6340 (arXiv 2207.02906), Tables 1 and 3, WebFetch extraction UNRELIABLE. M_gas = 1.36 M_HI. Error of logMstar_dec: table 3.
 name,D_Mpc,logMs_W1,logMs_dec,elogMs_dec,logMgas,Vflat,eVflat,logMh,elogMh
 NGC0338,78,11.2,11.2,0.1,10.3,234,21,12.1,0.3
 NGC1167,73,11.3,11.2,0.1,10.3,291,28,12.7,0.3

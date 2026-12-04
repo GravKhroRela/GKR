@@ -1,4 +1,4 @@
-# Gastaldello et al. 2007 ApJ 669, 158 (arXiv astro-ph/0610134), Table 4 via ar5iv (extraction WebFetch, NON FIABLE). H0=70. M_D en 1e13 Msun, r_D kpc. LK central (Table 2) en 1e11 Lsun. Colonnes 2e lot lues par ordre (f_gas = col 7) : a verifier.
+# Gastaldello et al. 2007 ApJ 669, 158 (arXiv astro-ph/0610134), Table 4 via ar5iv (WebFetch extraction, UNRELIABLE). H0=70. M_D in 1e13 Msun, r_D kpc. Central LK (Table 2) in 1e11 Lsun. Columns of the 2nd batch read in order (f_gas = col 7): to be checked.
 name,Delta,c_D,r_D_kpc,M_D_1e13,fgas_D,LK_1e11
 NGC5044,1250,3.8,295,1.85,0.065,2.87
 NGC1550,2500,4.5,215,1.42,0.072,2.09

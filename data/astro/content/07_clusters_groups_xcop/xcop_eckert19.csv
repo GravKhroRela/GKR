@@ -1,4 +1,4 @@
-# Eckert+19 A&A 621 A40 (arXiv:1805.00034) table 2 ; z, c200, R500, R200 : Ettori+19 (arXiv:1805.00035) table 1 (NFW backward). Masses 1e14 Msun, R en Mpc. alpha en %, limite sup. notee comme valeur (90 %).
+# Eckert+19 A&A 621 A40 (arXiv:1805.00034) table 2; z, c200, R500, R200: Ettori+19 (arXiv:1805.00035) table 1 (NFW backward). Masses 1e14 Msun, R in Mpc. alpha in %, upper limit given as value (90 %).
 name,z,c200,R500_Mpc,R200_Mpc,MHSE500,MHSE200,fgas500,fgas200,alpha500,alpha200,Mtot500,Mtot200
 A1644,0.0473,1.46,1.054,1.778,3.48,6.69,0.128,0.126,10.5,14.8,3.52,6.58
 A1795,0.0622,4.55,1.153,1.755,4.63,6.53,0.139,0.144,2.2,6.7,4.77,6.76

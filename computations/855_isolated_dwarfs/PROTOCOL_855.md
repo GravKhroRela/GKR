@@ -1,17 +1,17 @@
-# PROTOCOLE 855 — Naines isolées : la naissance par amas dense (F2″) est-elle compatible ? (écrit avant calcul, 2 déc. 2026)
+# PROTOCOL 855 — Isolated dwarfs: is birth through a dense cluster (F2″) compatible? (written before computation, 2 Dec. 2026)
 
-Étude, sans modification de l'action.
+Study, without modification of the action.
 
-## Données
-`untrusted/astro/isolated_855.csv` : 13 naines isolées du Groupe local avec σ mesurée (LVDB).
+## Data
+`untrusted/astro/isolated_855.csv`: 13 isolated Local Group dwarfs with measured σ (LVDB).
 
-## Prédictions
-- **M_b** = M* + 1,33 M_HI (gaz entièrement compté).
-- **Loi (souple)** : viriel exact d'une Plummer (a = r_h), loi GKR isolée (comme 847), M/L_V ∈ [1 ; 3].
-- **Figée (ΛCDM)** : halo NFW (Dutton–Macciò) de M200 tiré de l'appariement de Moster 2013, extrapolé (± 0,5 dex) ; σ par Wolf, M(r½) = 930 σ² r½ avec r½ = 4/3 r_h.
-- **F2″** : P_naiss = P_B(M*, Γ = 0,1) de 854.
+## Predictions
+- **M_b** = M* + 1.33 M_HI (gas fully counted).
+- **Law (soft)**: exact virial of a Plummer sphere (a = r_h), isolated GKR law (as in 847), M/L_V ∈ [1; 3].
+- **Frozen (ΛCDM)**: NFW halo (Dutton–Macciò) with M200 from Moster 2013 abundance matching, extrapolated (± 0.5 dex); σ from Wolf, M(r½) = 930 σ² r½ with r½ = 4/3 r_h.
+- **F2″**: P_birth = P_B(M*, Γ = 0.1) of 854.
 
-## Critères
-- **I1.** Pour les naines prédites figées (P_naiss < 0,5) : Σ χ²(figée) ≤ Σ χ²(loi) + 4, l'écart étant pris au plus favorable dans les plages M/L et ± 0,5 dex.
-- **I2.** Pour les naines prédites souples (P_naiss ≥ 0,5) : la loi est à 2σ de l'observation pour au moins 75 % d'entre elles.
-- **Verdicts.** ISOLÉES-OK si I1 et I2 ; PARTIEL si l'un des deux ; NON sinon.
+## Criteria
+- **I1.** For the dwarfs predicted frozen (P_birth < 0.5): Σ χ²(frozen) ≤ Σ χ²(law) + 4, the deviation being taken at its most favourable within the M/L ranges and ± 0.5 dex.
+- **I2.** For the dwarfs predicted soft (P_birth ≥ 0.5): the law is within 2σ of the observation for at least 75 % of them.
+- **Verdicts.** ISOLATED-OK if I1 and I2; PARTIAL if one of the two; NO otherwise.

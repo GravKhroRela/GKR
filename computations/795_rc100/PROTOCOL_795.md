@@ -1,28 +1,28 @@
-# Protocole 795 — Recalcul indépendant de RC100 (écrit avant tout calcul, 1er déc. 2026)
+# Protocol 795 — Independent recomputation of RC100 (written before any computation, 1 Dec. 2026)
 
-But : faire passer de Ca à C le résultat de l'article (§ Confrontations, « Galaxies à grand décalage ») :
-fraction médiane de masse manquante au rayon effectif, 0,32 prédite par la loi en phase souple, 0,29 observée.
+Aim: move from Ca to C the result of the paper (§ Comparisons, “High-redshift galaxies”):
+median missing-mass fraction at the effective radius, 0.32 predicted by the law in the soft phase, 0.29 observed.
 
-## Données (non fiables par principe)
-`data/astro/content/09_rc100/rc100_table3_transcrit.csv`
-Il s'agit de la table 3 de Nestor Shachar et al. 2023 (ApJ 944, 78), transcrite à la main.
-Colonnes utilisées : Re (kpc), Vc (km/s), fDM, efDM.
-Contrôle 0 : 100 lignes ; 0 < fDM < 1 ou fDM ≤ 0 signalé ; Re > 0 ; Vc > 0 ; efDM > 0. Toute anomalie est déclarée, et aucune ligne n'est retirée.
+## Data (untrusted by principle)
+`data/astro/content/09_rc100/rc100_table3_transcribed.csv`
+This is table 3 of Nestor Shachar et al. 2023 (ApJ 944, 78), transcribed by hand.
+Columns used: Re (kpc), Vc (km/s), fDM, efDM.
+Check 0: 100 rows; 0 < fDM < 1, or fDM ≤ 0 flagged; Re > 0; Vc > 0; efDM > 0. Any anomaly is declared, and no row is removed.
 
-## Méthode (fixée)
-- g_obs = Vc² / Re (géométrie sphérique). Unités SI : kpc = 3,0857×10¹⁹ m.
-- Loi : g_N = 2B(y − D(y)), g = B(2y − D(y)), D(y) = y(√(1+9y²) − 3y), B = 6 a0, a0 = 1,132×10⁻¹⁰ m s⁻².
-- Pour chaque galaxie, on résout g(y) = g_obs (g est croissante en y), puis g_N = g_N(y) et f_S = 1 − g_N/g_obs.
-- Résidu normalisé : r = (fDM − f_S)/efDM.
+## Method (fixed)
+- g_obs = Vc² / Re (spherical geometry). SI units: kpc = 3.0857×10¹⁹ m.
+- Law: g_N = 2B(y − D(y)), g = B(2y − D(y)), D(y) = y(√(1+9y²) − 3y), B = 6 a0, a0 = 1.132×10⁻¹⁰ m s⁻².
+- For each galaxy, solve g(y) = g_obs (g is increasing in y), then g_N = g_N(y) and f_S = 1 − g_N/g_obs.
+- Normalised residual: r = (fDM − f_S)/efDM.
 - χ²_ν = Σ r² / 100.
 
-## Grandeurs à produire
-1. Médiane de f_S. 2. Médiane de fDM. 3. Médiane de r. 4. χ²_ν. 5. Nombres de galaxies avec r > 2 et r < −2.
+## Quantities to produce
+1. Median of f_S. 2. Median of fDM. 3. Median of r. 4. χ²_ν. 5. Numbers of galaxies with r > 2 and r < −2.
 
-## Critères (fixés avant calcul)
-- **R1 (reproduction de l'article)** : médiane f_S = 0,32 ± 0,01 et médiane fDM = 0,29 ± 0,01.
-- **R2 (reproduction du dossier 763)** : médiane r = −0,05 ± 0,03 ; χ²_ν = 2,37 ± 0,05 ; 13 au-dessus et 16 en dessous, à ±1 près.
-- **R3 (accord E/V)** : écart E–V < 10⁻³ sur chaque grandeur 1 à 4, et égalité stricte sur la grandeur 5.
+## Criteria (fixed before computation)
+- **R1 (reproduction of the paper)**: median f_S = 0.32 ± 0.01 and median fDM = 0.29 ± 0.01.
+- **R2 (reproduction of study 763)**: median r = −0.05 ± 0.03; χ²_ν = 2.37 ± 0.05; 13 above and 16 below, within ±1.
+- **R3 (E/V agreement)**: E–V gap < 10⁻³ on each quantity 1 to 4, and strict equality on quantity 5.
 
-Si R1 et R3 sont satisfaits, l'article repasse en C. Si R1 échoue, le chiffre de l'article est corrigé d'après E = V.
-Les écarts à R2 sont déclarés sans changer les critères. Toute analyse supplémentaire est déclarée « hors protocole ».
+If R1 and R3 are satisfied, the paper goes back to C. If R1 fails, the number of the paper is corrected according to E = V.
+Departures from R2 are declared without changing the criteria. Any additional analysis is declared “outside the protocol”.

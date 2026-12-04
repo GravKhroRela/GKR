@@ -1,7 +1,7 @@
-# Di Teodoro et al. 2023, MNRAS 518, 6340 (arXiv 2207.02906). 2e extraction independante (ar5iv via WebFetch, 1er dec 2026), NON FIABLE par principe.
-# Table 1 : logMs_W1 (Upsilon_W1=0.6), logMgas (=1.36 M_HI). Table 3 : Vflat, logjs, logjbar, logMs (decomposition), logMh, logc. Erreurs typiques table 1 : 0.2 dex (M*), 0.1 dex (gaz).
-# Legende table 3 (d'apres la page) : decompositions de NGC5635 et UGC12591 "extremement incertaines", exclues des SHMR par les auteurs.
-# Composante spheroidale (bulbe) dans la decomposition pour : NGC1167 NGC1324 NGC2713 NGC5635 UGC08179.
+# Di Teodoro et al. 2023, MNRAS 518, 6340 (arXiv 2207.02906). 2nd independent extraction (ar5iv via WebFetch, 1 Dec 2026), UNRELIABLE on principle.
+# Table 1: logMs_W1 (Upsilon_W1=0.6), logMgas (=1.36 M_HI). Table 3: Vflat, logjs, logjbar, logMs (decomposition), logMh, logc. Typical errors table 1: 0.2 dex (M*), 0.1 dex (gas).
+# Legend of table 3 (from the page): decompositions of NGC5635 and UGC12591 "extremely uncertain", excluded from the SHMR by the authors.
+# Spheroidal component (bulge) in the decomposition for: NGC1167 NGC1324 NGC2713 NGC5635 UGC08179.
 name,logMs_W1,logMgas,Vflat,eVflat,logjs,elogjs,logjbar,logMs_dec,elogMs_dec,logMh,elogMh,logc,bulbe
 NGC0338,11.2,10.3,234,21,3.41,0.11,3.51,11.2,0.1,12.1,0.3,0.9,0
 NGC1167,11.3,10.3,291,28,3.35,0.10,3.44,11.2,0.1,12.7,0.3,0.9,1

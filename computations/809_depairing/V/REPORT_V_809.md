@@ -1,147 +1,147 @@
-# Rapport V — dossier 809, étape 1 (critère E1)
+# Report V — study 809, step 1 (criterion E1)
 
-Vérificateur indépendant V, 1er décembre 2026. Seule l'étape 1 du protocole 809 est appliquée. Les étapes 2 et 3 ne sont pas lancées.
+Independent checker V, 1 December 2026. Only step 1 of protocol 809 is applied. Steps 2 and 3 are not started.
 
-Je n'ai lu ni `809_depairing/E/` ni `807_separation_map/E/`. J'ai relu mes propres conventions 807 (`807_separation_map/V/map807.py`) et `PROTOCOL_807.md`, puis j'ai réécrit le calcul dans un script autonome.
+I read neither `809_depairing/E/` nor `807_separation_map/E/`. I reread my own 807 conventions (`807_separation_map/V/map807.py`) and `PROTOCOL_807.md`, then rewrote the computation in a standalone script.
 
-## Fichiers
+## Files
 
-Tous les fichiers sont dans `computations/809_depairing/V/`.
+All files are in `computations/809_depairing/V/`.
 
-| Fichier | Contenu |
+| File | Content |
 |---|---|
-| `e1_809.py` | Script complet (`python3 -I -B e1_809.py`, numpy et scipy, matplotlib pour la figure seulement) |
-| `results_V_809.txt` | Sortie brute : tableaux, E1 et variantes |
-| `values_V_809.npz` | σ, Q et ν de tous les objets |
-| `E1_sigma_Q_809V.png` | Figure : log σ et log Q par population, avec le meilleur seuil |
+| `e1_809.py` | Full script (`python3 -I -B e1_809.py`, numpy and scipy, matplotlib for the figure only) |
+| `results_V_809.txt` | Raw output: tables, E1 and variants |
+| `values_V_809.npz` | σ, Q and ν of all objects |
+| `E1_sigma_Q_809V.png` | Figure: log σ and log Q per population, with the best threshold |
 
-## 1. Conventions appliquées
+## 1. Conventions applied
 
-Constantes : G = 6,67430·10⁻¹¹ SI ; h = 0,674 ; f_c = 0,84 ; ρ_crit = 3H₀²/8πG.
+Constants: G = 6.67430·10⁻¹¹ SI; h = 0.674; f_c = 0.84; ρ_crit = 3H₀²/8πG.
 
-Unités :
-- Q est donné en M☉ kpc⁻³ (km/s)⁻³ ;
+Units:
+- Q is given in M☉ kpc⁻³ (km/s)⁻³;
 - ρ̄_c(<R) = M_c(<R) / (4π R³/3).
 
-### (S) SPARC, 175 galaxies, au point R_last
+### (S) SPARC, 175 galaxies, at the point R_last
 
-Ce sont les conventions 807-V, inchangées.
-- M* = 0,5 L[3,6] (fichier MRT).
-- M200 par inversion de Moster 2013.
-- c par Dutton–Macciò 2014 : log c = 0,905 − 0,101 log(M200 h/10¹² M☉).
-- **σ** = V_max,NFW/√2. V_max est pris en x_m = r/r_s = 2,16258, sur le halo NFW de masse totale M200, comme en 807-V.
+These are the 807-V conventions, unchanged.
+- M* = 0.5 L[3.6] (MRT file).
+- M200 by inversion of Moster 2013.
+- c from Dutton–Macciò 2014: log c = 0.905 − 0.101 log(M200 h/10¹² M☉).
+- **σ** = V_max,NFW/√2. V_max is taken at x_m = r/r_s = 2.16258, on the NFW halo of total mass M200, as in 807-V.
 - **ρ̄_c** = f_c M_NFW(<R_last) / (4π R_last³/3).
-- **g_N** = V_bar²/R_last, avec Υ_d = 0,5, Υ_b = 0,7 et le gaz ×1, termes signés comme en 807. Donc **ν** = σ²/V_bar²(R_last).
-- g_N > 0 à R_last pour les 175 galaxies, donc aucun ν indéfini.
+- **g_N** = V_bar²/R_last, with Υ_d = 0.5, Υ_b = 0.7 and gas ×1, signed terms as in 807. Hence **ν** = σ²/V_bar²(R_last).
+- g_N > 0 at R_last for all 175 galaxies, so no undefined ν.
 
-### (F1) X-COP, 12 amas × (R500, R200) = 24 points
+### (F1) X-COP, 12 clusters × (R500, R200) = 24 points
 
-- **σ** = √(G M200,HSE / 2R200). C'est la même valeur pour les deux points d'un amas.
-- M_b = (f_gas + f_*) M_HSE, avec f_* = 0,012 en R500 et 0,010 en R200. C'est la convention 807.
+- **σ** = √(G M200,HSE / 2R200). It is the same value for the two points of a cluster.
+- M_b = (f_gas + f_*) M_HSE, with f_* = 0.012 at R500 and 0.010 at R200. This is the 807 convention.
 - **ρ̄_c** = (M_HSE − M_b) / (4π R³/3).
 - **ν** = σ² R / (G M_b).
 
-### (F2) 10 groupes du fichier `author_milgrom10_groups.csv`, au rayon R_proj
+### (F2) 10 groups of the file `author_milgrom10_groups.csv`, at radius R_proj
 
-Les champs sont pris tels quels. R_proj est utilisé directement comme rayon de la sphère : aucune déprojection.
+The fields are taken as they are. R_proj is used directly as the radius of the sphere: no deprojection.
 - **σ** = sigma_obs_kms.
-- **Lecture de f_gas retenue (A)** : c'est celle que donne la formule du protocole. f_gas est la fraction de gaz de la masse baryonique, donc M_b = M*(1 + f_gas/(1 − f_gas)) = M*/(1 − f_gas).
-- M* = 10^log10_Mstar et M_dyn = 10^log10_Mdyn.
-- f_b,tot = M_b/M_dyn, donc **ρ̄_c** = (1 − f_b,tot) M_dyn / (4π R_proj³/3) = (M_dyn − M_b) / (4π R_proj³/3).
+- **Reading of f_gas adopted (A)**: it is the one given by the formula of the protocol. f_gas is the gas fraction of the baryonic mass, so M_b = M*(1 + f_gas/(1 − f_gas)) = M*/(1 − f_gas).
+- M* = 10^log10_Mstar and M_dyn = 10^log10_Mdyn.
+- f_b,tot = M_b/M_dyn, so **ρ̄_c** = (1 − f_b,tot) M_dyn / (4π R_proj³/3) = (M_dyn − M_b) / (4π R_proj³/3).
 - **ν** = σ² R_proj / (G M_b).
-- **Variante B (information)** : f_gas = M_gas/M_dyn, donc M_b = M* + f_gas M_dyn.
+- **Variant B (information)**: f_gas = M_gas/M_dyn, so M_b = M* + f_gas M_dyn.
 
-## 2. Contrôle σ_MOND < σ_obs pour les groupes (champs du fichier)
+## 2. Check σ_MOND < σ_obs for the groups (fields of the file)
 
-| Groupe | Alias | R_proj (kpc) | σ_obs | σ_MOND (fichier) | Exige le figé ? | M_b (A, M☉) | Q (A) | ν (A) |
+| Group | Alias | R_proj (kpc) | σ_obs | σ_MOND (file) | Requires frozen? | M_b (A, M☉) | Q (A) | ν (A) |
 |---|---|---|---|---|---|---|---|---|
-| NGC 4472 | Virgo B/M49 | 696 | 291 | 216 | oui | 3,01e12 | 3,88e-3 | 4,55 |
-| NGC 3311 | Hydra I | 520 | 426 | 225 | oui | 3,62e12 | 4,20e-3 | 6,07 |
-| NGC 4696 | Centaurus | 690 | 303 | 224 | oui | 3,48e12 | 3,43e-3 | 4,24 |
-| NGC 1316 | Fornax | 454 | 244 | 200 | oui | 2,13e12 | 1,49e-2 | 2,94 |
-| NGC 4261 | — | 358 | 276 | 168 | oui | 1,04e12 | 1,22e-2 | 6,10 |
-| NGC 5846 | — | 395 | 228 | 150 | oui | 6,75e11 | 1,41e-2 | 7,07 |
-| **NGC 3992** | Ursa Major | 452 | **120** | **140** | **non : exclu** | 4,83e11 | 3,13e-2 | 3,13 |
-| NGC 5371 | — | 455 | 195 | 175 | oui | 1,21e12 | 1,63e-2 | 3,32 |
-| NGC 3223 | Antlia | 368 | 404 | 181 | oui | 1,50e12 | 1,47e-2 | 9,31 |
-| NGC 5044 | — | 480 | 245 | 164 | oui | 9,86e11 | 7,56e-3 | 6,79 |
+| NGC 4472 | Virgo B/M49 | 696 | 291 | 216 | yes | 3.01e12 | 3.88e-3 | 4.55 |
+| NGC 3311 | Hydra I | 520 | 426 | 225 | yes | 3.62e12 | 4.20e-3 | 6.07 |
+| NGC 4696 | Centaurus | 690 | 303 | 224 | yes | 3.48e12 | 3.43e-3 | 4.24 |
+| NGC 1316 | Fornax | 454 | 244 | 200 | yes | 2.13e12 | 1.49e-2 | 2.94 |
+| NGC 4261 | — | 358 | 276 | 168 | yes | 1.04e12 | 1.22e-2 | 6.10 |
+| NGC 5846 | — | 395 | 228 | 150 | yes | 6.75e11 | 1.41e-2 | 7.07 |
+| **NGC 3992** | Ursa Major | 452 | **120** | **140** | **no: excluded** | 4.83e11 | 3.13e-2 | 3.13 |
+| NGC 5371 | — | 455 | 195 | 175 | yes | 1.21e12 | 1.63e-2 | 3.32 |
+| NGC 3223 | Antlia | 368 | 404 | 181 | yes | 1.50e12 | 1.47e-2 | 9.31 |
+| NGC 5044 | — | 480 | 245 | 164 | yes | 9.86e11 | 7.56e-3 | 6.79 |
 
-σ est en km/s et Q en M☉ kpc⁻³ (km/s)⁻³.
+σ in km/s and Q in M☉ kpc⁻³ (km/s)⁻³.
 
-**Résultat.** 9 groupes sur 10 exigent une phase figée. **Le groupe Ursa Major (NGC 3992) est déclaré et exclu**, comme le prévoit le protocole : σ_MOND = 140 km/s ≥ σ_obs = 120 km/s. F2 compte donc 9 groupes.
+**Result.** 9 groups out of 10 require a frozen phase. **The Ursa Major group (NGC 3992) is declared and excluded**, as the protocol provides: σ_MOND = 140 km/s ≥ σ_obs = 120 km/s. F2 therefore has 9 groups.
 
-## 3. Valeurs par population
+## 3. Values per population
 
 | Population | σ min (km/s) | σ max (km/s) | Q min | Q max | ν |
 |---|---|---|---|---|---|
-| S (175) | 29,0 (médiane 62,6) | 508 (UGC02487) | 1,72e-2 (UGC02487) | 1,26e3 (médiane 10,4) | 0,63–15,5 (médiane 2,44) |
-| F1 R500 (12) | 877 | 1183 | 3,72e-5 | 9,14e-5 | 2,29–4,45 |
-| F1 R200 (12) | 877 | 1183 | 1,53e-5 | 3,58e-5 | 2,02–4,90 |
-| F2 (9, lecture A) | 195 (NGC 5371) | 426 (Hydra I) | 3,43e-3 | 1,63e-2 (NGC 5371) | 2,94–9,31 |
+| S (175) | 29.0 (median 62.6) | 508 (UGC02487) | 1.72e-2 (UGC02487) | 1.26e3 (median 10.4) | 0.63–15.5 (median 2.44) |
+| F1 R500 (12) | 877 | 1183 | 3.72e-5 | 9.14e-5 | 2.29–4.45 |
+| F1 R200 (12) | 877 | 1183 | 1.53e-5 | 3.58e-5 | 2.02–4.90 |
+| F2 (9, reading A) | 195 (NGC 5371) | 426 (Hydra I) | 3.43e-3 | 1.63e-2 (NGC 5371) | 2.94–9.31 |
 
-Les galaxies de plus bas Q sont :
+The galaxies with the lowest Q are:
 
-| Galaxie | Q | σ (km/s) |
+| Galaxy | Q | σ (km/s) |
 |---|---|---|
-| UGC02487 | 1,72e-2 | 508 |
-| UGC09133 | 2,21e-2 | 326 |
-| UGC02885 | 2,56e-2 | 434 |
-| NGC0801 | 5,0e-2 | 353 |
+| UGC02487 | 1.72e-2 | 508 |
+| UGC09133 | 2.21e-2 | 326 |
+| UGC02885 | 2.56e-2 | 434 |
+| NGC0801 | 5.0e-2 | 353 |
 
-22 galaxies ont σ ≥ 195 km/s, c'est-à-dire au-dessus du groupe figé le plus froid. Les plus chaudes sont UGC02487 (508), UGC02885 (434), NGC6195 (423), UGC11455 (408) et NGC5371 (378).
+22 galaxies have σ ≥ 195 km/s, that is, above the coldest frozen group. The hottest are UGC02487 (508), UGC02885 (434), NGC6195 (423), UGC11455 (408) and NGC5371 (378).
 
-ν ne sépare pas les populations (information seulement, pas de critère) : les intervalles de S, F1 et F2 se recouvrent largement.
+ν does not separate the populations (information only, no criterion): the intervals of S, F1 and F2 overlap widely.
 
-## 4. Critère E1 (F = F1 en R500 et R200, soit 24 points, ∪ F2, soit 9 groupes, lecture A)
+## 4. Criterion E1 (F = F1 at R500 and R200, i.e. 24 points, ∪ F2, i.e. 9 groups, reading A)
 
-| Variable | Sens figé | Intervalle S | Intervalle F | Écart (dex) | Disjoints avec marge ≥ 0,05 dex ? | N_S,ok | N_S,ok avec seuil reculé de 0,05 dex |
+| Variable | Frozen direction | Interval S | Interval F | Gap (dex) | Disjoint with margin ≥ 0.05 dex? | N_S,ok | N_S,ok with threshold moved back by 0.05 dex |
 |---|---|---|---|---|---|---|---|
-| σ | σ grand | [29,0 ; 508] | [195 ; 1183] | **−0,416** (recouvrement) | **non** | **153/175** | 150 |
-| Q | Q petit | [1,72e-2 ; 1,26e3] | [1,53e-5 ; 1,63e-2] | **+0,022** | **non** (0,022 < 0,05) | **175/175** | 174 |
+| σ | large σ | [29.0; 508] | [195; 1183] | **−0.416** (overlap) | **no** | **153/175** | 150 |
+| Q | small Q | [1.72e-2; 1.26e3] | [1.53e-5; 1.63e-2] | **+0.022** | **no** (0.022 < 0.05) | **175/175** | 174 |
 
-Les seuils optimaux sont les suivants :
-- pour σ, σ* = 195 km/s (le groupe NGC 5371) ;
-- pour Q, Q* = 1,63·10⁻² (le même groupe NGC 5371).
+The optimal thresholds are:
+- for σ, σ* = 195 km/s (the group NGC 5371);
+- for Q, Q* = 1.63·10⁻² (the same group NGC 5371).
 
-La paire la plus proche pour Q oppose la galaxie UGC02487 (Q = 1,72·10⁻²) au groupe NGC 5371 (Q = 1,63·10⁻²).
+The closest pair for Q opposes the galaxy UGC02487 (Q = 1.72·10⁻²) to the group NGC 5371 (Q = 1.63·10⁻²).
 
-### Variantes de robustesse (information, elles ne remplacent pas le résultat principal)
+### Robustness variants (information, they do not replace the main result)
 
-| Variante | σ : écart, N_S,ok | Q : écart, N_S,ok |
+| Variant | σ: gap, N_S,ok | Q: gap, N_S,ok |
 |---|---|---|
-| Lecture B de f_gas | −0,416 ; 153 | +0,036 ; 175 |
-| F1 en R500 seul ou en R200 seul | identique | identique (le maximum de F est un groupe) |
-| Sans exclure Ursa Major (lecture A) | −0,627 ; 133 | −0,260 ; 172 |
-| S contre F1 seul | +0,237 ; 175 | +2,27 ; 175 |
-| S contre F2 seul | −0,416 ; 153 | +0,022 ; 175 |
+| Reading B of f_gas | −0.416; 153 | +0.036; 175 |
+| F1 at R500 only or at R200 only | identical | identical (the maximum of F is a group) |
+| Without excluding Ursa Major (reading A) | −0.627; 133 | −0.260; 172 |
+| S against F1 alone | +0.237; 175 | +2.27; 175 |
+| S against F2 alone | −0.416; 153 | +0.022; 175 |
 
-Ce sont les groupes qui font échouer σ.
+It is the groups that make σ fail.
 
 ## 5. Verdict E1
 
-**E1 PASSE, par la variable Q, selon la table de verdict du protocole** : N_S,ok = 175/175 ≥ 158. σ échoue avec N_S,ok = 153/175 < 158.
+**E1 PASSES, through the variable Q, according to the verdict table of the protocol**: N_S,ok = 175/175 ≥ 158. σ fails with N_S,ok = 153/175 < 158.
 
-**Réserve, à lire avec le verdict.** Le texte du protocole définit « X sépare » par des intervalles disjoints avec une marge ≥ 0,05 dex. Pour Q, les intervalles sont disjoints, mais avec 0,022 dex seulement. **Q ne sépare donc pas au sens strict de la définition.**
+**Reservation, to be read with the verdict.** The text of the protocol defines “X separates” by disjoint intervals with a margin ≥ 0.05 dex. For Q, the intervals are disjoint, but by only 0.022 dex. **Q therefore does not separate in the strict sense of the definition.**
 
-La table de verdict ne porte que sur N_S,ok, et j'applique cette table. Même avec la marge imposée au seuil, N_S,ok = 174 ≥ 158. La divergence entre les deux clauses est une ambiguïté du protocole, que je déclare sans la trancher davantage. La décision revient à l'auteur.
+The verdict table bears only on N_S,ok, and I apply that table. Even with the margin imposed on the threshold, N_S,ok = 174 ≥ 158. The divergence between the two clauses is an ambiguity of the protocol, which I declare without settling it further. The decision is the author's.
 
-## 6. Choix, ambiguïtés et points à signaler
+## 6. Choices, ambiguities and points to flag
 
-1. **Lecture de f_gas (déclarée).** J'ai retenu la lecture A, f_gas = M_gas/M_b, qui est celle de la formule du protocole.
-   - Hors protocole, pour information : en recalculant σ_MOND = (4 G M_b a₀/81)^{1/4} avec M_b de la lecture A, on retrouve les σ_MOND du fichier à 1–2 km/s près (a₀ = 1,132·10⁻¹⁰). Le fichier est donc cohérent en interne avec la lecture A.
-   - Avec la lecture B, ce même recalcul donne σ_MOND ≥ σ_obs pour 6 groupes sur 10 : NGC 4472, NGC 4696, NGC 1316, NGC 3992, NGC 5371 et NGC 5044.
-   - Le contrôle « ces groupes exigent le figé » dépend donc fortement de la lecture de f_gas. Or la lecture A implique un gaz qui ne fait que 1 à 10 % des baryons, ce qui est inhabituellement bas pour des groupes. Le protocole demande de prendre les champs tels quels, ce qui a été fait. Ce point est signalé à l'auteur.
-2. **M_dyn du fichier.** Le rapport G M_dyn / (σ² R_proj) vaut entre 7,8 et 14,6. C'est élevé pour un estimateur du viriel. Les valeurs ont été prises telles quelles, et Q en dépend linéairement.
-3. **R_proj utilisé comme rayon 3D**, sans déprojection. Une déprojection (R plus grand) abaisserait Q pour les groupes et élargirait l'écart. Ce n'est pas fait, car ce serait hors protocole.
-4. **Marge de Q très faible.** Le verdict repose sur un seul couple, UGC02487 contre NGC 5371, à 0,022 dex. Il repose aussi sur l'exclusion d'Ursa Major : sans elle, l'écart tombe à −0,26 dex, mais N_S,ok reste à 172.
-5. **Nature de Q.** Q est évalué à R_last pour les galaxies (de quelques kpc à quelques dizaines de kpc) et à 360–700 kpc pour les groupes. La séparation en Q reflète donc pour une large part l'échelle du rayon d'évaluation, ρ̄ ∝ M/R³. C'est une remarque d'interprétation, sans incidence sur le verdict.
-6. **σ des galaxies.** σ est calculé sur le NFW de masse totale M200, sans le facteur f_c, comme en 807-V. Le protocole cite seulement « V_max,NFW/√2 », ce qui reste ambigu. Avec f_c, tous les σ des galaxies baissent de 0,038 dex. Q monterait alors de 0,11 dex et σ resterait en échec ; je n'ai pas fait ce calcul, car ce serait hors protocole.
-7. **NGC 3992 et NGC 5371** sont à la fois des galaxies SPARC, de la population S, avec σ = 273 et 378 km/s, et des galaxies centrales de groupes F2. Les deux rôles ont été traités indépendamment, comme le veut le protocole.
-8. **Aucun écart au protocole dans le calcul principal.** Tout ce qui est marqué « variante » ou « hors protocole » est informatif.
+1. **Reading of f_gas (declared).** I adopted reading A, f_gas = M_gas/M_b, which is that of the formula of the protocol.
+   - Outside the protocol, for information: recomputing σ_MOND = (4 G M_b a₀/81)^{1/4} with M_b from reading A gives back the σ_MOND of the file within 1–2 km/s (a₀ = 1.132·10⁻¹⁰). The file is therefore internally consistent with reading A.
+   - With reading B, the same recomputation gives σ_MOND ≥ σ_obs for 6 groups out of 10: NGC 4472, NGC 4696, NGC 1316, NGC 3992, NGC 5371 and NGC 5044.
+   - The check “these groups require the frozen phase” therefore depends strongly on the reading of f_gas. Yet reading A implies gas making up only 1 to 10 % of the baryons, which is unusually low for groups. The protocol asks for the fields to be taken as they are, which was done. This point is flagged to the author.
+2. **M_dyn of the file.** The ratio G M_dyn / (σ² R_proj) is between 7.8 and 14.6. This is high for a virial estimator. The values were taken as they are, and Q depends on them linearly.
+3. **R_proj used as a 3D radius**, without deprojection. A deprojection (larger R) would lower Q for the groups and widen the gap. This is not done, as it would be outside the protocol.
+4. **Very small margin in Q.** The verdict rests on a single pair, UGC02487 against NGC 5371, at 0.022 dex. It also rests on the exclusion of Ursa Major: without it, the gap falls to −0.26 dex, but N_S,ok stays at 172.
+5. **Nature of Q.** Q is evaluated at R_last for the galaxies (a few kpc to a few tens of kpc) and at 360–700 kpc for the groups. The separation in Q therefore largely reflects the scale of the evaluation radius, ρ̄ ∝ M/R³. This is a remark of interpretation, with no effect on the verdict.
+6. **σ of the galaxies.** σ is computed on the NFW of total mass M200, without the factor f_c, as in 807-V. The protocol only says “V_max,NFW/√2”, which remains ambiguous. With f_c, all galaxy σ drop by 0.038 dex. Q would then rise by 0.11 dex and σ would still fail; I did not do this computation, as it would be outside the protocol.
+7. **NGC 3992 and NGC 5371** are both SPARC galaxies of population S, with σ = 273 and 378 km/s, and central galaxies of F2 groups. The two roles were treated independently, as the protocol requires.
+8. **No departure from the protocol in the main computation.** Everything marked “variant” or “outside the protocol” is informative.
 
-## Résumé court
+## Short summary
 
-- Avec les conventions 807, σ sépare SPARC et X-COP, mais pas SPARC et les groupes. Le recouvrement est de −0,42 dex et N_S,ok = 153/175 : σ échoue.
-- Q = ρ̄_c/σ³ laisse les 175 galaxies au-dessus de tous les figés, soit 24 points X-COP et 9 groupes (Ursa Major est exclu par le contrôle σ_MOND ≥ σ_obs). N_S,ok = 175/175, donc **E1 PASSE** selon la table.
-- La marge n'est que de 0,022 dex, sous les 0,05 dex de la définition de « sépare » : la séparation stricte avec marge n'est pas atteinte, et cette ambiguïté est déclarée.
-- Le résultat est fragile : il tient à un seul couple (UGC02487 contre NGC 5371), à l'exclusion d'Ursa Major et à la lecture A de f_gas. Avec la lecture B, la plupart des groupes n'exigeraient plus le figé.
+- With the 807 conventions, σ separates SPARC and X-COP, but not SPARC and the groups. The overlap is −0.42 dex and N_S,ok = 153/175: σ fails.
+- Q = ρ̄_c/σ³ leaves all 175 galaxies above all frozen objects, i.e. 24 X-COP points and 9 groups (Ursa Major is excluded by the check σ_MOND ≥ σ_obs). N_S,ok = 175/175, so **E1 PASSES** according to the table.
+- The margin is only 0.022 dex, below the 0.05 dex of the definition of “separates”: strict separation with margin is not reached, and this ambiguity is declared.
+- The result is fragile: it depends on a single pair (UGC02487 against NGC 5371), on the exclusion of Ursa Major and on reading A of f_gas. With reading B, most groups would no longer require the frozen phase.

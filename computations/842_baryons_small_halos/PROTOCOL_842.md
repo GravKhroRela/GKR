@@ -1,25 +1,25 @@
-# Protocole 842 — Contenu baryonique des petits halos et croissance (étude ; l'action n'est pas modifiée)
+# Protocol 842 — Baryonic content of small haloes and growth (study; the action is not modified)
 
-Écrit le 2 déc. 2026, avant tout calcul. Les critères ne changent pas après.
+Written on 2 Dec. 2026, before any computation. The criteria do not change afterwards.
 
 ## Question
-Avec la règle de 841 (rang 3 + dégénérescence, m = 3,4 eV), un halo souple agit vers l'extérieur avec M_ph(R_sp), la masse fantôme de ses baryons. La croissance (837) dépend donc du content baryonique M_b(M200, z) des petits halos. Avec un content réaliste (étoiles + gaz, réionisation), la croissance est-elle respectée ?
+With the rule of 841 (rank 3 + degeneracy, m = 3.4 eV), a soft halo acts outwards with M_ph(R_sp), the phantom mass of its baryons. Growth (837) therefore depends on the baryonic content M_b(M200, z) of the small haloes. With a realistic content (stars + gas, reionisation), is growth respected?
 
-## Modèles de M_b (fixés)
-- **(a) Étoiles seules** : M_b = 1,3 M_*(Moster 2013 à z=0, relation de 841).
-- **(b) Étoiles + gaz après réionisation (principal)** : M_b = M_* + f_b M200 / [1 + (2^{1/3} − 1) M_c(z)/M200]³ (forme de Gnedin 2000), masse de filtrage M_c(z) = 6,5e9 h⁻¹ M☉ × exp(−0,63 z) pour z ≤ 6 (forme d'Okamoto et al. 2008), et M_c = 1e6 M☉ avant la réionisation (z > 6).
-- **(c) Fraction cosmique** : M_b = f_b M200 (borne haute).
-- Variante de (b) : M_c(0) multiplié par 0,5 et par 2.
+## Models of M_b (fixed)
+- **(a) Stars only**: M_b = 1.3 M_*(Moster 2013 at z = 0, relation of 841).
+- **(b) Stars + gas after reionisation (main)**: M_b = M_* + f_b M200 / [1 + (2^{1/3} − 1) M_c(z)/M200]³ (Gnedin 2000 form), filtering mass M_c(z) = 6.5e9 h⁻¹ M☉ × exp(−0.63 z) for z ≤ 6 (Okamoto et al. 2008 form), and M_c = 1e6 M☉ before reionisation (z > 6).
+- **(c) Cosmic fraction**: M_b = f_b M200 (upper bound).
+- Variant of (b): M_c(0) multiplied by 0.5 and by 2.
 
-## Calcul (conventions de 841 et 839, Γ = 1,5)
-ε(M, z) = M_ph(R_sp)/[M_b + M_NFW(R_sp)] − 1 pour les halos dégénérés de 1e8 M☉ à M_deg(z) ; ε̄(z) pondéré par Sheth–Tormen, à z = 0 ; 0,5 ; 1 ; 2 ; 3 ; 5 ; 6 ; 8 ; 10, avec μ = 1 + ε̄(z) au-delà de z = 10 pris égal à 1. Intégrer la croissance.
+## Computation (conventions of 841 and 839, Γ = 1.5)
+ε(M, z) = M_ph(R_sp)/[M_b + M_NFW(R_sp)] − 1 for the degenerate haloes from 1e8 M☉ to M_deg(z); ε̄(z) weighted by Sheth–Tormen, at z = 0; 0.5; 1; 2; 3; 5; 6; 8; 10, with μ = 1 + ε̄(z) taken equal to 1 beyond z = 10. Integrate the growth.
 
-## Critères
-- **C1** : |σ8(0)/σ8,ΛCDM − 1| ≤ 0,10 ; **C2** : |fσ8/fσ8,ΛCDM − 1| ≤ 0,10 à z = 0,3 et 0,5.
-- **G-OUI** : (b) principal et ses deux variantes tiennent C1 et C2. Préciser σ8/σ8,ΛCDM (sens S8 si < 1).
-- **G-NON** : (b) principal viole C1 ou C2.
-- **G-FRAGILE** : (b) principal tient, mais une variante viole.
-- Information : ε(M) pour M = 1e9, 1e10, 1e11, 1e12 à z = 0 dans les trois modèles ; fraction de M_b en gaz.
+## Criteria
+- **C1**: |σ8(0)/σ8,ΛCDM − 1| ≤ 0.10; **C2**: |fσ8/fσ8,ΛCDM − 1| ≤ 0.10 at z = 0.3 and 0.5.
+- **G-YES**: (b) main and its two variants satisfy C1 and C2. Give σ8/σ8,ΛCDM (S8 direction if < 1).
+- **G-NO**: (b) main violates C1 or C2.
+- **G-FRAGILE**: (b) main holds, but a variant violates.
+- Information: ε(M) for M = 1e9, 1e10, 1e11, 1e12 at z = 0 in the three models; gas fraction of M_b.
 
-## Méthode
-E calcule (`E/e_842.py`). V refait tout indépendamment à partir de ce protocole et des protocoles 839 et 841, en réutilisant son propre code V, sans lire aucun E/. Python 3 -I -B, numpy/scipy seulement.
+## Method
+E computes (`E/e_842.py`). V redoes everything independently from this protocol and protocols 839 and 841, reusing its own V code, without reading any E/. Python 3 -I -B, numpy/scipy only.

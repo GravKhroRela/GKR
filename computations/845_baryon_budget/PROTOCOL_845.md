@@ -1,22 +1,22 @@
-# Protocole 845 — Budget baryonique des halos toléré par la croissance (étude ; l'action n'est pas modifiée)
+# Protocol 845 — Baryon budget of haloes tolerated by growth (study; the action is not modified)
 
-Écrit le 2 déc. 2026, avant tout calcul. Les critères ne changent pas après.
+Written on 2 Dec. 2026, before any computation. The criteria do not change afterwards.
 
 ## Question
-Avec la règle de 841 (halos de rang 3 et dégénérés souples jusqu'à R_sp ; amas non dégénérés figés), la croissance dépend de la masse baryonique M_b qui source la loi dans chaque halo (842). Quelle fraction retenue f_ret = M_b/(f_b M200) la croissance tolère-t-elle, et les recensements observés des baryons des halos (étoiles, gaz froid, milieu circumgalactique chaud) la respectent-ils ?
+With the rule of 841 (rank-3, degenerate haloes soft up to R_sp; non-degenerate clusters frozen), growth depends on the baryonic mass M_b that sources the law in each halo (842). What retained fraction f_ret = M_b/(f_b M200) does growth tolerate, and do the observed censuses of halo baryons (stars, cold gas, hot circumgalactic medium) respect it?
 
-## Partie A — Tolérance (calcul)
-Modèle : M_b = max(1,3 M_*, f_ret f_b M200) pour M200 ≥ M_c(z) (masse de filtrage de 842), et M_b = 1,3 M_* en dessous. f_ret constant, de 0,05 à 1. Conventions de 841 et 842 (Γ = 1,5, ε̄ pondéré par Sheth–Tormen de 1e8 M☉ à M_deg(z), croissance intégrée).
-- Fenêtre admissible : f_ret tel que C1 (|σ8 − 1| ≤ 0,10) et C2 (|fσ8 − 1| ≤ 0,10 à z = 0,3 et 0,5) tiennent.
-- Variante : f_ret dépendant de la masse, f_ret(M) = f_ret,12 (M200/1e12 M☉)^0,3, plafonné à 1.
+## Part A — Tolerance (computation)
+Model: M_b = max(1.3 M_*, f_ret f_b M200) for M200 ≥ M_c(z) (filtering mass of 842), and M_b = 1.3 M_* below. Constant f_ret, from 0.05 to 1. Conventions of 841 and 842 (Γ = 1.5, ε̄ weighted by Sheth–Tormen from 1e8 M☉ to M_deg(z), integrated growth).
+- Admissible window: f_ret such that C1 (|σ8 − 1| ≤ 0.10) and C2 (|fσ8 − 1| ≤ 0.10 at z = 0.3 and 0.5) hold.
+- Variant: mass-dependent f_ret, f_ret(M) = f_ret,12 (M200/1e12 M☉)^0.3, capped at 1.
 
-## Partie B — Recensements observés (littérature, recherche web)
-Fraction de baryons retenue dans les halos de galaxies, par masse (~1e11, ~1e12, ~1e13 M☉), en distinguant étoiles + gaz froid, et milieu circumgalactique chaud (rayons X, effet SZ, absorption UV). Citer les sources ; marquer « non fiable » toute valeur non recoupée.
+## Part B — Observed censuses (literature, web search)
+Baryon fraction retained in galaxy haloes, by mass (~1e11, ~1e12, ~1e13 M☉), distinguishing stars + cold gas, and hot circumgalactic medium (X-rays, SZ effect, UV absorption). Cite the sources; mark “unreliable” any value not cross-checked.
 
 ## Verdicts
-- **BUDGET-OUI** : les fractions observées (valeurs centrales) tombent dans la fenêtre admissible pour 1e11–1e12 M☉.
-- **BUDGET-LIMITE** : seules les bornes basses des observations y tombent.
-- **BUDGET-NON** : même les bornes basses en sortent.
+- **BUDGET-YES**: the observed fractions (central values) fall in the admissible window for 1e11–1e12 M☉.
+- **BUDGET-BORDERLINE**: only the lower bounds of the observations fall in it.
+- **BUDGET-NO**: even the lower bounds fall outside.
 
-## Méthode
-E calcule A et fait la recherche B. V refait A indépendamment à partir de ce protocole et des protocoles 841–842, en réutilisant son propre code V, sans lire aucun E/. Python 3 -I -B, numpy/scipy seulement.
+## Method
+E computes A and does the search B. V redoes A independently from this protocol and protocols 841–842, reusing its own V code, without reading any E/. Python 3 -I -B, numpy/scipy only.
