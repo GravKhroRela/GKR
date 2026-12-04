@@ -1,55 +1,55 @@
-# GKR — codes de calcul de l'article « Gravitation khronodynamique relativiste »
+# GKR — computation codes for the paper “Relativistic khronodynamic gravitation”
 
-Ce dépôt contient les scripts des résultats calculés de l'article (statuts **C** et **Ca**), les protocoles écrits avant chaque calcul et des copies des données publiques utilisées.
+This repository contains the scripts behind the computed results of the paper (status **C** and **Ca**), the protocols written before each computation, and copies of the public data that were used.
 
-Auteur de la théorie : D. Korenblum.
+Author of the theory: D. Korenblum.
 
-## Organisation
+## Layout
 
-| Dossier | Contenu |
+| Folder | Content |
 |---|---|
-| `calculs/NNN_nom/` | Un dossier de travail par étude, numéroté comme dans le journal de recherche. Il contient le protocole (`PROTOCOLE_NNN.md` ou `protocole_NNN.md`), le calcul principal `E/` et la vérification indépendante `V/` (second code écrit sans lire le premier), ainsi que les sorties de référence (`*.txt`, `*.json`, `*.out`). |
-| `donnees/` | Copies des données publiques, avec leur source (voir `donnees/SOURCES.md`). |
-| `CORRESPONDANCE.md` | Table qui relie chaque résultat calculé de l'article au script qui le produit, avec son état de vérification. |
+| `computations/NNN_name/` | One working folder per study, numbered as in the research log. It holds the protocol (`PROTOCOL_NNN.md` or `protocol_NNN.md`), the main computation `E/` and the independent check `V/` (a second code written without reading the first), together with the reference outputs (`*.txt`, `*.json`, `*.out`). |
+| `data/` | Copies of public data, with their sources (see `data/SOURCES.md`). |
+| `CORRESPONDENCE.md` | Table linking each computed result of the paper to the script that produces it, with its verification status. |
 
-Les statuts de l'article sont :
-- **C** : calculé, puis recalculé indépendamment par un second code ;
-- **Ca** : calculé une seule fois.
+The statuses used in the paper are:
+- **C**: computed, then recomputed independently by a second code;
+- **Ca**: computed once.
 
-## Environnement
+## Environment
 
-Python ≥ 3.10, avec `numpy` et `scipy` (`matplotlib` pour quelques figures). Aucun autre paquet n'est requis.
+Python ≥ 3.10 with `numpy` and `scipy` (`matplotlib` for a few figures). No other package is required.
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Exécution
+## Running
 
-Tous les chemins sont relatifs à la **racine du dépôt**. On lance donc chaque script depuis la racine :
-
-```bash
-python calculs/879_sparc_halo_baryonique/e_879.py
-```
-
-Le script `lancer.py` exécute un script depuis la racine et place son répertoire dans le chemin de recherche ; certains scripts lisent des fichiers voisins :
+All paths are relative to the **repository root**, so every script is run from the root:
 
 ```bash
-python lancer.py calculs/879_sparc_halo_baryonique/e_879b.py
+python computations/879_sparc_baryonic_halo/e_879.py
 ```
 
-Les sorties de référence obtenues lors des calculs originaux sont conservées à côté des scripts. Certains scripts réutilisent le code d'un dossier antérieur (`exec(open('calculs/…').read())`) : ce dossier est inclus.
+The script `run.py` runs a script from the root and puts its folder on the search path; some scripts read neighbouring files:
 
-## Limites connues
+```bash
+python run.py computations/879_sparc_baryonic_halo/e_879b.py
+```
 
-- Les scripts des études antérieures au dossier 787 n'ont pas été conservés ; les résultats correspondants sont signalés dans `CORRESPONDANCE.md` et seront recalculés.
-- Plusieurs calculs des dossiers 897 à 920 ont été faits dans un environnement interactif dont le code n'a pas été archivé ; ils sont signalés de la même façon.
-- Les scripts reflètent l'état du calcul au moment où il a été fait ; les noms de variables et les commentaires sont en français.
+The reference outputs obtained in the original computations are kept next to the scripts. Some scripts reuse code from an earlier folder (`exec(open('computations/…').read())`); that folder is included.
 
-## Licence
+## Known limitations
 
-Le code et la documentation sont distribués sous licence MIT (fichier `LICENSE`). Les fichiers de `donnees/` sont des copies de publications tierces et restent soumis aux conditions de leurs sources : citer les articles d'origine (`donnees/SOURCES.md`).
+- The scripts of the studies before log entry 787 were not kept; the corresponding results are flagged in `CORRESPONDENCE.md` and will be recomputed.
+- Several computations of entries 897 to 920 were done in an interactive environment whose code was not archived; they are flagged in the same way.
+- The scripts reflect the state of the computation at the time it was done. Comments, docstrings and printed text are in English; some internal variable and function names keep their original French form.
+
+## License
+
+The code and documentation are released under the MIT license (file `LICENSE`). The files in `data/` are copies of third-party publications and remain subject to the terms of their sources: cite the original papers (`data/SOURCES.md`).
 
 ## Citation
 
-Voir `CITATION.cff`.
+See `CITATION.cff`.

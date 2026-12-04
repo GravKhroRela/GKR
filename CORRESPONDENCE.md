@@ -1,0 +1,124 @@
+# Correspondence between the computed results of the paper and the scripts
+
+The paper marks 86 numerical results as **C** (computed, then recomputed by a second, independent code) or **Ca** (computed once). This table links each of them to the script that produces it and gives the state of its verification in this repository.
+
+**Possible states:**
+- **reproduced**: the script runs from the repository and gives back the number in the paper;
+- **script present**: the script is in the repository, but the number-by-number comparison has not been done yet;
+- **missing data**: the script is present, but its input table was not kept;
+- **to rebuild**: the original code was not kept and has to be rewritten.
+
+Full validation pass (3 Dec. 2026): 139 scripts, 123 without error at the first pass; 9 of the 16 failures came from the running order or from missing arguments, fixed below and rerun without error; what remains is RC100 (data), 880 (run time) and one fragment.
+
+Typical command, from the root: `python run.py <script> [arguments]`. `run.py` runs the script from the root and finds the neighbouring files that it opens by a bare name, including those of a script that it reads itself.
+
+**Arguments and running order.**
+- `882_cgm_sz` (E and V) takes the four f_CGM values per Mistele bin: `0.30 0.36 0.52 0.49` (central values, Das et al. 2023 and Bregman et al. 2022).
+- `879_sparc_baryonic_halo/e_879b.py` reads the output of `e_879.py`: run `e_879.py` first.
+- `817_GKR0_bench/V`: run `sB_fit.py` (Ud = 0.5 by default), then `sB_fit.py 0.6`, then `sB_robustness.py`, `sB_convergence.py`, `sI_degeneracy.py`, `sI_info.py`.
+- `833_epoch_criterion/V`: run `v833_zones.py` before `v833_detail.py`, `v833_kids.py` and `v833_tests.py`.
+- `881_lensing_cov_cgm/E/e_881c.py` takes f_CGM, β and the factor on b_e: `0.3 0.45 1.0` (reference case, Δχ² = +11.9).
+- `880_lensing_dispersion/e_880.py` takes more than 20 minutes.
+- `850d_selection/E/exact_edge.py` is a fragment read by another script of the same folder; it does not run on its own.
+- `812_superspirals_bis/E/e_812.py` takes the table `computations/812_superspirals_bis/data/diteodoro23_ar5iv_2nd_extraction.csv` as argument.
+- `795_rc100` expects the table of Nestor et al. 2023, which is not in the repository.
+- Figures and intermediate files (`.png`, `.npz`, `.npy`) are written next to the scripts and are not tracked by git.
+
+## Action, constants, estimator (sections 3 and 4)
+
+| Result | Status | Script | State |
+|---|---|---|---|
+| Gravitational/inertial masses of the two branches, $(1-\gamma)/(1+\gamma)$ | D, C | `computations/922_even_estimator/equivalence_principle_branches.py` | reproduced |
+| Even estimator: true dispersion recovered with 0, 10 and 45 % antiquanta; zero in the homogeneous mode | C | `computations/922_even_estimator/estimator_mixtures.py` | reproduced |
+| Effect of the filter $\ell_f$ on $\sigma^2$ (≈ 1e-4 near $\sigma_*$, 0.2 % at 1 500 km/s) | C | `computations/922_even_estimator/estimator_mixtures.py` (column “filtered”) | reproduced (measured at 10 λ_C; scales as $\ell_f^2$) |
+| Effective thresholds along NFW profiles (252–254 km/s; 275–500 km/s in a cluster) | C | — | to rebuild |
+| Rotor integral, $\tilde G$, $\tilde D$, 3.53393 % departure from “simple” MOND | D, C | `computations/930_reconstructions/rotors_law_spinodal.py` | reproduced |
+| Exponent $p$: speed $c_s^2 = c^2/(p-1)$, finiteness at black-hole cores | D, C | — | to rebuild |
+| Speeds of the coupled system at $\gamma = 10^{-7}$ | Ca | — | to compute |
+| Low-occupation limit in clusters | Ca | — | to rebuild |
+| Lower bound on $\alpha$ (fast-moving dwarfs) | C | — | to rebuild |
+
+## Canonical structure (section 5)
+
+| Result | Status | Script | State |
+|---|---|---|---|
+| Normal energy of Stage II in exponential discs ($\max|P_{vac}|/|P|$, $\varepsilon_{II} \ge 0.55\,U_u$ or down to $-0.35\,U_u$) | C | — | to rebuild |
+| Total normal density positive in these discs (factor > 1e9) | C | — | to rebuild |
+| Static black hole: $N(r_s) = 0.3439$, $r_{UH} = 0.7095\,r_s$ | C | `computations/930_reconstructions/black_hole_probe.py` | reproduced (0.343889; 0.70955) |
+| Matching to a prescribed flow profile, shift of $N(r_s)$, saddle branches | C | — | to rebuild |
+| Adjoint of the local Lagrangian with frozen weights (6e-9) | C | `computations/925_checks/adjoint_positivity.py` | reproduced |
+
+## Equations, phase selection (sections 6 and 7)
+
+| Result | Status | Script | State |
+|---|---|---|---|
+| Effective potential of the condensate in the soft phase; expulsion $a_r$ | D, C | `computations/850d_selection/`, `computations/850_confinement/` | script present |
+| Spinodal $g_* = 0.228\,a_0$, $\Sigma_* \simeq 30\,M_\odot\,\mathrm{pc^{-2}}$ | D, C | `computations/930_reconstructions/rotors_law_spinodal.py` | reproduced (0.2284 $a_0$; 29.5) |
+| Birth: $g_b \gtrsim 4\,g_c$, minimum mass $\sim 10^5\,M_\odot$ | C | `computations/853_baryon_birth/`, `computations/850d_selection/` | script present |
+| Birth probabilities (SPARC, Draco, Ursa Minor, Sextans, Leo II, Fornax) | C | `computations/853_baryon_birth/E/e_853.py`, `computations/847_spheroidal_dwarfs/` | script present |
+| Propagation: selection cost 5 to 20 times below the spring energy | C | — | to identify |
+| Critical radius of a soft pocket (~2 pc, ~0.4 pc) | Ca | — | to identify |
+| Hot systems: Jeans dispersion, soft bubble ≤ 1.3 kpc, transition near $10^{13.1}\,M_\odot$ | C | `computations/859_two_fluids/`, `computations/860_ellipticals/`, `computations/809_depairing/` | script present |
+| Mass added by a law extended to 1 Mpc (+90 %, +200 %) | C | `computations/843_gauss_edge/`, `computations/838_lensing_plateau/` | script present |
+
+## Causal structure and weak field (sections 7 and 8)
+
+| Result | Status | Script | State |
+|---|---|---|---|
+| Cones of Stage I, front speed of the clock | D, C | — | to rebuild |
+| Group velocity of the condensate branches with the filter | C | `computations/922_even_estimator/filter_causality.py` | reproduced |
+| Kinetic positivity: local flow at 0.9 c, relativistic mean flow | C | `computations/925_checks/adjoint_positivity.py` | reproduced |
+| Nodal bound $\lambda_{kh} > 2.6\times10^{-68}$ | D, C | — | analytic formula; numerical check to rebuild |
+| Solar system: $3\times10^{-18}\,\mathrm{m\,s^{-2}}$ at Saturn, $|Q_2| \simeq 6\times10^{-31}\,\mathrm{s^{-2}}$ | C | — | to rebuild |
+| Wide binaries ($5\times10^{-5}$ at 10 000 AU; $1.2\times10^{-3}$ at 30 000 AU) | C | — | to rebuild |
+| Motion relative to the foliation: correction $0.3\times4\gamma\Delta_\infty(w/c)^2/\alpha$, rigid regime | C | — | to rebuild |
+| Effective $\alpha_1$, $\alpha_2$ parameters of Stage II (~1e-13); radiation of order $\alpha$ | Ca | — | analytic estimates |
+
+## Cosmology (section 9)
+
+| Result | Status | Script | State |
+|---|---|---|---|
+| Linear growth: dust rate for $\gamma$ from $10^{-7}$ to 0.5 | C | `computations/925_checks/linear_growth.py` | reproduced |
+| Redistribution: signal suppressed by $(kR_G)^2$ | Ca | `computations/886_lss_cov/` | script present |
+| CMB spectra and P(k): GKR = ΛCDM to ≲ 2e-8 (Y ≤ 1e-9, α = 1e-7), CLASS compared with Planck 2018 | C | `computations/931_class/` | reproduced (new, study 931) |
+
+## Comparisons with data (section 10)
+
+| Result | Status | Script | State |
+|---|---|---|---|
+| SPARC: bias −0.012 dex, scatter 0.133 dex (2 693 points); median reduced χ² 3.37, Υ = 0.43 | C | `computations/817_GKR0_bench/` (bench), `computations/833_epoch_criterion/` | script present |
+| SPARC, 169 galaxies out of 175 within 5 % of the law | C | `computations/879_sparc_baryonic_halo/e_879.py`, `V/v_879.py` | reproduced |
+| Disc correction up to 0.14 dex | C | — | to rebuild |
+| Lensing (Mistele 2024): χ² = 63.6 / 72.6 / 115.5 | C | `computations/882_cgm_sz/E/e_882.py 0.30 0.36 0.52 0.49`; check `V/v_882.py` with the same arguments | reproduced (E: 63.6 / 72.6 / 115.5; V: G − law = −10.2) |
+| Lensing: late types 41.6; uniform hot gas Δχ² = 11.9 | C | `computations/880_lensing_dispersion/`, `computations/881_lensing_cov_cgm/` | Δχ² = +11.9 reproduced by `e_881c.py 0.3 0.45 1.0`; 880 takes more than 15 min |
+| KiDS-1000: law and “simple” function indistinguishable (χ² = 83.6 and 85.1) | C | (study 871) | to add |
+| X-COP: $M_{dyn}/M_{HSE} = 1.05\pm0.14$ and $1.06\pm0.24$ | C | `computations/845_baryon_budget/` | script present |
+| Bullet cluster: frozen cores | C | `computations/856_bullet/` | script present |
+| X-ray groups frozen out to 100–500 kpc, +0.2 to +0.5 dex | C | `computations/860_ellipticals/` | script present |
+| Superspirals (Di Teodoro 2023): 13 soft haloes, 2 frozen | C | `computations/861_superspirals_sigma/` | script present |
+| Classical spheroidal dwarfs | C | `computations/847_spheroidal_dwarfs/`, `computations/854_dwarfs_sparc_clusters/` | script present |
+| RC100: missing-mass fraction 0.32 predicted, 0.29 observed | C | `computations/795_rc100/` | missing data (transcription of table 3 of Nestor et al. 2023 not kept) |
+| RC100 under the conservation rule | Ca | `computations/795_rc100/` | missing data |
+
+## Open questions and bars (section 11)
+
+| Result | Status | Script | State |
+|---|---|---|---|
+| Locking defect in virialised haloes | C | — | to rebuild |
+| Crossing threshold and corresponding values of $\alpha$ | D, C | — | to rebuild |
+| Bars: condensate density available out to corotation | C, Ca | — | to rebuild |
+| Bars: torque of the free condensate, 0.07–0.17 of the ΛCDM torque, ℛ ≈ 1.24 at 5 Gyr (under the adiabatic hypothesis) | Ca | `computations/932_bar_torque/E/e_932_sim.py 300000`, then `e_932_analysis.py` | new (study 932), V to do |
+
+## Primordial sector (appendix C)
+
+| Result | Status | Script | State |
+|---|---|---|---|
+| Abundance $n_c \simeq 0.24$–$0.27\,m|\Psi_{min}|^2$ | Ca | `computations/925_checks/primordial_background.py` | reproduced (reconstruction) |
+| Charge per quantum 0.1–0.3, at most 0.5 | Ca | `computations/925_checks/primordial_background.py` | reproduced (reconstruction) |
+| Non-quadratic part 0.05–0.4 % at $T_{osc}$, below 1e-3 before 2.5–4 $t_{osc}$ | Ca | `computations/925_checks/primordial_background.py` | reproduced (reconstruction) |
+| Amplification of perturbations ≤ $e^{5.4}$, no fragmentation | Ca | `computations/925_checks/primordial_perturbations.py` | reproduced (reconstruction) |
+| Tracking of the induced minimum over 14 decades (0.75–1.05); $\rho_\Psi/\rho_{rad}$ | Ca | — | to rebuild |
+| Condition (iii) on the sign of the charge | Ca | — | to rebuild |
+| Inflationary isocurvature and tensor-to-scalar ratio | Ca | `computations/886_lss_cov/primordial/` | script present |
+
+The results of the studies before entry 787, and those of entries 897 to 920, have no kept code: they are the “to rebuild” rows. The reconstructions already made are in `computations/922_even_estimator/`, `computations/925_checks/`, `computations/926_audit/` and `computations/930_reconstructions/`.

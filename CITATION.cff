@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "Si vous utilisez ces codes, citez l'article et ce dépôt."
-title: "GKR — codes de calcul de l'article « Gravitation khronodynamique relativiste »"
+message: "If you use these codes, please cite the paper and this repository."
+title: "GKR — computation codes for the paper \"Relativistic khronodynamic gravitation\""
 authors:
   - family-names: Korenblum
     given-names: D.

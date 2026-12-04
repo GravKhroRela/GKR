@@ -23,6 +23,6 @@ SOFTWARE.
 ---
 
 Scope: this license covers the code and the documentation written for this
-repository (scripts, protocols, README files). The data files in `donnees/`
+repository (scripts, protocols, README files). The data files in `data/`
 are copies of third-party publications and remain under the terms of their
-original sources; see `donnees/SOURCES.md` and cite the original papers.
+original sources; see `data/SOURCES.md` and cite the original papers.

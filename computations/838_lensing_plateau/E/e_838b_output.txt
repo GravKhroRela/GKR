@@ -1,0 +1,13 @@
+KiDS entier, b=0.93, facteur satellites 1.00 au-dela de 0,3 Mpc : L= 105.4 H1= 234.2 H2= 154.4 Lam= 292.0
+KiDS entier, b=0.93, facteur satellites 1.15 au-dela de 0,3 Mpc : L=  84.3 H1= 175.8 H2= 106.9 Lam= 230.7
+KiDS entier, b=0.93, facteur satellites 1.30 au-dela de 0,3 Mpc : L=  91.1 H1= 130.3 H2=  78.8 Lam= 179.9
+KiDS entier, b=0.93, facteur satellites 1.50 au-dela de 0,3 Mpc : L= 143.9 H1=  89.7 H2=  71.1 Lam= 128.3
+KiDS entier, b=0.93, facteur satellites 2.00 au-dela de 0,3 Mpc : L= 493.8 H1=  88.5 H2= 201.7 Lam=  81.0
+KiDS entier, b=0.00, facteur satellites 1.00 au-dela de 0,3 Mpc : L= 128.0 H1= 333.1 H2= 235.6 Lam= 396.2
+KiDS entier, b=0.00, facteur satellites 1.15 au-dela de 0,3 Mpc : L=  83.9 H1= 276.5 H2= 184.2 Lam= 338.4
+KiDS entier, b=0.00, facteur satellites 1.30 au-dela de 0,3 Mpc : L=  61.1 H1= 229.5 H2= 147.9 Lam= 287.9
+KiDS entier, b=0.00, facteur satellites 1.50 au-dela de 0,3 Mpc : L=  63.8 H1= 181.7 H2= 123.0 Lam= 232.1
+KiDS entier, b=0.00, facteur satellites 2.00 au-dela de 0,3 Mpc : L= 235.8 H1= 136.8 H2= 178.3 Lam= 149.9
+rapport data / H1 (b ST) par classe : [1.48 2.09 2.27 2.44 1.95 1.7  1.79 1.36 1.33 1.25 1.33 1.13 1.11 1.05
+ 0.79] ; R (kpc) : [2223. 1673. 1260.  948.  714.  538.  405.  305.  229.  173.  130.   98.
+   74.   55.   42.]
