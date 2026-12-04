@@ -1,6 +1,6 @@
 exclu NGC5129 min sigJ [10,rD] = 226.8
 exclu RGH80 min sigJ [10,rD] = 254.3
 NGC2563 sig(10): 100 r_D 254.958 ; 1e4 r_D 254.958
-max sigma_S = 234.76 ; marge log10(sigma*_F/max sigma_S) = 0.0358 dex
-sigma_S Vflat>0 seulement : max 234.76
+max sigma_S = 234.76 ; margin log10(sigma*_F/max sigma_S) = 0.0358 dex
+sigma_S Vflat>0 only : max 234.76
 sigma_S max(Vobs)/sqrt2 : max 195.16

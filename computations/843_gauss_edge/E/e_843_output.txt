@@ -1,13 +1,13 @@
-Partie A -- R_G/R200 (M_b = 1,3 M_*)
+Part A -- R_G/R200 (M_b = 1.3 M_*)
   log M* = 9 : R_G/R200 = 0.982 (2 croisement(s)) ; R200 = 98 kpc
   log M* = 10 : R_G/R200 = 0.212 (2 croisement(s)) ; R200 = 144 kpc
   log M* = 10.5 : R_G/R200 = 0.441 (2 croisement(s)) ; R200 = 203 kpc
   log M* = 11 : R_G/R200 = 4.902 (1 croisement(s)) ; R200 = 466 kpc
-  galaxie KiDS moyenne : R_G/R200 = 0.617 (2 croisement(s))
+  mean KiDS galaxy : R_G/R200 = 0.617 (2 croisement(s))
 
 Partie B
  b=ST | D1 f=1.0: L=  20.7 G=  20.4 d=  -0.2 | D1 f=1.3: L=  27.9 G=  16.8 d= -11.1 | D2 f=1.0: L= 105.4 G= 287.9 d=+182.4 | D2 f=1.3: L=  91.1 G= 175.7 d= +84.6 | D3 f=1.0: L= 249.2 G= 339.0 d= +89.7 | D3 f=1.3: L= 252.1 G= 288.8 d= +36.6
  b=0  | D1 f=1.0: L=  18.6 G=  24.5 d=  +5.9 | D1 f=1.3: L=  20.7 G=  20.1 d=  -0.7 | D2 f=1.0: L= 128.0 G= 392.2 d=+264.2 | D2 f=1.3: L=  61.1 G= 284.0 d=+222.8 | D3 f=1.0: L= 258.2 G= 409.6 d=+151.3 | D3 f=1.3: L= 193.5 G= 334.1 d=+140.6
 
-Partie C -- SPARC
-  points dans R_G : 3391/3391 = 1.000 ; galaxies sans croisement : 59
+Part C -- SPARC
+  points within R_G : 3391/3391 = 1.000 ; galaxies without crossing : 59

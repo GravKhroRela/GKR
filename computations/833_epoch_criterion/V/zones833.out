@@ -1,61 +1,61 @@
-A1 : 175 galaxies, 3391 points ; rho_b local <= 0 en 301 points ; g_b <= 0 en 2 points
-A2 tranche 1: log M200 = 11.180, c = 10.12, R200 = 113 kpc, R = 35-2604 kpc ; points > R200 : 11, > 3R200 : 7
-A2 tranche 2: log M200 = 11.883, c = 8.59, R200 = 193 kpc, R = 35-2604 kpc ; points > R200 : 9, > 3R200 : 5
-A2 tranche 3: log M200 = 12.304, c = 7.79, R200 = 267 kpc, R = 35-2604 kpc ; points > R200 : 8, > 3R200 : 4
-A2 tranche 4: log M200 = 12.778, c = 6.98, R200 = 384 kpc, R = 35-2604 kpc ; points > R200 : 7, > 3R200 : 3
-P1 : delta de 1.68e-04 à 4.22
-P3 : déficits (M_HSE - M_loi)/M_HSE :
-   A1644    0,1 R500   0.478 entre
-   A1644    R500       0.287 entre
+A1 : 175 galaxies, 3391 points ; local rho_b <= 0 at 301 points ; g_b <= 0 at 2 points
+A2 bin 1: log M200 = 11.180, c = 10.12, R200 = 113 kpc, R = 35-2604 kpc ; points > R200 : 11, > 3R200 : 7
+A2 bin 2: log M200 = 11.883, c = 8.59, R200 = 193 kpc, R = 35-2604 kpc ; points > R200 : 9, > 3R200 : 5
+A2 bin 3: log M200 = 12.304, c = 7.79, R200 = 267 kpc, R = 35-2604 kpc ; points > R200 : 8, > 3R200 : 4
+A2 bin 4: log M200 = 12.778, c = 6.98, R200 = 384 kpc, R = 35-2604 kpc ; points > R200 : 7, > 3R200 : 3
+P1 : delta from 1.68e-04 at 4.22
+P3 : deficits (M_HSE - M_law)/M_HSE :
+   A1644    0,1 R500   0.478 between
+   A1644    R500       0.287 between
    A1644    R200       0.159 EXCLU
-   A1795    0,1 R500   0.623 entre
-   A1795    R500       0.290 entre
+   A1795    0,1 R500   0.623 between
+   A1795    R500       0.290 between
    A1795    R200       0.104 EXCLU
-   A2029    0,1 R500   0.639 entre
-   A2029    R500       0.344 entre
+   A2029    0,1 R500   0.639 between
+   A2029    R500       0.344 between
    A2029    R200       0.157 EXCLU
-   A2142    0,1 R500   0.584 entre
-   A2142    R500       0.314 entre
+   A2142    0,1 R500   0.584 between
+   A2142    R500       0.314 between
    A2142    R200       0.137 EXCLU
-   A2255    0,1 R500   0.454 entre
-   A2255    R500       0.272 entre
+   A2255    0,1 R500   0.454 between
+   A2255    R500       0.272 between
    A2255    R200       0.160 EXCLU
-   A2319    0,1 R500   0.579 entre
-   A2319    R500       0.218 entre
+   A2319    0,1 R500   0.579 between
+   A2319    R500       0.218 between
    A2319    R200      -0.087 EXCLU
-   A3158    0,1 R500   0.552 entre
-   A3158    R500       0.265 entre
+   A3158    0,1 R500   0.552 between
+   A3158    R500       0.265 between
    A3158    R200       0.072 EXCLU
-   A3266    0,1 R500   0.571 entre
-   A3266    R500       0.368 entre
-   A3266    R200       0.309 entre
-   A644     0,1 R500   0.664 entre
-   A644     R500       0.329 entre
+   A3266    0,1 R500   0.571 between
+   A3266    R500       0.368 between
+   A3266    R200       0.309 between
+   A644     0,1 R500   0.664 between
+   A644     R500       0.329 between
    A644     R200       0.142 EXCLU
-   A85      0,1 R500   0.576 entre
-   A85      R500       0.281 entre
+   A85      0,1 R500   0.576 between
+   A85      R500       0.281 between
    A85      R200       0.092 EXCLU
-   RXC1825  0,1 R500   0.590 entre
-   RXC1825  R500       0.293 entre
+   RXC1825  0,1 R500   0.590 between
+   RXC1825  R500       0.293 between
    RXC1825  R200       0.063 EXCLU
-   ZW1215   0,1 R500   0.616 entre
-   ZW1215   R500       0.424 entre
-   ZW1215   R200       0.348 entre
-P4 : déficits (M - M_loi)/M à r_D :
-   NGC5044      0.395 entre  r_D/R200 = 0.45
-   NGC1550      0.466 entre  r_D/R200 = 0.35
-   NGC2563      0.524 entre  r_D/R200 = 0.32
-   A262         0.546 entre  r_D/R200 = 0.31
-   NGC533       0.228 entre  r_D/R200 = 0.47
-   MKW4         0.340 entre  r_D/R200 = 0.45
-   IC1860       0.403 entre  r_D/R200 = 0.44
+   ZW1215   0,1 R500   0.616 between
+   ZW1215   R500       0.424 between
+   ZW1215   R200       0.348 between
+P4 : deficits (M - M_law)/M at r_D :
+   NGC5044      0.395 between  r_D/R200 = 0.45
+   NGC1550      0.466 between  r_D/R200 = 0.35
+   NGC2563      0.524 between  r_D/R200 = 0.32
+   A262         0.546 between  r_D/R200 = 0.31
+   NGC533       0.228 between  r_D/R200 = 0.47
+   MKW4         0.340 between  r_D/R200 = 0.45
+   IC1860       0.403 between  r_D/R200 = 0.44
    NGC5129      0.123 EXCLU  r_D/R200 = 0.46
-   NGC4325      0.533 entre  r_D/R200 = 0.32
-   ESO5520200   0.506 entre  r_D/R200 = 0.43
-   AWM4         0.530 entre  r_D/R200 = 0.44
-   ESO3060170   0.622 entre  r_D/R200 = 0.31
+   NGC4325      0.533 between  r_D/R200 = 0.32
+   ESO5520200   0.506 between  r_D/R200 = 0.43
+   AWM4         0.530 between  r_D/R200 = 0.44
+   ESO3060170   0.622 between  r_D/R200 = 0.31
    RGH80       -0.240 EXCLU  r_D/R200 = 0.66
-   MS0116       0.593 entre  r_D/R200 = 0.41
-   A2717        0.277 entre  r_D/R200 = 0.64
-   RXJ1159      0.266 entre  r_D/R200 = 0.66
+   MS0116       0.593 between  r_D/R200 = 0.41
+   A2717        0.277 between  r_D/R200 = 0.64
+   RXJ1159      0.266 between  r_D/R200 = 0.66
 ok

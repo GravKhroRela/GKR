@@ -157,9 +157,9 @@ def box_pair(u, v):
 
 def rule_txt(s1, s2, Iin, x, y, u, v):
     c1 = f"{u} {'≥' if s1 > 0 else '≤'} {fmt(s1 * x)}"; c2 = f"{v} {'≥' if s2 > 0 else '≤'} {fmt(s2 * y)}"
-    if Iin: return f"P si ({c1} AND {c2})"
+    if Iin: return f"P if ({c1} AND {c2})"
     n1 = f"{u} {'<' if s1 > 0 else '>'} {fmt(s1 * x)}"; n2 = f"{v} {'<' if s2 > 0 else '>'} {fmt(s2 * y)}"
-    return f"P si ({n1} OR {n2})"
+    return f"P if ({n1} OR {n2})"
 
 
 LOC = LV + OLD

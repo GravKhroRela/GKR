@@ -1,43 +1,43 @@
-nom        logMb  logM200  c    R_M(kpc) R200(kpc) eta | marge max R_opt(kpc) | min p_c/g_D min p_c/g_c* | tient  R1  R_eq (kpc) | cause
-NGC0338    11.251  12.10  7.94   14.82    228.4  0.90 |   1.510    421.9 |  0.135  0.203 | oui    44.5    730.2 | -
-NGC1167    11.251  12.70  7.94   14.82    362.1  0.23 |   0.485    384.5 |  0.339  0.509 | NON     0.0      0.0 | mixte (1923 pts p_c>g_D)
-NGC1324    11.241  12.60  7.94   14.65    335.3  0.28 |   0.573    383.8 |  0.294  0.441 | NON     0.0      0.0 | mixte (1608 pts p_c>g_D)
-NGC2599    10.964  11.70 10.00   10.65    168.1  1.17 |   1.854    258.5 |  0.099  0.148 | oui    31.9    470.1 | -
-NGC2713    11.521  12.20  7.94   20.22    246.7  1.33 |   2.226    827.3 |  0.116  0.173 | oui    60.7   1309.1 | -
-NGC2862    11.333  12.40  7.94   16.29    287.6  0.55 |   1.001    478.7 |  0.195  0.292 | oui   457.0    501.1 | -
-NGC5440    11.279  12.60 10.00   15.30    335.3  0.30 |   0.623    435.3 |  0.274  0.411 | NON     0.0      0.0 | mixte (1499 pts p_c>g_D)
-NGC5533    11.019  12.20 10.00   11.35    246.7  0.42 |   0.796    271.2 |  0.200  0.300 | NON     0.0      0.0 | mixte (761 pts p_c>g_D)
-NGC5635    11.241  13.40  6.31   14.65    619.6  0.04 |   0.233     44.0 |  1.038  1.556 | NON     0.0      0.0 | p_c > g_D partout  [decomposition extremement incertaine]
-NGC5790    11.527  12.70  7.94   20.35    362.1  0.43 |   0.833    679.6 |  0.247  0.371 | NON     0.0      0.0 | mixte (1067 pts p_c>g_D)
-UGC02849   11.264  12.30 10.00   15.04    266.3  0.59 |   1.078    436.9 |  0.176  0.264 | oui   282.8    582.0 | -
-UGC02885   11.297  12.50  7.94   15.63    310.5  0.40 |   0.770    439.4 |  0.237  0.355 | NON     0.0      0.0 | mixte (992 pts p_c>g_D)
-UGC08179   11.497  12.60  7.94   19.67    335.3  0.50 |   0.952    648.2 |  0.219  0.329 | NON     0.0      0.0 | mixte (674 pts p_c>g_D)
-UGC12591   11.611  14.00  7.94   22.42    982.0  0.03 |   0.118     67.3 |  1.649  2.473 | NON     0.0      0.0 | p_c > g_D partout  [decomposition extremement incertaine]
-UGC12811   11.621  12.80  7.94   22.69    390.9  0.42 |   0.835    809.7 |  0.259  0.388 | NON     0.0      0.0 | mixte (1172 pts p_c>g_D)
+name       logMb  logM200  c    R_M(kpc) R200(kpc) eta | max margin R_opt(kpc) | min p_c/g_D min p_c/g_c* | holds  R1  R_eq (kpc) | cause
+NGC0338    11.251  12.10  7.94   14.82    228.4  0.90 |   1.510    421.9 |  0.135  0.203 | yes    44.5    730.2 | -
+NGC1167    11.251  12.70  7.94   14.82    362.1  0.23 |   0.485    384.5 |  0.339  0.509 | NO     0.0      0.0 | mixed (1923 pts p_c>g_D)
+NGC1324    11.241  12.60  7.94   14.65    335.3  0.28 |   0.573    383.8 |  0.294  0.441 | NO     0.0      0.0 | mixed (1608 pts p_c>g_D)
+NGC2599    10.964  11.70 10.00   10.65    168.1  1.17 |   1.854    258.5 |  0.099  0.148 | yes    31.9    470.1 | -
+NGC2713    11.521  12.20  7.94   20.22    246.7  1.33 |   2.226    827.3 |  0.116  0.173 | yes    60.7   1309.1 | -
+NGC2862    11.333  12.40  7.94   16.29    287.6  0.55 |   1.001    478.7 |  0.195  0.292 | yes   457.0    501.1 | -
+NGC5440    11.279  12.60 10.00   15.30    335.3  0.30 |   0.623    435.3 |  0.274  0.411 | NO     0.0      0.0 | mixed (1499 pts p_c>g_D)
+NGC5533    11.019  12.20 10.00   11.35    246.7  0.42 |   0.796    271.2 |  0.200  0.300 | NO     0.0      0.0 | mixed (761 pts p_c>g_D)
+NGC5635    11.241  13.40  6.31   14.65    619.6  0.04 |   0.233     44.0 |  1.038  1.556 | NO     0.0      0.0 | p_c > g_D everywhere  [extremely uncertain decomposition]
+NGC5790    11.527  12.70  7.94   20.35    362.1  0.43 |   0.833    679.6 |  0.247  0.371 | NO     0.0      0.0 | mixed (1067 pts p_c>g_D)
+UGC02849   11.264  12.30 10.00   15.04    266.3  0.59 |   1.078    436.9 |  0.176  0.264 | yes   282.8    582.0 | -
+UGC02885   11.297  12.50  7.94   15.63    310.5  0.40 |   0.770    439.4 |  0.237  0.355 | NO     0.0      0.0 | mixed (992 pts p_c>g_D)
+UGC08179   11.497  12.60  7.94   19.67    335.3  0.50 |   0.952    648.2 |  0.219  0.329 | NO     0.0      0.0 | mixed (674 pts p_c>g_D)
+UGC12591   11.611  14.00  7.94   22.42    982.0  0.03 |   0.118     67.3 |  1.649  2.473 | NO     0.0      0.0 | p_c > g_D everywhere  [extremely uncertain decomposition]
+UGC12811   11.621  12.80  7.94   22.69    390.9  0.42 |   0.835    809.7 |  0.259  0.388 | NO     0.0      0.0 | mixed (1172 pts p_c>g_D)
 
-Tiennent : 5/15 ; hors NGC5635 et UGC12591 : 5/13
-CRITERE C (>= 13/15) : NON SATISFAIT
+Tiennent : 5/15 ; without NGC5635 and UGC12591 : 5/13
+CRITERION C (>= 13/15) : NOT SATISFIED
 
---- Information (hors critere) ---
-  l_w = 30 pc          : 10/15 tiennent
-  l_w -> 0             : 13/15 tiennent
-  log M200 - 1 sigma   : 10/15 tiennent
-  log M200 - 0,3 dex   : 12/15 tiennent
-  log c - 0,2 dex      : 4/15 tiennent
+--- Information (outside the criterion) ---
+  l_w = 30 pc          : 10/15 hold
+  l_w -> 0             : 13/15 hold
+  log M200 - 1 sigma   : 10/15 hold
+  log M200 - 0,3 dex   : 12/15 hold
+  log c - 0,2 dex      : 4/15 hold
 
---- Controle analytique (MOND profond) : mu_max = (4/9)sqrt(2/(9 tau)), tau = 0,02531 l_w/R_M ; mu(R_opt) = M_c(<R)/M_b ---
-  NGC0338    x* =   36.1 (R* =  534.8 kpc) ; mu_max = 16.03 ; mu_halo(R*) =  10.97 ; rapport =  0.68
-  NGC1167    x* =   36.1 (R* =  534.8 kpc) ; mu_max = 16.03 ; mu_halo(R*) =  34.99 ; rapport =  2.18
-  NGC1324    x* =   35.9 (R* =  525.6 kpc) ; mu_max = 15.94 ; mu_halo(R*) =  29.33 ; rapport =  1.84
-  NGC2599    x* =   30.6 (R* =  325.5 kpc) ; mu_max = 13.59 ; mu_halo(R*) =   7.55 ; rapport =  0.56
-  NGC2713    x* =   42.1 (R* =  852.2 kpc) ; mu_max = 18.73 ; mu_halo(R*) =   8.34 ; rapport =  0.45
-  NGC2862    x* =   37.8 (R* =  615.9 kpc) ; mu_max = 16.81 ; mu_halo(R*) =  17.43 ; rapport =  1.04
-  NGC5440    x* =   36.7 (R* =  560.9 kpc) ; mu_max = 16.29 ; mu_halo(R*) =  27.17 ; rapport =  1.67
-  NGC5533    x* =   31.6 (R* =  358.2 kpc) ; mu_max = 14.03 ; mu_halo(R*) =  18.39 ; rapport =  1.31
-  NGC5635    x* =   35.9 (R* =  525.6 kpc) ; mu_max = 15.94 ; mu_halo(R*) = 128.75 ; rapport =  8.08
-  NGC5790    x* =   42.3 (R* =  860.1 kpc) ; mu_max = 18.79 ; mu_halo(R*) =  23.34 ; rapport =  1.24
-  UGC02849   x* =   36.3 (R* =  546.4 kpc) ; mu_max = 16.15 ; mu_halo(R*) =  15.44 ; rapport =  0.96
-  UGC02885   x* =   37.0 (R* =  578.9 kpc) ; mu_max = 16.46 ; mu_halo(R*) =  22.32 ; rapport =  1.36
-  UGC08179   x* =   41.6 (R* =  817.7 kpc) ; mu_max = 18.47 ; mu_halo(R*) =  20.06 ; rapport =  1.09
-  UGC12591   x* =   44.4 (R* =  994.7 kpc) ; mu_max = 19.72 ; mu_halo(R*) = 246.94 ; rapport = 12.52
-  UGC12811   x* =   44.6 (R* = 1012.8 kpc) ; mu_max = 19.84 ; mu_halo(R*) =  24.54 ; rapport =  1.24
+--- Analytic check (deep MOND) : mu_max = (4/9)sqrt(2/(9 tau)), tau = 0.02531 l_w/R_M ; mu(R_opt) = M_c(<R)/M_b ---
+  NGC0338    x* =   36.1 (R* =  534.8 kpc) ; mu_max = 16.03 ; mu_halo(R*) =  10.97 ; ratio =  0.68
+  NGC1167    x* =   36.1 (R* =  534.8 kpc) ; mu_max = 16.03 ; mu_halo(R*) =  34.99 ; ratio =  2.18
+  NGC1324    x* =   35.9 (R* =  525.6 kpc) ; mu_max = 15.94 ; mu_halo(R*) =  29.33 ; ratio =  1.84
+  NGC2599    x* =   30.6 (R* =  325.5 kpc) ; mu_max = 13.59 ; mu_halo(R*) =   7.55 ; ratio =  0.56
+  NGC2713    x* =   42.1 (R* =  852.2 kpc) ; mu_max = 18.73 ; mu_halo(R*) =   8.34 ; ratio =  0.45
+  NGC2862    x* =   37.8 (R* =  615.9 kpc) ; mu_max = 16.81 ; mu_halo(R*) =  17.43 ; ratio =  1.04
+  NGC5440    x* =   36.7 (R* =  560.9 kpc) ; mu_max = 16.29 ; mu_halo(R*) =  27.17 ; ratio =  1.67
+  NGC5533    x* =   31.6 (R* =  358.2 kpc) ; mu_max = 14.03 ; mu_halo(R*) =  18.39 ; ratio =  1.31
+  NGC5635    x* =   35.9 (R* =  525.6 kpc) ; mu_max = 15.94 ; mu_halo(R*) = 128.75 ; ratio =  8.08
+  NGC5790    x* =   42.3 (R* =  860.1 kpc) ; mu_max = 18.79 ; mu_halo(R*) =  23.34 ; ratio =  1.24
+  UGC02849   x* =   36.3 (R* =  546.4 kpc) ; mu_max = 16.15 ; mu_halo(R*) =  15.44 ; ratio =  0.96
+  UGC02885   x* =   37.0 (R* =  578.9 kpc) ; mu_max = 16.46 ; mu_halo(R*) =  22.32 ; ratio =  1.36
+  UGC08179   x* =   41.6 (R* =  817.7 kpc) ; mu_max = 18.47 ; mu_halo(R*) =  20.06 ; ratio =  1.09
+  UGC12591   x* =   44.4 (R* =  994.7 kpc) ; mu_max = 19.72 ; mu_halo(R*) = 246.94 ; ratio = 12.52
+  UGC12811   x* =   44.6 (R* = 1012.8 kpc) ; mu_max = 19.84 ; mu_halo(R*) =  24.54 ; ratio =  1.24

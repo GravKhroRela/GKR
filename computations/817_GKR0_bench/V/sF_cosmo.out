@@ -1,57 +1,57 @@
-Relation de E : log M200 = 5.3168 + 0.6179 log M_b
+Relation of E : log M200 = 5.3168 + 0.6179 log M_b
 Baldry 2012 a h = 0,674 : M* = 10^10.6929 Msun ; phi1 = 3.5349e-03 ; phi2 = 7.0520e-04 Mpc^-3
-densite de galaxies sur [1e8 ; 10^11,5] : 2.9995e-02 Mpc^-3
+galaxy density over [1e8 ; 10^11.5] : 2.9995e-02 Mpc^-3
 
-M_b = 1.0 M*, delta = 1 : Q = 1.3000e-04 ; dsigma8/sigma8 = 9.69e-06 ; masses qui tiennent : 15/141 (log M* de 11.150 a 11.500)
-   log M* =  8.000 : marge max =  0.709 ; R_eq =      0.0 kpc
-   log M* =  8.500 : marge max =  0.708 ; R_eq =      0.0 kpc
-   log M* =  9.000 : marge max =  0.702 ; R_eq =      0.0 kpc
-   log M* =  9.500 : marge max =  0.701 ; R_eq =      0.0 kpc
-   log M* = 10.000 : marge max =  0.711 ; R_eq =      0.0 kpc
-   log M* = 10.500 : marge max =  0.736 ; R_eq =      0.0 kpc
-   log M* = 10.750 : marge max =  0.755 ; R_eq =      0.0 kpc
-   log M* = 11.000 : marge max =  0.898 ; R_eq =      0.0 kpc
-   log M* = 11.250 : marge max =  1.089 ; R_eq =    566.9 kpc
-   log M* = 11.500 : marge max =  1.342 ; R_eq =   1095.4 kpc
+M_b = 1.0 M*, delta = 1 : Q = 1.3000e-04 ; dsigma8/sigma8 = 9.69e-06 ; masses that hold : 15/141 (log M* from 11.150 a 11.500)
+   log M* =  8.000 : max margin =  0.709 ; R_eq =      0.0 kpc
+   log M* =  8.500 : max margin =  0.708 ; R_eq =      0.0 kpc
+   log M* =  9.000 : max margin =  0.702 ; R_eq =      0.0 kpc
+   log M* =  9.500 : max margin =  0.701 ; R_eq =      0.0 kpc
+   log M* = 10.000 : max margin =  0.711 ; R_eq =      0.0 kpc
+   log M* = 10.500 : max margin =  0.736 ; R_eq =      0.0 kpc
+   log M* = 10.750 : max margin =  0.755 ; R_eq =      0.0 kpc
+   log M* = 11.000 : max margin =  0.898 ; R_eq =      0.0 kpc
+   log M* = 11.250 : max margin =  1.089 ; R_eq =    566.9 kpc
+   log M* = 11.500 : max margin =  1.342 ; R_eq =   1095.4 kpc
 
-M_b = 1.0 M*, delta = 10 : Q = 1.2690e-04 ; dsigma8/sigma8 = 9.45e-06 ; masses qui tiennent : 15/141 (log M* de 11.150 a 11.500)
-   log M* =  8.000 : marge max =  0.709 ; R_eq =      0.0 kpc
-   log M* =  8.500 : marge max =  0.708 ; R_eq =      0.0 kpc
-   log M* =  9.000 : marge max =  0.702 ; R_eq =      0.0 kpc
-   log M* =  9.500 : marge max =  0.701 ; R_eq =      0.0 kpc
-   log M* = 10.000 : marge max =  0.711 ; R_eq =      0.0 kpc
-   log M* = 10.500 : marge max =  0.736 ; R_eq =      0.0 kpc
-   log M* = 10.750 : marge max =  0.755 ; R_eq =      0.0 kpc
-   log M* = 11.000 : marge max =  0.898 ; R_eq =      0.0 kpc
-   log M* = 11.250 : marge max =  1.089 ; R_eq =    566.9 kpc
-   log M* = 11.500 : marge max =  1.342 ; R_eq =   1028.1 kpc
+M_b = 1.0 M*, delta = 10 : Q = 1.2690e-04 ; dsigma8/sigma8 = 9.45e-06 ; masses that hold : 15/141 (log M* from 11.150 a 11.500)
+   log M* =  8.000 : max margin =  0.709 ; R_eq =      0.0 kpc
+   log M* =  8.500 : max margin =  0.708 ; R_eq =      0.0 kpc
+   log M* =  9.000 : max margin =  0.702 ; R_eq =      0.0 kpc
+   log M* =  9.500 : max margin =  0.701 ; R_eq =      0.0 kpc
+   log M* = 10.000 : max margin =  0.711 ; R_eq =      0.0 kpc
+   log M* = 10.500 : max margin =  0.736 ; R_eq =      0.0 kpc
+   log M* = 10.750 : max margin =  0.755 ; R_eq =      0.0 kpc
+   log M* = 11.000 : max margin =  0.898 ; R_eq =      0.0 kpc
+   log M* = 11.250 : max margin =  1.089 ; R_eq =    566.9 kpc
+   log M* = 11.500 : max margin =  1.342 ; R_eq =   1028.1 kpc
 
-M_b = 1.5 M*, delta = 1 : Q = 6.8199e-04 ; dsigma8/sigma8 = 5.08e-05 ; masses qui tiennent : 22/141 (log M* de 10.975 a 11.500)
-   log M* =  8.000 : marge max =  0.710 ; R_eq =      0.0 kpc
-   log M* =  8.500 : marge max =  0.706 ; R_eq =      0.0 kpc
-   log M* =  9.000 : marge max =  0.701 ; R_eq =      0.0 kpc
-   log M* =  9.500 : marge max =  0.703 ; R_eq =      0.0 kpc
-   log M* = 10.000 : marge max =  0.718 ; R_eq =      0.0 kpc
-   log M* = 10.500 : marge max =  0.749 ; R_eq =      0.0 kpc
-   log M* = 10.750 : marge max =  0.851 ; R_eq =      0.0 kpc
-   log M* = 11.000 : marge max =  1.026 ; R_eq =    435.8 kpc
-   log M* = 11.250 : marge max =  1.260 ; R_eq =    909.3 kpc
-   log M* = 11.500 : marge max =  1.597 ; R_eq =   1601.6 kpc
+M_b = 1.5 M*, delta = 1 : Q = 6.8199e-04 ; dsigma8/sigma8 = 5.08e-05 ; masses that hold : 22/141 (log M* from 10.975 a 11.500)
+   log M* =  8.000 : max margin =  0.710 ; R_eq =      0.0 kpc
+   log M* =  8.500 : max margin =  0.706 ; R_eq =      0.0 kpc
+   log M* =  9.000 : max margin =  0.701 ; R_eq =      0.0 kpc
+   log M* =  9.500 : max margin =  0.703 ; R_eq =      0.0 kpc
+   log M* = 10.000 : max margin =  0.718 ; R_eq =      0.0 kpc
+   log M* = 10.500 : max margin =  0.749 ; R_eq =      0.0 kpc
+   log M* = 10.750 : max margin =  0.851 ; R_eq =      0.0 kpc
+   log M* = 11.000 : max margin =  1.026 ; R_eq =    435.8 kpc
+   log M* = 11.250 : max margin =  1.260 ; R_eq =    909.3 kpc
+   log M* = 11.500 : max margin =  1.597 ; R_eq =   1601.6 kpc
 
-M_b = 1.5 M*, delta = 10 : Q = 6.0896e-04 ; dsigma8/sigma8 = 4.54e-05 ; masses qui tiennent : 22/141 (log M* de 10.975 a 11.500)
-   log M* =  8.000 : marge max =  0.710 ; R_eq =      0.0 kpc
-   log M* =  8.500 : marge max =  0.706 ; R_eq =      0.0 kpc
-   log M* =  9.000 : marge max =  0.701 ; R_eq =      0.0 kpc
-   log M* =  9.500 : marge max =  0.703 ; R_eq =      0.0 kpc
-   log M* = 10.000 : marge max =  0.718 ; R_eq =      0.0 kpc
-   log M* = 10.500 : marge max =  0.749 ; R_eq =      0.0 kpc
-   log M* = 10.750 : marge max =  0.851 ; R_eq =      0.0 kpc
-   log M* = 11.000 : marge max =  1.026 ; R_eq =    435.8 kpc
-   log M* = 11.250 : marge max =  1.260 ; R_eq =    888.8 kpc
-   log M* = 11.500 : marge max =  1.568 ; R_eq =   1399.9 kpc
+M_b = 1.5 M*, delta = 10 : Q = 6.0896e-04 ; dsigma8/sigma8 = 4.54e-05 ; masses that hold : 22/141 (log M* from 10.975 a 11.500)
+   log M* =  8.000 : max margin =  0.710 ; R_eq =      0.0 kpc
+   log M* =  8.500 : max margin =  0.706 ; R_eq =      0.0 kpc
+   log M* =  9.000 : max margin =  0.701 ; R_eq =      0.0 kpc
+   log M* =  9.500 : max margin =  0.703 ; R_eq =      0.0 kpc
+   log M* = 10.000 : max margin =  0.718 ; R_eq =      0.0 kpc
+   log M* = 10.500 : max margin =  0.749 ; R_eq =      0.0 kpc
+   log M* = 10.750 : max margin =  0.851 ; R_eq =      0.0 kpc
+   log M* = 11.000 : max margin =  1.026 ; R_eq =    435.8 kpc
+   log M* = 11.250 : max margin =  1.260 ; R_eq =    888.8 kpc
+   log M* = 11.500 : max margin =  1.568 ; R_eq =   1399.9 kpc
 
-CRITERE F (delta = 1, M_b = M*) : Q = 1.300e-04 < 0,1 et dsigma8/sigma8 = 9.69e-06 <= 0,02 -> SATISFAIT
-INFO l_w = 30 pc (M_b = M*, delta = 1, pas 0,05) : Q = 2.9035e-03 ; masses qui tiennent 15/71
-INFO l_w -> 0 (M_b = M*, delta = 1, pas 0,05) : Q = 3.0839e+00 ; masses qui tiennent 71/71
-INFO halo Moster (M_b = M*, delta = 1, pas 0,05) : Q = 0.0000e+00 ; masses qui tiennent 0/71
-Convergence (pas 0,0125 dex) : Q(delta=1, M_b=M*) = 1.2889e-04
+CRITERION F (delta = 1, M_b = M*) : Q = 1.300e-04 < 0.1 and dsigma8/sigma8 = 9.69e-06 <= 0,02 -> SATISFAIT
+INFO l_w = 30 pc (M_b = M*, delta = 1, step 0.05) : Q = 2.9035e-03 ; masses that hold 15/71
+INFO l_w -> 0 (M_b = M*, delta = 1, step 0.05) : Q = 3.0839e+00 ; masses that hold 71/71
+INFO Moster halo (M_b = M*, delta = 1, step 0.05) : Q = 0.0000e+00 ; masses that hold 0/71
+Convergence (step 0.0125 dex) : Q(delta=1, M_b=M*) = 1.2889e-04

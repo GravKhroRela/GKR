@@ -1,3 +1,3 @@
-V All: cov G-loi -10.2 | diag G-loi -16.0 | cov LCDM-loi +46.4 | chi2 loi cov 71.6
-V LTG: cov G-loi -1.0 | diag G-loi -1.8 | cov LCDM-loi +14.5 | chi2 loi cov 41.6
-V ETG: cov G-loi -3.3 | diag G-loi -8.3 | cov LCDM-loi +32.2 | chi2 loi cov 53.5
+V All: cov G-law -10.2 | diag G-law -16.0 | cov LCDM-law +46.4 | chi2 law cov 71.6
+V LTG: cov G-law -1.0 | diag G-law -1.8 | cov LCDM-law +14.5 | chi2 law cov 41.6
+V ETG: cov G-law -3.3 | diag G-law -8.3 | cov LCDM-law +32.2 | chi2 law cov 53.5

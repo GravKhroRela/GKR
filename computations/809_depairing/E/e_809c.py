@@ -34,7 +34,7 @@ for x in csv.DictReader(l for l in open('data/astro/content/07_clusters_groups_x
     F.append(('A '+x['name'],Mof,rho,float(x['R500_Mpc'])*1e3*kpc,0.0,lambda x:0))
 req=[f for f in F if f[0][0]=='A' or f[4]<0.8]
 print("groups requiring the frozen phase:",sum(1 for f in req if f[0][0]=='G'),"/",sum(1 for f in F if f[0][0]=='G'),
-      " exclus:",[(f[0],round(f[4],2)) for f in F if f[0][0]=='G' and f[4]>=0.8])
+      " excluded:",[(f[0],round(f[4],2)) for f in F if f[0][0]=='G' and f[4]>=0.8])
 print("ratios M_MOND/M_D:",[(f[0][2:],round(f[4],2)) for f in F if f[0][0]=='G'])
 def prof(f,var):
     rr=np.geomspace(10*kpc,f[3],60)

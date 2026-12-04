@@ -1,4 +1,4 @@
- l_w(pc) | B f_cov 175 / Q=1 | C tiennent | E chi2_GKR0 - chi2_L | F Q(delta=1) ; dsigma8/sigma8
+ l_w(pc) | B f_cov 175 / Q=1 | C hold | E chi2_GKR0 - chi2_L | F Q(delta=1) ; dsigma8/sigma8
   100.0  | 0.377 / 0.303 |  5/15 |  +491.68 | 1.318e-04 ; 9.82e-06
    30.0  | 0.469 / 0.394 | 10/15 |  +341.85 | 2.904e-03 ; 2.16e-04
    10.0  | 0.549 / 0.485 | 12/15 |  +152.35 | 2.203e-02 ; 1.64e-03

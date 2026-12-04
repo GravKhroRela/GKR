@@ -10,6 +10,12 @@ The paper marks 86 numerical results as **C** (computed, then recomputed by a se
 
 Full validation pass (3 Dec. 2026): 139 scripts, 123 without error at the first pass; 9 of the 16 failures came from the running order or from missing arguments, fixed below and rerun without error; what remains is RC100 (data), 880 (run time) and one fragment.
 
+**English outputs (4 Dec. 2026).** After the translation of the repository, every script was run again from the root and its text outputs were regenerated in English. The numbers were compared one by one with the previous outputs: they are identical for 86 outputs, including the variants (`833` modes, `838` `naif2h`/`rmax10`/`rmax40`, `843` `int`, `882` low/high). Exceptions, kept on purpose:
+- `841_layer_crossing/E/e_841_output.txt` was regenerated with the dwarf velocity dispersions of `data/astro/dsph_822.csv` as updated on 3 Dec. (LVDB); only the eight dwarf lines differ from the earlier output.
+- `809_depairing/E/e_809_output.txt` and `e_809c_output.txt` are historical outputs from before two corrections (exclusion of Ursa Major; attribute-name fix); the current scripts reproduce `e_809_output_excl.txt` and `e_809c_output_corr.txt`. Their labels were translated, their numbers left as they were.
+- Outputs that cannot be regenerated here, translated by hand: `795_rc100` (input table not in the repository), `931_class` (needs the CLASS code), `932_bar_torque` (needs the 3 Gyr simulations), and three small ad hoc outputs of `809` and `845`.
+- The output file names `run_principal.out` and `tests_principal.out` are kept; the corresponding mode is now called `main`.
+
 Typical command, from the root: `python run.py <script> [arguments]`. `run.py` runs the script from the root and finds the neighbouring files that it opens by a bare name, including those of a script that it reads itself.
 
 **Arguments and running order.**

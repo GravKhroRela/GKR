@@ -1,4 +1,4 @@
-1e10 : souple prefere (volume dans R_sp) : sans terme 0% ; avec k_c (758) 0% ; ressort F2 100% ; F2 + W0p 1% | r=0.05: f1-f0=5.8e-14 ress=1.3e-12 | r=0.22: f1-f0=2.4e-15 ress=2.0e-14 | r=0.71: f1-f0=7.9e-17 ress=4.0e-16
-1e11 : souple prefere (volume dans R_sp) : sans terme 0% ; avec k_c (758) 1% ; ressort F2 100% ; F2 + W0p 2% | r=0.05: f1-f0=2.2e-13 ress=4.9e-12 | r=0.22: f1-f0=1.0e-14 ress=9.5e-14 | r=0.71: f1-f0=3.9e-16 ress=2.1e-15
-1e12 : souple prefere (volume dans R_sp) : sans terme 0% ; avec k_c (758) 1% ; ressort F2 100% ; F2 + W0p 10% | r=0.05: f1-f0=8.0e-13 ress=1.8e-11 | r=0.22: f1-f0=4.5e-14 ress=4.5e-13 | r=0.71: f1-f0=1.9e-15 ress=1.1e-14
-1e13 : souple prefere (volume dans R_sp) : sans terme 0% ; avec k_c (758) 2% ; ressort F2 100% ; F2 + W0p 41% | r=0.05: f1-f0=2.9e-12 ress=6.7e-11 | r=0.22: f1-f0=1.9e-13 ress=2.1e-12 | r=0.71: f1-f0=9.4e-15 ress=5.8e-14
+1e10 : soft preferred (volume within R_sp) : without term 0% ; with k_c (758) 0% ; F2 spring 100% ; F2 + W0p 1% | r=0.05: f1-f0=5.8e-14 ress=1.3e-12 | r=0.22: f1-f0=2.4e-15 ress=2.0e-14 | r=0.71: f1-f0=7.9e-17 ress=4.0e-16
+1e11 : soft preferred (volume within R_sp) : without term 0% ; with k_c (758) 1% ; F2 spring 100% ; F2 + W0p 2% | r=0.05: f1-f0=2.2e-13 ress=4.9e-12 | r=0.22: f1-f0=1.0e-14 ress=9.5e-14 | r=0.71: f1-f0=3.9e-16 ress=2.1e-15
+1e12 : soft preferred (volume within R_sp) : without term 0% ; with k_c (758) 1% ; F2 spring 100% ; F2 + W0p 10% | r=0.05: f1-f0=8.0e-13 ress=1.8e-11 | r=0.22: f1-f0=4.5e-14 ress=4.5e-13 | r=0.71: f1-f0=1.9e-15 ress=1.1e-14
+1e13 : soft preferred (volume within R_sp) : without term 0% ; with k_c (758) 2% ; F2 spring 100% ; F2 + W0p 41% | r=0.05: f1-f0=2.9e-12 ress=6.7e-11 | r=0.22: f1-f0=1.9e-13 ress=2.1e-12 | r=0.71: f1-f0=9.4e-15 ress=5.8e-14

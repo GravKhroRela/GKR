@@ -1,17 +1,17 @@
-eps(M) a z=0 :
-  logM=9 : a: -0.87 b: +0.62 c: +8.53 ; fraction gaz (b) = 0.99
-  logM=10 : a: -0.56 b: +3.84 c: +5.42 ; fraction gaz (b) = 0.99
-  logM=11 : a: +0.38 b: +3.32 c: +3.33 ; fraction gaz (b) = 0.93
-  logM=12 : a: +0.66 b: +2.15 c: +1.91 ; fraction gaz (b) = 0.82
-Croissance :
-  modele a : eps_barre z0:-0.007 z0.5:-0.092 z1:-0.133 z2:-0.128 z3:-0.113 z5:-0.076 z6:-0.056 z8:-0.026 z10:-0.010
-      sigma8 0.911 ; fsigma8 z0,3 0.859 ; z0,5 0.860 -> VIOLE
-  modele b (k=1.0) : eps_barre z0:+1.033 z0.5:+0.745 z1:+0.560 z2:+0.320 z3:+0.322 z5:+0.269 z6:+0.221 z8:+0.128 z10:+0.052
-      sigma8 1.402 ; fsigma8 z0,3 1.762 ; z0,5 1.657 -> VIOLE
-  modele b (k=0.5) : eps_barre z0:+1.187 z0.5:+0.868 z1:+0.662 z2:+0.389 z3:+0.388 z5:+0.304 z6:+0.241 z8:+0.128 z10:+0.052
-      sigma8 1.477 ; fsigma8 z0,3 1.914 ; z0,5 1.787 -> VIOLE
-  modele b (k=2.0) : eps_barre z0:+0.884 z0.5:+0.626 z1:+0.461 z2:+0.251 z3:+0.253 z5:+0.221 z6:+0.190 z8:+0.128 z10:+0.052
-      sigma8 1.326 ; fsigma8 z0,3 1.615 ; z0,5 1.529 -> VIOLE
-  modele c : eps_barre z0:+1.880 z0.5:+1.363 z1:+1.031 z2:+0.587 z3:+0.534 z5:+0.354 z6:+0.265 z8:+0.128 z10:+0.053
-      sigma8 1.715 ; fsigma8 z0,3 2.446 ; z0,5 2.217 -> VIOLE
-VERDICT E : G-NON
+eps(M) at z=0 :
+  logM=9 : a: -0.87 b: +0.62 c: +8.53 ; gas fraction (b) = 0.99
+  logM=10 : a: -0.56 b: +3.84 c: +5.42 ; gas fraction (b) = 0.99
+  logM=11 : a: +0.38 b: +3.32 c: +3.33 ; gas fraction (b) = 0.93
+  logM=12 : a: +0.66 b: +2.15 c: +1.91 ; gas fraction (b) = 0.82
+Growth:
+  model a : eps_bar z0:-0.007 z0.5:-0.092 z1:-0.133 z2:-0.128 z3:-0.113 z5:-0.076 z6:-0.056 z8:-0.026 z10:-0.010
+      sigma8 0.911 ; fsigma8 z0,3 0.859 ; z0,5 0.860 -> VIOLATED
+  model b (k=1.0) : eps_bar z0:+1.033 z0.5:+0.745 z1:+0.560 z2:+0.320 z3:+0.322 z5:+0.269 z6:+0.221 z8:+0.128 z10:+0.052
+      sigma8 1.402 ; fsigma8 z0,3 1.762 ; z0,5 1.657 -> VIOLATED
+  model b (k=0.5) : eps_bar z0:+1.187 z0.5:+0.868 z1:+0.662 z2:+0.389 z3:+0.388 z5:+0.304 z6:+0.241 z8:+0.128 z10:+0.052
+      sigma8 1.477 ; fsigma8 z0,3 1.914 ; z0,5 1.787 -> VIOLATED
+  model b (k=2.0) : eps_bar z0:+0.884 z0.5:+0.626 z1:+0.461 z2:+0.251 z3:+0.253 z5:+0.221 z6:+0.190 z8:+0.128 z10:+0.052
+      sigma8 1.326 ; fsigma8 z0,3 1.615 ; z0,5 1.529 -> VIOLATED
+  model c : eps_bar z0:+1.880 z0.5:+1.363 z1:+1.031 z2:+0.587 z3:+0.534 z5:+0.354 z6:+0.265 z8:+0.128 z10:+0.053
+      sigma8 1.715 ; fsigma8 z0,3 2.446 ; z0,5 2.217 -> VIOLATED
+VERDICT E : G-NO

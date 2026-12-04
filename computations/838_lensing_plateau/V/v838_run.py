@@ -43,9 +43,9 @@ if __name__ == '__main__':
                 print("   ESD obs :", " ".join(f"{e:.2f}" for e in esd))
                 for m in MOD: print(f"   {m:3s} 1h  :", " ".join(f"{e:.2f}" for e in ds[m]))
                 print("   2h(b=1):", " ".join(f"{e:.3f}" for e in d2))
-            sels = [('entier', None)]
-            if lab=='D2': sels.append(('R≤0,3Mpc', x >= 7.56e-14))
-            if lab=='D1': sels.append(('R≤0,3Mpc', R <= 0.3*MPC + 1))
+            sels = [('whole', None)]
+            if lab=='D2': sels.append(('R≤0.3Mpc', x >= 7.56e-14))
+            if lab=='D1': sels.append(('R≤0.3Mpc', R <= 0.3*MPC + 1))
             ALL[(lab,dlm)] = report(f"{lab} {lm:.2f}", esd, C, ds, d2*b, 1.0, sels) if False else report(f"{lab} {lm:.2f}", esd, C, ds, d2, b, sels)
     # D3
     R, esd, C, tr = load_fig3()
@@ -61,7 +61,7 @@ if __name__ == '__main__':
     # report with b per bin: pass d2b and b=1
     res = {}
     for bl, bb in [('main b=ST', 1.0), ('b=0', 0.0)]:
-        for sl, sel in [('entier', None), ('R≤0,3Mpc', R<=0.3)]:
+        for sl, sel in [('whole', None), ('R≤0.3Mpc', R<=0.3)]:
             n = len(esd) if sel is None else int(sel.sum()); line=[]
             for m in MOD:
                 c = chi2(ds[m]+bb*d2b, esd, C, sel); res[(bl,sl,m)]=c; line.append(f"{m}: {c:8.2f} ({c/n:6.3f})")

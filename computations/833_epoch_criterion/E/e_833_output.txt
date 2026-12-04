@@ -1,6 +1,6 @@
-PARTIE I -- inventaire
+PART I -- inventory
   c H0 = 6.548e-10 m/s2 = 5.78 a0 ; c H0 / 2pi = 0.921 a0
-  egalite matiere-Lambda z = 0.296 ; q = 0 a z = 0.632
+  matter-Lambda equality z = 0.296 ; q = 0 a z = 0.632
   z= 5.00 : H/H0= 8.29 cH/a0=47.96 rho_crit=5.86e-25 rho_m=5.81e-25 Om_L=0.010 q=+0.485 f=Om^0,55=0.995 rho_m/rho_L=99.33
   z= 2.00 : H/H0= 3.03 cH/a0=17.54 rho_crit=7.84e-26 rho_m=7.26e-26 Om_L=0.075 q=+0.388 f=Om^0,55=0.958 rho_m/rho_L=12.42
   z= 1.00 : H/H0= 1.79 cH/a0=10.36 rho_crit=2.73e-26 rho_m=2.15e-26 Om_L=0.214 q=+0.179 f=Om^0,55=0.876 rho_m/rho_L=3.68
@@ -9,7 +9,7 @@ PARTIE I -- inventaire
   z= 0.20 : H/H0= 1.11 cH/a0= 6.41 rho_crit=1.05e-26 rho_m=4.64e-27 Om_L=0.557 q=-0.336 f=Om^0,55=0.639 rho_m/rho_L=0.79
   z= 0.00 : H/H0= 1.00 cH/a0= 5.78 rho_crit=8.53e-27 rho_m=2.69e-27 Om_L=0.685 q=-0.528 f=Om^0,55=0.530 rho_m/rho_L=0.46
 
-Etendues (5-95 % ; P1, P2 completes)
+Ranges (5-95 % ; P1, P2 complete)
   L1  A1 [   3.85 ;    6.06] | A2 [  -0.41 ;    3.70] | P1 [   2.72 ;    8.73] | P2 [   1.02 ;    2.92] | P3 [   1.54 ;    4.12] | P4 [   1.79 ;    2.89]
   L2  A1 [   3.68 ;    5.89] | A2 [  -0.67 ;    3.44] | P1 [  -0.08 ;    0.64] | P2 [  -0.11 ;    0.92] | P3 [   1.35 ;    3.93] | P4 [   1.63 ;    2.72]
   L3  A1 [   4.18 ;    6.40] | A2 [  -0.31 ;    3.80] | P1 [  -0.08 ;    0.64] | P2 [  -0.08 ;    0.92] | P3 [   1.79 ;    4.38] | P4 [   2.13 ;    3.23]
@@ -20,50 +20,50 @@ Etendues (5-95 % ; P1, P2 completes)
   G1  A1 [   0.69 ;    0.69] | A2 [   0.56 ;    0.56] | P1 [   0.00 ;    0.00] | P2 [   0.01 ;    0.07] | P3 [   0.63 ;    0.65] | P4 [   0.69 ;    0.69]
   G2  A1 [  -0.53 ;   -0.53] | A2 [  -0.34 ;   -0.34] | P1 [   0.50 ;    0.50] | P2 [   0.39 ;    0.49] | P3 [  -0.48 ;   -0.44] | P4 [  -0.53 ;   -0.53]
 
-Variables seules :
-  L1    : non    chevauchent : ['P1', 'P2', 'P3', 'P4']
-  L2    : non    chevauchent : ['P1', 'P2', 'P3', 'P4']
-  L3    : non    chevauchent : ['P1', 'P2', 'P3', 'P4']
-  L4    : non    chevauchent : ['P1', 'P2', 'P3', 'P4']
-  L5    : non    chevauchent : ['P1', 'P2', 'P3', 'P4']
-  L6    : non    chevauchent : ['P1', 'P2', 'P3', 'P4']
-  L7    : non    chevauchent : ['P1', 'P2', 'P3', 'P4']
-  G1    : non    chevauchent : ['P3', 'P4']
-  G2    : non    chevauchent : ['P3', 'P4']
-  lrho  : non    chevauchent : ['P1', 'P2', 'P3', 'P4']
-  lsig  : non    chevauchent : ['P1', 'P2', 'P4']
-  lgb   : non    chevauchent : ['P1', 'P2', 'P3', 'P4']
-  lgN   : non    chevauchent : ['P1', 'P2', 'P3', 'P4']
-  lrat  : non    chevauchent : ['P1', 'P2', 'P3', 'P4']
-  lphi  : non    chevauchent : ['P1', 'P2', 'P4']
-  lpsd  : non    chevauchent : ['P1', 'P2']
-  vir   : non    chevauchent : ['P1', 'P2', 'P3', 'P4']
+Single variables :
+  L1    : no     overlap : ['P1', 'P2', 'P3', 'P4']
+  L2    : no     overlap : ['P1', 'P2', 'P3', 'P4']
+  L3    : no     overlap : ['P1', 'P2', 'P3', 'P4']
+  L4    : no     overlap : ['P1', 'P2', 'P3', 'P4']
+  L5    : no     overlap : ['P1', 'P2', 'P3', 'P4']
+  L6    : no     overlap : ['P1', 'P2', 'P3', 'P4']
+  L7    : no     overlap : ['P1', 'P2', 'P3', 'P4']
+  G1    : no     overlap : ['P3', 'P4']
+  G2    : no     overlap : ['P3', 'P4']
+  lrho  : no     overlap : ['P1', 'P2', 'P3', 'P4']
+  lsig  : no     overlap : ['P1', 'P2', 'P4']
+  lgb   : no     overlap : ['P1', 'P2', 'P3', 'P4']
+  lgN   : no     overlap : ['P1', 'P2', 'P3', 'P4']
+  lrat  : no     overlap : ['P1', 'P2', 'P3', 'P4']
+  lphi  : no     overlap : ['P1', 'P2', 'P4']
+  lpsd  : no     overlap : ['P1', 'P2']
+  vir   : no     overlap : ['P1', 'P2', 'P3', 'P4']
 
-Meilleures paires (mal classes) :
-  G1    x lpsd  :    0  regle A ET (> 0.56, > -30.18)
-  G2    x lpsd  :    0  regle A ET (< -0.34, > -30.18)
-  G1    x lsig  :    1  regle A ET (> 0.56, < 2.45)
-  G2    x lsig  :    1  regle A ET (< -0.34, < 2.45)
-  G1    x lphi  :    7  regle A ET (> 0.56, < -4.91)
-  G2    x lphi  :    7  regle A ET (< -0.34, < -4.91)
-  L6    x G1    :   23  regle A ET (< -0.74, > 0.56)
-  L6    x G2    :   23  regle A ET (< -0.74, < -0.34)
-  L1    x G1    :   30  regle A ET (> -0.41, > 0.56)
-  L1    x G2    :   30  regle A ET (> -0.41, < -0.34)
-  L2    x G1    :   30  regle A ET (> -0.67, > 0.56)
-  L2    x G2    :   30  regle A ET (> -0.67, < -0.34)
-  L3    x G1    :   30  regle A ET (> -0.31, > 0.56)
-  L3    x G2    :   30  regle A ET (> -0.31, < -0.34)
-  L4    x G1    :   30  regle A ET (> -4.12, > 0.56)
-  L4    x G2    :   30  regle A ET (> -4.12, < -0.34)
-  L5    x G1    :   30  regle A ET (> -6.23, > 0.56)
-  L5    x G2    :   30  regle A ET (> -6.23, < -0.34)
-  L7    x G1    :   30  regle A ET (> -inf, > 0.56)
-  L7    x G2    :   30  regle A ET (> -inf, < -0.34)
+Best pairs (misclassified) :
+  G1    x lpsd  :    0  regle A AND (> 0.56, > -30.18)
+  G2    x lpsd  :    0  regle A AND (< -0.34, > -30.18)
+  G1    x lsig  :    1  regle A AND (> 0.56, < 2.45)
+  G2    x lsig  :    1  regle A AND (< -0.34, < 2.45)
+  G1    x lphi  :    7  regle A AND (> 0.56, < -4.91)
+  G2    x lphi  :    7  regle A AND (< -0.34, < -4.91)
+  L6    x G1    :   23  regle A AND (< -0.74, > 0.56)
+  L6    x G2    :   23  regle A AND (< -0.74, < -0.34)
+  L1    x G1    :   30  regle A AND (> -0.41, > 0.56)
+  L1    x G2    :   30  regle A AND (> -0.41, < -0.34)
+  L2    x G1    :   30  regle A AND (> -0.67, > 0.56)
+  L2    x G2    :   30  regle A AND (> -0.67, < -0.34)
+  L3    x G1    :   30  regle A AND (> -0.31, > 0.56)
+  L3    x G2    :   30  regle A AND (> -0.31, < -0.34)
+  L4    x G1    :   30  regle A AND (> -4.12, > 0.56)
+  L4    x G2    :   30  regle A AND (> -4.12, < -0.34)
+  L5    x G1    :   30  regle A AND (> -6.23, > 0.56)
+  L5    x G2    :   30  regle A AND (> -6.23, < -0.34)
+  L7    x G1    :   30  regle A AND (> -inf, > 0.56)
+  L7    x G2    :   30  regle A AND (> -inf, < -0.34)
 
-Paires locales qui separent : []
-Paires avec horloge physique qui separent : [('G1', 'lpsd'), ('G2', 'lpsd')]
+Local pairs that separate : []
+Pairs with a physical clock that separate : [('G1', 'lpsd'), ('G2', 'lpsd')]
 
-Diagnostic : meilleure paire locale sans A2 au-dela de R200, puis sans P2
-  sans A2 hors R200 : [(0, 'L2', 'lpsd'), (0, 'L3', 'lpsd'), (0, 'L4', 'lpsd'), (0, 'L6', 'lpsd'), (0, 'L7', 'lpsd')]
-  sans P2 : [(12, 'L6', 'lpsd'), (15, 'L4', 'lpsd'), (20, 'L6', 'lsig'), (23, 'L4', 'lsig'), (39, 'L1', 'lpsd')]
+Diagnostic : best local pair without A2 beyond R200, then without P2
+  without A2 beyond R200 : [(0, 'L2', 'lpsd'), (0, 'L3', 'lpsd'), (0, 'L4', 'lpsd'), (0, 'L6', 'lpsd'), (0, 'L7', 'lpsd')]
+  without P2 : [(12, 'L6', 'lpsd'), (15, 'L4', 'lpsd'), (20, 'L6', 'lsig'), (23, 'L4', 'lsig'), (39, 'L1', 'lpsd')]

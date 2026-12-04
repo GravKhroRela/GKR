@@ -173,4 +173,4 @@ UGC12732     Q=1 n= 16 logM200= 11.155 logc= 0.914 (DM 1.008) chi2=     3.03 chi
 UGCA281      Q=3 n=  7 logM200=  9.983 logc= 1.058 (DM 1.126) chi2=     3.40 chi2/n=  0.49 logMb,last= 7.778  
 UGCA442      Q=1 n=  8 logM200= 10.961 logc= 0.779 (DM 1.027) chi2=    13.51 chi2/n=  1.69 logMb,last= 8.695  
 UGCA444      Q=2 n= 36 logM200= 10.186 logc= 0.883 (DM 1.106) chi2=     6.21 chi2/n=  0.17 logMb,last= 8.095  
-# Ud = 0.5 : 175 galaxies ; log M200 aux bornes : 5 (8) / 0 (14,5)
+# Ud = 0.5 : 175 galaxies ; log M200 at the bounds : 5 (8) / 0 (14,5)

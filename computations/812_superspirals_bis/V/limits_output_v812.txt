@@ -1,8 +1,8 @@
-{} NGC5635 zL=2.95355 zF=0.09583 dL=0.11518 dF=0.01029 passe en fige
-{} UGC12591 zL=2.11256 zF=0.70624 dL=0.12038 dF=-0.08128 passe en fige
-{} UGC12811 zL=0.33384 zF=1.99779 dL=0.02042 dF=-0.23419 decrit par la loi
-{'conv': 'M3'} NGC5635 zL=1.65052 zF=0.18343 dL=0.09260 dF=-0.02103 passe en fige
-{'conv': 'M3'} NGC5790 zL=0.42687 zF=1.93637 dL=-0.02818 dF=-0.23203 decrit par la loi
-{'conv': 'M3'} UGC12591 zL=0.42478 zF=1.47468 dL=0.03034 dF=-0.18122 decrit par la loi
-{'conv': 'M3'} UGC12811 zL=0.44897 zF=1.91885 dL=0.02741 dF=-0.22481 decrit par la loi
-401 rayons: SOUTENU -0.01485±0.01470 [('NGC5635', np.float64(0.096)), ('UGC12591', np.float64(0.7063)), ('UGC12811', np.float64(1.9982))]
+{} NGC5635 zL=2.95355 zF=0.09583 dL=0.11518 dF=0.01029 goes frozen
+{} UGC12591 zL=2.11256 zF=0.70624 dL=0.12038 dF=-0.08128 goes frozen
+{} UGC12811 zL=0.33384 zF=1.99779 dL=0.02042 dF=-0.23419 described by the law
+{'conv': 'M3'} NGC5635 zL=1.65052 zF=0.18343 dL=0.09260 dF=-0.02103 goes frozen
+{'conv': 'M3'} NGC5790 zL=0.42687 zF=1.93637 dL=-0.02818 dF=-0.23203 described by the law
+{'conv': 'M3'} UGC12591 zL=0.42478 zF=1.47468 dL=0.03034 dF=-0.18122 described by the law
+{'conv': 'M3'} UGC12811 zL=0.44897 zF=1.91885 dL=0.02741 dF=-0.22481 described by the law
+401 radii: SUPPORTED -0.01485±0.01470 [('NGC5635', np.float64(0.096)), ('UGC12591', np.float64(0.7063)), ('UGC12811', np.float64(1.9982))]

@@ -1,24 +1,24 @@
-V1. MOND profond, formule fermee sigma^4 = (4/81) G M a0 (isolee, toute anisotropie)
-  Draco      sig(M/L=3) =  5.09 ; obs =  9.55+-0.26 ; ecart =  +17.2 err ; M requise / M(M/L=2) =   18.6
-  UrsaMinor  sig(M/L=3) =  5.09 ; obs =  8.86+-0.27 ; ecart =  +14.0 err ; M requise / M(M/L=2) =   13.8
-  Carina     sig(M/L=3) =  5.81 ; obs =  6.60+-1.20 ; ecart =   +0.7 err ; M requise / M(M/L=2) =    2.5
-  Sextans    sig(M/L=3) =  4.92 ; obs =  7.90+-1.30 ; ecart =   +2.3 err ; M requise / M(M/L=2) =   10.0
-  LeoI       sig(M/L=3) = 10.04 ; obs =  9.29+-0.26 ; ecart =   -2.9 err ; M requise / M(M/L=2) =    1.1
-  LeoII      sig(M/L=3) =  5.88 ; obs =  7.53+-0.39 ; ecart =   +4.2 err ; M requise / M(M/L=2) =    4.0
-  Sculptor   sig(M/L=3) =  7.88 ; obs =  9.20+-1.10 ; ecart =   +1.2 err ; M requise / M(M/L=2) =    2.8
-  Fornax     sig(M/L=3) = 14.43 ; obs = 12.10+-0.20 ; ecart =  -11.6 err ; M requise / M(M/L=2) =    0.7
+V1. Deep MOND, closed formula sigma^4 = (4/81) G M a0 (isolated, any anisotropy)
+  Draco      sig(M/L=3) =  5.09 ; obs =  9.55+-0.26 ; gap =  +17.2 err ; required M / M(M/L=2) =   18.6
+  UrsaMinor  sig(M/L=3) =  5.09 ; obs =  8.86+-0.27 ; gap =  +14.0 err ; required M / M(M/L=2) =   13.8
+  Carina     sig(M/L=3) =  5.81 ; obs =  6.60+-1.20 ; gap =   +0.7 err ; required M / M(M/L=2) =    2.5
+  Sextans    sig(M/L=3) =  4.92 ; obs =  7.90+-1.30 ; gap =   +2.3 err ; required M / M(M/L=2) =   10.0
+  LeoI       sig(M/L=3) = 10.04 ; obs =  9.29+-0.26 ; gap =   -2.9 err ; required M / M(M/L=2) =    1.1
+  LeoII      sig(M/L=3) =  5.88 ; obs =  7.53+-0.39 ; gap =   +4.2 err ; required M / M(M/L=2) =    4.0
+  Sculptor   sig(M/L=3) =  7.88 ; obs =  9.20+-1.10 ; gap =   +1.2 err ; required M / M(M/L=2) =    2.8
+  Fornax     sig(M/L=3) = 14.43 ; obs = 12.10+-0.20 ; gap =  -11.6 err ; required M / M(M/L=2) =    0.7
 
-V2. Orbite par saute-mouton (potentiel logarithmique 200 km/s), temps depuis le dernier pericentre
-  Draco      dernier pericentre il y a  1.22 Gyr a  45.7 kpc ; t_cr =  19.8 Myr ; rapport =     62 t_cr
-  UrsaMinor  dernier pericentre il y a  0.95 Gyr a  39.2 kpc ; t_cr =  27.6 Myr ; rapport =     34 t_cr
-  Carina     dernier pericentre il y a  1.20 Gyr a  95.8 kpc ; t_cr =  36.8 Myr ; rapport =     33 t_cr
-  Sextans    dernier pericentre il y a  0.31 Gyr a  73.4 kpc ; t_cr =  60.1 Myr ; rapport =      5 t_cr
-  LeoI       dernier pericentre il y a  0.96 Gyr a  47.0 kpc ; t_cr =  24.1 Myr ; rapport =     40 t_cr
-  LeoII      dernier pericentre il y a  1.39 Gyr a  65.5 kpc ; t_cr =  19.2 Myr ; rapport =     72 t_cr
-  Sculptor   dernier pericentre il y a  0.44 Gyr a  54.3 kpc ; t_cr =  23.7 Myr ; rapport =     19 t_cr
-  Fornax     dernier pericentre il y a  1.41 Gyr a  63.3 kpc ; t_cr =  56.2 Myr ; rapport =     25 t_cr
+V2. Leapfrog orbit (logarithmic potential 200 km/s), time since the last pericentre
+  Draco      last pericentre  1.22 Gyr a  45.7 kpc ; t_cr = 19.8 Myr ; ratio =     62 t_cr
+  UrsaMinor  last pericentre  0.95 Gyr a  39.2 kpc ; t_cr = 27.6 Myr ; ratio =     34 t_cr
+  Carina     last pericentre  1.20 Gyr a  95.8 kpc ; t_cr = 36.8 Myr ; ratio =     33 t_cr
+  Sextans    last pericentre  0.31 Gyr a  73.4 kpc ; t_cr = 60.1 Myr ; ratio =      5 t_cr
+  LeoI       last pericentre  0.96 Gyr a  47.0 kpc ; t_cr = 24.1 Myr ; ratio =     40 t_cr
+  LeoII      last pericentre  1.39 Gyr a  65.5 kpc ; t_cr = 19.2 Myr ; ratio =     72 t_cr
+  Sculptor   last pericentre  0.44 Gyr a  54.3 kpc ; t_cr = 23.7 Myr ; ratio =     19 t_cr
+  Fornax     last pericentre  1.41 Gyr a  63.3 kpc ; t_cr = 56.2 Myr ; ratio =     25 t_cr
 
-V3. Rayon de marée en MOND profond (masse effective a r_h : M_eff = M sqrt(a0/gN)) au pericentre de Pace
+V3. Tidal radius in deep MOND (effective mass at r_h : M_eff = M sqrt(a0/gN)) at the Pace pericentre
   Draco      r_t/r_h =  5.83
   UrsaMinor  r_t/r_h =  4.77
   Carina     r_t/r_h =  6.56

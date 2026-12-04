@@ -4,7 +4,7 @@ D1 GAMA [tout  ] dlogM=-0.2 b=0.88 N=15 : L=   20.3 H1=   20.1 H2=   18.4 Lam=  
 D1 GAMA [tout  ] dlogM=-0.2 b=0.00 N=15 : L=   18.6 H1=   23.6 H2=   20.6 Lam=   30.1  Delta_H = +5.1
 D1 GAMA [tout  ] dlogM=+0.2 b=1.02 N=15 : L=   21.4 H1=   17.8 H2=   18.3 Lam=   16.5  Delta_H = -3.6
 D1 GAMA [tout  ] dlogM=+0.2 b=0.00 N=15 : L=   18.6 H1=   20.4 H2=   19.8 Lam=   18.2  Delta_H = +1.9
-   (R couverts pour logM=10,69 : 42 kpc a 2223 kpc ; R200 = 223 kpc)
+   (R covered for logM=10.69 : 42 kpc a 2223 kpc ; R200 = 223 kpc)
 D2 KiDS [tout  ] dlogM=+0.0 b=0.93 N=15 : L=  105.4 H1=  234.2 H2=  154.4 Lam=  292.0  Delta_H = +128.8
 D2 KiDS [R<=0,3] dlogM=+0.0 b=0.93 N=7 : L=   44.5 H1=   34.0 H2=   43.8 Lam=   49.8  Delta_H = -10.5
 D2 KiDS [tout  ] dlogM=+0.0 b=0.00 N=15 : L=  128.0 H1=  333.1 H2=  235.6 Lam=  396.2  Delta_H = +205.1
@@ -17,8 +17,8 @@ D2 KiDS [tout  ] dlogM=+0.2 b=1.02 N=15 : L=  104.0 H1=  162.8 H2=  122.1 Lam=  
 D2 KiDS [R<=0,3] dlogM=+0.2 b=1.02 N=7 : L=   43.9 H1=   40.2 H2=   43.5 Lam=  133.4  Delta_H = -3.7
 D2 KiDS [tout  ] dlogM=+0.2 b=0.00 N=15 : L=  128.0 H1=  259.1 H2=  202.9 Lam=  295.9  Delta_H = +131.0
 D2 KiDS [R<=0,3] dlogM=+0.2 b=0.00 N=7 : L=   46.5 H1=   42.6 H2=   46.0 Lam=  132.2  Delta_H = -3.9
-   (R couverts pour logM=10,69 : 42 kpc a 2223 kpc ; R200 = 223 kpc)
-D3 KiDS tranches [tout  ] b=ST N=60 : L=  249.2 H1=  311.9 H2=  256.4 Lam=  614.7  Delta_H = +62.7
-D3 KiDS tranches [R<=0,3] b=ST N=28 : L=  113.7 H1=  111.4 H2=  112.4 Lam=  364.2  Delta_H = -2.2
-D3 KiDS tranches [tout  ] b=0  N=60 : L=  258.2 H1=  389.5 H2=  321.3 Lam=  674.5  Delta_H = +131.3
-D3 KiDS tranches [R<=0,3] b=0  N=28 : L=  115.7 H1=  113.4 H2=  114.4 Lam=  363.8  Delta_H = -2.3
+   (R covered for logM=10.69 : 42 kpc a 2223 kpc ; R200 = 223 kpc)
+D3 KiDS bins [tout  ] b=ST N=60 : L=  249.2 H1=  311.9 H2=  256.4 Lam=  614.7  Delta_H = +62.7
+D3 KiDS bins [R<=0,3] b=ST N=28 : L=  113.7 H1=  111.4 H2=  112.4 Lam=  364.2  Delta_H = -2.2
+D3 KiDS bins [tout  ] b=0  N=60 : L=  258.2 H1=  389.5 H2=  321.3 Lam=  674.5  Delta_H = +131.3
+D3 KiDS bins [R<=0,3] b=0  N=28 : L=  115.7 H1=  113.4 H2=  114.4 Lam=  363.8  Delta_H = -2.3

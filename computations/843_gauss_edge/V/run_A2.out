@@ -1,4 +1,4 @@
---- balayage fin : log M*, passages (R/R200), min M_ph/M_reel sur [0,01 ; 3] R200 ---
+--- fine scan : log M*, crossings (R/R200), min M_ph/M_real over [0.01 ; 3] R200 ---
  log M*= 9.900 passages=[0.1327, 0.2965] min ratio=0.9773 a r=0.201 R200
  log M*= 9.920 passages=[0.1391, 0.2835] min ratio=0.9822 a r=0.200 R200
  log M*= 9.940 passages=[0.1464, 0.2699] min ratio=0.9869 a r=0.200 R200

@@ -1,18 +1,18 @@
-CALIBRATION gb/a0, ref, gc*/gD, ecart rel, dP closed/quad-1, Eeff(gc*)/a0^2, sqrt(4gD/3a0)
+CALIBRATION gb/a0, ref, gc*/gD, rel gap, dP closed/quad-1, Eeff(gc*)/a0^2, sqrt(4gD/3a0)
   0.001  0.177  0.1773  +0.19%  1.9e-14  1.8e-21  0.204
   0.01  0.284  0.2842  +0.07%  -1.2e-14  0.0e+00  0.358
   0.1  0.430  0.4295  -0.12%  -1.6e-15  -9.2e-19  0.611
   1  0.614  0.6140  +0.01%  4.4e-16  1.5e-17  0.946
   10  0.854  0.8543  +0.03%  -4.6e-15  5.8e-15  1.139
   100  0.979  0.9793  +0.03%  -5.7e-09  -2.6e-14  1.154
-N galaxies 175  points amas 24  galaxies avec gb<=0 sur un point: 1
+N galaxies 175  cluster points 24  galaxies with gb<=0 at one point: 1
 G1 {'S1lit': 115, 'S1log': 160, 'S2': 154, 'S2off': 158}
 G2 {'S1lit': 66, 'S1log': 101, 'S2': 111, 'S2off': 123}
 C2-G1 {'S1lit': 157, 'S1log': 172, 'S2': 170, 'S2off': 171}
 C2-G2 {'S1lit': 114, 'S1log': 157, 'S2': 158, 'S2off': 161}
 S3 {'kmin': np.float64(10.714079125666007), 'kmax': np.float64(2.2585082852504232), 'sep': np.False_, 'frac': np.float64(0.5828571428571429), 'nsav': 102, 'kmin_G2': np.float64(36.37995733584525), 'frac_G2': np.float64(0.24571428571428572), 'kmin_C2': np.float64(5.69000047776353), 'frac_C2': np.float64(0.92), 'argkmin': 'UGC02487', 'argkmax': 'A2319@R200'}
-SIGMA {'gal_min': np.float64(29.035732538373956), 'gal_max': np.float64(508.1494912279819), 'gal_med': np.float64(62.5539938217874), 'cl_min': np.float64(877.244933063882), 'cl_max': np.float64(1182.730144338054), 'sep': np.True_, 'gal_argmax': 'UGC02487'}  galaxies sigma> min amas: 0
-AMAS  name R  gb/a0  pc/a0  y  sigma
+SIGMA {'gal_min': np.float64(29.035732538373956), 'gal_max': np.float64(508.1494912279819), 'gal_med': np.float64(62.5539938217874), 'cl_min': np.float64(877.244933063882), 'cl_max': np.float64(1182.730144338054), 'sep': np.True_, 'gal_argmax': 'UGC02487'}  galaxies sigma> min clusters: 0
+CLUSTERS  name R  gb/a0  pc/a0  y  sigma
   A1644    500 0.0540 0.3318 4.031 900
   A1644    200 0.0354 0.2252 3.575 900
   A1795    500 0.0648 0.3642 3.950 895
@@ -40,7 +40,7 @@ AMAS  name R  gb/a0  pc/a0  y  sigma
 GAL G1 gb/a0 range 7.35e-03..1.08e+00  pc/a0 4.64e-02..9.97e-01  y 1.050..10.714 med 2.104
 GAL G2 gb/a0 range 1.84e-03..1.08e+00  pc/a0 8.37e-02..9.97e-01  y 1.050..36.380 med 3.164
 y G1 > 1 : 175  y G2 > 1: 175   y C2G1>1: 83
-Amas y<1 : 0
+Clusters y<1 : 0
 S1lit G1 incompatibles: ['ESO079-G014', 'ESO563-G021', 'IC4202', 'NGC0801', 'NGC0891', 'NGC2841', 'NGC2903', 'NGC2955', 'NGC2976', 'NGC2998', 'NGC3521', 'NGC3877', 'NGC3893', 'NGC3949', 'NGC3953', 'NGC3972', 'NGC3992', 'NGC4010', 'NGC4013', 'NGC4051', 'NGC4085', 'NGC4088', 'NGC4100', 'NGC4138', 'NGC4157', 'NGC4217', 'NGC4389', 'NGC5005', 'NGC5033', 'NGC5055', 'NGC5371', 'NGC5907', 'NGC5985', 'NGC6195', 'NGC6674', 'NGC6789', 'NGC6946', 'NGC7331', 'NGC7793', 'NGC7814', 'UGC02023', 'UGC02455', 'UGC02487', 'UGC02885', 'UGC02916', 'UGC02953', 'UGC03205', 'UGC03546', 'UGC05253', 'UGC05414', 'UGC06787', 'UGC06923', 'UGC06973', 'UGC07232', 'UGC07323', 'UGC09037', 'UGC11455', 'UGC11914', 'UGC12506', 'UGCA281']
 S1log G1 incompatibles: ['NGC0801', 'NGC2841', 'NGC3992', 'NGC5033', 'NGC5055', 'NGC5907', 'NGC6674', 'UGC02487', 'UGC02885', 'UGC02953', 'UGC03205', 'UGC05253', 'UGC06787', 'UGC09133', 'UGCA281']
 S2 G1 incompatibles: ['NGC0801', 'NGC2841', 'NGC2903', 'NGC2998', 'NGC3992', 'NGC4013', 'NGC4157', 'NGC5033', 'NGC5055', 'NGC5907', 'NGC6674', 'UGC02023', 'UGC02487', 'UGC02885', 'UGC02953', 'UGC03205', 'UGC03546', 'UGC05253', 'UGC06787', 'UGC12506', 'UGCA281']

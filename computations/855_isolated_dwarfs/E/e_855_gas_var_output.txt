@@ -1,18 +1,18 @@
- nom          P_naiss  sig_obs     loi(ML1-3)       figee(-0,5/0/+0,5 dex)   etat predit
- AntliaB       0.11     8.0     5.0-  6.6 (chi2   1.0)     7.0/  8.1/  9.3 (chi2   0.0)   figee
- Aquarius      0.20     7.8     6.7-  8.1 (chi2   0.0)     8.2/  9.5/ 11.0 (chi2   0.0)   figee
- Cetus         0.36     8.3     6.7-  8.9 (chi2   0.0)    10.5/ 12.5/ 14.6 (chi2   4.7)   figee
- IC1613        1.00    10.8    17.7- 23.1 (chi2  48.1)    18.1/ 22.0/ 26.1 (chi2  53.2)   souple
- LeoA          0.64     9.0     9.5- 11.9 (chi2   0.5)     9.8/ 11.4/ 13.1 (chi2   1.0)   souple
- LeoT          0.02     6.0     3.8-  4.6 (chi2   3.0)     5.4/  6.2/  7.1 (chi2   0.0)   figee
- NGC6822       1.00    23.2    21.2- 27.0 (chi2   0.0)    19.7/ 24.1/ 28.6 (chi2   0.0)   souple
- PegasusdIrr   0.65    12.3     9.0- 11.4 (chi2   0.6)    11.6/ 13.9/ 16.2 (chi2   0.0)   souple
- Phoenix       0.12     9.3     5.0-  6.6 (chi2  14.6)     7.1/  8.2/  9.4 (chi2   0.0)   figee
- SagDIG        0.54     9.4     9.3- 11.4 (chi2   0.0)     8.1/  9.3/ 10.5 (chi2   0.0)   souple
- Tucana        0.09     6.2     4.6-  6.1 (chi2   0.0)     6.5/  7.5/  8.6 (chi2   0.0)   figee
- UGC4879       0.69     9.6     8.8- 11.9 (chi2   0.0)     8.8/ 10.1/ 11.5 (chi2   0.0)   souple
- WLM           1.00    17.5    15.9- 20.2 (chi2   0.0)    14.3/ 16.9/ 19.6 (chi2   0.0)   souple
+ name         P_birth  sig_obs     law(ML1-3)       frozen(-0.5/0/+0.5 dex)  predicted state
+ AntliaB       0.11     8.0     5.0-  6.6 (chi2   1.0)     7.0/  8.1/  9.3 (chi2   0.0)   frozen
+ Aquarius      0.20     7.8     6.7-  8.1 (chi2   0.0)     8.2/  9.5/ 11.0 (chi2   0.0)   frozen
+ Cetus         0.36     8.3     6.7-  8.9 (chi2   0.0)    10.5/ 12.5/ 14.6 (chi2   4.7)   frozen
+ IC1613        1.00    10.8    17.7- 23.1 (chi2  48.1)    18.1/ 22.0/ 26.1 (chi2  53.2)   soft
+ LeoA          0.64     9.0     9.5- 11.9 (chi2   0.5)     9.8/ 11.4/ 13.1 (chi2   1.0)   soft
+ LeoT          0.02     6.0     3.8-  4.6 (chi2   3.0)     5.4/  6.2/  7.1 (chi2   0.0)   frozen
+ NGC6822       1.00    23.2    21.2- 27.0 (chi2   0.0)    19.7/ 24.1/ 28.6 (chi2   0.0)   soft
+ PegasusdIrr   0.65    12.3     9.0- 11.4 (chi2   0.6)    11.6/ 13.9/ 16.2 (chi2   0.0)   soft
+ Phoenix       0.12     9.3     5.0-  6.6 (chi2  14.6)     7.1/  8.2/  9.4 (chi2   0.0)   frozen
+ SagDIG        0.54     9.4     9.3- 11.4 (chi2   0.0)     8.1/  9.3/ 10.5 (chi2   0.0)   soft
+ Tucana        0.09     6.2     4.6-  6.1 (chi2   0.0)     6.5/  7.5/  8.6 (chi2   0.0)   frozen
+ UGC4879       0.69     9.6     8.8- 11.9 (chi2   0.0)     8.8/ 10.1/ 11.5 (chi2   0.0)   soft
+ WLM           1.00    17.5    15.9- 20.2 (chi2   0.0)    14.3/ 16.9/ 19.6 (chi2   0.0)   soft
 
-I1 (naines predites figees) : chi2 fige = 4.8 ; chi2 loi = 18.6 -> OK
-I2 (naines predites souples) : loi a 2 sigma pour 6/7 -> OK
-VERDICT : ISOLEES-OK
+I1 (dwarfs predicted frozen) : chi2 frozen = 4.8 ; chi2 law = 18.6 -> OK
+I2 (dwarfs predicted soft) : law within 2 sigma for 6/7 -> OK
+VERDICT : ISOLATED-OK

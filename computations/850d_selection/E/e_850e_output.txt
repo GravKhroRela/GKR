@@ -1,8 +1,8 @@
-Bords F2 avec selection exacte (tranches KiDS) :
-  log M* = 9.4 : R200 = 113 kpc ; R_sp = 173 kpc ; bord = 64 kpc
-  log M* = 10.45 : R200 = 193 kpc ; R_sp = 298 kpc ; bord = 163 kpc
-  log M* = 10.7 : R200 = 267 kpc ; R_sp = 413 kpc ; bord = 279 kpc
-  log M* = 10.9 : R200 = 384 kpc ; R_sp = 596 kpc ; bord = 499 kpc
-KiDS R <= 0,3 Mpc : loi partout 113.7 ; F2 selection exacte 117.1 ; difference +3.4
-KiDS tous rayons f_sat = 1.0 : loi 249.2 ; F2-sel 323.0
-KiDS tous rayons f_sat = 1.3 : loi 252.1 ; F2-sel 256.3
+F2 edges with exact selection (KiDS bins) :
+  log M* = 9.4 : R200 = 113 kpc ; R_sp = 173 kpc ; edge = 64 kpc
+  log M* = 10.45 : R200 = 193 kpc ; R_sp = 298 kpc ; edge = 163 kpc
+  log M* = 10.7 : R200 = 267 kpc ; R_sp = 413 kpc ; edge = 279 kpc
+  log M* = 10.9 : R200 = 384 kpc ; R_sp = 596 kpc ; edge = 499 kpc
+KiDS R <= 0.3 Mpc : law everywhere 113.7 ; F2 exact selection 117.1 ; difference +3.4
+KiDS all radii f_sat = 1.0 : law 249.2 ; F2-sel 323.0
+KiDS all radii f_sat = 1.3 : law 252.1 ; F2-sel 256.3

@@ -1,13 +1,13 @@
 check NGC2403 Vflat/sqrt2*sqrt2 = [np.float64(131.2)]
-groupes exigeant le fige: 14 / 16  exclus: [('G NGC5129', np.float64(0.88)), ('G RGH80', np.float64(1.24))]
+groups requiring the frozen phase: 14 / 16  excluded: [('G NGC5129', np.float64(0.88)), ('G RGH80', np.float64(1.24))]
 ratios M_MOND/M_D: [('NGC5044', np.float64(0.61)), ('NGC1550', np.float64(0.53)), ('NGC2563', np.float64(0.48)), ('A262', np.float64(0.45)), ('NGC533', np.float64(0.77)), ('MKW4', np.float64(0.66)), ('IC1860', np.float64(0.6)), ('NGC5129', np.float64(0.88)), ('NGC4325', np.float64(0.47)), ('ESO5520200', np.float64(0.49)), ('AWM4', np.float64(0.47)), ('ESO3060170', np.float64(0.38)), ('RGH80', np.float64(1.24)), ('MS0116', np.float64(0.41)), ('A2717', np.float64(0.72)), ('RXJ1159', np.float64(0.73))]
 
-NFW seul : sigma*_F = 255 km/s (G NGC2563) ; N_S,ok = 175/175
-  min sigma_J par objet: [(255, 'G NGC2563'), (259, 'G NGC533'), (292, 'G NGC4325'), (294, 'G NGC5044'), (299, 'G IC1860'), (306, 'G NGC1550'), (318, 'G MS0116'), (321, 'A A1644')]
-  verdict PASSE
+NFW only : sigma*_F = 255 km/s (G NGC2563) ; N_S,ok = 175/175
+  min sigma_J per object: [(255, 'G NGC2563'), (259, 'G NGC533'), (292, 'G NGC4325'), (294, 'G NGC5044'), (299, 'G IC1860'), (306, 'G NGC1550'), (318, 'G MS0116'), (321, 'A A1644')]
+  verdict PASS
 
-avec centrale : sigma*_F = 264 km/s (G NGC533) ; N_S,ok = 175/175
-  min sigma_J par objet: [(264, 'G NGC533'), (285, 'G NGC2563'), (304, 'G NGC5044'), (307, 'G NGC1550'), (315, 'G NGC4325'), (321, 'A A1644'), (336, 'G IC1860'), (349, 'A A2255')]
-  verdict PASSE
+with central galaxy : sigma*_F = 264 km/s (G NGC533) ; N_S,ok = 175/175
+  min sigma_J per object: [(264, 'G NGC533'), (285, 'G NGC2563'), (304, 'G NGC5044'), (307, 'G NGC1550'), (315, 'G NGC4325'), (321, 'A A1644'), (336, 'G IC1860'), (349, 'A A2255')]
+  verdict PASS
 
-sigma_S les plus hauts: [('UGC02487', np.float64(234.75945135393377)), ('ESO563-G021', np.float64(222.45579336128785)), ('NGC5985', np.float64(207.60655095637034)), ('UGC02885', np.float64(204.70741315350548)), ('UGC11914', np.float64(203.71746365984436)), ('NGC2841', np.float64(201.38401128192874)), ('NGC2955', np.float64(195.1614716074871)), ('UGC11455', np.float64(190.49456685165586))]
+highest sigma_S: [('UGC02487', np.float64(234.75945135393377)), ('ESO563-G021', np.float64(222.45579336128785)), ('NGC5985', np.float64(207.60655095637034)), ('UGC02885', np.float64(204.70741315350548)), ('UGC11914', np.float64(203.71746365984436)), ('NGC2841', np.float64(201.38401128192874)), ('NGC2955', np.float64(195.1614716074871)), ('UGC11455', np.float64(190.49456685165586))]

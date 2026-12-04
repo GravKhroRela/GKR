@@ -169,7 +169,7 @@ With local ρ_b/ρ_c instead of M_b/M_c (variant `rhob`), the best is (L3, ρ_b/
 - Check with raw z: (z, ρ/σ³) and (z, σ) separate exactly as in 832. The G pairs and the z pairs are equivalent, since G1 and G2 are monotonic in z.
 
 **Modes tested** (`tests_<mode>.out`):
-- `principal`;
+- `main` (default; output file `tests_principal.out`);
 - `rhoA2z02` (KiDS background × 1.2³);
 - `sigtot` (SPARC σ in the total potential);
 - `rhob` (ρ_b/ρ_c instead of M_b/M_c);

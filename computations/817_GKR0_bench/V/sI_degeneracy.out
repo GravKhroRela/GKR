@@ -1,4 +1,4 @@
-175            : p_c/g_D en R_last : mediane 0.818 (16/84 % 0.496/1.209) ; g_obs/g_loi : mediane 0.868 ; seuil g_c*/g_D median 0.681 ; fraction p_c(R_last) < g_c* : 0.34
-Q = 1          : p_c/g_D en R_last : mediane 0.929 (16/84 % 0.662/1.315) ; g_obs/g_loi : mediane 0.913 ; seuil g_c*/g_D median 0.682 ; fraction p_c(R_last) < g_c* : 0.21
-couvertes      : p_c/g_D en R_last : mediane 0.528 (16/84 % 0.158/0.935) ; g_obs/g_loi : mediane 0.701 ; seuil g_c*/g_D median 0.683 ; fraction p_c(R_last) < g_c* : 0.73
-non couvertes  : p_c/g_D en R_last : mediane 0.974 (16/84 % 0.732/1.451) ; g_obs/g_loi : mediane 0.959 ; seuil g_c*/g_D median 0.680 ; fraction p_c(R_last) < g_c* : 0.10
+175            : p_c/g_D at R_last : median 0.818 (16/84 % 0.496/1.209) ; g_obs/g_law : median 0.868 ; median threshold g_c*/g_D 0.681 ; fraction p_c(R_last) < g_c* :0.34
+Q = 1          : p_c/g_D at R_last : median 0.929 (16/84 % 0.662/1.315) ; g_obs/g_law : median 0.913 ; median threshold g_c*/g_D 0.682 ; fraction p_c(R_last) < g_c* :0.21
+covered        : p_c/g_D at R_last : median 0.528 (16/84 % 0.158/0.935) ; g_obs/g_law : median 0.701 ; median threshold g_c*/g_D 0.683 ; fraction p_c(R_last) < g_c* :0.73
+not covered    : p_c/g_D at R_last : median 0.974 (16/84 % 0.732/1.451) ; g_obs/g_law : median 0.959 ; median threshold g_c*/g_D 0.680 ; fraction p_c(R_last) < g_c* :0.10

@@ -1,26 +1,26 @@
-=== R_sp pour la galaxie KiDS moyenne (log M_gal = 10,69, z = 0,22, halo 838 : M200c sur rho_c(0)) ===
-log M200c = 12.0658, c = 8.235, R200c = 222.53 kpc, Om(0,22) = 0.4550
+=== R_sp for the mean KiDS galaxy (log M_gal = 10.69, z = 0.22, halo 838 : M200c on rho_c(0)) ===
+log M200c = 12.0658, c = 8.235, R200c = 222.53 kpc, Om(0.22) = 0.4550
 R200m = 280.10 kpc (R200m/R200c = 1.2587)
   Gamma = 0,5  : R_sp/R200m = 1.4435  R_sp = 404.3 kpc  R_sp/R200c = 1.8170
   Gamma = 1,5  : R_sp/R200m = 1.2267  R_sp = 343.6 kpc  R_sp/R200c = 1.5441
   Gamma = 3    : R_sp/R200m = 1.0100  R_sp = 282.9 kpc  R_sp/R200c = 1.2713
-variante (R200c sur rho_c(0,22), c DM14(z)) : R200c = 206.2 kpc, R200m = 285.5 ; R_sp/R200c(G=0,5/1,5/3) = 1.9987 / 1.6985 / 1.3984
+variant (R200c on rho_c(0.22), c DM14(z)) : R200c = 206.2 kpc, R200m = 285.5 ; R_sp/R200c(G=0,5/1,5/3) = 1.9987 / 1.6985 / 1.3984
 
-=== PARTIE A, Gamma = 0,5 ===
-D1: R200c = 222.5 kpc, R200m = 280.1 kpc, R_sp = 404.3 kpc (R_sp/R200c = 1.8170), b_ST = 0.9273 ; pts > R_sp : 7 / 15 ; pts > 0,3 Mpc : 8
-D2: R200c = 222.5 kpc, R200m = 280.1 kpc, R_sp = 404.3 kpc (R_sp/R200c = 1.8170), b_ST = 0.9273 ; pts > R_sp : 7 / 15 ; pts > 0,3 Mpc : 8
-D3 tranche 1: R200c = 112.7 kpc, R_sp = 204.1 kpc (R_sp/R200c = 1.8099), b_ST = 0.8077 ; pts > R_sp : 9/15
-D3 tranche 2: R200c = 193.4 kpc, R_sp = 351.1 kpc (R_sp/R200c = 1.8154), b_ST = 0.8948 ; pts > R_sp : 7/15
-D3 tranche 3: R200c = 267.2 kpc, R_sp = 486.1 kpc (R_sp/R200c = 1.8190), b_ST = 0.9783 ; pts > R_sp : 6/15
-D3 tranche 4: R200c = 384.3 kpc, R_sp = 700.7 kpc (R_sp/R200c = 1.8234), b_ST = 1.1196 ; pts > R_sp : 5/15
- principal : f_sat sur le modele total (1h + 2h), R > 0,3 Mpc
+=== PART A, Gamma = 0,5 ===
+D1: R200c = 222.5 kpc, R200m = 280.1 kpc, R_sp = 404.3 kpc (R_sp/R200c = 1.8170), b_ST = 0.9273 ; pts > R_sp : 7 / 15 ; pts > 0.3 Mpc : 8
+D2: R200c = 222.5 kpc, R200m = 280.1 kpc, R_sp = 404.3 kpc (R_sp/R200c = 1.8170), b_ST = 0.9273 ; pts > R_sp : 7 / 15 ; pts > 0.3 Mpc : 8
+D3 bin 1: R200c = 112.7 kpc, R_sp = 204.1 kpc (R_sp/R200c = 1.8099), b_ST = 0.8077 ; pts > R_sp : 9/15
+D3 bin 2: R200c = 193.4 kpc, R_sp = 351.1 kpc (R_sp/R200c = 1.8154), b_ST = 0.8948 ; pts > R_sp : 7/15
+D3 bin 3: R200c = 267.2 kpc, R_sp = 486.1 kpc (R_sp/R200c = 1.8190), b_ST = 0.9783 ; pts > R_sp : 6/15
+D3 bin 4: R200c = 384.3 kpc, R_sp = 700.7 kpc (R_sp/R200c = 1.8234), b_ST = 1.1196 ; pts > R_sp : 5/15
+ main : f_sat on the total model (1h + 2h), R > 0.3 Mpc
   D1 bST | S(1)=   17.83 L(1)=   20.70 S(1,3)=   18.10 L(1,3)=   27.92 | S1-L1=   -2.87 S13-L1=   -2.60 S13-L13=   -9.82
   D1 b0  | S(1)=   20.39 L(1)=   18.61 S(1,3)=   18.78 L(1,3)=   20.73 | S1-L1=   +1.79 S13-L1=   +0.17 S13-L13=   -1.95
   D2 bST | S(1)=  158.49 L(1)=  105.78 S(1,3)=   83.31 L(1,3)=   91.27 | S1-L1=  +52.71 S13-L1=  -22.47 S13-L13=   -7.97
   D2 b0  | S(1)=  242.97 L(1)=  128.76 S(1,3)=  157.60 L(1,3)=   61.62 | S1-L1= +114.21 S13-L1=  +28.84 S13-L13=  +95.99
   D3 bST | S(1)=  265.50 L(1)=  249.30 S(1,3)=  208.92 L(1,3)=  251.97 | S1-L1=  +16.20 S13-L1=  -40.38 S13-L13=  -43.05
   D3 b0  | S(1)=  333.84 L(1)=  258.82 S(1,3)=  250.15 L(1,3)=  193.76 | S1-L1=  +75.02 S13-L1=   -8.68 S13-L13=  +56.39
- variante : f_sat sur le seul terme a un halo
+ variant : f_sat on the one-halo term only
   D1 bST | S(1)=   17.83 L(1)=   20.70 S(1,3)=   17.81 L(1,3)=   25.82 | S1-L1=   -2.87 S13-L1=   -2.89 S13-L13=   -8.00
   D1 b0  | S(1)=   20.39 L(1)=   18.61 S(1,3)=   18.78 L(1,3)=   20.73 | S1-L1=   +1.79 S13-L1=   +0.17 S13-L13=   -1.95
   D2 bST | S(1)=  158.49 L(1)=  105.78 S(1,3)=   94.51 L(1,3)=   78.48 | S1-L1=  +52.71 S13-L1=  -11.26 S13-L13=  +16.03
@@ -28,21 +28,21 @@ D3 tranche 4: R200c = 384.3 kpc, R_sp = 700.7 kpc (R_sp/R200c = 1.8234), b_ST = 
   D3 bST | S(1)=  265.50 L(1)=  249.30 S(1,3)=  209.08 L(1,3)=  229.18 | S1-L1=  +16.20 S13-L1=  -40.22 S13-L13=  -20.09
   D3 b0  | S(1)=  333.84 L(1)=  258.82 S(1,3)=  250.15 L(1,3)=  193.76 | S1-L1=  +75.02 S13-L1=   -8.68 S13-L13=  +56.39
 
-=== PARTIE A, Gamma = 1,5 ===
-D1: R200c = 222.5 kpc, R200m = 280.1 kpc, R_sp = 343.6 kpc (R_sp/R200c = 1.5441), b_ST = 0.9273 ; pts > R_sp : 7 / 15 ; pts > 0,3 Mpc : 8
-D2: R200c = 222.5 kpc, R200m = 280.1 kpc, R_sp = 343.6 kpc (R_sp/R200c = 1.5441), b_ST = 0.9273 ; pts > R_sp : 7 / 15 ; pts > 0,3 Mpc : 8
-D3 tranche 1: R200c = 112.7 kpc, R_sp = 173.4 kpc (R_sp/R200c = 1.5381), b_ST = 0.8077 ; pts > R_sp : 9/15
-D3 tranche 2: R200c = 193.4 kpc, R_sp = 298.4 kpc (R_sp/R200c = 1.5428), b_ST = 0.8948 ; pts > R_sp : 8/15
-D3 tranche 3: R200c = 267.2 kpc, R_sp = 413.1 kpc (R_sp/R200c = 1.5459), b_ST = 0.9783 ; pts > R_sp : 6/15
-D3 tranche 4: R200c = 384.3 kpc, R_sp = 595.5 kpc (R_sp/R200c = 1.5496), b_ST = 1.1196 ; pts > R_sp : 5/15
- principal : f_sat sur le modele total (1h + 2h), R > 0,3 Mpc
+=== PART A, Gamma = 1,5 ===
+D1: R200c = 222.5 kpc, R200m = 280.1 kpc, R_sp = 343.6 kpc (R_sp/R200c = 1.5441), b_ST = 0.9273 ; pts > R_sp : 7 / 15 ; pts > 0.3 Mpc : 8
+D2: R200c = 222.5 kpc, R200m = 280.1 kpc, R_sp = 343.6 kpc (R_sp/R200c = 1.5441), b_ST = 0.9273 ; pts > R_sp : 7 / 15 ; pts > 0.3 Mpc : 8
+D3 bin 1: R200c = 112.7 kpc, R_sp = 173.4 kpc (R_sp/R200c = 1.5381), b_ST = 0.8077 ; pts > R_sp : 9/15
+D3 bin 2: R200c = 193.4 kpc, R_sp = 298.4 kpc (R_sp/R200c = 1.5428), b_ST = 0.8948 ; pts > R_sp : 8/15
+D3 bin 3: R200c = 267.2 kpc, R_sp = 413.1 kpc (R_sp/R200c = 1.5459), b_ST = 0.9783 ; pts > R_sp : 6/15
+D3 bin 4: R200c = 384.3 kpc, R_sp = 595.5 kpc (R_sp/R200c = 1.5496), b_ST = 1.1196 ; pts > R_sp : 5/15
+ main : f_sat on the total model (1h + 2h), R > 0.3 Mpc
   D1 bST | S(1)=   17.90 L(1)=   20.70 S(1,3)=   16.95 L(1,3)=   27.92 | S1-L1=   -2.80 S13-L1=   -3.75 S13-L13=  -10.97
   D1 b0  | S(1)=   20.87 L(1)=   18.61 S(1,3)=   18.31 L(1,3)=   20.73 | S1-L1=   +2.26 S13-L1=   -0.29 S13-L13=   -2.41
   D2 bST | S(1)=  182.62 L(1)=  105.78 S(1,3)=   96.21 L(1,3)=   91.27 | S1-L1=  +76.85 S13-L1=   -9.57 S13-L13=   +4.94
   D2 b0  | S(1)=  272.51 L(1)=  128.76 S(1,3)=  179.64 L(1,3)=   61.62 | S1-L1= +143.75 S13-L1=  +50.88 S13-L13= +118.03
   D3 bST | S(1)=  277.75 L(1)=  249.30 S(1,3)=  218.51 L(1,3)=  251.97 | S1-L1=  +28.45 S13-L1=  -30.79 S13-L13=  -33.46
   D3 b0  | S(1)=  349.92 L(1)=  258.82 S(1,3)=  266.20 L(1,3)=  193.76 | S1-L1=  +91.10 S13-L1=   +7.37 S13-L13=  +72.44
- variante : f_sat sur le seul terme a un halo
+ variant : f_sat on the one-halo term only
   D1 bST | S(1)=   17.90 L(1)=   20.70 S(1,3)=   16.82 L(1,3)=   25.82 | S1-L1=   -2.80 S13-L1=   -3.88 S13-L13=   -9.00
   D1 b0  | S(1)=   20.87 L(1)=   18.61 S(1,3)=   18.31 L(1,3)=   20.73 | S1-L1=   +2.26 S13-L1=   -0.29 S13-L13=   -2.41
   D2 bST | S(1)=  182.62 L(1)=  105.78 S(1,3)=  109.53 L(1,3)=   78.48 | S1-L1=  +76.85 S13-L1=   +3.75 S13-L13=  +31.05
@@ -50,21 +50,21 @@ D3 tranche 4: R200c = 384.3 kpc, R_sp = 595.5 kpc (R_sp/R200c = 1.5496), b_ST = 
   D3 bST | S(1)=  277.75 L(1)=  249.30 S(1,3)=  220.16 L(1,3)=  229.18 | S1-L1=  +28.45 S13-L1=  -29.14 S13-L13=   -9.01
   D3 b0  | S(1)=  349.92 L(1)=  258.82 S(1,3)=  266.20 L(1,3)=  193.76 | S1-L1=  +91.10 S13-L1=   +7.37 S13-L13=  +72.44
 
-=== PARTIE A, Gamma = 3 ===
-D1: R200c = 222.5 kpc, R200m = 280.1 kpc, R_sp = 282.9 kpc (R_sp/R200c = 1.2713), b_ST = 0.9273 ; pts > R_sp : 8 / 15 ; pts > 0,3 Mpc : 8
-D2: R200c = 222.5 kpc, R200m = 280.1 kpc, R_sp = 282.9 kpc (R_sp/R200c = 1.2713), b_ST = 0.9273 ; pts > R_sp : 8 / 15 ; pts > 0,3 Mpc : 8
-D3 tranche 1: R200c = 112.7 kpc, R_sp = 142.8 kpc (R_sp/R200c = 1.2664), b_ST = 0.8077 ; pts > R_sp : 10/15
-D3 tranche 2: R200c = 193.4 kpc, R_sp = 245.6 kpc (R_sp/R200c = 1.2702), b_ST = 0.8948 ; pts > R_sp : 8/15
-D3 tranche 3: R200c = 267.2 kpc, R_sp = 340.1 kpc (R_sp/R200c = 1.2728), b_ST = 0.9783 ; pts > R_sp : 7/15
-D3 tranche 4: R200c = 384.3 kpc, R_sp = 490.3 kpc (R_sp/R200c = 1.2758), b_ST = 1.1196 ; pts > R_sp : 6/15
- principal : f_sat sur le modele total (1h + 2h), R > 0,3 Mpc
+=== PART A, Gamma = 3 ===
+D1: R200c = 222.5 kpc, R200m = 280.1 kpc, R_sp = 282.9 kpc (R_sp/R200c = 1.2713), b_ST = 0.9273 ; pts > R_sp : 8 / 15 ; pts > 0.3 Mpc : 8
+D2: R200c = 222.5 kpc, R200m = 280.1 kpc, R_sp = 282.9 kpc (R_sp/R200c = 1.2713), b_ST = 0.9273 ; pts > R_sp : 8 / 15 ; pts > 0.3 Mpc : 8
+D3 bin 1: R200c = 112.7 kpc, R_sp = 142.8 kpc (R_sp/R200c = 1.2664), b_ST = 0.8077 ; pts > R_sp : 10/15
+D3 bin 2: R200c = 193.4 kpc, R_sp = 245.6 kpc (R_sp/R200c = 1.2702), b_ST = 0.8948 ; pts > R_sp : 8/15
+D3 bin 3: R200c = 267.2 kpc, R_sp = 340.1 kpc (R_sp/R200c = 1.2728), b_ST = 0.9783 ; pts > R_sp : 7/15
+D3 bin 4: R200c = 384.3 kpc, R_sp = 490.3 kpc (R_sp/R200c = 1.2758), b_ST = 1.1196 ; pts > R_sp : 6/15
+ main : f_sat on the total model (1h + 2h), R > 0.3 Mpc
   D1 bST | S(1)=   18.03 L(1)=   20.70 S(1,3)=   16.25 L(1,3)=   27.92 | S1-L1=   -2.67 S13-L1=   -4.45 S13-L13=  -11.67
   D1 b0  | S(1)=   21.37 L(1)=   18.61 S(1,3)=   18.23 L(1,3)=   20.73 | S1-L1=   +2.76 S13-L1=   -0.38 S13-L13=   -2.50
   D2 bST | S(1)=  207.15 L(1)=  105.78 S(1,3)=  115.56 L(1,3)=   91.27 | S1-L1= +101.38 S13-L1=   +9.78 S13-L13=  +24.29
   D2 b0  | S(1)=  301.87 L(1)=  128.76 S(1,3)=  207.19 L(1,3)=   61.62 | S1-L1= +173.11 S13-L1=  +78.43 S13-L13= +145.58
   D3 bST | S(1)=  294.58 L(1)=  249.30 S(1,3)=  229.36 L(1,3)=  251.97 | S1-L1=  +45.28 S13-L1=  -19.94 S13-L13=  -22.61
   D3 b0  | S(1)=  370.28 L(1)=  258.82 S(1,3)=  283.01 L(1,3)=  193.76 | S1-L1= +111.46 S13-L1=  +24.19 S13-L13=  +89.26
- variante : f_sat sur le seul terme a un halo
+ variant : f_sat on the one-halo term only
   D1 bST | S(1)=   18.03 L(1)=   20.70 S(1,3)=   16.26 L(1,3)=   25.82 | S1-L1=   -2.67 S13-L1=   -4.44 S13-L13=   -9.55
   D1 b0  | S(1)=   21.37 L(1)=   18.61 S(1,3)=   18.23 L(1,3)=   20.73 | S1-L1=   +2.76 S13-L1=   -0.38 S13-L13=   -2.50
   D2 bST | S(1)=  207.15 L(1)=  105.78 S(1,3)=  130.78 L(1,3)=   78.48 | S1-L1= +101.38 S13-L1=  +25.01 S13-L13=  +52.30
@@ -72,40 +72,40 @@ D3 tranche 4: R200c = 384.3 kpc, R_sp = 490.3 kpc (R_sp/R200c = 1.2758), b_ST = 
   D3 bST | S(1)=  294.58 L(1)=  249.30 S(1,3)=  232.39 L(1,3)=  229.18 | S1-L1=  +45.28 S13-L1=  -16.91 S13-L13=   +3.22
   D3 b0  | S(1)=  370.28 L(1)=  258.82 S(1,3)=  283.01 L(1,3)=  193.76 | S1-L1= +111.46 S13-L1=  +24.19 S13-L13=  +89.26
 
-=== PARTIE B ===
- z = 0.0, Gamma = 0,5 : eps_bar = +0.15594 ; poids int n M F dM / rho_m = 0.3432 ; <eps> pondere = +0.4544
- z = 0.0, Gamma = 1,5 : eps_bar = +0.10555 ; poids int n M F dM / rho_m = 0.3185 ; <eps> pondere = +0.3314
+=== PART B ===
+ z = 0.0, Gamma = 0,5 : eps_bar = +0.15594 ; weight int n M F dM / rho_m = 0.3432 ; weighted <eps> = +0.4544
+ z = 0.0, Gamma = 1,5 : eps_bar = +0.10555 ; weight int n M F dM / rho_m = 0.3185 ; weighted <eps> = +0.3314
      log M = 10.50 : eps = -0.2106  F = 1.3260  R_sp/R200c = 1.8244
      log M = 11.00 : eps = +0.3769  F = 1.3440  R_sp/R200c = 1.8311
      log M = 11.50 : eps = +0.9600  F = 1.3635  R_sp/R200c = 1.8384
      log M = 12.00 : eps = +0.6632  F = 1.3848  R_sp/R200c = 1.8462
      log M = 12.50 : eps = +0.0319  F = 1.4080  R_sp/R200c = 1.8547
      log M = 13.00 : eps = -0.3989  F = 1.4332  R_sp/R200c = 1.8639
-     tranche [10.5,11.5] : eps_bar = +0.04177 ; <eps> = +0.4162
-     tranche [11.5,12.0] : eps_bar = +0.05502 ; <eps> = +0.8859
-     tranche [12.0,12.5] : eps_bar = +0.02379 ; <eps> = +0.3319
-     tranche [12.5,13.0] : eps_bar = -0.01655 ; <eps> = -0.2034
-     changement de signe de eps vers log M = ['10.70', '12.52']
- z = 0.0, Gamma = 3 : eps_bar = +0.05937 ; poids int n M F dM / rho_m = 0.2897 ; <eps> pondere = +0.2049
- z = 0.22, Gamma = 0,5 : eps_bar = +0.10542 ; poids int n M F dM / rho_m = 0.3224 ; <eps> pondere = +0.3269
- z = 0.22, Gamma = 1,5 : eps_bar = +0.06567 ; poids int n M F dM / rho_m = 0.2979 ; <eps> pondere = +0.2205
+     bin [10.5,11.5] : eps_bar = +0.04177 ; <eps> = +0.4162
+     bin [11.5,12.0] : eps_bar = +0.05502 ; <eps> = +0.8859
+     bin [12.0,12.5] : eps_bar = +0.02379 ; <eps> = +0.3319
+     bin [12.5,13.0] : eps_bar = -0.01655 ; <eps> = -0.2034
+     sign change of eps at log M = ['10.70', '12.52']
+ z = 0.0, Gamma = 3 : eps_bar = +0.05937 ; weight int n M F dM / rho_m = 0.2897 ; weighted <eps> = +0.2049
+ z = 0.22, Gamma = 0,5 : eps_bar = +0.10542 ; weight int n M F dM / rho_m = 0.3224 ; weighted <eps> = +0.3269
+ z = 0.22, Gamma = 1,5 : eps_bar = +0.06567 ; weight int n M F dM / rho_m = 0.2979 ; weighted <eps> = +0.2205
      log M = 10.50 : eps = -0.2841  F = 1.2297  R_sp/R200c = 1.5340
      log M = 11.00 : eps = +0.2510  F = 1.2417  R_sp/R200c = 1.5370
      log M = 11.50 : eps = +0.7833  F = 1.2546  R_sp/R200c = 1.5402
      log M = 12.00 : eps = +0.5171  F = 1.2686  R_sp/R200c = 1.5436
      log M = 12.50 : eps = -0.0554  F = 1.2837  R_sp/R200c = 1.5474
      log M = 13.00 : eps = -0.4479  F = 1.3001  R_sp/R200c = 1.5514
-     tranche [10.5,11.5] : eps_bar = +0.02758 ; <eps> = +0.2850
-     tranche [11.5,12.0] : eps_bar = +0.04217 ; <eps> = +0.7181
-     tranche [12.0,12.5] : eps_bar = +0.01448 ; <eps> = +0.2181
-     tranche [12.5,13.0] : eps_bar = -0.01964 ; <eps> = -0.2685
-     changement de signe de eps vers log M = ['10.78', '12.44']
- z = 0.22, Gamma = 3 : eps_bar = +0.02999 ; poids int n M F dM / rho_m = 0.2693 ; <eps> pondere = +0.1114
+     bin [10.5,11.5] : eps_bar = +0.02758 ; <eps> = +0.2850
+     bin [11.5,12.0] : eps_bar = +0.04217 ; <eps> = +0.7181
+     bin [12.0,12.5] : eps_bar = +0.01448 ; <eps> = +0.2181
+     bin [12.5,13.0] : eps_bar = -0.01964 ; <eps> = -0.2685
+     sign change of eps at log M = ['10.78', '12.44']
+ z = 0.22, Gamma = 3 : eps_bar = +0.02999 ; weight int n M F dM / rho_m = 0.2693 ; weighted <eps> = +0.1114
 
-=== PARTIE C (SPARC, M* = 0,5 L, Moster z = 0, R_sp a z = 0) ===
- Gamma = 0,5 : points dans R_sp = 3391/3391 = 100.000 % ; galaxies avec un point hors R_sp : 0/175 (table : 175)
-   plus grands Rmax/R_sp : UGC00128 0.191 (Rmax 53.8, Rsp 282.0 kpc, logM* 9.78); NGC0289 0.151 (Rmax 71.1, Rsp 471.9 kpc, logM* 10.56); UGC01230 0.140 (Rmax 36.5, Rsp 260.4 kpc, logM* 9.58); UGC05005 0.121 (Rmax 28.6, Rsp 235.6 kpc, logM* 9.31)
- Gamma = 1,5 : points dans R_sp = 3391/3391 = 100.000 % ; galaxies avec un point hors R_sp : 0/175 (table : 175)
-   plus grands Rmax/R_sp : UGC00128 0.224 (Rmax 53.8, Rsp 239.6 kpc, logM* 9.78); NGC0289 0.177 (Rmax 71.1, Rsp 401.0 kpc, logM* 10.56); UGC01230 0.165 (Rmax 36.5, Rsp 221.3 kpc, logM* 9.58); UGC05005 0.143 (Rmax 28.6, Rsp 200.2 kpc, logM* 9.31)
- Gamma = 3 : points dans R_sp = 3391/3391 = 100.000 % ; galaxies avec un point hors R_sp : 0/175 (table : 175)
-   plus grands Rmax/R_sp : UGC00128 0.272 (Rmax 53.8, Rsp 197.3 kpc, logM* 9.78); NGC0289 0.215 (Rmax 71.1, Rsp 330.2 kpc, logM* 10.56); UGC01230 0.201 (Rmax 36.5, Rsp 182.2 kpc, logM* 9.58); UGC05005 0.174 (Rmax 28.6, Rsp 164.8 kpc, logM* 9.31)
+=== PART C (SPARC, M* = 0.5 L, Moster z = 0, R_sp at z = 0) ===
+ Gamma = 0,5 : points within R_sp = 3391/3391 = 100.000 % ; galaxies with one point outside R_sp : 0/175 (table : 175)
+   largest Rmax/R_sp : UGC00128 0.191 (Rmax 53.8, Rsp 282.0 kpc, logM* 9.78); NGC0289 0.151 (Rmax 71.1, Rsp 471.9 kpc, logM* 10.56); UGC01230 0.140 (Rmax 36.5, Rsp 260.4 kpc, logM* 9.58); UGC05005 0.121 (Rmax 28.6, Rsp 235.6 kpc, logM* 9.31)
+ Gamma = 1,5 : points within R_sp = 3391/3391 = 100.000 % ; galaxies with one point outside R_sp : 0/175 (table : 175)
+   largest Rmax/R_sp : UGC00128 0.224 (Rmax 53.8, Rsp 239.6 kpc, logM* 9.78); NGC0289 0.177 (Rmax 71.1, Rsp 401.0 kpc, logM* 10.56); UGC01230 0.165 (Rmax 36.5, Rsp 221.3 kpc, logM* 9.58); UGC05005 0.143 (Rmax 28.6, Rsp 200.2 kpc, logM* 9.31)
+ Gamma = 3 : points within R_sp = 3391/3391 = 100.000 % ; galaxies with one point outside R_sp : 0/175 (table : 175)
+   largest Rmax/R_sp : UGC00128 0.272 (Rmax 53.8, Rsp 197.3 kpc, logM* 9.78); NGC0289 0.215 (Rmax 71.1, Rsp 330.2 kpc, logM* 10.56); UGC01230 0.201 (Rmax 36.5, Rsp 182.2 kpc, logM* 9.58); UGC05005 0.174 (Rmax 28.6, Rsp 164.8 kpc, logM* 9.31)

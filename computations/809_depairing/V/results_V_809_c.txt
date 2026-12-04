@@ -1,29 +1,29 @@
-Verification MRT : NGC2403 V_flat = 131.2 km/s ; N galaxies = 175
-V_flat = 0 -> max(V_obs)/sqrt2 pour 40 galaxies : CamB D512-2 D564-8 ESO444-G084 F563-V1 F565-V2 F567-2 F568-1 F568-3 F574-2 F583-4 NGC2955 NGC4068 NGC4389 NGC6789 NGC7793 UGC00191 UGC00634 UGC00891 UGC02023 UGC02455 UGC04483 UGC05414 UGC05750 UGC05764 UGC05829 UGC05918 UGC05999 UGC07089 UGC07232 UGC07323 UGC07559 UGC07577 UGC07608 UGC07866 UGC08837 UGC11557 UGC11820 UGC12732 UGCA281
+MRT check : NGC2403 V_flat = 131.2 km/s ; N galaxies = 175
+V_flat = 0 -> max(V_obs)/sqrt2 for 40 galaxies : CamB D512-2 D564-8 ESO444-G084 F563-V1 F565-V2 F567-2 F568-1 F568-3 F574-2 F583-4 NGC2955 NGC4068 NGC4389 NGC6789 NGC7793 UGC00191 UGC00634 UGC00891 UGC02023 UGC02455 UGC04483 UGC05414 UGC05750 UGC05764 UGC05829 UGC05918 UGC05999 UGC07089 UGC07232 UGC07323 UGC07559 UGC07577 UGC07608 UGC07866 UGC08837 UGC11557 UGC11820 UGC12732 UGCA281
 glaw test : gN=1e-12 -> g=1.1268e-11 (sqrt(a0 gN)=1.0640e-11) ; gN=1e-8 -> g-gN=1.1314e-10 (a0=1.132e-10)
 
-CONTROLE FIGE REQUIS (groupes Gastaldello 07)
-  nom          Delta  c   r_D   M_D[1e13] fgas  L_K[1e11]  M_b[1e13]  gN/a0   g/a0   M_MOND[1e13] ratio  fige?  M(Delta rho_c70)/M_D
-  NGC5044      1250  3.8  295     1.85  0.065   2.87     0.149    0.021   0.158     1.120   0.605  oui   0.988
-  NGC1550      2500  4.5  215     1.42  0.072   2.09     0.123    0.033   0.202     0.758   0.534  oui   0.996
-  NGC2563      2500  2.4  185     0.92  0.034   2.66     0.058    0.021   0.157     0.438   0.476  oui   0.980
-  A262         2500  2.1  292     3.59  0.072   4.12     0.300    0.043   0.235     1.630   0.454  oui   0.987
-  NGC533       1250  6.1  262     1.30  0.067   6.14     0.148    0.027   0.180     1.004   0.772  oui   0.985
-  MKW4         1250  4.3  353     3.21  0.088   7.18     0.354    0.035   0.209     2.117   0.660  oui   0.975
-  IC1860       1250  3.2  319     2.36  0.066   4.38     0.200    0.024   0.171     1.410   0.597  oui   0.979
-  NGC5129      1250  5.2  226     0.84  0.069   4.99     0.108    0.026   0.178     0.737   0.877  NON   0.978
-  NGC4325      2500  2.8  208     1.32  0.050   2.33     0.089    0.025   0.175     0.616   0.467  oui   0.971
-  ESO5520200   1250  2.5  422     5.51  0.061   8.19     0.418    0.029   0.188     2.723   0.494  oui   0.971
-  AWM4         1250  3.0  465     7.38  0.065   7.50     0.555    0.032   0.198     3.471   0.470  oui   0.970
-  ESO3060170   2500  2.1  343     5.97  0.058   6.95     0.416    0.044   0.236     2.256   0.378  oui   0.962
-  RGH80         500  5.1  397     1.85  0.154   5.32     0.338    0.026   0.179     2.294   1.240  NON   0.963
-  MS0116       1250  2.0  405     4.92  0.040   5.77     0.255    0.019   0.150     2.002   0.407  oui   0.961
-  A2717         500  3.0  710    10.68  0.106   5.42     1.186    0.029   0.189     7.718   0.723  oui   0.954
-  RXJ1159       500  5.6  584     6.13  0.083  10.30     0.612    0.022   0.163     4.502   0.734  oui   0.925
-  F_g : 14 groupes ; exclus : ['NGC5129', 'RGH80']
+REQUIRED FROZEN CHECK (Gastaldello 07 groups)
+  name         Delta  c   r_D   M_D[1e13] fgas  L_K[1e11]  M_b[1e13]  gN/a0   g/a0   M_MOND[1e13] ratio  frozen? M(Delta rho_c70)/M_D
+  NGC5044      1250  3.8  295     1.85  0.065   2.87     0.149    0.021   0.158     1.120   0.605  yes   0.988
+  NGC1550      2500  4.5  215     1.42  0.072   2.09     0.123    0.033   0.202     0.758   0.534  yes   0.996
+  NGC2563      2500  2.4  185     0.92  0.034   2.66     0.058    0.021   0.157     0.438   0.476  yes   0.980
+  A262         2500  2.1  292     3.59  0.072   4.12     0.300    0.043   0.235     1.630   0.454  yes   0.987
+  NGC533       1250  6.1  262     1.30  0.067   6.14     0.148    0.027   0.180     1.004   0.772  yes   0.985
+  MKW4         1250  4.3  353     3.21  0.088   7.18     0.354    0.035   0.209     2.117   0.660  yes   0.975
+  IC1860       1250  3.2  319     2.36  0.066   4.38     0.200    0.024   0.171     1.410   0.597  yes   0.979
+  NGC5129      1250  5.2  226     0.84  0.069   4.99     0.108    0.026   0.178     0.737   0.877  NO    0.978
+  NGC4325      2500  2.8  208     1.32  0.050   2.33     0.089    0.025   0.175     0.616   0.467  yes   0.971
+  ESO5520200   1250  2.5  422     5.51  0.061   8.19     0.418    0.029   0.188     2.723   0.494  yes   0.971
+  AWM4         1250  3.0  465     7.38  0.065   7.50     0.555    0.032   0.198     3.471   0.470  yes   0.970
+  ESO3060170   2500  2.1  343     5.97  0.058   6.95     0.416    0.044   0.236     2.256   0.378  yes   0.962
+  RGH80         500  5.1  397     1.85  0.154   5.32     0.338    0.026   0.179     2.294   1.240  NO    0.963
+  MS0116       1250  2.0  405     4.92  0.040   5.77     0.255    0.019   0.150     2.002   0.407  yes   0.961
+  A2717         500  3.0  710    10.68  0.106   5.42     1.186    0.029   0.189     7.718   0.723  yes   0.954
+  RXJ1159       500  5.6  584     6.13  0.083  10.30     0.612    0.022   0.163     4.502   0.734  yes   0.925
+  F_g : 14 groups ; excluded : ['NGC5129', 'RGH80']
 
-SIGMA_J (NFW seul, Jeans isotrope, sigma(100 R_D)=0), km/s
-  nom          type  R[kpc]  sig(10kpc) min_sig  r_min  sig(R)  r_s[kpc]
+SIGMA_J (NFW only, isotropic Jeans, sigma(100 R_D)=0), km/s
+  name         type  R[kpc]  sig(10kpc) min_sig  r_min  sig(R)  r_s[kpc]
   NGC5044     g     295    293.7    293.7    10.0   302.1     1.26
   NGC1550     g     215    333.9    305.7   215.0   305.7     0.68
   NGC2563     g     185    255.0    255.0    10.0   282.2     1.97
@@ -52,10 +52,10 @@ SIGMA_J (NFW seul, Jeans isotrope, sigma(100 R_D)=0), km/s
   ZW1215      a    1358    419.0    419.0    10.0  1035.7     0.92
 
 sigma*_F = 254.96 km/s (NGC2563, r=10.0 kpc) ; sigma*_F x 10^-0.02 = 243.48 km/s
-N_S,ok = 175 (seuil 158)
-158e sigma_S = 160.37 km/s (UGC09133) ; sigma* = 167.93 km/s
-N_a = 0 ; N_g = 0 -> VERDICT : PASSE
-Galaxies rangs 153-163 (sigma_S croissant) :
+N_S,ok = 175 (threshold 158)
+158th sigma_S = 160.37 km/s (UGC09133) ; sigma* = 167.93 km/s
+N_a = 0 ; N_g = 0 -> VERDICT : PASSES
+Galaxies of rank 153-163 (increasing sigma_S) :
    153 NGC7814    154.79 Vflat
    154 UGC06786   155.14 Vflat
    155 UGC03205   155.28 Vflat
@@ -67,11 +67,11 @@ Galaxies rangs 153-163 (sigma_S croissant) :
    161 NGC3992    170.41 Vflat
    162 NGC6674    170.62 Vflat
    163 IC4202     171.54 Vflat
-6 plus grands sigma_S : [('NGC2841', np.float64(201.38)), ('UGC11914', np.float64(203.72)), ('UGC02885', np.float64(204.71)), ('NGC5985', np.float64(207.61)), ('ESO563-G021', np.float64(222.46)), ('UGC02487', np.float64(234.76))]
-Galaxies avec sigma_S >= seuil : []
-6 objets figes les plus bas (min sigma_J) : [('NGC2563', np.float64(254.96)), ('NGC533', np.float64(259.18)), ('NGC4325', np.float64(291.54)), ('NGC5044', np.float64(293.73)), ('IC1860', np.float64(298.7)), ('NGC1550', np.float64(305.66))]
+6 largest sigma_S : [('NGC2841', np.float64(201.38)), ('UGC11914', np.float64(203.72)), ('UGC02885', np.float64(204.71)), ('NGC5985', np.float64(207.61)), ('ESO563-G021', np.float64(222.46)), ('UGC02487', np.float64(234.76))]
+Galaxies with sigma_S >= threshold : []
+6 lowest frozen objects (min sigma_J) : [('NGC2563', np.float64(254.96)), ('NGC533', np.float64(259.18)), ('NGC4325', np.float64(291.54)), ('NGC5044', np.float64(293.73)), ('IC1860', np.float64(298.7)), ('NGC1550', np.float64(305.66))]
 
-VARIANTE galaxie centrale (Hernquist M*=L_K, a=5 kpc ; groupes seulement)
+CENTRAL-GALAXY VARIANT (Hernquist M*=L_K, a=5 kpc ; groups only)
   NGC5044     M*=2.87e+11  sig(10)=340.1  min=304.0 (r=295.0)  r_s=0.19
   NGC1550     M*=2.09e+11  sig(10)=362.6  min=307.4 (r=215.0)  r_s=0.21
   NGC2563     M*=2.66e+11  sig(10)=303.7  min=285.1 (r=185.0)  r_s=0.23
@@ -86,4 +86,4 @@ VARIANTE galaxie centrale (Hernquist M*=L_K, a=5 kpc ; groupes seulement)
   MS0116      M*=5.77e+11  sig(10)=407.6  min=407.6 (r=10.0)  r_s=0.08
   A2717       M*=5.42e+11  sig(10)=422.8  min=422.8 (r=10.0)  r_s=0.09
   RXJ1159     M*=1.03e+12  sig(10)=500.1  min=381.8 (r=584.0)  r_s=0.04
-  sigma*_F(var) = 264.14 km/s (NGC533) ; N_S,ok(var) = 175 ; N_g(var, sigma* principal) = 0 -> PASSE
+  sigma*_F(var) = 264.14 km/s (NGC533) ; N_S,ok(var) = 175 ; N_g(var, main sigma*) = 0 -> PASSES

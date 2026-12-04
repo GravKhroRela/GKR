@@ -1,42 +1,42 @@
 W0p = 3.63e-14 Pa ; A_pol = 1.10e-09 Pa
 
 Forme F0
-  f = 0, M200 = 1e10 : volume souple prefere = 93.4% ; naissance possible (U''(0)<0) =  0.0%
-  f = 0, M200 = 1e11 : volume souple prefere = 56.2% ; naissance possible (U''(0)<0) =  0.1%
-  f = 0, M200 = 1e12 : volume souple prefere =  5.7% ; naissance possible (U''(0)<0) =  0.3%
-  f = 0, M200 = 1e13 : volume souple prefere =  5.7% ; naissance possible (U''(0)<0) =  0.9%
-  -> F0, f = 0 : NON
-  f = 1, M200 = 1e10 : volume souple prefere = 94.1% ; naissance possible (U''(0)<0) =  0.0%
-  f = 1, M200 = 1e11 : volume souple prefere = 61.1% ; naissance possible (U''(0)<0) =  0.1%
-  f = 1, M200 = 1e12 : volume souple prefere =  5.7% ; naissance possible (U''(0)<0) =  0.3%
-  f = 1, M200 = 1e13 : volume souple prefere =  5.7% ; naissance possible (U''(0)<0) =  0.9%
-  -> F0, f = 1 : NON
+  f = 0, M200 = 1e10 : preferred soft volume = 93.4% ; birth possible (U''(0)<0) =  0.0%
+  f = 0, M200 = 1e11 : preferred soft volume = 56.2% ; birth possible (U''(0)<0) =  0.1%
+  f = 0, M200 = 1e12 : preferred soft volume =  5.7% ; birth possible (U''(0)<0) =  0.3%
+  f = 0, M200 = 1e13 : preferred soft volume =  5.7% ; birth possible (U''(0)<0) =  0.9%
+  -> F0, f = 0 : NO
+  f = 1, M200 = 1e10 : preferred soft volume = 94.1% ; birth possible (U''(0)<0) =  0.0%
+  f = 1, M200 = 1e11 : preferred soft volume = 61.1% ; birth possible (U''(0)<0) =  0.1%
+  f = 1, M200 = 1e12 : preferred soft volume =  5.7% ; birth possible (U''(0)<0) =  0.3%
+  f = 1, M200 = 1e13 : preferred soft volume =  5.7% ; birth possible (U''(0)<0) =  0.9%
+  -> F0, f = 1 : NO
 
 Forme F2
-  f = 0, M200 = 1e10 : volume souple prefere =  1.3% ; naissance possible (U''(0)<0) =  0.6%
-  f = 0, M200 = 1e11 : volume souple prefere =  5.2% ; naissance possible (U''(0)<0) =  2.6%
-  f = 0, M200 = 1e12 : volume souple prefere = 21.6% ; naissance possible (U''(0)<0) = 11.3%
-  f = 0, M200 = 1e13 : volume souple prefere = 88.9% ; naissance possible (U''(0)<0) = 52.3%
-  -> F2, f = 0 : NON
-  f = 1, M200 = 1e10 : volume souple prefere =  1.3% ; naissance possible (U''(0)<0) =  0.6%
-  f = 1, M200 = 1e11 : volume souple prefere =  5.6% ; naissance possible (U''(0)<0) =  2.6%
-  f = 1, M200 = 1e12 : volume souple prefere = 22.9% ; naissance possible (U''(0)<0) = 11.3%
-  f = 1, M200 = 1e13 : volume souple prefere = 94.3% ; naissance possible (U''(0)<0) = 52.3%
-  -> F2, f = 1 : NON
+  f = 0, M200 = 1e10 : preferred soft volume =  1.3% ; birth possible (U''(0)<0) =  0.6%
+  f = 0, M200 = 1e11 : preferred soft volume =  5.2% ; birth possible (U''(0)<0) =  2.6%
+  f = 0, M200 = 1e12 : preferred soft volume = 21.6% ; birth possible (U''(0)<0) = 11.3%
+  f = 0, M200 = 1e13 : preferred soft volume = 88.9% ; birth possible (U''(0)<0) = 52.3%
+  -> F2, f = 0 : NO
+  f = 1, M200 = 1e10 : preferred soft volume =  1.3% ; birth possible (U''(0)<0) =  0.6%
+  f = 1, M200 = 1e11 : preferred soft volume =  5.6% ; birth possible (U''(0)<0) =  2.6%
+  f = 1, M200 = 1e12 : preferred soft volume = 22.9% ; birth possible (U''(0)<0) = 11.3%
+  f = 1, M200 = 1e13 : preferred soft volume = 94.3% ; birth possible (U''(0)<0) = 52.3%
+  -> F2, f = 1 : NO
 
-T3 : minimum de U(u) pour F2 (f = 0)
-  M200 = 1e10, r = 0.03 R_sp : u_min = 1.000 ; U(u_min) - U(0) = -3.35e-12 ; rho s2 = 1.88e-13 ; ressort = 2.83e-12 ; G0 = 9.32e-13 Pa
-  M200 = 1e10, r = 0.10 R_sp : u_min = 1.000 ; U(u_min) - U(0) = -2.83e-13 ; rho s2 = 1.80e-14 ; ressort = 2.70e-13 ; G0 = 8.50e-14 Pa
-  M200 = 1e10, r = 0.30 R_sp : u_min = 0.000 ; U(u_min) - U(0) = +0.00e+00 ; rho s2 = 8.10e-16 ; ressort = 1.21e-14 ; G0 = 9.48e-15 Pa
-  M200 = 1e10, r = 0.60 R_sp : u_min = 0.000 ; U(u_min) - U(0) = +0.00e+00 ; rho s2 = 8.40e-17 ; ressort = 1.26e-15 ; G0 = 2.37e-15 Pa
-  M200 = 1e10, r = 0.95 R_sp : u_min = 0.000 ; U(u_min) - U(0) = +0.00e+00 ; rho s2 = 1.72e-17 ; ressort = 2.59e-16 ; G0 = 9.47e-16 Pa
-  M200 = 1e12, r = 0.03 R_sp : u_min = 0.738 ; U(u_min) - U(0) = -2.83e-11 ; rho s2 = 1.84e-12 ; ressort = 2.75e-11 ; G0 = 4.13e-12 Pa
-  M200 = 1e12, r = 0.10 R_sp : u_min = 0.715 ; U(u_min) - U(0) = -4.05e-12 ; rho s2 = 2.79e-13 ; ressort = 4.18e-12 ; G0 = 3.80e-13 Pa
-  M200 = 1e12, r = 0.30 R_sp : u_min = 1.000 ; U(u_min) - U(0) = -2.34e-13 ; rho s2 = 1.75e-14 ; ressort = 2.63e-13 ; G0 = 4.26e-14 Pa
-  M200 = 1e12, r = 0.60 R_sp : u_min = 1.000 ; U(u_min) - U(0) = -1.41e-15 ; rho s2 = 2.08e-15 ; ressort = 3.11e-14 ; G0 = 1.07e-14 Pa
-  M200 = 1e12, r = 0.95 R_sp : u_min = 0.000 ; U(u_min) - U(0) = +0.00e+00 ; rho s2 = 4.53e-16 ; ressort = 6.79e-15 ; G0 = 4.26e-15 Pa
-  M200 = 1e13, r = 0.03 R_sp : u_min = 0.708 ; U(u_min) - U(0) = -8.33e-11 ; rho s2 = 5.59e-12 ; ressort = 8.39e-11 ; G0 = 8.63e-12 Pa
-  M200 = 1e13, r = 0.10 R_sp : u_min = 0.690 ; U(u_min) - U(0) = -1.51e-11 ; rho s2 = 1.06e-12 ; ressort = 1.59e-11 ; G0 = 7.99e-13 Pa
-  M200 = 1e13, r = 0.30 R_sp : u_min = 0.725 ; U(u_min) - U(0) = -1.11e-12 ; rho s2 = 8.05e-14 ; ressort = 1.21e-12 ; G0 = 8.98e-14 Pa
-  M200 = 1e13, r = 0.60 R_sp : u_min = 1.000 ; U(u_min) - U(0) = -1.21e-13 ; rho s2 = 1.03e-14 ; ressort = 1.55e-13 ; G0 = 2.25e-14 Pa
-  M200 = 1e13, r = 0.95 R_sp : u_min = 1.000 ; U(u_min) - U(0) = -3.13e-15 ; rho s2 = 2.34e-15 ; ressort = 3.51e-14 ; G0 = 8.99e-15 Pa
+T3 : minimum of U(u) for F2 (f = 0)
+  M200 = 1e10, r = 0.03 R_sp : u_min = 1.000 ; U(u_min) - U(0) = -3.35e-12 ; rho s2 = 1.88e-13 ; spring = 2.83e-12 ; G0 = 9.32e-13 Pa
+  M200 = 1e10, r = 0.10 R_sp : u_min = 1.000 ; U(u_min) - U(0) = -2.83e-13 ; rho s2 = 1.80e-14 ; spring = 2.70e-13 ; G0 = 8.50e-14 Pa
+  M200 = 1e10, r = 0.30 R_sp : u_min = 0.000 ; U(u_min) - U(0) = +0.00e+00 ; rho s2 = 8.10e-16 ; spring = 1.21e-14 ; G0 = 9.48e-15 Pa
+  M200 = 1e10, r = 0.60 R_sp : u_min = 0.000 ; U(u_min) - U(0) = +0.00e+00 ; rho s2 = 8.40e-17 ; spring = 1.26e-15 ; G0 = 2.37e-15 Pa
+  M200 = 1e10, r = 0.95 R_sp : u_min = 0.000 ; U(u_min) - U(0) = +0.00e+00 ; rho s2 = 1.72e-17 ; spring = 2.59e-16 ; G0 = 9.47e-16 Pa
+  M200 = 1e12, r = 0.03 R_sp : u_min = 0.738 ; U(u_min) - U(0) = -2.83e-11 ; rho s2 = 1.84e-12 ; spring = 2.75e-11 ; G0 = 4.13e-12 Pa
+  M200 = 1e12, r = 0.10 R_sp : u_min = 0.715 ; U(u_min) - U(0) = -4.05e-12 ; rho s2 = 2.79e-13 ; spring = 4.18e-12 ; G0 = 3.80e-13 Pa
+  M200 = 1e12, r = 0.30 R_sp : u_min = 1.000 ; U(u_min) - U(0) = -2.34e-13 ; rho s2 = 1.75e-14 ; spring = 2.63e-13 ; G0 = 4.26e-14 Pa
+  M200 = 1e12, r = 0.60 R_sp : u_min = 1.000 ; U(u_min) - U(0) = -1.41e-15 ; rho s2 = 2.08e-15 ; spring = 3.11e-14 ; G0 = 1.07e-14 Pa
+  M200 = 1e12, r = 0.95 R_sp : u_min = 0.000 ; U(u_min) - U(0) = +0.00e+00 ; rho s2 = 4.53e-16 ; spring = 6.79e-15 ; G0 = 4.26e-15 Pa
+  M200 = 1e13, r = 0.03 R_sp : u_min = 0.708 ; U(u_min) - U(0) = -8.33e-11 ; rho s2 = 5.59e-12 ; spring = 8.39e-11 ; G0 = 8.63e-12 Pa
+  M200 = 1e13, r = 0.10 R_sp : u_min = 0.690 ; U(u_min) - U(0) = -1.51e-11 ; rho s2 = 1.06e-12 ; spring = 1.59e-11 ; G0 = 7.99e-13 Pa
+  M200 = 1e13, r = 0.30 R_sp : u_min = 0.725 ; U(u_min) - U(0) = -1.11e-12 ; rho s2 = 8.05e-14 ; spring = 1.21e-12 ; G0 = 8.98e-14 Pa
+  M200 = 1e13, r = 0.60 R_sp : u_min = 1.000 ; U(u_min) - U(0) = -1.21e-13 ; rho s2 = 1.03e-14 ; spring = 1.55e-13 ; G0 = 2.25e-14 Pa
+  M200 = 1e13, r = 0.95 R_sp : u_min = 1.000 ; U(u_min) - U(0) = -3.13e-15 ; rho s2 = 2.34e-15 ; spring = 3.51e-14 ; G0 = 8.99e-15 Pa

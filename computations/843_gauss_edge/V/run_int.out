@@ -1,13 +1,13 @@
-lecture du bord : int
+edge reading : int
 
-=== PARTIE B ===
+=== PART B ===
 D1 logMgal=10.69: R200 = 222.5 kpc, R_G = 17.5 kpc (R_G/R200 = 0.0787), b_ST = 0.9273; pts > R_G : 15/15
 D2 logMgal=10.69: R200 = 222.5 kpc, R_G = 17.5 kpc (R_G/R200 = 0.0787), b_ST = 0.9273; pts > R_G : 15/15
-D3 tranche 1 (logM*=9.4): R200 = 112.7 kpc, R_G = 6.9 kpc (R_G/R200 = 0.0612), b_ST = 0.8077; pts > R_G : 15/15
-D3 tranche 2 (logM*=10.45): R200 = 193.4 kpc, R_G = 24.3 kpc (R_G/R200 = 0.1258), b_ST = 0.8948; pts > R_G : 15/15
-D3 tranche 3 (logM*=10.7): R200 = 267.2 kpc, R_G = 12.6 kpc (R_G/R200 = 0.0473), b_ST = 0.9783; pts > R_G : 15/15
-D3 tranche 4 (logM*=10.9): R200 = 384.3 kpc, R_G = 0.5 kpc (R_G/R200 = 0.0013), b_ST = 1.1196; pts > R_G : 15/15
- principal : f_sat sur le modele total (R > 0,3 Mpc)
+D3 bin 1 (logM*=9.4): R200 = 112.7 kpc, R_G = 6.9 kpc (R_G/R200 = 0.0612), b_ST = 0.8077; pts > R_G : 15/15
+D3 bin 2 (logM*=10.45): R200 = 193.4 kpc, R_G = 24.3 kpc (R_G/R200 = 0.1258), b_ST = 0.8948; pts > R_G : 15/15
+D3 bin 3 (logM*=10.7): R200 = 267.2 kpc, R_G = 12.6 kpc (R_G/R200 = 0.0473), b_ST = 0.9783; pts > R_G : 15/15
+D3 bin 4 (logM*=10.9): R200 = 384.3 kpc, R_G = 0.5 kpc (R_G/R200 = 0.0013), b_ST = 1.1196; pts > R_G : 15/15
+ main : f_sat on the total model (R > 0.3 Mpc)
   D1 entier  bST | G(1)=   20.51 L(1)=   20.70 Lam(1)=   20.51 | G(1,3)=   16.90 L(1,3)=   27.92 Lam(1,3)=   16.90 | G1-L1=   -0.19 G13-L1=   -3.80 G13-L13=  -11.02
   D1 entier  b0  | G(1)=   24.58 L(1)=   18.61 Lam(1)=   24.58 | G(1,3)=   20.14 L(1,3)=   20.73 Lam(1,3)=   20.14 | G1-L1=   +5.97 G13-L1=   +1.53 G13-L13=   -0.59
   D2 entier  bST | G(1)=  291.64 L(1)=  105.78 Lam(1)=  291.64 | G(1,3)=  179.49 L(1,3)=   91.27 Lam(1,3)=  179.49 | G1-L1= +185.86 G13-L1=  +73.72 G13-L13=  +88.22
@@ -18,7 +18,7 @@ D3 tranche 4 (logM*=10.9): R200 = 384.3 kpc, R_G = 0.5 kpc (R_G/R200 = 0.0013), 
   D3 entier  b0  | G(1)=  671.94 L(1)=  258.82 Lam(1)=  671.94 | G(1,3)=  723.13 L(1,3)=  193.76 Lam(1,3)=  723.13 | G1-L1= +413.12 G13-L1= +464.31 G13-L13= +529.37
   D3 R<=0,3  bST | G(1)=  361.87 L(1)=  113.60 Lam(1)=  361.87 | G(1,3)=  361.87 L(1,3)=  113.60 Lam(1,3)=  361.87 | G1-L1= +248.27 G13-L1= +248.27 G13-L13= +248.27
   D3 R<=0,3  b0  | G(1)=  361.24 L(1)=  115.82 Lam(1)=  361.24 | G(1,3)=  361.24 L(1,3)=  115.82 Lam(1,3)=  361.24 | G1-L1= +245.42 G13-L1= +245.42 G13-L13= +245.42
- variante : f_sat sur le seul terme a un halo
+ variant : f_sat on the one-halo term only
   D1 entier  bST | G(1)=   20.51 L(1)=   20.70 Lam(1)=   20.51 | G(1,3)=   17.21 L(1,3)=   25.82 Lam(1,3)=   17.21 | G1-L1=   -0.19 G13-L1=   -3.49 G13-L13=   -8.61
   D1 entier  b0  | G(1)=   24.58 L(1)=   18.61 Lam(1)=   24.58 | G(1,3)=   20.14 L(1,3)=   20.73 Lam(1,3)=   20.14 | G1-L1=   +5.97 G13-L1=   +1.53 G13-L13=   -0.59
   D2 entier  bST | G(1)=  291.64 L(1)=  105.78 Lam(1)=  291.64 | G(1,3)=  198.65 L(1,3)=   78.48 Lam(1,3)=  198.65 | G1-L1= +185.86 G13-L1=  +92.88 G13-L13= +120.17
@@ -36,36 +36,36 @@ D1 logMgal=10.89: R200 = 304.8 kpc, R_G = 10.2 kpc (R_G/R200 = 0.0335), b_ST = 1
   D1 logM=10.89 bST: G(1)=16.48 L(1)=21.38 G-L=-4.91 ; G(1,3)=18.85 L(1,3)=29.82 G13-L1=-2.53 G13-L13=-10.97
   D1 logM=10.89 b0: G(1)=18.15 L(1)=18.61 G-L=-0.46 ; G(1,3)=17.43 L(1,3)=20.73 G13-L1=-1.18 G13-L13=-3.30
 
-=== PARTIE C ===
- M_b dernier: points dans R_G = 2964/3391 = 87.408 % (galaxies sans bord comptees dedans : 59 gal., 1124 pts) ; sans bord comptees dehors : 54.261 % ; galaxies avec un point hors R_G : 66/175
-   sans bord : DDO161 (logMb 9.43, in/out +1/+1); DDO170 (logMb 9.32, in/out +1/+1); ESO079-G014 (logMb 10.56, in/out +1/+1); ESO116-G012 (logMb 9.71, in/out +1/+1); F561-1 (logMb 9.67, in/out +1/+1); F563-1 (logMb 9.84, in/out +1/+1); F563-V2 (logMb 9.74, in/out +1/+1); F565-V2 (logMb 9.27, in/out +1/+1); F568-1 (logMb 10.03, in/out +1/+1); F568-3 (logMb 10.06, in/out +1/+1); F568-V1 (logMb 9.88, in/out +1/+1); F571-V1 (logMb 9.57, in/out +1/+1); F574-1 (logMb 9.80, in/out +1/+1); F579-V1 (logMb 10.04, in/out +1/+1); F583-1 (logMb 9.81, in/out +1/+1); IC2574 (logMb 9.39, in/out +1/+1); NGC0055 (logMb 9.85, in/out +1/+1); NGC0247 (logMb 9.90, in/out +1/+1); NGC0289 (logMb 10.92, in/out +1/+1); NGC1003 (logMb 10.12, in/out +1/+1); NGC2366 (logMb 9.04, in/out +1/+1); NGC2403 (logMb 10.11, in/out +1/+1); NGC3198 (logMb 10.63, in/out +1/+1); NGC3769 (logMb 10.26, in/out +1/+1); NGC3917 (logMb 10.23, in/out +1/+1); NGC3972 (logMb 10.02, in/out +1/+1); NGC4010 (logMb 10.10, in/out +1/+1); NGC4085 (logMb 10.17, in/out +1/+1); NGC4183 (logMb 10.09, in/out +1/+1); NGC4559 (logMb 10.37, in/out +1/+1); NGC5585 (logMb 9.63, in/out +1/+1); NGC6015 (logMb 10.42, in/out +1/+1); NGC6503 (logMb 10.00, in/out +1/+1); UGC00128 (logMb 10.33, in/out +1/+1); UGC00191 (logMb 9.58, in/out +1/+1); UGC00634 (logMb 9.86, in/out +1/+1); UGC00731 (logMb 9.54, in/out +1/+1); UGC01230 (logMb 10.24, in/out +1/+1); UGC03580 (logMb 10.18, in/out +1/+1); UGC04278 (logMb 9.51, in/out +1/+1); UGC04499 (logMb 9.48, in/out +1/+1); UGC05005 (logMb 10.09, in/out +1/+1); UGC05716 (logMb 9.40, in/out +1/+1); UGC05750 (logMb 9.96, in/out +1/+1); UGC05829 (logMb 9.35, in/out +1/+1); UGC05999 (logMb 10.02, in/out +1/+1); UGC06446 (logMb 9.50, in/out +1/+1); UGC06917 (logMb 9.89, in/out +1/+1); UGC06930 (logMb 10.05, in/out +1/+1); UGC06983 (logMb 9.94, in/out +1/+1); UGC07125 (logMb 9.82, in/out +1/+1); UGC07524 (logMb 9.68, in/out +1/+1); UGC08699 (logMb 10.56, in/out +1/+1); UGC09037 (logMb 10.80, in/out +1/+1); UGC10310 (logMb 9.45, in/out +1/+1); UGC11557 (logMb 10.02, in/out +1/+1); UGC11820 (logMb 9.71, in/out +1/+1); UGC12632 (logMb 9.52, in/out +1/+1); UGC12732 (logMb 9.88, in/out +1/+1)
-   pires Rmax/R_G :
-     UGC05253     Rmax/R_G=20.978 Rmax=53.3 R_G=2.5 kpc logMb=11.12 logM*=10.93 logM200=12.86 R_G/R200=0.006 hors=53/73
-     NGC5055      Rmax/R_G=8.011 Rmax=54.6 R_G=6.8 kpc logMb=10.99 logM*=10.88 logM200=12.74 R_G/R200=0.018 hors=19/28
-     NGC2998      Rmax/R_G=4.839 Rmax=42.3 R_G=8.7 kpc logMb=11.09 logM*=10.88 logM200=12.72 R_G/R200=0.024 hors=7/13
-     UGC06614     Rmax/R_G=4.070 Rmax=64.6 R_G=15.9 kpc logMb=11.12 logM*=10.79 logM200=12.52 R_G/R200=0.050 hors=6/13
-     UGC12506     Rmax/R_G=3.631 Rmax=50.0 R_G=13.8 kpc logMb=11.20 logM*=10.84 logM200=12.64 R_G/R200=0.040 hors=23/31
-     NGC5033      Rmax/R_G=3.510 Rmax=44.6 R_G=12.7 kpc logMb=10.91 logM*=10.74 logM200=12.40 R_G/R200=0.044 hors=14/22
-     UGC03205     Rmax/R_G=3.448 Rmax=40.0 R_G=11.6 kpc logMb=10.90 logM*=10.75 logM200=12.43 R_G/R200=0.040 hors=19/48
-     D564-8       Rmax/R_G=3.383 Rmax=3.1 R_G=0.9 kpc logMb=7.75 logM*=7.22 logM200=10.24 R_G/R200=0.017 hors=5/6
-     NGC2683      Rmax/R_G=2.630 Rmax=34.6 R_G=13.2 kpc logMb=10.64 logM*=10.60 logM200=12.11 R_G/R200=0.057 hors=7/11
-     UGC06787     Rmax/R_G=2.576 Rmax=37.2 R_G=14.4 kpc logMb=10.85 logM*=10.69 logM200=12.29 R_G/R200=0.055 hors=18/71
-     UGC02916     Rmax/R_G=2.528 Rmax=38.0 R_G=15.0 kpc logMb=11.10 logM*=10.79 logM200=12.52 R_G/R200=0.048 hors=8/43
-     NGC4157      Rmax/R_G=2.527 Rmax=29.6 R_G=11.7 kpc logMb=10.83 logM*=10.72 logM200=12.35 R_G/R200=0.042 hors=11/17
-   R_G/R200 SPARC : min 0.006 mediane 0.070 max 26.326
- M_b max: points dans R_G = 2990/3391 = 88.175 % (galaxies sans bord comptees dedans : 59 gal., 1124 pts) ; sans bord comptees dehors : 55.028 % ; galaxies avec un point hors R_G : 63/175
-   sans bord : DDO161 (logMb 9.47, in/out +1/+1); DDO170 (logMb 9.33, in/out +1/+1); ESO079-G014 (logMb 10.56, in/out +1/+1); ESO116-G012 (logMb 9.72, in/out +1/+1); F561-1 (logMb 9.67, in/out +1/+1); F563-1 (logMb 9.84, in/out +1/+1); F563-V2 (logMb 9.74, in/out +1/+1); F565-V2 (logMb 9.27, in/out +1/+1); F568-1 (logMb 10.03, in/out +1/+1); F568-3 (logMb 10.06, in/out +1/+1); F568-V1 (logMb 9.88, in/out +1/+1); F571-V1 (logMb 9.57, in/out +1/+1); F574-1 (logMb 9.80, in/out +1/+1); F579-V1 (logMb 10.04, in/out +1/+1); F583-1 (logMb 9.81, in/out +1/+1); IC2574 (logMb 9.39, in/out +1/+1); NGC0055 (logMb 9.85, in/out +1/+1); NGC0247 (logMb 9.91, in/out +1/+1); NGC0289 (logMb 10.96, in/out +1/+1); NGC1003 (logMb 10.12, in/out +1/+1); NGC2366 (logMb 9.04, in/out +1/+1); NGC2403 (logMb 10.11, in/out +1/+1); NGC3198 (logMb 10.63, in/out +1/+1); NGC3769 (logMb 10.26, in/out +1/+1); NGC3917 (logMb 10.24, in/out +1/+1); NGC3972 (logMb 10.02, in/out +1/+1); NGC4010 (logMb 10.10, in/out +1/+1); NGC4085 (logMb 10.17, in/out +1/+1); NGC4183 (logMb 10.09, in/out +1/+1); NGC4559 (logMb 10.37, in/out +1/+1); NGC5585 (logMb 9.63, in/out +1/+1); NGC6015 (logMb 10.47, in/out +1/+1); NGC6503 (logMb 10.00, in/out +1/+1); UGC00128 (logMb 10.37, in/out +1/+1); UGC00191 (logMb 9.58, in/out +1/+1); UGC00634 (logMb 9.86, in/out +1/+1); UGC00731 (logMb 9.54, in/out +1/+1); UGC01230 (logMb 10.27, in/out +1/+1); UGC03580 (logMb 10.19, in/out +1/+1); UGC04278 (logMb 9.51, in/out +1/+1); UGC04499 (logMb 9.48, in/out +1/+1); UGC05005 (logMb 10.09, in/out +1/+1); UGC05716 (logMb 9.40, in/out +1/+1); UGC05750 (logMb 9.96, in/out +1/+1); UGC05829 (logMb 9.35, in/out +1/+1); UGC05999 (logMb 10.02, in/out +1/+1); UGC06446 (logMb 9.50, in/out +1/+1); UGC06917 (logMb 9.89, in/out +1/+1); UGC06930 (logMb 10.07, in/out +1/+1); UGC06983 (logMb 9.94, in/out +1/+1); UGC07125 (logMb 9.88, in/out +1/+1); UGC07524 (logMb 9.68, in/out +1/+1); UGC08699 (logMb 10.57, in/out +1/+1); UGC09037 (logMb 10.80, in/out +1/+1); UGC10310 (logMb 9.45, in/out +1/+1); UGC11557 (logMb 10.02, in/out +1/+1); UGC11820 (logMb 9.71, in/out +1/+1); UGC12632 (logMb 9.52, in/out +1/+1); UGC12732 (logMb 9.88, in/out +1/+1)
-   pires Rmax/R_G :
-     UGC05253     Rmax/R_G=20.978 Rmax=53.3 R_G=2.5 kpc logMb=11.12 logM*=10.93 logM200=12.86 R_G/R200=0.006 hors=53/73
-     NGC5055      Rmax/R_G=7.940 Rmax=54.6 R_G=6.9 kpc logMb=11.00 logM*=10.88 logM200=12.74 R_G/R200=0.018 hors=19/28
-     NGC2998      Rmax/R_G=4.839 Rmax=42.3 R_G=8.7 kpc logMb=11.09 logM*=10.88 logM200=12.72 R_G/R200=0.024 hors=7/13
-     UGC06614     Rmax/R_G=4.070 Rmax=64.6 R_G=15.9 kpc logMb=11.12 logM*=10.79 logM200=12.52 R_G/R200=0.050 hors=6/13
-     UGC12506     Rmax/R_G=3.631 Rmax=50.0 R_G=13.8 kpc logMb=11.20 logM*=10.84 logM200=12.64 R_G/R200=0.040 hors=23/31
-     D564-8       Rmax/R_G=3.383 Rmax=3.1 R_G=0.9 kpc logMb=7.75 logM*=7.22 logM200=10.24 R_G/R200=0.017 hors=5/6
-     NGC5033      Rmax/R_G=3.335 Rmax=44.6 R_G=13.4 kpc logMb=10.93 logM*=10.74 logM200=12.40 R_G/R200=0.047 hors=14/22
-     UGC03205     Rmax/R_G=3.240 Rmax=40.0 R_G=12.4 kpc logMb=10.93 logM*=10.75 logM200=12.43 R_G/R200=0.042 hors=18/48
-     UGC06787     Rmax/R_G=2.529 Rmax=37.2 R_G=14.7 kpc logMb=10.86 logM*=10.69 logM200=12.29 R_G/R200=0.056 hors=18/71
-     UGC02916     Rmax/R_G=2.528 Rmax=38.0 R_G=15.0 kpc logMb=11.10 logM*=10.79 logM200=12.52 R_G/R200=0.048 hors=8/43
-     D512-2       Rmax/R_G=2.420 Rmax=3.8 R_G=1.6 kpc logMb=8.38 logM*=8.21 logM200=10.66 R_G/R200=0.021 hors=3/4
-     NGC4157      Rmax/R_G=2.405 Rmax=29.6 R_G=12.3 kpc logMb=10.85 logM*=10.72 logM200=12.35 R_G/R200=0.044 hors=10/17
-   R_G/R200 SPARC : min 0.006 mediane 0.074 max 26.011
+=== PART C ===
+ M_b last: points within R_G = 2964/3391 = 87.408 % (edgeless galaxies counted inside : 59 gal., 1124 pts) ; edgeless counted outside : 54.261 % ; galaxies with one point outside R_G : 66/175
+   edgeless : DDO161 (logMb 9.43, in/out +1/+1); DDO170 (logMb 9.32, in/out +1/+1); ESO079-G014 (logMb 10.56, in/out +1/+1); ESO116-G012 (logMb 9.71, in/out +1/+1); F561-1 (logMb 9.67, in/out +1/+1); F563-1 (logMb 9.84, in/out +1/+1); F563-V2 (logMb 9.74, in/out +1/+1); F565-V2 (logMb 9.27, in/out +1/+1); F568-1 (logMb 10.03, in/out +1/+1); F568-3 (logMb 10.06, in/out +1/+1); F568-V1 (logMb 9.88, in/out +1/+1); F571-V1 (logMb 9.57, in/out +1/+1); F574-1 (logMb 9.80, in/out +1/+1); F579-V1 (logMb 10.04, in/out +1/+1); F583-1 (logMb 9.81, in/out +1/+1); IC2574 (logMb 9.39, in/out +1/+1); NGC0055 (logMb 9.85, in/out +1/+1); NGC0247 (logMb 9.90, in/out +1/+1); NGC0289 (logMb 10.92, in/out +1/+1); NGC1003 (logMb 10.12, in/out +1/+1); NGC2366 (logMb 9.04, in/out +1/+1); NGC2403 (logMb 10.11, in/out +1/+1); NGC3198 (logMb 10.63, in/out +1/+1); NGC3769 (logMb 10.26, in/out +1/+1); NGC3917 (logMb 10.23, in/out +1/+1); NGC3972 (logMb 10.02, in/out +1/+1); NGC4010 (logMb 10.10, in/out +1/+1); NGC4085 (logMb 10.17, in/out +1/+1); NGC4183 (logMb 10.09, in/out +1/+1); NGC4559 (logMb 10.37, in/out +1/+1); NGC5585 (logMb 9.63, in/out +1/+1); NGC6015 (logMb 10.42, in/out +1/+1); NGC6503 (logMb 10.00, in/out +1/+1); UGC00128 (logMb 10.33, in/out +1/+1); UGC00191 (logMb 9.58, in/out +1/+1); UGC00634 (logMb 9.86, in/out +1/+1); UGC00731 (logMb 9.54, in/out +1/+1); UGC01230 (logMb 10.24, in/out +1/+1); UGC03580 (logMb 10.18, in/out +1/+1); UGC04278 (logMb 9.51, in/out +1/+1); UGC04499 (logMb 9.48, in/out +1/+1); UGC05005 (logMb 10.09, in/out +1/+1); UGC05716 (logMb 9.40, in/out +1/+1); UGC05750 (logMb 9.96, in/out +1/+1); UGC05829 (logMb 9.35, in/out +1/+1); UGC05999 (logMb 10.02, in/out +1/+1); UGC06446 (logMb 9.50, in/out +1/+1); UGC06917 (logMb 9.89, in/out +1/+1); UGC06930 (logMb 10.05, in/out +1/+1); UGC06983 (logMb 9.94, in/out +1/+1); UGC07125 (logMb 9.82, in/out +1/+1); UGC07524 (logMb 9.68, in/out +1/+1); UGC08699 (logMb 10.56, in/out +1/+1); UGC09037 (logMb 10.80, in/out +1/+1); UGC10310 (logMb 9.45, in/out +1/+1); UGC11557 (logMb 10.02, in/out +1/+1); UGC11820 (logMb 9.71, in/out +1/+1); UGC12632 (logMb 9.52, in/out +1/+1); UGC12732 (logMb 9.88, in/out +1/+1)
+   worst Rmax/R_G :
+     UGC05253     Rmax/R_G=20.978 Rmax=53.3 R_G=2.5 kpc logMb=11.12 logM*=10.93 logM200=12.86 R_G/R200=0.006 outside=53/73
+     NGC5055      Rmax/R_G=8.011 Rmax=54.6 R_G=6.8 kpc logMb=10.99 logM*=10.88 logM200=12.74 R_G/R200=0.018 outside=19/28
+     NGC2998      Rmax/R_G=4.839 Rmax=42.3 R_G=8.7 kpc logMb=11.09 logM*=10.88 logM200=12.72 R_G/R200=0.024 outside=7/13
+     UGC06614     Rmax/R_G=4.070 Rmax=64.6 R_G=15.9 kpc logMb=11.12 logM*=10.79 logM200=12.52 R_G/R200=0.050 outside=6/13
+     UGC12506     Rmax/R_G=3.631 Rmax=50.0 R_G=13.8 kpc logMb=11.20 logM*=10.84 logM200=12.64 R_G/R200=0.040 outside=23/31
+     NGC5033      Rmax/R_G=3.510 Rmax=44.6 R_G=12.7 kpc logMb=10.91 logM*=10.74 logM200=12.40 R_G/R200=0.044 outside=14/22
+     UGC03205     Rmax/R_G=3.448 Rmax=40.0 R_G=11.6 kpc logMb=10.90 logM*=10.75 logM200=12.43 R_G/R200=0.040 outside=19/48
+     D564-8       Rmax/R_G=3.383 Rmax=3.1 R_G=0.9 kpc logMb=7.75 logM*=7.22 logM200=10.24 R_G/R200=0.017 outside=5/6
+     NGC2683      Rmax/R_G=2.630 Rmax=34.6 R_G=13.2 kpc logMb=10.64 logM*=10.60 logM200=12.11 R_G/R200=0.057 outside=7/11
+     UGC06787     Rmax/R_G=2.576 Rmax=37.2 R_G=14.4 kpc logMb=10.85 logM*=10.69 logM200=12.29 R_G/R200=0.055 outside=18/71
+     UGC02916     Rmax/R_G=2.528 Rmax=38.0 R_G=15.0 kpc logMb=11.10 logM*=10.79 logM200=12.52 R_G/R200=0.048 outside=8/43
+     NGC4157      Rmax/R_G=2.527 Rmax=29.6 R_G=11.7 kpc logMb=10.83 logM*=10.72 logM200=12.35 R_G/R200=0.042 outside=11/17
+   R_G/R200 SPARC : min 0.006 median 0.070 max 26.326
+ M_b max: points within R_G = 2990/3391 = 88.175 % (edgeless galaxies counted inside : 59 gal., 1124 pts) ; edgeless counted outside : 55.028 % ; galaxies with one point outside R_G : 63/175
+   edgeless : DDO161 (logMb 9.47, in/out +1/+1); DDO170 (logMb 9.33, in/out +1/+1); ESO079-G014 (logMb 10.56, in/out +1/+1); ESO116-G012 (logMb 9.72, in/out +1/+1); F561-1 (logMb 9.67, in/out +1/+1); F563-1 (logMb 9.84, in/out +1/+1); F563-V2 (logMb 9.74, in/out +1/+1); F565-V2 (logMb 9.27, in/out +1/+1); F568-1 (logMb 10.03, in/out +1/+1); F568-3 (logMb 10.06, in/out +1/+1); F568-V1 (logMb 9.88, in/out +1/+1); F571-V1 (logMb 9.57, in/out +1/+1); F574-1 (logMb 9.80, in/out +1/+1); F579-V1 (logMb 10.04, in/out +1/+1); F583-1 (logMb 9.81, in/out +1/+1); IC2574 (logMb 9.39, in/out +1/+1); NGC0055 (logMb 9.85, in/out +1/+1); NGC0247 (logMb 9.91, in/out +1/+1); NGC0289 (logMb 10.96, in/out +1/+1); NGC1003 (logMb 10.12, in/out +1/+1); NGC2366 (logMb 9.04, in/out +1/+1); NGC2403 (logMb 10.11, in/out +1/+1); NGC3198 (logMb 10.63, in/out +1/+1); NGC3769 (logMb 10.26, in/out +1/+1); NGC3917 (logMb 10.24, in/out +1/+1); NGC3972 (logMb 10.02, in/out +1/+1); NGC4010 (logMb 10.10, in/out +1/+1); NGC4085 (logMb 10.17, in/out +1/+1); NGC4183 (logMb 10.09, in/out +1/+1); NGC4559 (logMb 10.37, in/out +1/+1); NGC5585 (logMb 9.63, in/out +1/+1); NGC6015 (logMb 10.47, in/out +1/+1); NGC6503 (logMb 10.00, in/out +1/+1); UGC00128 (logMb 10.37, in/out +1/+1); UGC00191 (logMb 9.58, in/out +1/+1); UGC00634 (logMb 9.86, in/out +1/+1); UGC00731 (logMb 9.54, in/out +1/+1); UGC01230 (logMb 10.27, in/out +1/+1); UGC03580 (logMb 10.19, in/out +1/+1); UGC04278 (logMb 9.51, in/out +1/+1); UGC04499 (logMb 9.48, in/out +1/+1); UGC05005 (logMb 10.09, in/out +1/+1); UGC05716 (logMb 9.40, in/out +1/+1); UGC05750 (logMb 9.96, in/out +1/+1); UGC05829 (logMb 9.35, in/out +1/+1); UGC05999 (logMb 10.02, in/out +1/+1); UGC06446 (logMb 9.50, in/out +1/+1); UGC06917 (logMb 9.89, in/out +1/+1); UGC06930 (logMb 10.07, in/out +1/+1); UGC06983 (logMb 9.94, in/out +1/+1); UGC07125 (logMb 9.88, in/out +1/+1); UGC07524 (logMb 9.68, in/out +1/+1); UGC08699 (logMb 10.57, in/out +1/+1); UGC09037 (logMb 10.80, in/out +1/+1); UGC10310 (logMb 9.45, in/out +1/+1); UGC11557 (logMb 10.02, in/out +1/+1); UGC11820 (logMb 9.71, in/out +1/+1); UGC12632 (logMb 9.52, in/out +1/+1); UGC12732 (logMb 9.88, in/out +1/+1)
+   worst Rmax/R_G :
+     UGC05253     Rmax/R_G=20.978 Rmax=53.3 R_G=2.5 kpc logMb=11.12 logM*=10.93 logM200=12.86 R_G/R200=0.006 outside=53/73
+     NGC5055      Rmax/R_G=7.940 Rmax=54.6 R_G=6.9 kpc logMb=11.00 logM*=10.88 logM200=12.74 R_G/R200=0.018 outside=19/28
+     NGC2998      Rmax/R_G=4.839 Rmax=42.3 R_G=8.7 kpc logMb=11.09 logM*=10.88 logM200=12.72 R_G/R200=0.024 outside=7/13
+     UGC06614     Rmax/R_G=4.070 Rmax=64.6 R_G=15.9 kpc logMb=11.12 logM*=10.79 logM200=12.52 R_G/R200=0.050 outside=6/13
+     UGC12506     Rmax/R_G=3.631 Rmax=50.0 R_G=13.8 kpc logMb=11.20 logM*=10.84 logM200=12.64 R_G/R200=0.040 outside=23/31
+     D564-8       Rmax/R_G=3.383 Rmax=3.1 R_G=0.9 kpc logMb=7.75 logM*=7.22 logM200=10.24 R_G/R200=0.017 outside=5/6
+     NGC5033      Rmax/R_G=3.335 Rmax=44.6 R_G=13.4 kpc logMb=10.93 logM*=10.74 logM200=12.40 R_G/R200=0.047 outside=14/22
+     UGC03205     Rmax/R_G=3.240 Rmax=40.0 R_G=12.4 kpc logMb=10.93 logM*=10.75 logM200=12.43 R_G/R200=0.042 outside=18/48
+     UGC06787     Rmax/R_G=2.529 Rmax=37.2 R_G=14.7 kpc logMb=10.86 logM*=10.69 logM200=12.29 R_G/R200=0.056 outside=18/71
+     UGC02916     Rmax/R_G=2.528 Rmax=38.0 R_G=15.0 kpc logMb=11.10 logM*=10.79 logM200=12.52 R_G/R200=0.048 outside=8/43
+     D512-2       Rmax/R_G=2.420 Rmax=3.8 R_G=1.6 kpc logMb=8.38 logM*=8.21 logM200=10.66 R_G/R200=0.021 outside=3/4
+     NGC4157      Rmax/R_G=2.405 Rmax=29.6 R_G=12.3 kpc logMb=10.85 logM*=10.72 logM200=12.35 R_G/R200=0.044 outside=10/17
+   R_G/R200 SPARC : min 0.006 median 0.074 max 26.011

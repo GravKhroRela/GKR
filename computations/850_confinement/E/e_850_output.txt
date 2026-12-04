@@ -1,41 +1,41 @@
 W0p = 3.625e-14 Pa ; A_pol = 1.100e-09 Pa
 
 Forme F0
-  M200 = 1e10 : R_sp = 1.82 R200 ; bord r_e =   0.13 R200 =  0.07 R_sp -> (a) non ; r <= 0,15 R200 souple : NON
-  M200 = 1e11 : R_sp = 1.83 R200 ; bord r_e =   0.06 R200 =  0.03 R_sp -> (a) non ; r <= 0,15 R200 souple : NON
-  M200 = 1e12 : R_sp = 1.85 R200 ; bord r_e =   0.05 R200 =  0.02 R_sp -> (a) non ; r <= 0,15 R200 souple : NON
-  M200 = 1e13 : R_sp = 1.86 R200 ; bord r_e =   0.02 R200 =  0.01 R_sp -> (a) non ; r <= 0,15 R200 souple : NON
-  -> CONFINE-NON
+  M200 = 1e10 : R_sp = 1.82 R200 ; edge r_e =   0.13 R200 =  0.07 R_sp -> (a) no ; r <= 0.15 R200 soft : NO
+  M200 = 1e11 : R_sp = 1.83 R200 ; edge r_e =   0.06 R200 =  0.03 R_sp -> (a) no ; r <= 0.15 R200 soft : NO
+  M200 = 1e12 : R_sp = 1.85 R200 ; edge r_e =   0.05 R200 =  0.02 R_sp -> (a) no ; r <= 0.15 R200 soft : NO
+  M200 = 1e13 : R_sp = 1.86 R200 ; edge r_e =   0.02 R200 =  0.01 R_sp -> (a) no ; r <= 0.15 R200 soft : NO
+  -> CONFINED-NO
 
 Forme F1
-  M200 = 1e10 : R_sp = 1.82 R200 ; bord r_e =   3.34 R200 =  1.84 R_sp -> (a) non ; r <= 0,15 R200 souple : oui
-  M200 = 1e11 : R_sp = 1.83 R200 ; bord r_e =  15.52 R200 =  8.47 R_sp -> (a) non ; r <= 0,15 R200 souple : oui
-  M200 = 1e12 : R_sp = 1.85 R200 ; bord r_e =  20.00 R200 = 10.83 R_sp -> (a) non ; r <= 0,15 R200 souple : oui
-  M200 = 1e13 : R_sp = 1.86 R200 ; bord r_e =  20.00 R200 = 10.73 R_sp -> (a) non ; r <= 0,15 R200 souple : oui
-  -> CONFINE-NON
+  M200 = 1e10 : R_sp = 1.82 R200 ; edge r_e =   3.34 R200 =  1.84 R_sp -> (a) no ; r <= 0.15 R200 soft : yes
+  M200 = 1e11 : R_sp = 1.83 R200 ; edge r_e =  15.52 R200 =  8.47 R_sp -> (a) no ; r <= 0.15 R200 soft : yes
+  M200 = 1e12 : R_sp = 1.85 R200 ; edge r_e =  20.00 R200 = 10.83 R_sp -> (a) no ; r <= 0.15 R200 soft : yes
+  M200 = 1e13 : R_sp = 1.86 R200 ; edge r_e =  20.00 R200 = 10.73 R_sp -> (a) no ; r <= 0.15 R200 soft : yes
+  -> CONFINED-NO
 
 Forme F2 (eps_b = 3.63e-14 Pa)
-  M200 = 1e10 : R_sp = 1.82 R200 ; bord r_e =   0.38 R200 =  0.21 R_sp -> (a) non ; r <= 0,15 R200 souple : oui
-  M200 = 1e11 : R_sp = 1.83 R200 ; bord r_e =   0.63 R200 =  0.35 R_sp -> (a) non ; r <= 0,15 R200 souple : oui
-  M200 = 1e12 : R_sp = 1.85 R200 ; bord r_e =   1.09 R200 =  0.59 R_sp -> (a) non ; r <= 0,15 R200 souple : oui
-  M200 = 1e13 : R_sp = 1.86 R200 ; bord r_e =   1.66 R200 =  0.89 R_sp -> (a) oui ; r <= 0,15 R200 souple : oui
-  -> CONFINE-NON
+  M200 = 1e10 : R_sp = 1.82 R200 ; edge r_e =   0.38 R200 =  0.21 R_sp -> (a) no ; r <= 0.15 R200 soft : yes
+  M200 = 1e11 : R_sp = 1.83 R200 ; edge r_e =   0.63 R200 =  0.35 R_sp -> (a) no ; r <= 0.15 R200 soft : yes
+  M200 = 1e12 : R_sp = 1.85 R200 ; edge r_e =   1.09 R200 =  0.59 R_sp -> (a) no ; r <= 0.15 R200 soft : yes
+  M200 = 1e13 : R_sp = 1.86 R200 ; edge r_e =   1.66 R200 =  0.89 R_sp -> (a) yes ; r <= 0.15 R200 soft : yes
+  -> CONFINED-NO
 
 Forme F2/3 (eps_b = 1.21e-14 Pa)
-  M200 = 1e10 : R_sp = 1.82 R200 ; bord r_e =   0.59 R200 =  0.33 R_sp -> (a) non ; r <= 0,15 R200 souple : oui
-  M200 = 1e11 : R_sp = 1.83 R200 ; bord r_e =   0.96 R200 =  0.53 R_sp -> (a) non ; r <= 0,15 R200 souple : oui
-  M200 = 1e12 : R_sp = 1.85 R200 ; bord r_e =   1.64 R200 =  0.89 R_sp -> (a) oui ; r <= 0,15 R200 souple : oui
-  M200 = 1e13 : R_sp = 1.86 R200 ; bord r_e =   1.86 R200 =  1.00 R_sp -> (a) oui ; r <= 0,15 R200 souple : oui
-  -> CONFINE-PARTIEL
+  M200 = 1e10 : R_sp = 1.82 R200 ; edge r_e =   0.59 R200 =  0.33 R_sp -> (a) no ; r <= 0.15 R200 soft : yes
+  M200 = 1e11 : R_sp = 1.83 R200 ; edge r_e =   0.96 R200 =  0.53 R_sp -> (a) no ; r <= 0.15 R200 soft : yes
+  M200 = 1e12 : R_sp = 1.85 R200 ; edge r_e =   1.64 R200 =  0.89 R_sp -> (a) yes ; r <= 0.15 R200 soft : yes
+  M200 = 1e13 : R_sp = 1.86 R200 ; edge r_e =   1.86 R200 =  1.00 R_sp -> (a) yes ; r <= 0.15 R200 soft : yes
+  -> CONFINED-PARTIAL
 
 Forme F2x3 (eps_b = 1.09e-13 Pa)
-  M200 = 1e10 : R_sp = 1.82 R200 ; bord r_e =   0.23 R200 =  0.13 R_sp -> (a) non ; r <= 0,15 R200 souple : oui
-  M200 = 1e11 : R_sp = 1.83 R200 ; bord r_e =   0.41 R200 =  0.22 R_sp -> (a) non ; r <= 0,15 R200 souple : oui
-  M200 = 1e12 : R_sp = 1.85 R200 ; bord r_e =   0.73 R200 =  0.39 R_sp -> (a) non ; r <= 0,15 R200 souple : oui
-  M200 = 1e13 : R_sp = 1.86 R200 ; bord r_e =   1.15 R200 =  0.62 R_sp -> (a) non ; r <= 0,15 R200 souple : oui
-  -> CONFINE-NON
+  M200 = 1e10 : R_sp = 1.82 R200 ; edge r_e =   0.23 R200 =  0.13 R_sp -> (a) no ; r <= 0.15 R200 soft : yes
+  M200 = 1e11 : R_sp = 1.83 R200 ; edge r_e =   0.41 R200 =  0.22 R_sp -> (a) no ; r <= 0.15 R200 soft : yes
+  M200 = 1e12 : R_sp = 1.85 R200 ; edge r_e =   0.73 R200 =  0.39 R_sp -> (a) no ; r <= 0.15 R200 soft : yes
+  M200 = 1e13 : R_sp = 1.86 R200 ; edge r_e =   1.15 R200 =  0.62 R_sp -> (a) no ; r <= 0.15 R200 soft : yes
+  -> CONFINED-NO
 
-Information : amas (forme F2, eps_b = W0p) : souple au centre ?
+Information : clusters (form F2, eps_b = W0p) : soft at the centre ?
   M200 = 1e14, r = 0.1 R200 : bilan F2 = +1.04e-10 Pa ; E_ms = 8.20e-11 Pa
   M200 = 1e14, r = 0.5 R200 : bilan F2 = +5.98e-12 Pa ; E_ms = 5.10e-12 Pa
   M200 = 1e14, r = 1.0 R200 : bilan F2 = +9.15e-13 Pa ; E_ms = 7.20e-13 Pa
@@ -43,7 +43,7 @@ Information : amas (forme F2, eps_b = W0p) : souple au centre ?
   M200 = 1e15, r = 0.5 R200 : bilan F2 = +2.68e-11 Pa ; E_ms = 2.49e-11 Pa
   M200 = 1e15, r = 1.0 R200 : bilan F2 = +4.26e-12 Pa ; E_ms = 3.80e-12 Pa
 
-Ordres de grandeur au bord (M200 = 1e12) :
+Orders of magnitude at the edge (M200 = 1e12) :
   r = 0.5 R_sp : A_pol|G2L| = 2.19e-14 ; E_ms = 3.40e-14 ; 2Ups/r = 1.98e-16 ; W0p = 3.63e-14 Pa
   r = 0.99 R_sp : A_pol|G2L| = 5.60e-15 ; E_ms = 3.43e-15 ; 2Ups/r = 9.99e-17 ; W0p = 3.63e-14 Pa
   r = 1.01 R_sp : A_pol|G2L| = 5.38e-15 ; E_ms = 0.00e+00 ; 2Ups/r = 9.79e-17 ; W0p = 3.63e-14 Pa
