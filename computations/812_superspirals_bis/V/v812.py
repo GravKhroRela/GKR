@@ -144,7 +144,7 @@ def analyse(data, conv="M1", Rfac=1.0, BT=0.2, fen=(4, 8), exclure=()):
             else:
                 cl = "none"
         else:
-            cl = "described by the law" if (loiOK and zL < zF) else "non"
+            cl = "described by the law" if (loiOK and zL < zF) else "no"
         res.append(dict(name=d["name"], V=V, eV=eV, Rd=Rd_kpc, Mb=np.log10(Mb / MSUN),
                         lMs=lMs, VL=VL, VM=VM, lM200M=lM200M, dL=dL, dF=dF, sL=sL, sF=sF,
                         zL=zL, zF=zF, loiOK=loiOK, figOK=figOK, cls=cls, cl=cl,
@@ -164,9 +164,9 @@ def verdict(res):
     # letter : T2 >= 2/3 read as T2/nH >= 2/3 ; T3 >= 9/12 read as T3/nL >= 9/12 ;
     # REFUTED : at least 2 H objects described by the law.
     if T2 / nH >= 2 / 3 - 1e-12 and T1 and T3 / nL >= 0.75 - 1e-12:
-        v = "SOUTENU"
+        v = "SUPPORTED"
     elif nHloi >= 2:
-        v = "REFUTE"
+        v = "REFUTED"
     else:
         raisons = []
         if T2 / nH < 2 / 3 - 1e-12: raisons.append(f"T2={T2}/{nH}")
@@ -182,7 +182,7 @@ def tableau(res, out):
         lmF = f"{r['lmF']:.2f}" if np.isfinite(r["lmF"]) else f"— (borne {r['lmFlo']:.2f})"
         out.write(f"| {r['name']} | {r['V']:.0f} | {r['Rd']:.2f} | {r['Mb']:.3f} | {r['VL']:.1f} | {r['lM200M']:.2f} | {r['VM']:.1f} | "
                   f"{r['dL']:+.3f} | {r['dF']:+.3f} | {r['sL']:.3f} | {r['sF']:.3f} | {r['zL']:.2f} | {r['zF']:.2f} | "
-                  f"{'oui' if r['loiOK'] else 'non'} | {'oui' if r['figOK'] else 'non'} | {r['cls']} | {r['cl']} | {r['issue']} | {lmF} | {r['logMh']:.1f}±{r['elogMh']:.1f} |\n")
+                  f"{'yes' if r['loiOK'] else 'no'} | {'yes' if r['figOK'] else 'no'} | {r['cls']} | {r['cl']} | {r['issue']} | {lmF} | {r['logMh']:.1f}±{r['elogMh']:.1f} |\n")
 
 def controle_chaine(res):
     n = 0; det = []
@@ -253,7 +253,7 @@ def main():
     n, det = controle_chaine(res)
     out.write(f"## Chain check :{n}/15 (threshold 12)\n\n")
     for d in det:
-        out.write(f"- {d[0]} : {d[1]}, log M200F = {d[2]:.2f}, logMh = {d[3]}±{d[4]} → {'OK' if d[5] else 'hors 2σ'}\n")
+        out.write(f"- {d[0]} : {d[1]}, log M200F = {d[2]:.2f}, logMh = {d[3]}±{d[4]} → {'OK' if d[5] else 'outside 2σ'}\n")
     out.write("\n## Robustesse\n\n")
     variantes = [("M2", dict(conv="M2")), ("M3", dict(conv="M3")), ("R×1,4", dict(Rfac=1.4)),
                  ("B/T=0", dict(BT=0.0)), ("B/T=0,4", dict(BT=0.4)), ("window [3;6]", dict(fen=(3, 6))),

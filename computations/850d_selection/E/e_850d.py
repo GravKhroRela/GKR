@@ -44,7 +44,7 @@ for forme in ('F0', 'F2'):
             fs = (w * soft).sum() / w.sum(); fn = (w * nuc).sum() / w.sum()
             nok += fs >= 0.9
             print(f'  f = {f:.0f}, M200 = 1e{l} : preferred soft volume = {fs:5.1%} ; birth possible (U\'\'(0)<0) = {fn:5.1%}')
-        verdict[(forme, f)] = 'VERROU-LEVE' if nok == 4 else ('PARTIEL' if nok >= 2 else 'NO')
+        verdict[(forme, f)] = 'LOCK-LIFTED' if nok == 4 else ('PARTIAL' if nok >= 2 else 'NO')
         print(f'  -> {forme}, f = {f:.0f} : {verdict[(forme, f)]}')
 print('\nT3 : minimum of U(u) for F2 (f = 0)')
 us = np.linspace(0, 1, 401)

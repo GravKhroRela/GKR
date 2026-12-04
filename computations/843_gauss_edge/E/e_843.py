@@ -13,7 +13,7 @@ def RG(Mb, M200):
     idx = np.where(np.sign(v[:-1]) != np.sign(v[1:]))[0]
     if len(idx) == 0: return np.nan, ('M_ph > M everywhere' if v[0] > 0 else 'M_ph < M everywhere')
     i = idx[-1]; return brentq(f, rr_[i], rr_[i + 1]), f'{len(idx)} croisement(s)'
-print('Partie A -- R_G/R200 (M_b = 1,3 M_*)')
+print('Part A -- R_G/R200 (M_b = 1.3 M_*)')
 for lm in (9, 10, 10.5, 11):
     Ms = 10 ** lm * MS; M2 = moster(Ms); r, n = RG(1.3 * Ms, M2)
     print(f'  log M* = {lm} : R_G/R200 = {r/R200of(M2):.3f} ({n}) ; R200 = {R200of(M2)/KPC:.0f} kpc')

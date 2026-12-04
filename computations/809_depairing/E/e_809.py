@@ -45,6 +45,6 @@ for reading in ('fgas_de_Mdyn','fgas_de_Mb'):
     sv=np.array([x[k] for x in S]); fv=np.array([x[k] for x in FF])
     if sense>0: thr=fv.min(); ok=np.sum(sv<thr); marg=np.log10(fv.min()/sv.max())
     else: thr=fv.max(); ok=np.sum(sv>thr); marg=np.log10(sv.min()/fv.max())
-    print(f"  {lab}: S [{sv.min():.3g},{sv.max():.3g}] med {np.median(sv):.3g} ; F [{fv.min():.3g},{fv.max():.3g}] ; marge {marg:+.2f} dex ; N_S,ok={ok}/175")
+    print(f"  {lab}: S [{sv.min():.3g},{sv.max():.3g}] med {np.median(sv):.3g} ; F [{fv.min():.3g},{fv.max():.3g}] ; margin {marg:+.2f} dex ; N_S,ok={ok}/175")
   print("  groups sigma:",sorted(round(x[1]) for x in FF if x[0][0]=='G'))
   nu_s=np.array([x[3] for x in S]); nu_f=np.array([x[3] for x in FF]); print(f"  nu S med {np.median(nu_s):.2f} [{nu_s.min():.2f},{nu_s.max():.2f}] ; F [{nu_f.min():.2f},{nu_f.max():.2f}]")

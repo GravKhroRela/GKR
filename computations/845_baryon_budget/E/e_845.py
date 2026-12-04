@@ -29,7 +29,7 @@ def run2(fr, pente=0.0):
     return r8, f3, f5, ok, EB[0]
 print('constant f_ret :')
 for fr in (0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.4, 0.5, 0.7, 1.0):
-    r8, f3, f5, ok, e0 = run2(fr); print(f'  f_ret = {fr:4.2f} : eps0 {e0:+.3f} ; sigma8 {r8:.3f} ; fsigma8 {f3:.3f} / {f5:.3f} -> {"OK" if ok else "non"}')
+    r8, f3, f5, ok, e0 = run2(fr); print(f'  f_ret = {fr:4.2f} : eps0 {e0:+.3f} ; sigma8 {r8:.3f} ; fsigma8 {f3:.3f} / {f5:.3f} -> {"OK" if ok else "no"}')
 print('f_ret(M) = f12 (M/1e12)^0,3 :')
 for fr in (0.05, 0.1, 0.2, 0.3, 0.5, 1.0):
-    r8, f3, f5, ok, e0 = run2(fr, 0.3); print(f'  f12 = {fr:4.2f} : eps0 {e0:+.3f} ; sigma8 {r8:.3f} ; fsigma8 {f3:.3f} / {f5:.3f} -> {"OK" if ok else "non"}')
+    r8, f3, f5, ok, e0 = run2(fr, 0.3); print(f'  f12 = {fr:4.2f} : eps0 {e0:+.3f} ; sigma8 {r8:.3f} ; fsigma8 {f3:.3f} / {f5:.3f} -> {"OK" if ok else "no"}')

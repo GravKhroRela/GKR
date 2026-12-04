@@ -109,7 +109,7 @@ for var in ('0','bas','2','3'):
         o['rs_'+var]=r_s(Qf(o,var),5.0,o['rmax'],QS[var],n=n)
     rcl=[o['rs_'+var] for o in CL]; rgr=[o['rs_'+var] for o in GR]
     a_ok=max(rcl)<=10; g_all=max(rgr)<=10; Ng30=sum(r>30 for r in rgr)
-    verd='PASSE' if (a_ok and g_all) else ('PARTIEL' if (a_ok and Ng30<=2) else 'ECHOUE')
+    verd='PASSES' if (a_ok and g_all) else ('PARTIAL' if (a_ok and Ng30<=2) else 'FAILS')
     RES[var]=dict(rsmax_cl=max(rcl),rsmax_gr=max(rgr),Ng30=Ng30,verd=verd)
 
 # Q at the bounds (diagnostic)

@@ -45,4 +45,4 @@ for eb, lab in ((W0p, 'W0p'), (W0p / 3, 'W0p/3')):
         zs = np.array(sorted(EB)); es = np.array([EB[z] for z in zs])
         r8, f3, f5 = croiss(zs, es)
         ok = max(abs(r8 - 1), abs(f3 - 1), abs(f5 - 1)) <= 0.10
-        print(f'eps_b = {lab:6s} f_ret = {fr} : eps_bar(z=0) = {EB[0]:+.3f} ; sigma8/LCDM = {r8:.3f} ; fsigma8 z=0,3 : {f3:.3f} ; z=0,5 : {f5:.3f} -> {"OK" if ok else "ECHEC"}')
+        print(f'eps_b = {lab:6s} f_ret = {fr} : eps_bar(z=0) = {EB[0]:+.3f} ; sigma8/LCDM = {r8:.3f} ; fsigma8 z=0,3 : {f3:.3f} ; z=0,5 : {f5:.3f} -> {"OK" if ok else "FAIL"}')

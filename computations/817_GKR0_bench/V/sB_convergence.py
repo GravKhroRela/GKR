@@ -3,7 +3,7 @@ import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
 from base817 import *
-from sB_tenue import run
+from sB_robustness import run
 F5 = dict(np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fits_Ud0.5.npz')))
 for n in (4000, 16000):
     P = run(F5, npt=n)

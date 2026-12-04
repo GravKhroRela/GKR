@@ -2,7 +2,7 @@
 # with and without the gradient term of the spring (coefficient 1 + kappa f(k)^2, l_f = 5 lambda_C, frozen phase).
 import numpy as np
 from scipy.integrate import solve_ivp
-from primordial_fond import fond, gV, tosc
+from primordial_background import fond, gV, tosc
 kap=10.0; lf=5.0
 def jac(psi,A,h=1e-7):
     Jm=np.zeros((2,2))
@@ -32,4 +32,4 @@ if __name__=='__main__':
         sols=[fond(A,th,tend=200.0) for th in phases]
         for r in (False,True):
             a=np.array([[amplification(s,A,k,r) for k in ks] for s in sols])
-            print(f"A={A} spring={'oui' if r else 'non'} : ln(amplification) max = {a.max():.2f} ; per k : {np.round(a.max(0),2).tolist()}")
+            print(f"A={A} spring={'yes' if r else 'no'} : ln(amplification) max = {a.max():.2f} ; per k : {np.round(a.max(0),2).tolist()}")

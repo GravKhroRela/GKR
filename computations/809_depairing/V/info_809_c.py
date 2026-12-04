@@ -1,7 +1,7 @@
 # information 809c-V : excluded groups, infinite Jeans bound, margins
 import numpy as np
 __file__='computations/809_depairing/V/calc_809_c.py'
-src=open(__file__).read().split('# ---------------- critere')[0]
+src=open(__file__).read().split('# ---------------- criterion')[0]
 exec(src)
 for r in ctl:
     if not r['fig']:

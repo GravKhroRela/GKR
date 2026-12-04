@@ -93,10 +93,10 @@ def verdict(res):
     T3 = sum(cl[m['nom']] == 'described by the law' for m in L)
     nHloi = sum(cl[m['nom']] == 'described by the law' for m in Hh)
     nH = len(Hh)
-    if nH and T2 >= 2 and T1 and T3 >= 0.75 * len(L): v = 'SOUTENU'
-    elif nHloi >= 2: v = 'REFUTE'
+    if nH and T2 >= 2 and T1 and T3 >= 0.75 * len(L): v = 'SUPPORTED'
+    elif nHloi >= 2: v = 'REFUTED'
     else: v = 'NOT SUPPORTED'
-    return dict(moy=moy, err=err, T1=T1, T2=T2, nH=nH, T3=T3, nL=len(L), nHloi=nHloi, v=v, cl=cl)
+    return dict(mean=moy, err=err, T1=T1, T2=T2, nH=nH, T3=T3, nL=len(L), nHloi=nHloi, v=v, cl=cl)
 
 def main():
     gal = lire(sys.argv[1])

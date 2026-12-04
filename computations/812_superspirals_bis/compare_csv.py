@@ -8,5 +8,5 @@ n=0;bad=0
 for k in a:
     for ca,cb in cols:
         n+=1
-        if abs(float(a[k][ca])-float(b[k][cb]))>1e-9: bad+=1; print('ECART',k,ca,a[k][ca],b[k][cb])
+        if abs(float(a[k][ca])-float(b[k][cb]))>1e-9: bad+=1; print('DIFF',k,ca,a[k][ca],b[k][cb])
 print(f"{len(a)} objets, {n} values compared, {bad} gaps ; identical names : {set(a)==set(b)}")

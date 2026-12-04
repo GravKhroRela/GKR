@@ -67,11 +67,11 @@ def e1(Sv,Fv,sens):
         gap=lg(Fv.min())-lg(Sv.max()); nok=int((Sv<Fv.min()).sum()); nok_m=int((lg(Sv)<=lg(Fv.min())-0.05).sum())
     else:               # frozen for small X
         gap=lg(Sv.min())-lg(Fv.max()); nok=int((Sv>Fv.max()).sum()); nok_m=int((lg(Sv)>=lg(Fv.max())+0.05).sum())
-    return dict(Smin=Sv.min(),Smax=Sv.max(),Fmin=Fv.min(),Fmax=Fv.max(),gap_dex=gap,disj=gap>=0.05,Nok=nok,Nok_marge=nok_m,passe=nok>=158)
+    return dict(Smin=Sv.min(),Smax=Sv.max(),Fmin=Fv.min(),Fmax=Fv.max(),gap_dex=gap,disj=gap>=0.05,Nok=nok,Nok_marge=nok_m,passes=nok>=158)
 F2ok=[g for g in F2 if g['ok']]
 sS=[s['sig'] for s in S]; qS=[s['Q'] for s in S]
 res={}
-for lab,F1sel in (('F1(R500+R200)',F1),('F1 R500 seul',[f for f in F1 if f['name'].endswith('500')]),('F1 R200 seul',[f for f in F1 if f['name'].endswith('200')])):
+for lab,F1sel in (('F1(R500+R200)',F1),('F1 R500 only',[f for f in F1 if f['name'].endswith('500')]),('F1 R200 only',[f for f in F1 if f['name'].endswith('200')])):
     for glab,F2sel,key in (('F2 reading A',F2ok,'QA'),('F2 reading B',F2ok,'QB'),('F2 without exclusion, A',F2,'QA')):
         res[(lab,glab,'sigma')]=e1(sS,[f['sig'] for f in F1sel]+[g['sig'] for g in F2sel],'grand')
         res[(lab,glab,'Q')]=e1(qS,[f['Q'] for f in F1sel]+[g[key] for g in F2sel],'petit')
@@ -93,7 +93,7 @@ sa=np.array(sS); qa=np.array(qS); na=np.array([s['nu'] for s in S])
 pr('\nSPARC : sigma min/med/max %.1f %.1f %.1f ; Q min/med/max %.3e %.3e %.3e ; nu min/med/max(nan excluded) %.2f %.2f %.2f ; nu nan: %s'%(sa.min(),np.median(sa),sa.max(),qa.min(),np.median(qa),qa.max(),np.nanmin(na),np.nanmedian(na),np.nanmax(na),[s['name'] for s in S if np.isnan(s['nu'])]))
 pr('SPARC sigma >= 195 :',sorted([(s['name'],round(s['sig'])) for s in S if s['sig']>=195],key=lambda t:-t[1]))
 pr('\nE1 (Q in Msun kpc^-3 (km/s)^-3)')
-for k,r in res.items(): pr('  %-15s %-22s %-6s S[%.3g,%.3g] F[%.3g,%.3g] gap %+.3f dex disj(0.05)=%s  N_S,ok=%d (with margin %d)  pass=%s'%(k[0],k[1],k[2],r['Smin'],r['Smax'],r['Fmin'],r['Fmax'],r['gap_dex'],r['disj'],r['Nok'],r['Nok_marge'],r['pass']))
+for k,r in res.items(): pr('  %-15s %-22s %-6s S[%.3g,%.3g] F[%.3g,%.3g] gap %+.3f dex disj(0.05)=%s  N_S,ok=%d (with margin %d)  pass=%s'%(k[0],k[1],k[2],r['Smin'],r['Smax'],r['Fmin'],r['Fmax'],r['gap_dex'],r['disj'],r['Nok'],r['Nok_marge'],r['passes']))
 pr('\nINFO pairs')
 for k,r in info.items(): pr('  %-15s S[%.3g,%.3g] F[%.3g,%.3g] gap %+.3f dex N_S,ok=%d'%(k,r['Smin'],r['Smax'],r['Fmin'],r['Fmax'],r['gap_dex'],r['Nok']))
 # Q : galaxies on the wrong side

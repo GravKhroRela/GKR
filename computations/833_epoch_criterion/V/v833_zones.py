@@ -181,7 +181,7 @@ def requis(r, Mfun, fbar_fun, Mpt, H, z, nm):
         tt = np.minimum(t, Rt)
         return G * (Mb_of(tt) + np.maximum(Mc_of(tt), 0.0)) / t**2
     Phi = phi_int(r, gtot, 30 * H.R200)[0]
-    return dict(entre=entre, def_frac=Mc / M, rho_c=rhoc, sigma_c=sig, g_b=gb, g_N=gb + gc, rb_rc=rhob / rhoc,
+    return dict(between=entre, def_frac=Mc / M, rho_c=rhoc, sigma_c=sig, g_b=gb, g_N=gb + gc, rb_rc=rhob / rhoc,
                 Phi_c2=Phi / CL**2, rho_sig3=rhoc / sig**3, z=z, vir=1.0, g_c=gc, g_D=g_D(gb)[0],
                 rb_rc_moy=Mb / Mc, r=r, nom=nm, rho_c_der=rhoc_der, sig3_der=rhoc_der / sig**3)
 

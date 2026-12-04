@@ -13,7 +13,7 @@ def bilan(Rm, gb, pc, lw=LW):
     f, dP, gD = f_crit(Rm, gb, pc, lw)
     hold = (f > 0).any()
     ngd = int((pc > gD).sum()); nf = int(((pc <= gD) & ~(f > 0)).sum())
-    cause = "-" if hold else ("p_c > g_D partout" if ngd == len(Rm) else f"mixed : p_c>g_D over {ngd}, f<=0 over {nf}")
+    cause = "-" if hold else ("p_c > g_D everywhere" if ngd == len(Rm) else f"mixed : p_c>g_D over {ngd}, f<=0 over {nf}")
     return hold, np.min(pc / gD), np.min(pc / (dP / gb)), cause
 
 
@@ -39,7 +39,7 @@ for l in L[1:]:
     hold0 = bilan(Rm, gb, pc, 1e-6)[0]
     if sel:
         nsel += 1; nfig += (not hold)
-    print(f" {v['name']:12s} {Mloi/MD:6.3f}  {'oui' if sel else 'NO'} | {'oui' if not hold else 'NO'}  | {a:8.3f}   {b:8.3f}  | {cause} | {'oui' if not hold0 else 'NO'}")
+    print(f" {v['name']:12s} {Mloi/MD:6.3f}  {'yes' if sel else 'NO'} | {'yes' if not hold else 'NO'}  | {a:8.3f}   {b:8.3f}  | {cause} | {'yes' if not hold0 else 'NO'}")
 print(f"  selected groups : {nsel} ; frozen : {nfig}/{nsel}")
 
 XC = 'data/astro/content/07_clusters_groups_xcop/xcop_eckert19.csv'
@@ -57,6 +57,6 @@ for l in L[1:]:
     pc = G * 0.85 * MN * MSUN / Rm**2
     hold, a, b, cause = bilan(Rm, gb, pc)
     nx += 1; nfx += (not hold)
-    print(f" {v['name']:9s} {c:5.2f} {R200:8.0f}  {M200/1e14:7.2f}    | {'oui' if not hold else 'NO'}  | {a:8.3f}   {b:8.3f}  | {cause} | {gb[-1]/A0:.4f}")
+    print(f" {v['name']:9s} {c:5.2f} {R200:8.0f}  {M200/1e14:7.2f}    | {'yes' if not hold else 'NO'}  | {a:8.3f}   {b:8.3f}  | {cause} | {gb[-1]/A0:.4f}")
 print(f"  frozen clusters : {nfx}/{nx}")
 print(f"\nCRITERION D (14/14 and 12/12 frozen) : {'SATISFAIT' if (nsel == 14 and nfig == 14 and nfx == 12 and nx == 12) else 'NOT SATISFIED'}")

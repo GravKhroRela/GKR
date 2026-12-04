@@ -58,7 +58,7 @@ if __name__ == '__main__':
     for r in P:
         print(f"  {r['name']:12s} {r['Q']} | {np.log10(r['M200']):6.3f} {r['c']:5.2f} | {np.log10(r['Mbl']):6.3f} | {r['Rlast']/KPC:6.1f} {r['R200']/KPC:6.1f} | "
               f"{r['mu_last']:6.2f} | {r['pc_gD_min']:6.3f} {r['pc_gc_min']:6.3f} | {r['marge_max']:6.3f} {r['Ropt']/KPC:8.1f} | "
-              f"{'oui' if r['covered'] else 'NO'} {r['R1']/KPC if r['covered'] else 0:8.1f} {r['R_eq']/KPC:8.1f}{'>' if r['cap'] else ''}")
+              f"{'yes' if r['covered'] else 'NO'} {r['R1']/KPC if r['covered'] else 0:8.1f} {r['R_eq']/KPC:8.1f}{'>' if r['cap'] else ''}")
     V1 = run(F5, halo='moster'); resume(V1, "V1 : Moster halo (M* = 0.5 L[3.6]), l_w = 100 pc")
     V2 = run(F5, lw=30.0); resume(V2, "V2 : l_w = 30 pc")
     V3 = run(F6); resume(V3, "V3 : Ud = 0.6 (fit redone)")

@@ -37,12 +37,12 @@ def run(mod, k=1.0):
     s0 = cr(lambda z: 1.0); s1 = cr(lambda z: 1 + float(np.interp(z, zs, es)) if z <= 10 else 1.0)
     r8 = s1.sol(0)[0] / s0.sol(0)[0]; f3 = s1.sol(np.log(1/1.3))[1] / s0.sol(np.log(1/1.3))[1]; f5 = s1.sol(np.log(1/1.5))[1] / s0.sol(np.log(1/1.5))[1]
     ok = max(abs(r8 - 1), abs(f3 - 1), abs(f5 - 1)) <= 0.10
-    print(f'  modele {mod}{"" if mod!="b" else f" (k={k})"} : eps_barre ' + ' '.join(f'z{z}:{EB[z]:+.3f}' for z in ZZ) + f'\n      sigma8 {r8:.3f} ; fsigma8 z0,3 {f3:.3f} ; z0,5 {f5:.3f} -> {"C1,C2 TENUS" if ok else "VIOLE"}')
+    print(f'  model {mod}{"" if mod!="b" else f" (k={k})"} : eps_bar ' + ' '.join(f'z{z}:{EB[z]:+.3f}' for z in ZZ) + f'\n      sigma8 {r8:.3f} ; fsigma8 z0,3 {f3:.3f} ; z0,5 {f5:.3f} -> {"C1,C2 HOLD" if ok else "VIOLATED"}')
     return ok, r8
 print('eps(M) at z=0 :')
 for l in (9, 10, 11, 12):
     print(f'  logM={l} : ' + ' '.join(f'{mod}: {eps_M(10**l*MS, 0, mod)[0]:+.2f}' for mod in 'abc') + f' ; gas fraction (b) = {1 - mstar_of(10**l*MS)/Mb_of(10**l*MS, 0, "b"):.2f}')
-print('Croissance :')
+print('Growth:')
 R = {}
 for mod, k in (('a', 1), ('b', 1.0), ('b', 0.5), ('b', 2.0), ('c', 1)):
     R[(mod, k)] = run(mod, k)

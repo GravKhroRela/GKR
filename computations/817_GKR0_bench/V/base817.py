@@ -135,7 +135,7 @@ def tenue(gb_fun, Mc_fun, Rmin, Rmax, lw_pc, npt=4000):
     gb = gb_fun(R); pc = G * Mc_fun(R) / R**2
     f, dP, gD = f_crit(R, gb, pc, lw_pc)
     ok = f > 0
-    out = dict(couvert=bool(ok.any()), R1=np.nan, R_eq=0.0, cap=False)
+    out = dict(covered=bool(ok.any()), R1=np.nan, R_eq=0.0, cap=False)
     # diagnostics : margin = p_lim / p_c, p_lim = min(g_D, (dP - 8piG sigma/R)/g_b)
     Q = dP - 8 * np.pi * G * sigma_w(lw_pc) / R
     plim = np.minimum(gD, np.where(Q > 0, Q / gb, 0.0))

@@ -45,7 +45,7 @@ for forme, eb in (('F0', 0), ('F1', 0), ('F2', W0p), ('F2/3', W0p / 3), ('F2x3',
         idx = np.where(~souple)[0]; re = rr[idx[0]] if len(idx) else rr[-1]
         inner = souple[rr <= 0.15 * R2].all()
         a = 0.7 <= re / Rs <= 1.3; ok_a += a; ok_b += inner
-        print(f'  M200 = 1e{l} : R_sp = {Rs/R2:.2f} R200 ; edge r_e = {re/R2:6.2f} R200 = {re/Rs:5.2f} R_sp -> (a) {"oui" if a else "non"} ; r <= 0.15 R200 soft : {"oui" if inner else "NO"}')
+        print(f'  M200 = 1e{l} : R_sp = {Rs/R2:.2f} R200 ; edge r_e = {re/R2:6.2f} R200 = {re/Rs:5.2f} R_sp -> (a) {"yes" if a else "no"} ; r <= 0.15 R200 soft : {"yes" if inner else "NO"}')
     v = 'CONFINED-YES' if (ok_a == 4 and ok_b == 4) else ('CONFINED-PARTIAL' if ok_a >= 2 else 'CONFINED-NO')
     res[forme] = v; print(f'  -> {v}')
 print('\nInformation : clusters (form F2, eps_b = W0p) : soft at the centre ?')

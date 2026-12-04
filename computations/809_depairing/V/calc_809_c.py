@@ -107,7 +107,7 @@ PASSE=NSok>=158
 sst=sSs[157]*10**0.02; gal158=GAL[order[157]]['name']
 for o in FIG: o.rS=r_s(o,sst)
 Na=sum(o.rS>10 for o in CL); Ng=sum(o.rS>10 for o in GR)
-verd='PASSE' if PASSE else ('PARTIEL' if (Na==0 and Ng<=2) else 'ECHOUE')
+verd='PASSES' if PASSE else ('PARTIAL' if (Na==0 and Ng<=2) else 'FAILS')
 
 # ---------------- central-galaxy variant (groups ; clusters without L_K in the data) ----------------
 for o in GR:
@@ -116,7 +116,7 @@ for o in GR:
 smH=[o.sminH for o in GR]+[o.smin for o in CL]; iH=int(np.argmin(smH)); sFH=smH[iH]
 NSokH=int((sS<sFH*10**-0.02).sum())
 NgH=sum(o.rsH>10 for o in GR)
-verdH='PASSE' if NSokH>=158 else ('PARTIEL' if (Na==0 and NgH<=2) else 'ECHOUE')
+verdH='PASSES' if NSokH>=158 else ('PARTIAL' if (Na==0 and NgH<=2) else 'FAILS')
 
 # ---------------- output ----------------
 fo=open(os.path.join(OUT,'results_V_809_c.txt'),'w')
@@ -127,7 +127,7 @@ pr('glaw test : gN=1e-12 -> g=%.4e (sqrt(a0 gN)=%.4e) ; gN=1e-8 -> g-gN=%.4e (a0
 pr('\nREQUIRED FROZEN CHECK (Gastaldello 07 groups)')
 pr('  name         Delta  c   r_D   M_D[1e13] fgas  L_K[1e11]  M_b[1e13]  gN/a0   g/a0   M_MOND[1e13] ratio  frozen? M(Delta rho_c70)/M_D')
 for r in ctl:
-    pr('  %-11s %5.0f %4.1f %4.0f %8.2f %6.3f %6.2f %9.3f %8.3f %7.3f %9.3f %7.3f  %-4s %6.3f'%(r['name'],r['De'],r['c'],r['RD'],r['MD']/1e13,r['fg'],r['LK']/1e11,r['Mb']/1e13,r['gN']/a0,r['g']/a0,r['MM']/1e13,r['ratio'],'oui' if r['fig'] else 'NO',r['Mdef_ratio']))
+    pr('  %-11s %5.0f %4.1f %4.0f %8.2f %6.3f %6.2f %9.3f %8.3f %7.3f %9.3f %7.3f  %-4s %6.3f'%(r['name'],r['De'],r['c'],r['RD'],r['MD']/1e13,r['fg'],r['LK']/1e11,r['Mb']/1e13,r['gN']/a0,r['g']/a0,r['MM']/1e13,r['ratio'],'yes' if r['fig'] else 'NO',r['Mdef_ratio']))
 pr('  F_g : %d groups ; excluded :'%len(GR),[r['name'] for r in ctl if not r['fig']])
 pr('\nSIGMA_J (NFW only, isotropic Jeans, sigma(100 R_D)=0), km/s')
 pr('  name         type  R[kpc]  sig(10kpc) min_sig  r_min  sig(R)  r_s[kpc]')

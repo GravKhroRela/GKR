@@ -126,7 +126,7 @@ if __name__ == '__main__':
             gk = np.where(Rk < t['R_eq'], gl, gout)
             gL.append(gl); gK.append(gk)
             print(f" {lm:6.2f}  {np.log10(Mb):6.3f}  {np.log10(M200):7.3f}  {c:6.2f}  {R200_of(M200)/KPC:8.1f} {Mb/(FB*M200):5.2f} | "
-                  f"{'oui' if t['covered'] else 'NO'}  {t['R1']/KPC if t['covered'] else 0:8.1f}  {t['R_eq']/KPC:8.1f}{'>' if t['cap'] else ' '} | {t['marge_max']:7.3f}  {t['Ropt']/KPC:8.1f}"
+                  f"{'yes' if t['covered'] else 'NO'}  {t['R1']/KPC if t['covered'] else 0:8.1f}  {t['R_eq']/KPC:8.1f}{'>' if t['cap'] else ' '} | {t['marge_max']:7.3f}  {t['Ropt']/KPC:8.1f}"
                   f"   [R mesures : {Rk[0]/KPC:.0f} - {Rk[-1]/KPC:.0f} kpc ; {np.sum(Rk < t['R_eq'])} pts below R_eq]")
         gL = np.concatenate(gL); gK = np.concatenate(gK)
         cL, cK = chi2(gL), chi2(gK)

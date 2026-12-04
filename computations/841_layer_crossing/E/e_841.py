@@ -13,10 +13,10 @@ SSTAR = 2.612 * m ** 4 / ((2 * np.pi) ** 1.5 * HB ** 3)
 print(f'm = 3,4 eV -> s* = {SSTAR:.3e} kg m^-3 (m/s)^-3')
 # --- Part B
 P = g833['P']
-for zone, lab, cible, sens in (('A1', 'SPARC', 0.99, 'deg'), ('P3', 'X-COP', 0.95, 'non'), ('P4', 'groups', 0.80, 'non')):
+for zone, lab, cible, sens in (('A1', 'SPARC', 0.99, 'deg'), ('P3', 'X-COP', 0.95, 'no'), ('P4', 'groups', 0.80, 'no')):
     a = np.array([p['rho'] / p['sig'] ** 3 if p['sig'] > 0 else np.inf for z_, p in P if z_ == zone])
     fd = (a >= SSTAR).mean(); ok = fd >= cible if sens == 'deg' else (1 - fd) >= cible
-    print(f'  {lab:8s} : degenerate fraction = {fd:.3f} -> {"OK" if ok else "ECHEC"}')
+    print(f'  {lab:8s} : degenerate fraction = {fd:.3f} -> {"OK" if ok else "FAIL"}')
 a = np.array([p['rho'] / p['sig'] ** 3 if p['sig'] > 0 else np.inf for z_, p in P if z_ == 'A2' and p['vir'] > 0])
 print(f'  KiDS r<=R200 : degenerate fraction = {(a >= SSTAR).mean():.3f}')
 # degeneracy of a halo (NFW rho at R200/2, sigma = vc(R200)/sqrt2)
@@ -69,7 +69,7 @@ def croiss(mu):
     return solve_ivp(f, [np.log(1e-3), 0], [1e-3, 1e-3], dense_output=True, rtol=1e-9, atol=1e-14, max_step=0.01)
 s0 = croiss(lambda z: 1.0); s1 = croiss(lambda z: 1 + float(np.interp(z, zs, es)) if z <= 5 else 1.0)
 r8 = s1.sol(0)[0] / s0.sol(0)[0]; f3 = s1.sol(np.log(1/1.3))[1] / s0.sol(np.log(1/1.3))[1]; f5 = s1.sol(np.log(1/1.5))[1] / s0.sol(np.log(1/1.5))[1]
-print(f'  growth : sigma8(0)/LCDM = {r8:.4f} ; fsigma8 z=0,3 : {f3:.4f} ; z=0,5 : {f5:.4f} -> {"OK" if max(abs(r8-1),abs(f3-1),abs(f5-1)) <= 0.10 else "ECHEC"}')
+print(f'  growth : sigma8(0)/LCDM = {r8:.4f} ; fsigma8 z=0,3 : {f3:.4f} ; z=0,5 : {f5:.4f} -> {"OK" if max(abs(r8-1),abs(f3-1),abs(f5-1)) <= 0.10 else "FAIL"}')
 # --- Part D
 print('\nPart D -- spheroidal dwarfs')
 for row in csv.DictReader(l for l in open('data/astro/dsph_822.csv') if not l.startswith('#')):

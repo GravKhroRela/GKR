@@ -98,7 +98,7 @@ def main():
     echecs = [r['nom'] for r in base if not r['ok']]
     print(f'  not covered ({len(echecs)}) : ' + ' '.join(echecs))
     vB = 'SATISFAIT' if nok / n >= 0.9 and nq / len(q1) >= 0.9 else 'NOT SATISFIED'
-    print('  CRITERE B :', vB)
+    print('  CRITERION B :', vB)
     for lab, kw in (('V1 Moster', dict(halo='moster')), ('V2 l_w=30', dict(lw=30)), ('V3 Yd=0,6', dict(Yd=0.6))):
         rr = partie_B(**kw); k = sum(r['ok'] for r in rr); kq = sum(r['ok'] for r in rr if r['Q'] == 1)
         print(f'  {lab} : f_cov = {k}/{len(rr)} = {k/len(rr):.3f} ; Q=1 : {kq}/{len(q1)}')
@@ -114,7 +114,7 @@ def main():
         RM = np.sqrt(G * Mb / A0)
         ok, Ri, Re = domaine(3 * RM, lambda r: G * Mb / r ** 2, M200, c, 100)
         tot += 1; nC += ok
-        print(f"  {g['name']:9s} V={g['Vflat']:>4s} logMh={g['logMh']:>4s} eta={Mb/(FB*M200):.2f} : {'holds' if ok else 'ECHEC'}" + (f' R_eq={Re/KPC:.0f} kpc' if ok else ''))
+        print(f"  {g['name']:9s} V={g['Vflat']:>4s} logMh={g['logMh']:>4s} eta={Mb/(FB*M200):.2f} : {'holds' if ok else 'FAIL'}" + (f' R_eq={Re/KPC:.0f} kpc' if ok else ''))
     print(f'  {nC}/{tot} hold -> CRITERION C :', 'SATISFAIT' if nC >= 13 else 'NOT SATISFIED')
 
     print('\n=== D : groups and clusters, l_w = 100 pc')
@@ -163,7 +163,7 @@ def main():
         cL, cW = chi(np.array(L)), chi(np.array(W))
         print(f'  halo {hl:6s} : R_eq (kpc) = {[round(x) for x in Reqs]} ; chi2 law = {cL:.1f} ; chi2 GKR-0 = {cW:.1f} ; delta = {cW-cL:+.1f} / N={N}')
         if hl == 'SPARC': vE = 'SATISFAIT' if cW - cL <= 10 else 'NOT SATISFIED'
-    print('  CRITERE E :', vE)
+    print('  CRITERION E :', vE)
 
     print('\n=== F : cosmology (GSMF Baldry 2012, SPARC halo relation, l_w = 100 pc)')
     hr = 0.674 / 0.7; Mst_ = 10 ** 10.66 / hr ** 2; p1, a1, p2, a2 = 3.96e-3 * hr ** 3, -0.35, 0.79e-3 * hr ** 3, -1.47
@@ -181,7 +181,7 @@ def main():
             ds = min(Q, 1) * 0.0745
             print(f'  M_b={fac}M* delta={delta:2d} : R_eq (Mpc) ' + ' '.join(rows) + f' -> Q = {Q:.3f} ; dsigma8/sigma8 = {ds:.4f}')
             if fac == 1.0 and delta == 1: vF = 'SATISFAIT' if (Q < 0.1 and ds <= 0.02) else 'NOT SATISFIED'
-    print('  CRITERE F :', vF)
+    print('  CRITERION F :', vF)
 
     print('\n=== Information : elliptical (Moster halo) versus disc (SPARC halo), R_eq in kpc')
     for l in (10.0, 10.5, 11.0, 11.5):

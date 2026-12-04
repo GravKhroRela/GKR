@@ -25,7 +25,7 @@ for gl, g in GAM.items():
     print(" variant : f_sat on the one-halo term only")
     printA(res, suffix=('1h',))
 
-print("\n=== PARTIE B ===")
+print("\n=== PART B ===")
 for z in (0.0, 0.22):
     for gl, g in GAM.items():
         eb, ws, M, e, F = partB(z, g)

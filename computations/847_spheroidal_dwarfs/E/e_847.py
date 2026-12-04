@@ -54,7 +54,7 @@ for r in rows:
     freq = brentq(lambda f: sig_iso(Ms2 * f, a) / KMS - so, 1e-3, 1e4)
     rec = dict(nom=r['nom'], so=so, se=se, s2=s2, s3=s3, okA=okA, freq=freq, Mb=Ms2, a=a)
     res.append(rec)
-    print(f"  {r['nom']:10s} {so:5.2f}±{se:4.2f}   {s1:5.2f} {s2:5.2f} {s3:5.2f}   {'succes' if okA else 'ECHEC':8s}   {freq:7.1f}")
+    print(f"  {r['nom']:10s} {so:5.2f}±{se:4.2f}   {s1:5.2f} {s2:5.2f} {s3:5.2f}   {'succes' if okA else 'FAIL':8s}   {freq:7.1f}")
 print('\nC. H-T hypothesis (tides, out of equilibrium)')
 print('  name       dGC(calc/LVDB)  peri(calc/Pace)  t_since_peri(Gyr)  t_cr(Myr)  rt/rh(iso)  rt/rh(EFE)  H-T viable')
 for rec, r in zip(res, rows):
@@ -72,7 +72,7 @@ for rec, r in zip(res, rows):
     q_iso, q_efe = rt_iso / rec['a'], rt_efe / rec['a']
     viable = (min(q_iso, q_efe) <= 2) and (tp * 1e3 <= 5 * tcr)
     rec.update(q=q_efe, tp=tp, tcr=tcr, ge=(VC * KMS) ** 2 / (float(r['dGC']) * KPC), gint=glaw(gNi), peri=float(r['rperi']), HT=viable)
-    print(f"  {rec['nom']:10s} {np.linalg.norm(x):6.1f}/{float(r['dGC']):6.1f}   {rp_calc:6.1f}/{float(r['rperi']):5.1f}      {tp:6.2f}            {tcr:5.1f}      {q_iso:5.2f}       {q_efe:5.2f}      {'oui' if viable else 'non'}")
+    print(f"  {rec['nom']:10s} {np.linalg.norm(x):6.1f}/{float(r['dGC']):6.1f}   {rp_calc:6.1f}/{float(r['rperi']):5.1f}      {tp:6.2f}            {tcr:5.1f}      {q_iso:5.2f}       {q_efe:5.2f}      {'yes' if viable else 'no'}")
 print('\nD. Frozen reading (GR + dust), information')
 h = 0.674
 def mf(c): return np.log(1 + c) - c / (1 + c)

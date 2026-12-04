@@ -74,7 +74,7 @@ for v in ALL:
     pmin = min(box(z, v)[0] for z in PZ); pmax = max(box(z, v)[1] for z in PZ)
     if amax < pmin: r = f"SEPARATES (A ≤ {fmt(amax)} < {fmt(pmin)} ≤ P)"
     elif pmax < amin: r = f"SEPARATES (P ≤ {fmt(pmax)} < {fmt(amin)} ≤ A)"
-    else: r = f"non (A : {fmt(amin)}–{fmt(amax)} ; P : {fmt(pmin)}–{fmt(pmax)})"
+    else: r = f"no (A : {fmt(amin)}–{fmt(amax)} ; P : {fmt(pmin)}–{fmt(pmax)})"
     print(f"  {v:9s}: {r}")
 
 
@@ -176,9 +176,9 @@ for nom, pairs in fam:
         res[(u, v)] = (zero, best, det)
     rows.sort(key=lambda r: r[0])
     for e, u, v, zero, best, det, bestf, bx in rows:
-        tag = "SEPARATES" if zero else "non   "
+        tag = "SEPARATES" if zero else "no    "
         d = " ".join(f"{k}:{a}/{b}" for k, a, b in [(k, *det[k]) for k in ZONES])
-        print(f"  {tag} ({u}, {v}) : min misclassified = {e}  [{d}]  rule : {rule_txt(*best[1:], u, v)} ; boxes : {'separates' if bx else 'non'} ; max frac/zone ={bestf[0]:.3f} ({rule_txt(*bestf[1:], u, v)})")
+        print(f"  {tag} ({u}, {v}) : min misclassified = {e}  [{d}]  rule : {rule_txt(*best[1:], u, v)} ; boxes : {'separates' if bx else 'no'} ; max frac/zone ={bestf[0]:.3f} ({rule_txt(*bestf[1:], u, v)})")
         for s1, s2, Iin, xs, ys in zero:
             print(f"        exact rule : {rule_txt(s1, s2, Iin, xs, ys, u, v)}")
 np.save(os.path.join(HERE, f'res_{mode}.npy'), np.array([(k, v[1][0], len(v[0]) > 0) for k, v in res.items()], dtype=object), allow_pickle=True)

@@ -50,7 +50,7 @@ for lab,Qst,fun in (("main",Qs['mean'],'mean'),("V1 Q*bas",Qs['mean']*10**-0.02,
         else: Qf=lambda r: Qmean(Mof,fc,sjeans(Mof,rho,r),r)
         res.append((nm,rsoft(Qf,Rm,Qst)))
     A=[r for n,r in res if n[0]=='A']; Gp=[r for n,r in res if n[0]=='G']
-    v="PASSE" if max(A+Gp)<=10 else ("PARTIEL" if max(A)<=10 and sum(r>30 for r in Gp)<=2 else "ECHOUE")
+    v="PASSES" if max(A+Gp)<=10 else ("PARTIAL" if max(A)<=10 and sum(r>30 for r in Gp)<=2 else "FAILS")
     print(f"{lab}: r_s clusters max {max(A):.0f} kpc ; groups {[round(r) for r in Gp]} ; verdict {v}")
 # V4 galaxies soft radius
 rg=[]

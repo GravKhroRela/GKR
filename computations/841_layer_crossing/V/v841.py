@@ -43,7 +43,7 @@ A1, A2, P1, P2, P3, P4 = [zone(n) for n in ['A1', 'A2', 'P1', 'P2', 'P3', 'P4']]
 def rs3(rho, sig):
     return np.where(sig > 0, rho / np.where(sig > 0, sig, 1.0)**3, np.inf)
 
-P("\n=== PARTIE B ===")
+P("\n=== PART B ===")
 for mm in (M_EV, 3.2, 4.67):
     s = sstar(mm)
     f1 = np.mean(rs3(A1['rho_c'], A1['sigma_c']) >= s); f1t = np.mean(rs3(A1['rho_c'], A1['sigma_tot']) >= s)
@@ -64,7 +64,7 @@ for Gam in (1.5, 0.5, 3.0):
     P(f"KiDS Gam={Gam} (R200,R_sp kpc {info}) : r<R_sp {ins.sum()}/60, r>R_sp {(~ins).sum()}/60")
     for mm in (M_EV, 3.2, 4.67):
         s = sstar(mm)
-        P(f"   m={mm}: r<R_sp degenerate frac conv.832 = {np.mean(a[ins]>=s):.3f} ; extended Jeans = {np.mean(b[ins]>=s):.3f} ; r<=R200 seul = {np.mean(a[ins & (A2['sigma_c']>0)]>=s):.3f}"
+        P(f"   m={mm}: r<R_sp degenerate frac conv.832 = {np.mean(a[ins]>=s):.3f} ; extended Jeans = {np.mean(b[ins]>=s):.3f} ; r<=R200 only = {np.mean(a[ins & (A2['sigma_c']>0)]>=s):.3f}"
           f" ; (info) r>R_sp extended Jeans degenerate = {np.mean(b[~ins]>=s):.3f}")
     if Gam == 1.5:
         o = np.argsort(b[ins]); P("   r<R_sp, 5 smallest (rho/s3)/s* (extended Jeans) :", np.round(b[ins][o[:5]] / SSTAR, 3),
@@ -117,7 +117,7 @@ for z in (2, 2.5, 3, 3.5, 4, 4.5, 5):
 P(f"  check : total collapsed fraction ST (>1e6) z=2 : {cs.fcoll_tot(2):.4f} ; z=5 : {cs.fcoll_tot(5):.4f}")
 
 # ======================= PART C : growth
-P("\n=== PARTIE C ===")
+P("\n=== PART C ===")
 def eps_z(M200, z, Gam=1.5, Mbmode='839'):
     """variant : halo defined at z (Moster 2013(z), DM14(z), rho_c(z))"""
     c = 10**vb.logc_DM14(M200, z); H = vb.NFW(M200, c, rhoc_z(z))
@@ -202,13 +202,13 @@ runs += [('main, fine grid', ZF, EBF, {}),
 RES = {}
 for lab, zg, eg, kw in runs:
     o = grow(zg, eg, **kw); RES[lab] = o
-    P(f"  {lab:45s}: s8/s8L = {o['s8r']:.4f} ({o['s8r']-1:+.3f}) ; fs8 z=0,3 : {o[0.3]:.4f} ({o[0.3]-1:+.3f}) ; z=0,5 : {o[0.5]:.4f} ({o[0.5]-1:+.3f}) ; C {'TENU' if crit(o) else 'VIOLE'}")
+    P(f"  {lab:45s}: s8/s8L = {o['s8r']:.4f} ({o['s8r']-1:+.3f}) ; fs8 z=0,3 : {o[0.3]:.4f} ({o[0.3]-1:+.3f}) ; z=0,5 : {o[0.5]:.4f} ({o[0.5]-1:+.3f}) ; C {'HOLDS' if crit(o) else 'VIOLATED'}")
 # control
 o = grow([0, 5], [0, 0]); P(f"  control ebar=0 : s8r = {o['s8r']:.6f}, fs8 {o[0.3]:.6f} {o[0.5]:.6f}")
 np.savez('computations/841_layer_crossing/V/C_res.npz', ZG=ZG, **{k.replace(' ', '_'): v for k, v in EB.items()})
 
 # ======================= PART D : dwarfs
-P("\n=== PARTIE D ===")
+P("\n=== PART D ===")
 import csv
 rows = [r for r in open('data/astro/dsph_822.csv') if not r.startswith('#')]
 hdr = rows[0].strip().split(','); data = [dict(zip(hdr, r.strip().split(','))) for r in rows[1:] if r.strip()]

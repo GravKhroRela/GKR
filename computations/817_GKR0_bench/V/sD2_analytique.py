@@ -29,4 +29,4 @@ for x in [0.01, 0.1, 1.0, 10.0]:
         if pc >= A0: continue
         E, q = E1_min(gb, pc)
         form = (-dP + gb * pc) if r <= 1 else E1_q0(pc)
-        print(f" {x:6.2f} | {r:4.2f} | {E/A0**2:+.6e} | {q/gD:6.4f} | {form/A0**2:+.6e} | {'oui' if E > 0 else 'non'}")
+        print(f" {x:6.2f} | {r:4.2f} | {E/A0**2:+.6e} | {q/gD:6.4f} | {form/A0**2:+.6e} | {'yes' if E > 0 else 'no'}")

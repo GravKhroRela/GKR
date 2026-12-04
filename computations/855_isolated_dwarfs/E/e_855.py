@@ -32,6 +32,6 @@ for r in rows:
         nS += 1; okS += cL <= 4
     print(f" {r['nom']:12s} {P:5.2f}   {so:5.1f}   {sL[0]:5.1f}-{sL[1]:5.1f} (chi2 {cL:5.1f})   {sF[0]:5.1f}/{sF[1]:5.1f}/{sF[2]:5.1f} (chi2 {cF:5.1f})   {etat}")
 I1 = chiF <= chiL + 4; I2 = (okS >= 0.75 * nS) if nS else True
-print(f'\nI1 (dwarfs predicted frozen) : chi2 frozen = {chiF:.1f} ; chi2 law = {chiL:.1f} -> {"OK" if I1 else "ECHEC"}')
-print(f'I2 (dwarfs predicted soft) : law within 2 sigma for {okS}/{nS} -> {"OK" if I2 else "ECHEC"}')
+print(f'\nI1 (dwarfs predicted frozen) : chi2 frozen = {chiF:.1f} ; chi2 law = {chiL:.1f} -> {"OK" if I1 else "FAIL"}')
+print(f'I2 (dwarfs predicted soft) : law within 2 sigma for {okS}/{nS} -> {"OK" if I2 else "FAIL"}')
 print('VERDICT :', 'ISOLATED-OK' if I1 and I2 else ('ISOLATED-PARTIAL' if I1 or I2 else 'ISOLATED-NO'))

@@ -45,4 +45,4 @@ for fr in (0.2, 0.3):
         EB[z] = np.trapezoid(np.array(w) * np.array(e), lM * np.log(10)) / (OMM * RHOC)
     zs = np.array(sorted(EB)); es = np.array([EB[z] for z in zs])
     r8, f3, f5 = croiss(zs, es); ok = max(abs(r8-1), abs(f3-1), abs(f5-1)) <= 0.10
-    print(f'F2 exact selection, f_ret = {fr} : eps(z=0) = {EB[0]:+.3f} ; sigma8 {r8:.3f} ; fsigma8 {f3:.3f} / {f5:.3f} -> {"OK" if ok else "ECHEC"}')
+    print(f'F2 exact selection, f_ret = {fr} : eps(z=0) = {EB[0]:+.3f} ; sigma8 {r8:.3f} ; fsigma8 {f3:.3f} / {f5:.3f} -> {"OK" if ok else "FAIL"}')

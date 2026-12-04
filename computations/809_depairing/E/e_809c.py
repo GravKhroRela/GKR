@@ -51,5 +51,5 @@ for var in (0,1):
     rs={k:(v[0][v[1]<sst].max()/kpc if np.any(v[1]<sst) else 0) for k,v in P.items()}
     Na=sum(1 for k,r in rs.items() if k[0]=='A' and r>10); Ng=sum(1 for k,r in rs.items() if k[0]=='G' and r>10)
     print(f"  sigma* = {sst:.0f} ; N_a={Na} ; N_g={Ng} ; r_s groups:",{k[2:]:round(r) for k,r in rs.items() if k[0]=='G'})
-    print("  verdict", "PARTIEL" if Na==0 and Ng<=2 else "ECHOUE")
+    print("  verdict", "PARTIAL" if Na==0 and Ng<=2 else "FAILS")
 print("\nhighest sigma_S:",sorted(sS,key=lambda x:-x[1])[:8])

@@ -7,7 +7,7 @@ Hz = lambda z: H0 * 1e3 / MPC * np.sqrt(OMM * (1 + z) ** 3 + OML)
 rhocrit = lambda z: 3 * Hz(z) ** 2 / (8 * np.pi * G)
 RHOL = OML * RHOC
 
-print('PARTIE I -- inventaire')
+print('PART I -- inventory')
 print(f'  c H0 = {CL*Hz(0):.3e} m/s2 = {CL*Hz(0)/A0:.2f} a0 ; c H0 / 2pi = {CL*Hz(0)/2/np.pi/A0:.3f} a0')
 zeq = (OML / OMM) ** (1 / 3) - 1; zacc = (2 * OML / OMM) ** (1 / 3) - 1
 print(f'  matter-Lambda equality z = {zeq:.3f} ; q = 0 a z = {zacc:.3f}')
@@ -41,7 +41,7 @@ for v in NEW + OLD:
     aL, aH = min(a[0] for a in A), max(a[1] for a in A); pL, pH = min(p[0] for p in Pp), max(p[1] for p in Pp)
     ok = aH < pL or pH < aL
     chev = [zz for zz in Z if zz[0] == 'P' and not (etendue(zz, v)[1] < aL or etendue(zz, v)[0] > aH)]
-    print(f'  {v:5s} : {"SEPARE" if ok else "non":6s} chevauchent : {chev}')
+    print(f'  {v:5s} : {"SEPARATES" if ok else "no":6s} overlap : {chev}')
 def rogne(zone, vx, vy):
     a = np.array([[p[vx], p[vy]] for zz, p in P if zz == zone])
     if zone in ('P1', 'P2'): return a
