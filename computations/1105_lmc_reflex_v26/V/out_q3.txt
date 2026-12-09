@@ -1,0 +1,7 @@
+N SPARC (Q1-2) = 163
+V_inf= 16.5: K_u=6.11e+12 Msun(km/s)^2/kpc = 3.9e+29 J/m (x1.0); SPARC with own threshold > V_inf (polarisable) = 98.8 %
+V_inf= 24.2: K_u=1.32e+13 Msun(km/s)^2/kpc = 8.4e+29 J/m (x2.2); SPARC with own threshold > V_inf (polarisable) = 95.7 %
+V_inf= 28.0: K_u=1.76e+13 Msun(km/s)^2/kpc = 1.1e+30 J/m (x2.9); SPARC with own threshold > V_inf (polarisable) = 93.3 %
+V_inf= 35.0: K_u=2.75e+13 Msun(km/s)^2/kpc = 1.8e+30 J/m (x4.5); SPARC with own threshold > V_inf (polarisable) = 90.8 %
+V_inf= 40.0: K_u=3.59e+13 Msun(km/s)^2/kpc = 2.3e+30 J/m (x5.9); SPARC with own threshold > V_inf (polarisable) = 87.7 %
+V_inf= 51.0: K_u=5.84e+13 Msun(km/s)^2/kpc = 3.7e+30 J/m (x9.6); SPARC with own threshold > V_inf (polarisable) = 76.1 %

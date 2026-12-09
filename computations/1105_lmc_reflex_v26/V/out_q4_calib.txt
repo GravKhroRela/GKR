@@ -1,0 +1,12 @@
+--- MW M200=1.0e+12
+ref Hernquist a=20 : M_eff = 3.94e+10 (instant) 6.55e+10 (300 Myr delay)
+ref Hernquist a=10 : M_eff = 7.30e+10 (instant) 9.62e+10 (300 Myr delay)
+ref NFW c=10       : M_eff = 4.84e+10 (instant) 8.33e+10 (300 Myr delay)
+polarised (baryons only)        : M_eff=1.95e+10/2.98e+10  ratio to ref = 0.27-0.49 -> reflex 5.6-12.4 km/s
+non-pol from entry, law charge  : M_eff=5.02e+10/8.67e+10  ratio to ref = 0.69-1.32 -> reflex 14.4-33.1 km/s
+--- MW M200=1.3e+12
+ref Hernquist a=20 : M_eff = 3.30e+10 (instant) 4.98e+10 (300 Myr delay)
+ref Hernquist a=10 : M_eff = 6.84e+10 (instant) 8.50e+10 (300 Myr delay)
+ref NFW c=10       : M_eff = 3.80e+10 (instant) 5.83e+10 (300 Myr delay)
+polarised (baryons only)        : M_eff=1.60e+10/2.15e+10  ratio to ref = 0.23-0.48 -> reflex 4.9-12.1 km/s
+non-pol from entry, law charge  : M_eff=3.50e+10/5.10e+10  ratio to ref = 0.51-1.06 -> reflex 10.7-26.5 km/s

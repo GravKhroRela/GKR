@@ -1,0 +1,42 @@
+=== Q2: optical depth of the LMC charge to the MW charge ===
+r_t=6.0: M_c=8.12e+09  Sigma_mean     =7.18e+07 Msun/kpc^2 = 1.500e-02 g/cm^2 -> tau=1 at sigma/m=66.7 cm2/g, m=2.14e-03 eV
+r_t=6.0: M_c=8.12e+09  Sigma_b=r_t/2  =8.97e+07 Msun/kpc^2 = 1.873e-02 g/cm^2 -> tau=1 at sigma/m=53.4 cm2/g, m=2.05e-03 eV
+r_t=6.0: M_c=8.12e+09  Sigma_b=0.3 kpc=4.29e+08 Msun/kpc^2 = 8.958e-02 g/cm^2 -> tau=1 at sigma/m=11.2 cm2/g, m=1.50e-03 eV
+r_t=7.5: M_c=1.07e+10  Sigma_mean     =6.07e+07 Msun/kpc^2 = 1.268e-02 g/cm^2 -> tau=1 at sigma/m=78.9 cm2/g, m=2.21e-03 eV
+r_t=7.5: M_c=1.07e+10  Sigma_b=r_t/2  =7.44e+07 Msun/kpc^2 = 1.555e-02 g/cm^2 -> tau=1 at sigma/m=64.3 cm2/g, m=2.13e-03 eV
+r_t=7.5: M_c=1.07e+10  Sigma_b=0.3 kpc=4.38e+08 Msun/kpc^2 = 9.155e-02 g/cm^2 -> tau=1 at sigma/m=10.9 cm2/g, m=1.49e-03 eV
+MW law: Vc(50)=177 km/s, rho_c(50)=2.20e+05 Msun/kpc^3
+swept MW charge column 300->50 kpc: 1.20e+07 Msun/kpc^2 -> one collision per LMC quantum at sigma/m=399.5, m=3.06e-03 eV
+
+thermalisation thresholds (1096, no Bose): MW to 300 kpc m>=2.4-2.9e-3; dwarf domain m>=4e-3 eV;
+1101 fluid stopping/fusion: m>=5e-3 to 1e-2 eV.  sigma/m ratio (4e-3/2e-3)^5 = 32.0
+
+=== Q2: Bose occupation numbers ===
+MW 50 kpc                    m=1e-04 eV: f ~ 2.2e+20
+MW 50 kpc                    m=1e-03 eV: f ~ 2.2e+16
+MW 50 kpc                    m=4e-03 eV: f ~ 8.4e+13
+dwarf outer (V=50, 100 kpc)  m=1e-04 eV: f ~ 2.9e+20
+dwarf outer (V=50, 100 kpc)  m=1e-03 eV: f ~ 2.9e+16
+dwarf outer (V=50, 100 kpc)  m=4e-03 eV: f ~ 1.1e+14
+LMC 5 kpc                    m=1e-04 eV: f ~ 1.7e+22
+LMC 5 kpc                    m=1e-03 eV: f ~ 1.7e+18
+LMC 5 kpc                    m=4e-03 eV: f ~ 6.7e+15
+dwarf thermalisation threshold with F = f (wave-kinetic, Semikoz-Tkachev): m >= 3.5e-17 eV
+dwarf thermalisation threshold with F = f^(1/2) (conservative): m >= 1.8e-05 eV
+dwarf thermalisation threshold with F = 1e3 (only marginal enhancement): m >= 1.0e-03 eV
+stream-stream scattering at 320 km/s: final states at |dp| ~ m*160 km/s lie outside both streams
+  (phase-space fraction of 'occupied' final states ~ (sigma_v/V)^2 ~ 4e-03) -> no stimulated gain on opacity
+
+=== Q4: retention with the u=0 boundary layer of the LMC domain ===
+Vc=200 circ: V_inf=16.5, w=(1-l)   : R_J=15.4 kpc  M_att=2.72e+10  reflex ~ 4.1-4.9 km/s
+Vc=200 circ: V_inf=16.5, w=(1-l)^2 : R_J=13.9 kpc  M_att=2.48e+10  reflex ~ 3.7-4.4 km/s
+Vc=200 circ: V_inf=28.0, w=(1-l)   : R_J=15.4 kpc  M_att=2.72e+10  reflex ~ 4.1-4.9 km/s
+Vc=200 circ: V_inf=28.0, w=(1-l)^2 : R_J=15.4 kpc  M_att=2.72e+10  reflex ~ 4.1-4.9 km/s
+Vc=200 peri: V_inf=16.5, w=(1-l)   : R_J=11.9 kpc  M_att=2.14e+10  reflex ~ 3.2-3.8 km/s
+Vc=200 peri: V_inf=16.5, w=(1-l)^2 : R_J=11.2 kpc  M_att=2.02e+10  reflex ~ 3.0-3.6 km/s
+Vc=200 peri: V_inf=28.0, w=(1-l)   : R_J=11.9 kpc  M_att=2.14e+10  reflex ~ 3.2-3.8 km/s
+Vc=200 peri: V_inf=28.0, w=(1-l)^2 : R_J=11.9 kpc  M_att=2.14e+10  reflex ~ 3.2-3.8 km/s
+
+mass needed for 20 km/s (linear scaling of 21-25 for 1.4e11): 1.12e+11 - 1.33e+11
+  M=1.12e+11: law LMC would need r = 67 kpc
+  M=1.33e+11: law LMC would need r = 80 kpc

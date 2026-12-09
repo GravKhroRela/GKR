@@ -1,0 +1,12 @@
+M200=8.0e+11 k=1.00: r_t,now= 6.1 kpc M_now=1.07e+10; M_eff(delay 0/300/600)=2.01e+10/3.20e+10/4.27e+10
+     reflex vs rigid 1.4e11: 3.0-7.6 km/s ; vs same-stripped LCDM ref: 5.7-12.5 km/s
+M200=8.0e+11 k=0.25: r_t,now= 3.4 kpc M_now=5.36e+09; M_eff(delay 0/300/600)=1.21e+10/2.05e+10/2.76e+10
+     reflex vs rigid 1.4e11: 1.8-4.9 km/s ; vs same-stripped LCDM ref: 3.5-8.1 km/s
+M200=1.0e+12 k=1.00: r_t,now= 6.0 kpc M_now=1.06e+10; M_eff(delay 0/300/600)=1.95e+10/2.98e+10/3.85e+10
+     reflex vs rigid 1.4e11: 2.9-6.9 km/s ; vs same-stripped LCDM ref: 5.6-12.4 km/s
+M200=1.0e+12 k=0.25: r_t,now= 3.4 kpc M_now=5.25e+09; M_eff(delay 0/300/600)=1.17e+10/1.91e+10/2.49e+10
+     reflex vs rigid 1.4e11: 1.8-4.4 km/s ; vs same-stripped LCDM ref: 3.4-7.7 km/s
+M200=1.3e+12 k=1.00: r_t,now= 5.9 kpc M_now=1.04e+10; M_eff(delay 0/300/600)=1.60e+10/2.15e+10/2.21e+10
+     reflex vs rigid 1.4e11: 2.4-3.9 km/s ; vs same-stripped LCDM ref: 4.9-12.1 km/s
+M200=1.3e+12 k=0.25: r_t,now= 3.3 kpc M_now=5.12e+09; M_eff(delay 0/300/600)=9.36e+09/1.35e+10/1.40e+10
+     reflex vs rigid 1.4e11: 1.4-2.5 km/s ; vs same-stripped LCDM ref: 2.9-7.1 km/s

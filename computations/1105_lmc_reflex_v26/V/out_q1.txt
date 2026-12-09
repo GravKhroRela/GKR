@@ -1,0 +1,25 @@
+LMC law: r=  2.0 kpc  Vb= 49.8  V= 76.0 km/s  Mtot=2.69e+09
+LMC law: r=  5.0 kpc  Vb= 47.6  V= 88.0 km/s  Mtot=9.01e+09
+LMC law: r=  8.7 kpc  Vb= 39.5  V= 88.8 km/s  Mtot=1.59e+10
+LMC law: r= 15.0 kpc  Vb= 30.7  V= 87.3 km/s  Mtot=2.66e+10
+LMC law: r= 30.0 kpc  Vb= 21.8  V= 85.7 km/s  Mtot=5.12e+10
+obs: V_c(8.7 kpc) = 91.7 +- 18.8 km/s (van der Marel & Kallivayalil 2014)
+MW M200=8.0e+11: Vc(50)=175  Vc(100)=159 km/s  M(<50)=3.55e+11
+MW M200=1.0e+12: Vc(50)=187  Vc(100)=172 km/s  M(<50)=4.05e+11
+MW M200=1.3e+12: Vc(50)=202  Vc(100)=188 km/s  M(<50)=4.73e+11
+
+--- present-day tidal radius, D=50 kpc ---
+Vc=180 circ         : r_t(pol)= 8.03 kpc  M_att=1.47e+10 | r_t(law charge self-grav.)= 17.1 kpc M=3.00e+10
+Vc=180 peri v_t=310 : r_t(pol)= 6.24 kpc  M_att=1.15e+10 | r_t(law charge self-grav.)= 12.3 kpc M=2.20e+10
+Vc=200 circ         : r_t(pol)= 7.44 kpc  M_att=1.37e+10 | r_t(law charge self-grav.)= 15.4 kpc M=2.73e+10
+Vc=200 peri v_t=310 : r_t(pol)= 6.11 kpc  M_att=1.12e+10 | r_t(law charge self-grav.)= 11.9 kpc M=2.15e+10
+Vc=230 circ         : r_t(pol)= 6.72 kpc  M_att=1.23e+10 | r_t(law charge self-grav.)= 13.5 kpc M=2.41e+10
+Vc=230 peri v_t=310 : r_t(pol)= 5.90 kpc  M_att=1.08e+10 | r_t(law charge self-grav.)= 11.4 kpc M=2.06e+10
+
+|x0|=49.7 kpc |v0|=321 km/s
+MW M200=8.0e+11 window 1000 Myr: D_peri=48.3 kpc at t=-42 Myr; D(-1Gyr)=214, D(-2Gyr)=351; r_t now=6.09; M_eff inst=1.81e+10, delayed=3.02e+10 -> reflex 2.7-5.4 km/s
+MW M200=8.0e+11 window 2000 Myr: D_peri=48.3 kpc at t=-42 Myr; D(-1Gyr)=214, D(-2Gyr)=351; r_t now=6.09; M_eff inst=2.17e+10, delayed=3.33e+10 -> reflex 3.2-6.0 km/s
+MW M200=1.0e+12 window 1000 Myr: D_peri=48.2 kpc at t=-44 Myr; D(-1Gyr)=196, D(-2Gyr)=289; r_t now=6.02; M_eff inst=1.75e+10, delayed=2.82e+10 -> reflex 2.6-5.0 km/s
+MW M200=1.0e+12 window 2000 Myr: D_peri=48.2 kpc at t=-44 Myr; D(-1Gyr)=196, D(-2Gyr)=289; r_t now=6.02; M_eff inst=2.10e+10, delayed=3.10e+10 -> reflex 3.2-5.5 km/s
+MW M200=1.3e+12 window 1000 Myr: D_peri=48.1 kpc at t=-48 Myr; D(-1Gyr)=169, D(-2Gyr)=193; r_t now=5.95; M_eff inst=1.54e+10, delayed=2.14e+10 -> reflex 2.3-3.8 km/s
+MW M200=1.3e+12 window 2000 Myr: D_peri=48.1 kpc at t=-48 Myr; D(-1Gyr)=169, D(-2Gyr)=193; r_t now=5.95; M_eff inst=1.64e+10, delayed=2.15e+10 -> reflex 2.5-3.8 km/s
