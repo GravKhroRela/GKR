@@ -1,0 +1,86 @@
+[
+ {
+  "bin": 1,
+  "r_kpc": 57.0,
+  "q_over_a0": 0.07038105312381836,
+  "lambdaJ_kpc": 3752.8713930510066,
+  "domain_diameter_kpc": 868.0
+ },
+ {
+  "bin": 1,
+  "r_kpc": 114.0,
+  "q_over_a0": 0.03567532572232721,
+  "lambdaJ_kpc": 2640.884711109908,
+  "domain_diameter_kpc": 868.0
+ },
+ {
+  "bin": 1,
+  "r_kpc": 228.0,
+  "q_over_a0": 0.017959573039601027,
+  "lambdaJ_kpc": 1863.0236665594125,
+  "domain_diameter_kpc": 868.0
+ },
+ {
+  "bin": 2,
+  "r_kpc": 77.25,
+  "q_over_a0": 0.08470710085338515,
+  "lambdaJ_kpc": 4137.72847271073,
+  "domain_diameter_kpc": 1182.0
+ },
+ {
+  "bin": 2,
+  "r_kpc": 154.5,
+  "q_over_a0": 0.043062195582333075,
+  "lambdaJ_kpc": 2908.521033005894,
+  "domain_diameter_kpc": 1182.0
+ },
+ {
+  "bin": 2,
+  "r_kpc": 309.0,
+  "q_over_a0": 0.021709525812298423,
+  "lambdaJ_kpc": 2050.7776870273005,
+  "domain_diameter_kpc": 1182.0
+ },
+ {
+  "bin": 3,
+  "r_kpc": 122.5,
+  "q_over_a0": 0.06847408958650383,
+  "lambdaJ_kpc": 3699.2516377775555,
+  "domain_diameter_kpc": 1522.0
+ },
+ {
+  "bin": 3,
+  "r_kpc": 245.0,
+  "q_over_a0": 0.034695378923379476,
+  "lambdaJ_kpc": 2603.524451332067,
+  "domain_diameter_kpc": 1522.0
+ },
+ {
+  "bin": 3,
+  "r_kpc": 490.0,
+  "q_over_a0": 0.017462925241824027,
+  "lambdaJ_kpc": 1836.791224185664,
+  "domain_diameter_kpc": 1522.0
+ },
+ {
+  "bin": 4,
+  "r_kpc": 234.75,
+  "q_over_a0": 0.04438081960186507,
+  "lambdaJ_kpc": 2954.0096693873625,
+  "domain_diameter_kpc": 2080.0
+ },
+ {
+  "bin": 4,
+  "r_kpc": 469.5,
+  "q_over_a0": 0.022380086371809958,
+  "lambdaJ_kpc": 2082.658728157028,
+  "domain_diameter_kpc": 2080.0
+ },
+ {
+  "bin": 4,
+  "r_kpc": 939.0,
+  "q_over_a0": 0.011237633425488157,
+  "lambdaJ_kpc": 1470.5404494518734,
+  "domain_diameter_kpc": 2080.0
+ }
+]

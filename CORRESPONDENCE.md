@@ -123,6 +123,12 @@ The paper has moved on since the table above was built (version 21); studies 933
 | Rotor cohesion κ = 0.1 kpc² versus the law alone on SPARC: Δχ² −1510 (E) / −1847 (V), dwarfs −11 to −14 %, HSB −0.2 to −0.4 %, ρ0r0 conserved; per-galaxy κ uncorrelated with M_b | C | `computations/1087_cohesion_vs_mond/E/e1087.py`, `E/e1087b.py`, `V/v1087_run.py`, `V/v1087_analyse.py` | reproduced |
 | Effect of R_H on the charge field: ≤ 0.4 % at 50 kpc, 1–150 % at 0.3–1 Mpc in groups | Ca | `computations/1088_RH_role/E/e1088.py` (V: table only) | reproduced (E) |
 
+## Weak lensing with covariance and R_H (study 1089, added 9 Dec. 2026)
+
+| Result | Status | Script | State |
+|---|---|---|---|
+| KiDS-1000 isolated lenses (B21 Fig. 3), full covariance: GKR χ² 73–74 vs law 74–75 below 0.3 Mpc (28 points); Δχ²(R_H 2.2 Mpc − ∞) neutral; instability wavelength 1.4–2.7 Mpc for finite R_H | C | `computations/1089_lensing_covariance_RH/E/e1089.py`, `V/v1089_chi2.py` | reproduced |
+
 ## Open questions and bars (section 11)
 
 | Result | Status | Script | State |
