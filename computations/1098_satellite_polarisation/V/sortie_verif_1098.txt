@@ -1,0 +1,87 @@
+rho_c_bar = 2.254e-27 kg/m3 = 3.330e-08 Msun/pc3
+check U1(a0)*4piG/a0^2 = 2.1667 (13/6=2.1667)
+check small q: U1/(q^2/8piG) at q=1e-3 a0 = 1.0007 (->1)
+thresholds/rho_c_bar: birth 25.10 coexist 12.55 return 6.28
+
+Q1: host charge density / rho_c_bar
+ r=  45 kpc  iso150=    6173 iso200=   10974 iso250=   17147 NFW8.0e+11= 5755.7 NFW1.0e+12= 6868.6 NFW1.5e+12= 9411.6
+ r=  50 kpc  iso150=    5000 iso200=    8889 iso250=   13889 NFW8.0e+11= 4463.0 NFW1.0e+12= 5343.5 NFW1.5e+12= 7367.6
+ r=  80 kpc  iso150=    1953 iso200=    3472 iso250=    5425 NFW8.0e+11= 1362.6 NFW1.0e+12= 1652.5 NFW1.5e+12= 2335.3
+ r= 110 kpc  iso150=    1033 iso200=    1837 iso250=    2870 NFW8.0e+11=  585.4 NFW1.0e+12=  714.9 NFW1.5e+12= 1024.0
+ r= 150 kpc  iso150=     556 iso200=     988 iso250=    1543 NFW8.0e+11=  250.7 NFW1.0e+12=  307.9 NFW1.5e+12=  445.7
+ r= 230 kpc  iso150=     236 iso200=     420 iso250=     656 NFW8.0e+11=   75.5 NFW1.0e+12=   93.2 NFW1.5e+12=  136.5
+ r= 262 kpc  iso150=     182 iso200=     324 iso250=     506 NFW8.0e+11=   52.1 NFW1.0e+12=   64.4 NFW1.5e+12=   94.5
+ r= 360 kpc  iso150=      96 iso200=     171 iso250=     268 NFW8.0e+11=   20.9 NFW1.0e+12=   25.9 NFW1.5e+12=   38.2
+ r= 402 kpc  iso150=      77 iso200=     138 iso250=     215 NFW8.0e+11=   15.1 NFW1.0e+12=   18.8 NFW1.5e+12=   27.8
+
+Q1b: host walls including host charge cost (q = charge field of host, fc*G M(<r)/r^2)
+ M200=8.0e+11: R200=196 kpc; birth r=280, coexistence r=398, return r=544 kpc; cost ratio U1/(rho sig^2) at 100 kpc = 0.222
+ M200=1.0e+12: R200=212 kpc; birth r=288, coexistence r=423, return r=585 kpc; cost ratio U1/(rho sig^2) at 100 kpc = 0.257
+ M200=1.5e+12: R200=242 kpc; birth r=288, coexistence r=468, return r=670 kpc; cost ratio U1/(rho sig^2) at 100 kpc = 0.335
+ isothermal host: cost ratio U1/(rho sig*^2) ~ V^2/(2 sig*^2): {150: 0.183, 200: 0.325, 250: 0.508}
+
+Q2/Q3: dSph at r_1/2 (Wolf). rho = mean in r_1/2 (protocol) and local isothermal rho = mean/3 (sensitivity)
+ name   r12[pc] Mw[Msun] rhoW/rhocbar q_int/a0 | Vc  pos  q/a0  M(mean)  M(local)  window? return?
+ Draco       258 1.64e+07  6.87e+06 0.304 | 150 rperi 0.415     305     102  False False
+ Draco       258 1.64e+07  6.87e+06 0.304 | 200 dGC   0.445     262      87  False False
+ Draco       258 1.64e+07  6.87e+06 0.304 | 200 rperi 0.501     200      67  False False
+ Draco       258 1.64e+07  6.87e+06 0.304 | 200 rapo  0.412     311     104  False False
+ Draco       258 1.64e+07  6.87e+06 0.304 | 250 rperi 0.613     125      42  False False
+ UrsaMinor   334 1.83e+07  3.52e+06 0.202 | 150 rperi 0.318     280      93  False False
+ UrsaMinor   334 1.83e+07  3.52e+06 0.202 | 200 dGC   0.361     213      71  False False
+ UrsaMinor   334 1.83e+07  3.52e+06 0.202 | 200 rperi 0.408     163      54  False False
+ UrsaMinor   334 1.83e+07  3.52e+06 0.202 | 200 rapo  0.317     281      94  False False
+ UrsaMinor   334 1.83e+07  3.52e+06 0.202 | 250 rperi 0.523      93      31  False False
+ Carina      331 1.00e+07  1.99e+06 0.113 | 150 rperi 0.196     436     145  False False
+ Carina      331 1.00e+07  1.99e+06 0.113 | 200 dGC   0.220     343     114  False False
+ Carina      331 1.00e+07  1.99e+06 0.113 | 200 rperi 0.260     241      80  False False
+ Carina      331 1.00e+07  1.99e+06 0.113 | 200 rapo  0.219     346     115  False False
+ Carina      331 1.00e+07  1.99e+06 0.113 | 250 rperi 0.343     134      45  False False
+ Sextans     648 2.82e+07  7.43e+05 0.083 | 150 rperi 0.161     243      81  False False
+ Sextans     648 2.82e+07  7.43e+05 0.083 | 200 dGC   0.212     139      46  False False
+ Sextans     648 2.82e+07  7.43e+05 0.083 | 200 rperi 0.222     126      42  False False
+ Sextans     648 2.82e+07  7.43e+05 0.083 | 200 rapo  0.162     239      80  False False
+ Sextans     648 2.82e+07  7.43e+05 0.083 | 250 rperi 0.300      67      22  False False
+ LeoI        305 1.84e+07  4.62e+06 0.243 | 150 rperi 0.378     252      84  False False
+ LeoI        305 1.84e+07  4.62e+06 0.243 | 200 dGC   0.286     458     153  False False
+ LeoI        305 1.84e+07  4.62e+06 0.243 | 200 rperi 0.484     146      49  False False
+ LeoI        305 1.84e+07  4.62e+06 0.243 | 200 rapo  0.271     514     171  False False
+ LeoI        305 1.84e+07  4.62e+06 0.243 | 250 rperi 0.619      82      27  False False
+ LeoII       197 7.78e+06  7.31e+06 0.247 | 150 rperi 0.352     465     155  False False
+ LeoII       197 7.78e+06  7.31e+06 0.247 | 200 dGC   0.302     649     216  False False
+ LeoII       197 7.78e+06  7.31e+06 0.247 | 200 rperi 0.434     295      98  False False
+ LeoII       197 7.78e+06  7.31e+06 0.247 | 200 rapo  0.297     670     223  False False
+ LeoII       197 7.78e+06  7.31e+06 0.247 | 250 rperi 0.539     180      60  False False
+ Sculptor    298 1.76e+07  4.78e+06 0.244 | 150 rperi 0.388     247      82  False False
+ Sculptor    298 1.76e+07  4.78e+06 0.244 | 200 dGC   0.380     257      86  False False
+ Sculptor    298 1.76e+07  4.78e+06 0.244 | 200 rperi 0.499     140      47  False False
+ Sculptor    298 1.76e+07  4.78e+06 0.244 | 200 rapo  0.323     366     122  False False
+ Sculptor    298 1.76e+07  4.78e+06 0.244 | 250 rperi 0.643      77      26  False False
+ Fornax      927 9.47e+07  8.52e+05 0.136 | 150 rperi 0.220     147      49  False False
+ Fornax      927 9.47e+07  8.52e+05 0.136 | 200 dGC   0.215     154      51  False False
+ Fornax      927 9.47e+07  8.52e+05 0.136 | 200 rperi 0.285      85      28  False False
+ Fornax      927 9.47e+07  8.52e+05 0.136 | 200 rapo  0.211     161      54  False False
+ Fornax      927 9.47e+07  8.52e+05 0.136 | 250 rperi 0.369      49      16  False False
+ dSph min M (mean rho) = 49 (('Fornax', 250, 'rperi')); min M (local) = 16
+ analytic check (no host): M ~ 2 sig*^2/sig^2 / f, f=(U1+Bq)/Bq
+
+LMC (V_c=92 km/s flat inside the LMC halo; d=50 kpc; r_peri~48 kpc)
+ r= 4.5 kpc M(<r)=8.9e+09 rho/rhocbar=7.0e+05 | Vc150: q/a0=0.67 M=10.06 Mloc= 3.35 win=False ret=False ; Vc200: q/a0=0.78 M= 6.88 Mloc= 2.29 win=False ret=False ; Vc250: q/a0=0.91 M= 4.18 Mloc= 1.39 win=False ret=False
+ r= 8.7 kpc M(<r)=1.7e+10 rho/rhocbar=1.9e+05 | Vc150: q/a0=0.41 M= 8.39 Mloc= 2.80 win=False ret=False ; Vc200: q/a0=0.52 M= 5.05 Mloc= 1.68 win=False ret=False ; Vc250: q/a0=0.65 M= 2.92 Mloc= 0.97 win=True ret=False
+ r=15.0 kpc M(<r)=3.0e+10 rho/rhocbar=6.3e+04 | Vc150: q/a0=0.30 M= 5.80 Mloc= 1.93 win=False ret=False ; Vc200: q/a0=0.40 M= 3.02 Mloc= 1.01 win=False ret=False ; Vc250: q/a0=0.53 M= 1.58 Mloc= 0.53 win=False ret=False
+ r=20.0 kpc M(<r)=3.9e+10 rho/rhocbar=3.5e+04 | Vc150: q/a0=0.26 M= 4.45 Mloc= 1.48 win=False ret=False ; Vc200: q/a0=0.36 M= 2.14 Mloc= 0.71 win=True ret=False ; Vc250: q/a0=0.49 M= 1.06 Mloc= 0.35 win=False ret=False
+ r=30.0 kpc M(<r)=5.9e+10 rho/rhocbar=1.6e+04 | Vc150: q/a0=0.21 M= 2.83 Mloc= 0.94 win=True ret=False ; Vc200: q/a0=0.32 M= 1.23 Mloc= 0.41 win=False ret=False ; Vc250: q/a0=0.45 M= 0.57 Mloc= 0.19 win=False ret=False
+
+Q4: q >= a0 needed to forbid polarisable phase; host field alone V^2/r = a0 at r = {200: 11.5, 500: 71.6, 1000: 286.3, 1500: 644.1} kpc
+ Draco-like in host field 0.20 a0: q/a0=0.504 M=197.5
+ Draco-like in host field 0.40 a0: q/a0=0.704 M=88.4
+ Draco-like in host field 0.60 a0: q/a0=0.904 M=42.5
+ Draco-like in host field 0.80 a0: q/a0=1.104 M=0.0
+ Draco-like in host field 0.90 a0: q/a0=1.204 M=0.0
+ Draco-like in host field 0.95 a0: q/a0=1.254 M=0.0
+ satellite sigma=50 km/s, q_int=0.5a0: M=19.85
+ satellite sigma=100 km/s, q_int=0.5a0: M=4.96
+ satellite sigma=150 km/s, q_int=0.5a0: M=2.21
+ satellite sigma=200 km/s, q_int=0.5a0: M=1.24
+ satellite sigma=250 km/s, q_int=0.5a0: M=0.79
+ satellite sigma=300 km/s, q_int=0.5a0: M=0.55
