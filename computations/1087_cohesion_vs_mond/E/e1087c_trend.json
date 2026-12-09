@@ -1,0 +1,44 @@
+{
+ "1": {
+  "n": 93,
+  "n_wanting_more": 71,
+  "n_wanting_less": 22,
+  "by_class": {
+   "dwarf": 49,
+   "LSB": 1,
+   "HSB": 43
+  },
+  "spearman": [
+   0.6438710732171299,
+   3.358719523252102e-12
+  ]
+ },
+ "4": {
+  "n": 57,
+  "n_wanting_more": 48,
+  "n_wanting_less": 9,
+  "by_class": {
+   "dwarf": 26,
+   "LSB": 1,
+   "HSB": 30
+  },
+  "spearman": [
+   0.630051298726911,
+   1.5098131701646585e-07
+  ]
+ },
+ "9": {
+  "n": 35,
+  "n_wanting_more": 31,
+  "n_wanting_less": 4,
+  "by_class": {
+   "dwarf": 16,
+   "LSB": 1,
+   "HSB": 18
+  },
+  "spearman": [
+   0.47985957605927104,
+   0.003533152730721596
+  ]
+ }
+}

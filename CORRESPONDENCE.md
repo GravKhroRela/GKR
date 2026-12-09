@@ -120,7 +120,8 @@ The paper has moved on since the table above was built (version 21); studies 933
 
 | Result | Status | Script | State |
 |---|---|---|---|
-| Rotor cohesion κ = 0.1 kpc² versus the law alone on SPARC: Δχ² −1510 (E) / −1847 (V), dwarfs −11 to −14 %, HSB −0.2 to −0.4 %, ρ0r0 conserved; per-galaxy κ uncorrelated with M_b | C | `computations/1087_cohesion_vs_mond/E/e1087.py`, `E/e1087b.py`, `V/v1087_run.py`, `V/v1087_analyse.py` | reproduced |
+| Rotor cohesion κ = 0.1 kpc² versus the law alone on SPARC: Δχ² −1510 (E) / −1847 (V), dwarfs −11 to −14 %, HSB −0.2 to −0.4 %, ρ0r0 conserved; ρ0r0 conserved (Υ_d free, D and i fixed) | C | `computations/1087_cohesion_vs_mond/E/e1087.py`, `E/e1087b.py`, `V/v1087_run.py`, `V/v1087_analyse.py` | reproduced |
+| Robustness with distance, inclination and Υ_d free per galaxy: Δχ² −455/−502 (E) and −646/−729 (V) at κ = 0.1/0.3; per-galaxy κ rises with M_b (Spearman 0.70 E, 0.78 V) | C | `computations/1087_cohesion_vs_mond/E/e1087c.py`, `V/v1087r_run.py`, `V/v1087r_analyse.py` | reproduced |
 | Effect of R_H on the charge field: ≤ 0.4 % at 50 kpc, 1–150 % at 0.3–1 Mpc in groups | Ca | `computations/1088_RH_role/E/e1088.py` (V: table only) | reproduced (E) |
 
 ## Weak lensing with covariance and R_H (study 1089, added 9 Dec. 2026)
@@ -151,3 +152,10 @@ The paper has moved on since the table above was built (version 21); studies 933
 | Inflationary isocurvature and tensor-to-scalar ratio | Ca | `computations/886_lss_cov/primordial/` | script present |
 
 The results of the studies before entry 787, and those of entries 897 to 920, have no kept code: they are the “to rebuild” rows. The reconstructions already made are in `computations/922_even_estimator/`, `computations/925_checks/`, `computations/926_audit/` and `computations/930_reconstructions/`.
+
+## Stiffening cohesion (study 1092, added 9 Dec. 2026)
+
+| Result | Status | Script | State |
+|---|---|---|---|
+| κ(q) = κ0 U1''(q)^n on SPARC (D, i, Υ_d free): n = 2 beats constant κ by Δχ² −269 (E) / −270 (V); n = 1 by −39/−40 | C | `computations/1092_stiffening_cohesion/E/e1092c.py`, `E/e1092_analyse.py`, `V/fit.py`, `V/analyse.py` | reproduced |
+| Per-galaxy κ0 versus M_b, κ0 continuous: Spearman 0.35 (E) / 0.33 (V) for n = 2, against 0.67/0.70 for constant κ (verdict PARTIEL) | C | `computations/1092_stiffening_cohesion/E/e1092d.py`, `V/fit_cont.py`, `V/analyse_cont.py` | reproduced |
