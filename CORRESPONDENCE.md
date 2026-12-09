@@ -168,3 +168,9 @@ The results of the studies before entry 787, and those of entries 897 to 920, ha
 | Mean-field pressure of lambda4|Psi|^4 equals the rotor cohesion for a bounded domain, kappa_eq = hbar^2 a/(G m^3) | D | — (derivation in PROTOCOL/report) | reproduced (E and V) |
 | Lyman-alpha (half-mode >= 44 h/Mpc) bounds kappa_eq <~ 1-2e-9 kpc^2; kappa = 0.1 kpc^2 gives k_1/2 ~ 0.13-0.21 h/Mpc | C | `computations/1094_self_interaction/E/e1094.py`, `V/t2_final.py` | reproduced |
 | Thermalisation radius without Bose factor <~ 17-23 kpc for a Milky-Way-like halo at the cluster bound | Ca | `E/e1094.py`, `V/t134_numbers.py`, `V/t4_cluster_bose.py` | reproduced |
+
+## Baryons as a radiator for the charge (study 1095, added 9 Dec. 2026)
+
+| Result | Status | Script | State |
+|---|---|---|---|
+| No coupling lets baryons carry the charge's heat away: Liouville for Hamiltonian channels; required rate ~1e6-1e7 above CMB DM-baryon bounds, disk braking in ~4 Myr, CGM X-ray luminosity 10-70x too high (orders of magnitude) | Ca | `computations/1095_baryon_radiator/V/v_numbers.py` | V only (E's second-law argument was wrong for a degenerate charge) |
