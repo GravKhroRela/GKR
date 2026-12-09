@@ -1,0 +1,24 @@
+main_nominal             ok  n=141 flagL=0 flagD=12 | law 2.277 sd0.22 M0.187±0.012 S0.261±0.010 Rd0.78±0.04 | dat 2.282 sd0.33 M0.200±0.026 S0.282±0.028 Rd0.70±0.06 | dmed -0.002±0.026 dr0 +0.011 dM -0.013±0.027 dS -0.021±0.028 -> OUI
+    classes: dwarf n=67 law2.10 dat2.05 d+0.021 dr0+0.001; LSB n=5 law2.28 dat2.30 d-0.002 dr0+0.159; HSB n=69 law2.47 dat2.42 d-0.026 dr0+0.017
+main_nominal             all n=153 flagL=0 flagD=12 | law 2.288 sd0.22 M0.184±0.012 S0.267±0.010 Rd0.79±0.04 | dat 2.311 sd0.41 M0.130±0.034 S0.256±0.039 Rd0.41±0.12 | dmed -0.019±0.024 dr0 -0.003 dM +0.054±0.042 dS +0.011±0.034 -> OUI
+    classes: dwarf n=74 law2.10 dat2.08 d+0.002 dr0-0.004; LSB n=6 law2.42 dat2.32 d+0.039 dr0-0.046; HSB n=73 law2.48 dat2.42 d-0.030 dr0+0.004
+all175_nominal           ok  n=157 flagL=0 flagD=18 | law 2.250 sd0.22 M0.182±0.013 S0.260±0.009 Rd0.79±0.04 | dat 2.279 sd0.38 M0.207±0.030 S0.307±0.032 Rd0.69±0.06 | dmed -0.002±0.027 dr0 +0.017 dM -0.024±0.027 dS -0.046±0.032 -> OUI
+    classes: dwarf n=78 law2.10 dat2.04 d+0.072 dr0+0.002; LSB n=8 law2.14 dat2.32 d-0.186 dr0+0.147; HSB n=71 law2.47 dat2.42 d-0.030 dr0+0.021
+all175_nominal           all n=175 flagL=0 flagD=18 | law 2.255 sd0.22 M0.182±0.012 S0.266±0.009 Rd0.80±0.04 | dat 2.310 sd1.44 M0.138±0.119 S0.196±0.143 Rd0.46±0.13 | dmed -0.019±0.026 dr0 +0.004 dM +0.043±0.058 dS +0.070±0.075 -> OUI
+    classes: dwarf n=90 law2.10 dat2.05 d+0.019 dr0-0.002; LSB n=9 law2.16 dat2.32 d-0.179 dr0+0.135; HSB n=76 law2.48 dat2.45 d-0.042 dr0+0.008
+main_ups_minus0.1dex     ok  n=144 flagL=0 flagD=9 | law 2.259 sd0.22 M0.189±0.013 S0.263±0.010 Rd0.74±0.04 | dat 2.375 sd0.37 M0.269±0.026 S0.368±0.027 Rd0.57±0.05 | dmed -0.100±0.017 dr0 +0.059 dM -0.081±0.025 dS -0.105±0.026 -> NON (slopes incompatible, level 0.1-0.2 dex)
+    classes: dwarf n=67 law2.07 dat2.07 d-0.013 dr0+0.035; LSB n=6 law2.39 dat2.46 d-0.140 dr0+0.242; HSB n=71 law2.45 dat2.55 d-0.144 dr0+0.107
+main_ups_minus0.1dex     all n=153 flagL=0 flagD=9 | law 2.248 sd0.22 M0.183±0.012 S0.265±0.010 Rd0.77±0.04 | dat 2.375 sd0.37 M0.225±0.026 S0.342±0.029 Rd0.40±0.08 | dmed -0.095±0.019 dr0 +0.050 dM -0.043±0.030 dS -0.077±0.030 -> OUI
+    classes: dwarf n=74 law2.07 dat2.08 d-0.029 dr0+0.020; LSB n=6 law2.39 dat2.46 d-0.140 dr0+0.242; HSB n=73 law2.45 dat2.53 d-0.128 dr0+0.061
+all175_ups_minus0.1dex   ok  n=161 flagL=0 flagD=14 | law 2.218 sd0.22 M0.185±0.013 S0.262±0.009 Rd0.75±0.04 | dat 2.347 sd0.41 M0.274±0.029 S0.387±0.029 Rd0.57±0.05 | dmed -0.096±0.019 dr0 +0.095 dM -0.089±0.025 dS -0.125±0.029 -> PARTIEL/NON ambiguous (level agrees, slopes incompatible)
+    classes: dwarf n=79 law2.07 dat2.06 d+0.019 dr0+0.035; LSB n=9 law2.12 dat2.37 d-0.227 dr0+0.229; HSB n=73 law2.44 dat2.56 d-0.156 dr0+0.109
+all175_ups_minus0.1dex   all n=175 flagL=0 flagD=14 | law 2.218 sd0.22 M0.181±0.012 S0.265±0.009 Rd0.78±0.04 | dat 2.350 sd1.43 M0.226±0.118 S0.273±0.141 Rd0.44±0.10 | dmed -0.095±0.020 dr0 +0.058 dM -0.046±0.052 dS -0.007±0.075 -> OUI
+    classes: dwarf n=90 law2.08 dat2.07 d+0.006 dr0+0.031; LSB n=9 law2.12 dat2.37 d-0.227 dr0+0.229; HSB n=76 law2.45 dat2.56 d-0.150 dr0+0.084
+main_ups_plus0.1dex      ok  n=132 flagL=0 flagD=21 | law 2.297 sd0.21 M0.188±0.013 S0.257±0.011 Rd0.83±0.04 | dat 2.177 sd0.30 M0.170±0.026 S0.220±0.029 Rd0.78±0.08 | dmed +0.106±0.030 dr0 -0.041 dM +0.017±0.028 dS +0.037±0.027 -> PARTIEL (slopes agree, level 0.1-0.2 dex)
+    classes: dwarf n=66 law2.12 dat2.03 d+0.104 dr0-0.034; LSB n=4 law2.22 dat2.24 d+0.016 dr0+0.147; HSB n=62 law2.49 dat2.33 d+0.108 dr0-0.067
+main_ups_plus0.1dex      all n=153 flagL=0 flagD=21 | law 2.328 sd0.22 M0.183±0.012 S0.266±0.010 Rd0.81±0.04 | dat 2.231 sd1.11 M0.291±0.092 S0.379±0.114 Rd0.86±0.14 | dmed +0.101±0.030 dr0 -0.099 dM -0.107±0.191 dS -0.113±0.168 -> PARTIEL (slopes agree, level 0.1-0.2 dex)
+    classes: dwarf n=74 law2.12 dat2.05 d+0.064 dr0-0.046; LSB n=6 law2.45 dat2.42 d-0.023 dr0-0.398; HSB n=73 law2.51 dat2.35 d+0.112 dr0-0.131
+all175_ups_plus0.1dex    ok  n=147 flagL=0 flagD=28 | law 2.266 sd0.21 M0.181±0.013 S0.255±0.010 Rd0.83±0.04 | dat 2.175 sd0.34 M0.176±0.029 S0.232±0.032 Rd0.76±0.08 | dmed +0.105±0.031 dr0 -0.036 dM +0.005±0.028 dS +0.023±0.029 -> PARTIEL (slopes agree, level 0.1-0.2 dex)
+    classes: dwarf n=76 law2.12 dat2.01 d+0.116 dr0-0.034; LSB n=7 law2.16 dat2.30 d-0.134 dr0+0.091; HSB n=64 law2.49 dat2.34 d+0.103 dr0-0.053
+all175_ups_plus0.1dex    all n=175 flagL=0 flagD=28 | law 2.297 sd0.22 M0.181±0.012 S0.265±0.009 Rd0.82±0.04 | dat 2.226 sd2.18 M0.238±0.179 S0.196±0.216 Rd0.89±0.16 | dmed +0.101±0.032 dr0 -0.053 dM -0.057±0.188 dS +0.069±0.271 -> PARTIEL (slopes agree, level 0.1-0.2 dex)
+    classes: dwarf n=90 law2.13 dat2.03 d+0.104 dr0-0.037; LSB n=9 law2.20 dat2.33 d-0.134 dr0+0.089; HSB n=76 law2.51 dat2.35 d+0.108 dr0-0.123

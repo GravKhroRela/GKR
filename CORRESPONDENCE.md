@@ -106,6 +106,16 @@ Typical command, from the root: `python run.py <script> [arguments]`. `run.py` r
 | RC100: missing-mass fraction 0.32 predicted, 0.29 observed | C | `computations/795_rc100/` | missing data (transcription of table 3 of Nestor et al. 2023 not kept) |
 | RC100 under the conservation rule | Ca | `computations/795_rc100/` | missing data |
 
+## Halo surface density (paragraph "Pente centrale", study 1085, added 9 Dec. 2026)
+
+The paper has moved on since the table above was built (version 21); studies 933 to 1084 are not in this repository yet. Rows are added from study 1085 on.
+
+| Result | Status | Script | State |
+|---|---|---|---|
+| Burkert fits to the law-alone halo and to the SPARC data halo: median log ρ0r0 2.28 (law), 2.28–2.30 (data); paired difference ≈ 0; slopes in log M_b 0.19 and 0.20; r0 ∝ R_d^0.74–0.78 | C | `computations/1085_donato_law/E/e1085_t0.py`, `computations/1085_donato_law/V/v1085_analysis.py` | reproduced |
+| Robustness at ±0.1 dex on the mass-to-light ratios (level ∓0.10–0.12 dex; slope difference 0.08 at −0.1 dex) | C | same scripts (variants in the outputs) | reproduced |
+| Burkert peak field at x = 0.963, 1.599 G ρ0 r0; log ρ0r0 = 2.15 ⇔ peak field 0.28 a0 | D, C | `computations/1085_donato_law/E/a1085_burkert.py` | reproduced |
+
 ## Open questions and bars (section 11)
 
 | Result | Status | Script | State |
