@@ -116,6 +116,13 @@ The paper has moved on since the table above was built (version 21); studies 933
 | Robustness at ±0.1 dex on the mass-to-light ratios (level ∓0.10–0.12 dex; slope difference 0.08 at −0.1 dex) | C | same scripts (variants in the outputs) | reproduced |
 | Burkert peak field at x = 0.963, 1.599 G ρ0 r0; log ρ0r0 = 2.15 ⇔ peak field 0.28 a0 | D, C | `computations/1085_donato_law/E/a1085_burkert.py` | reproduced |
 
+## Rotor cohesion and R_H (studies 1087 and 1088, added 9 Dec. 2026)
+
+| Result | Status | Script | State |
+|---|---|---|---|
+| Rotor cohesion κ = 0.1 kpc² versus the law alone on SPARC: Δχ² −1510 (E) / −1847 (V), dwarfs −11 to −14 %, HSB −0.2 to −0.4 %, ρ0r0 conserved; per-galaxy κ uncorrelated with M_b | C | `computations/1087_cohesion_vs_mond/E/e1087.py`, `E/e1087b.py`, `V/v1087_run.py`, `V/v1087_analyse.py` | reproduced |
+| Effect of R_H on the charge field: ≤ 0.4 % at 50 kpc, 1–150 % at 0.3–1 Mpc in groups | Ca | `computations/1088_RH_role/E/e1088.py` (V: table only) | reproduced (E) |
+
 ## Open questions and bars (section 11)
 
 | Result | Status | Script | State |
