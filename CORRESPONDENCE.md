@@ -174,3 +174,10 @@ The results of the studies before entry 787, and those of entries 897 to 920, ha
 | Result | Status | Script | State |
 |---|---|---|---|
 | No coupling lets baryons carry the charge's heat away: Liouville for Hamiltonian channels; required rate ~1e6-1e7 above CMB DM-baryon bounds, disk braking in ~4 Myr, CGM X-ray luminosity 10-70x too high (orders of magnitude) | Ca | `computations/1095_baryon_radiator/V/v_numbers.py` | V only (E's second-law argument was wrong for a degenerate charge) |
+
+## Rotor cohesion as collisions of the charge (study 1096, added 9 Dec. 2026)
+
+| Result | Status | Script | State |
+|---|---|---|---|
+| For a bounded domain the cohesion term equals a contact interaction, g = 4 pi G kappa lambda^3 m^2, a = G kappa lambda^3 m^3/hbar^2 (identity int|DP_c|^2 = int(rho-rho_bar)^2 checked numerically) | D | `computations/1096_cohesion_collisions/V/v1096.py` | reproduced (E and V) |
+| Thermalisation of the whole domain for m >~ 4e-3 eV; condensate carries the law beyond 1 Mpc for all m in the window | Ca | `V/v1096.py` | reproduced (E and V, orders of magnitude) |

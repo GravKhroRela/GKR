@@ -1,0 +1,87 @@
+T1 identity, periodic box: sum|D2phi|^2, sum(Lap phi)^2, sum rho^2 = (np.float64(1181.3746898151248), np.float64(1181.374689815134), np.float64(1181.374689815134))
+T1 ball: int|D2phi|^2=0.458144  int(Lap)^2=0.458144  int(Lap)^2-8piR phi'^2=0.458144
+T1 ball: int|D2phi|^2=0.479960  int(Lap)^2=0.523592  int(Lap)^2-8piR phi'^2=0.479960
+
+ m(eV)   a(m)       lambda_dB(m)  k a      sigma/m(cm2/g)  sigma/m unitarity-capped
+  1e-03  3.239e-21  2.478e+00  4.107e-21    1.479e+00    1.479e+00
+  3e-03  8.745e-20  8.259e-01  3.326e-19    3.593e+02    3.593e+02
+  1e-02  3.239e-18  2.478e-01  4.107e-17    1.479e+05    1.479e+05
+  3e-02  8.745e-17  8.259e-02  3.326e-15    3.593e+07    3.593e+07
+  1e-01  3.239e-15  2.478e-02  4.107e-13    1.479e+10    1.479e+10
+  3e-01  8.745e-14  8.259e-03  3.326e-11    3.593e+12    3.593e+12
+  1e+00  3.239e-12  2.478e-03  4.107e-09    1.479e+15    1.479e+15
+  2e+00  1.889e-11  1.376e-03  4.311e-08    2.794e+16    2.794e+16
+sigma/m = 1.479e+15 (m/eV)^5 cm^2/g
+
+T2 thermalisation radius (kpc), no Bose enhancement
+V=200 m=3e-04: v=V/sqrt2 ->       1.05; v=V ->       1.25; v=<vrel>=1.6V ->       1.58
+V=200 m=1e-03: v=V/sqrt2 ->       21.4; v=V ->       25.4; v=<vrel>=1.6V ->       32.1
+V=200 m=3e-03: v=V/sqrt2 ->        333; v=V ->        396; v=<vrel>=1.6V ->        500
+V=200 m=1e-02: v=V/sqrt2 ->   6.75e+03; v=V ->   8.03e+03; v=<vrel>=1.6V ->   1.01e+04
+V=200 m=1e-01: v=V/sqrt2 ->   2.14e+06; v=V ->   2.54e+06; v=<vrel>=1.6V ->   3.21e+06
+V=200 m=1e+00: v=V/sqrt2 ->   6.75e+08; v=V ->   8.03e+08; v=<vrel>=1.6V ->   1.01e+09
+V=50 m=3e-04: v=V/sqrt2 ->      0.132; v=V ->      0.157; v=<vrel>=1.6V ->      0.198
+V=50 m=1e-03: v=V/sqrt2 ->       2.67; v=V ->       3.17; v=<vrel>=1.6V ->       4.01
+V=50 m=3e-03: v=V/sqrt2 ->       41.6; v=V ->       49.5; v=<vrel>=1.6V ->       62.5
+V=50 m=1e-02: v=V/sqrt2 ->        844; v=V ->      1e+03; v=<vrel>=1.6V ->   1.27e+03
+V=50 m=1e-01: v=V/sqrt2 ->   2.67e+05; v=V ->   3.17e+05; v=<vrel>=1.6V ->   4.01e+05
+V=50 m=1e+00: v=V/sqrt2 ->   8.44e+07; v=V ->      1e+08; v=<vrel>=1.6V ->   1.27e+08
+m_min (V=200, r=300 kpc, v=V/sqrt2) = 2.878e-03 eV  (sigma/m = 292 cm2/g)
+m_min (V=200, r=300 kpc, v=V) = 2.685e-03 eV  (sigma/m = 206 cm2/g)
+m_min (V=200, r=300 kpc, v=<vrel>) = 2.445e-03 eV  (sigma/m = 129 cm2/g)
+m_min (V=50, r=100 kpc, v=V/sqrt2) = 4.260e-03 eV  (sigma/m = 2.07e+03 cm2/g)
+m_min (V=50, r=100 kpc, v=V) = 3.975e-03 eV  (sigma/m = 1.47e+03 cm2/g)
+m_min (V=50, r=100 kpc, v=<vrel>) = 3.620e-03 eV  (sigma/m = 919 cm2/g)
+
+Mean free path at rho=0.01 Msun/pc^3
+m=1e-03 eV: l = 3.238e+02 kpc = 9.991e+21 m
+m=3e-03 eV: l = 1.332e+00 kpc = 4.111e+19 m
+m=1e-02 eV: l = 3.238e-03 kpc = 9.991e+16 m
+m=1e-01 eV: l = 3.238e-08 kpc = 9.991e+11 m
+m=1e+00 eV: l = 3.238e-13 kpc = 9.991e+06 m
+m=2e+00 eV: l = 1.713e-14 kpc = 5.287e+05 m
+
+rho_bar_c = 3.330e-08 Msun/pc^3 ; rho_dom = 4.196e-07 Msun/pc^3
+
+T3 V=200 km/s, latent=False: e = 3e+04 (km/s)^2
+ m(eV)   rho(Msun/pc3)  T_BEC(K)    T_eq(K)    f_n=(T/Tc)^1.5   sqrt(kT/m) km/s
+  1e-03    1e-02   7.845e+05   2.614e+01   1.924e-07   4.500e+05
+  1e-03    1e-04   3.641e+04   4.143e+00   1.214e-06   1.791e+05
+  1e-02    1e-02   1.690e+04   6.567e+00   7.658e-06   7.132e+04
+  1e-02    1e-04   7.845e+02   1.041e+00   4.832e-05   2.839e+04
+  1e-01    1e-02   3.641e+02   1.649e+00   3.049e-04   1.130e+04
+  1e-01    1e-04   1.690e+01   2.614e-01   1.924e-03   4.500e+03
+  1e+00    1e-02   7.845e+00   4.143e-01   1.214e-02   1.791e+03
+  1e+00    1e-04   3.641e-01   6.567e-02   7.658e-02   7.132e+02
+  2e+00    1e-02   2.945e+00   2.912e-01   3.108e-02   1.119e+03
+  2e+00    1e-04   1.367e-01   4.615e-02   1.961e-01   4.456e+02
+
+T3 V=200 km/s, latent=True: e = 9.15e+04 (km/s)^2
+ m(eV)   rho(Msun/pc3)  T_BEC(K)    T_eq(K)    f_n=(T/Tc)^1.5   sqrt(kT/m) km/s
+  1e-03    1e-02   7.845e+05   4.084e+01   3.756e-07   5.624e+05
+  1e-03    1e-04   3.641e+04   6.472e+00   2.370e-06   2.239e+05
+  1e-02    1e-02   1.690e+04   1.026e+01   1.495e-05   8.914e+04
+  1e-02    1e-04   7.845e+02   1.626e+00   9.434e-05   3.549e+04
+  1e-01    1e-02   3.641e+02   2.577e+00   5.952e-04   1.413e+04
+  1e-01    1e-04   1.690e+01   4.084e-01   3.756e-03   5.624e+03
+  1e+00    1e-02   7.845e+00   6.472e-01   2.370e-02   2.239e+03
+  1e+00    1e-04   3.641e-01   1.026e-01   1.495e-01   8.914e+02
+  2e+00    1e-02   2.945e+00   4.549e-01   6.069e-02   1.399e+03
+  2e+00    1e-04   1.367e-01   7.209e-02   3.829e-01   5.570e+02
+
+T3 global: uniform normal density, r* where rho_law(r*) = rho_n (V=200)
+SIS domain radius with mean 12.6 rho_bar: 2300 kpc
+ latent=False m= 1e-03: rho_n=4.548e-12 Msun/pc3 (rho_n/rho_dom=1.08e-05), sqrt(kT/m)=5.994e+04 km/s, r*=4.034e+05 kpc
+ latent=False m= 3e-03: rho_n=2.637e-11 Msun/pc3 (rho_n/rho_dom=6.29e-05), sqrt(kT/m)=2.489e+04 km/s, r*=1.675e+05 kpc
+ latent=False m= 1e-02: rho_n=1.810e-10 Msun/pc3 (rho_n/rho_dom=4.32e-04), sqrt(kT/m)=9.501e+03 km/s, r*=6.393e+04 kpc
+ latent=False m= 1e-01: rho_n=7.207e-09 Msun/pc3 (rho_n/rho_dom=1.72e-02), sqrt(kT/m)=1.506e+03 km/s, r*=1.013e+04 kpc
+ latent=False m= 1e+00: rho_n=2.869e-07 Msun/pc3 (rho_n/rho_dom=6.84e-01), sqrt(kT/m)=2.386e+02 km/s, r*=1.606e+03 kpc
+ latent=False m= 2e+00: rho_n=7.349e-07 Msun/pc3 (rho_n/rho_dom=1.75e+00), sqrt(kT/m)=1.491e+02 km/s, r*=1.003e+03 kpc
+  m for r*=300 kpc: 8.142e+00 eV (r* ∝ m^-4/5)
+ latent=True  m= 1e-03: rho_n=8.879e-12 Msun/pc3 (rho_n/rho_dom=2.12e-05), sqrt(kT/m)=7.492e+04 km/s, r*=2.887e+05 kpc
+ latent=True  m= 3e-03: rho_n=5.149e-11 Msun/pc3 (rho_n/rho_dom=1.23e-04), sqrt(kT/m)=3.111e+04 km/s, r*=1.199e+05 kpc
+ latent=True  m= 1e-02: rho_n=3.535e-10 Msun/pc3 (rho_n/rho_dom=8.43e-04), sqrt(kT/m)=1.187e+04 km/s, r*=4.575e+04 kpc
+ latent=True  m= 1e-01: rho_n=1.407e-08 Msun/pc3 (rho_n/rho_dom=3.35e-02), sqrt(kT/m)=1.882e+03 km/s, r*=7.251e+03 kpc
+ latent=True  m= 1e+00: rho_n=5.602e-07 Msun/pc3 (rho_n/rho_dom=1.34e+00), sqrt(kT/m)=2.983e+02 km/s, r*=1.149e+03 kpc
+ latent=True  m= 2e+00: rho_n=1.435e-06 Msun/pc3 (rho_n/rho_dom=3.42e+00), sqrt(kT/m)=1.864e+02 km/s, r*=7.181e+02 kpc
+  m for r*=300 kpc: 5.359e+00 eV (r* ∝ m^-4/5)
