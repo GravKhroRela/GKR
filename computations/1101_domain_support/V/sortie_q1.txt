@@ -1,0 +1,38 @@
+max |p| / a0 : 0.018851104796201425
+per-domain : mean acc sat charge = [-1.1900e-02 -4.5236e-03 -1.9021e-19]  sat stars = [-1.2045e-02 -4.5779e-03 -4.2477e-19]
+            minus own-field parts : charge [-1.1900e-02 -4.5236e-03 -1.8305e-19]  stars [-1.2045e-02 -4.5780e-03 -5.6255e-19]
+common     : mean acc sat charge = [-2.8226e-03 -1.0709e-03 -7.8669e-20]  sat stars = [-1.2045e-02 -4.5779e-03 -4.2477e-19]
+per-domain: total force on all matter = [ 1.8455e-09  1.8455e-09 -2.7520e-18], relative 1.2e-08
+common    : total force on all matter = [ 3.6159e-11 -3.6567e-10 -3.6292e-18], relative 2.5e-09
+self-force of host support on its own charge = [-6.2743e-20 -2.4895e-20 -1.8073e-20]
+self-force of sat support on its own charge = [-1.8455e-09 -1.8455e-09 -2.4992e-22]
+
+(b) floor: V'(p1) = g_b + p2, V'(p2) = g_b + p1 (symmetric):
+  g_b/a0= 0.00: per-domain p=0.5556 a0, total field g=1.111 a0 ; single domain p=0.0000, g=0.0000
+  g_b/a0= 0.01: per-domain p=0.5608 a0, total field g=1.132 a0 ; single domain p=0.0963, g=0.1063
+  g_b/a0= 0.10: per-domain p=0.6010 a0, total field g=1.302 a0 ; single domain p=0.2800, g=0.3800
+  g_b/a0= 0.50: per-domain p=0.7087 a0, total field g=1.917 a0 ; single domain p=0.5353, g=1.0353
+  any rho ratio: equilibrium needs V'(p1)=g_b+p2 and V'(p2)=g_b+p1 -> p1=p2 (V' monotone)
+
+(c) co-moving superposed domains: d2 rho/dt2 = 4piG rho_i (rho_j-pert - nu_i rho_i-pert)
+  p/a0=0.02: nu=V''=0.041; symmetric-mode growth Gamma^2 = 4piG rho (1-nu) ; stable iff nu>=1
+  p/a0=0.05: nu=V''=0.106; symmetric-mode growth Gamma^2 = 4piG rho (1-nu) ; stable iff nu>=1
+  p/a0=0.1: nu=V''=0.225; symmetric-mode growth Gamma^2 = 4piG rho (1-nu) ; stable iff nu>=1
+  p/a0=0.2: nu=V''=0.516; symmetric-mode growth Gamma^2 = 4piG rho (1-nu) ; stable iff nu>=1
+  rho=1e+03 rhobar_c nu=0.1: e-fold 1/Gamma =    768 Myr ; local oscillator period (single domain) = 14.48 Gyr
+  rho=1e+03 rhobar_c nu=0.3: e-fold 1/Gamma =    871 Myr ; local oscillator period (single domain) =  8.36 Gyr
+  rho=1e+04 rhobar_c nu=0.1: e-fold 1/Gamma =    243 Myr ; local oscillator period (single domain) =  4.58 Gyr
+  rho=1e+04 rhobar_c nu=0.3: e-fold 1/Gamma =    275 Myr ; local oscillator period (single domain) =  2.64 Gyr
+  rho=1e+05 rhobar_c nu=0.1: e-fold 1/Gamma =     77 Myr ; local oscillator period (single domain) =  1.45 Gyr
+  rho=1e+05 rhobar_c nu=0.3: e-fold 1/Gamma =     87 Myr ; local oscillator period (single domain) =  0.84 Gyr
+
+   two-stream: max growth rate / Gamma0 vs kV/sqrt(4piG rho), nu = 0.2
+   kV/W=  0.0: max Im w / W = 0.894  (Gamma0/W = 0.894)
+   kV/W=  0.5: max Im w / W = 0.873  (Gamma0/W = 0.894)
+   kV/W=  1.0: max Im w / W = 0.803  (Gamma0/W = 0.894)
+   kV/W=  1.5: max Im w / W = 0.665  (Gamma0/W = 0.894)
+   kV/W=  2.0: max Im w / W = 0.376  (Gamma0/W = 0.894)
+   kV/W=  2.5: max Im w / W = 0.000  (Gamma0/W = 0.894)
+   kV/W=  3.0: max Im w / W = 0.000  (Gamma0/W = 0.894)
+   kV/W=  5.0: max Im w / W = 0.000  (Gamma0/W = 0.894)
+   kV/W= 10.0: max Im w / W = 0.000  (Gamma0/W = 0.894)

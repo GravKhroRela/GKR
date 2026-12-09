@@ -1,0 +1,27 @@
+Offset: stars leave the stopped (merged) charge at V_rel/2 and climb a cored isothermal potential
+Phi = Vc^2/2 ln(1 + x^2/rc^2); x_max = rc sqrt(exp((V_rel/2)^2/Vc^2) - 1); also x ~ (V_rel/2) t_resp
+  Vc=120 Vrel=300: x_max = 5.8 (rc=3) - 19.4 (rc=10) kpc ; time to x_max (rc=5) = 121 Myr
+  Vc=120 Vrel=450: x_max = 17.1 (rc=3) - 57.1 (rc=10) kpc ; time to x_max (rc=5) = 300 Myr
+  Vc=120 Vrel=600: x_max = 68.2 (rc=3) - 227.4 (rc=10) kpc ; time to x_max (rc=5) = 1153 Myr
+  Vc=180 Vrel=300: x_max = 3.0 (rc=3) - 10.0 (rc=10) kpc ; time to x_max (rc=5) = 56 Myr
+  Vc=180 Vrel=450: x_max = 5.8 (rc=3) - 19.4 (rc=10) kpc ; time to x_max (rc=5) = 80 Myr
+  Vc=180 Vrel=600: x_max = 11.7 (rc=3) - 38.8 (rc=10) kpc ; time to x_max (rc=5) = 141 Myr
+  Vc=250 Vrel=300: x_max = 2.0 (rc=3) - 6.6 (rc=10) kpc ; time to x_max (rc=5) = 35 Myr
+  Vc=250 Vrel=450: x_max = 3.4 (rc=3) - 11.2 (rc=10) kpc ; time to x_max (rc=5) = 42 Myr
+  Vc=250 Vrel=600: x_max = 5.4 (rc=3) - 17.9 (rc=10) kpc ; time to x_max (rc=5) = 55 Myr
+  charge response time 18 Myr: offset ~ (V_rel/2) t = 2.8 - 5.5 kpc (V_rel 300-600)
+  charge response time 100 Myr: offset ~ (V_rel/2) t = 15.3 - 30.7 kpc (V_rel 300-600)
+  charge response time 300 Myr: offset ~ (V_rel/2) t = 46.0 - 92.0 kpc (V_rel 300-600)
+
+Energy of the stopped charge: eps = V_rel^2/8 per unit mass (equal masses), ideal Bose gas below Tc:
+E/N = 0.770 kT (T/Tc)^1.5  -> sigma_T^5 = eps sigma_c^3 / 0.770, normal fraction f_n = (sigma_T/sigma_c)^3
+  m= 4e-03 eV Vrel=300: sigma_c=3.95e+06 km/s, sigma_T=6.18e+04 km/s (2.1e-01 c), f_n=3.8e-06
+  m= 4e-03 eV Vrel=500: sigma_c=3.95e+06 km/s, sigma_T=7.58e+04 km/s (2.5e-01 c), f_n=7.1e-06
+  m= 1e-02 eV Vrel=300: sigma_c=1.16e+06 km/s, sigma_T=2.97e+04 km/s (9.9e-02 c), f_n=1.7e-05
+  m= 1e-02 eV Vrel=500: sigma_c=1.16e+06 km/s, sigma_T=3.64e+04 km/s (1.2e-01 c), f_n=3.1e-05
+  m= 1e-01 eV Vrel=300: sigma_c=5.40e+04 km/s, sigma_T=4.70e+03 km/s (1.6e-02 c), f_n=6.6e-04
+  m= 1e-01 eV Vrel=500: sigma_c=5.40e+04 km/s, sigma_T=5.77e+03 km/s (1.9e-02 c), f_n=1.2e-03
+  m= 1e+00 eV Vrel=300: sigma_c=2.51e+03 km/s, sigma_T=7.46e+02 km/s (2.5e-03 c), f_n=2.6e-02
+  m= 1e+00 eV Vrel=500: sigma_c=2.51e+03 km/s, sigma_T=9.15e+02 km/s (3.1e-03 c), f_n=4.9e-02
+  m= 2e+00 eV Vrel=300: sigma_c=1.15e+03 km/s, sigma_T=4.66e+02 km/s (1.6e-03 c), f_n=6.7e-02
+  m= 2e+00 eV Vrel=500: sigma_c=1.15e+03 km/s, sigma_T=5.72e+02 km/s (1.9e-03 c), f_n=1.2e-01

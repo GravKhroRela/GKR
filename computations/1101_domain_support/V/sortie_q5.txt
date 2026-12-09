@@ -1,0 +1,24 @@
+LMC isolated law: V_c(8.7 kpc) = 89.3 km/s (obs 91.7+-18.8); V_f=(G Mb a0)^1/4 = 83.9
+   M_c(<5 kpc) = 6.52e+09, M_tot = 9.31e+09
+   M_c(<10 kpc) = 1.51e+10, M_tot = 1.84e+10
+   M_c(<20 kpc) = 3.15e+10, M_tot = 3.48e+10
+   M_c(<50 kpc) = 8.06e+10, M_tot = 8.39e+10
+   M_c(<87 kpc) = 1.41e+11, M_tot = 1.44e+11
+
+orbit: V(150)=179, V(100)=240, V(50)=320 km/s ; host V_c(50)=182
+
+[dust] r_d at d=150/100/75/50: 48.61, 24.53, 16.20, 9.62 kpc ; M_att(50) = 1.77e+10
+   M_full=1.4e+11: <M_att>/M_full = 0.231 -> reflex = 4.9-5.8 km/s
+   M_full=1.0e+11: <M_att>/M_full = 0.324 -> reflex = 6.8-8.1 km/s
+
+[pd_force] r_d at d=150/100/75/50: 10.81, 7.02, 5.36, 3.63 kpc ; M_att(50) = 6.44e+09
+   M_full=1.4e+11: <M_att>/M_full = 0.074 -> reflex = 1.6-1.9 km/s
+   M_full=1.0e+11: <M_att>/M_full = 0.104 -> reflex = 2.2-2.6 km/s
+
+[pd_energy] r_d at d=150/100/75/50: 11.67, 7.50, 5.71, 3.93 kpc ; M_att(50) = 7.09e+09
+   M_full=1.4e+11: <M_att>/M_full = 0.080 -> reflex = 1.7-2.0 km/s
+   M_full=1.0e+11: <M_att>/M_full = 0.112 -> reflex = 2.3-2.8 km/s
+needed for 20 km/s with M_full=1.4e+11: M_att = 1.22e+11 -> r_d = 73 kpc (law profile)
+needed for 20 km/s with M_full=1.0e+11: M_att = 8.70e+10 -> r_d = 52 kpc (law profile)
+Jacobi radius at d=50 for M_LMC=1.0e+10: 10.2 kpc (M_MW(<50)=3.87e+11)
+Jacobi radius at d=50 for M_LMC=1.2e+11: 23.5 kpc (M_MW(<50)=3.87e+11)

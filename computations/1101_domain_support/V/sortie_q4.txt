@@ -1,0 +1,35 @@
+host law: V_c(50 kpc)=182 km/s, rho_h(50)=2.22e+05 Msun/kpc3 = 6665 rhobar_c, rho_h(100)=1668 rhobar_c
+
+=== Upsilon_V = 2.0 ===
+name      sig_obs sig_iso   dlog ok |   Vp  rhoh_p | r_d/r12: dust  pdF   pdE | sig(r_d pdF) | f_bar(<r12) | t_drag(r12) Gyr, dE/E per orbit (r12; r_d dust)
+Draco        9.55    4.88  -0.29 n  |  235    4954 |  0.00  0.00  0.02 |  1.31 (-0.86) | 0.07 |  2.40, 2.15; nan  (T_rad=2.04)
+UrsaMinor    8.86    4.85  -0.26 n  |  234    5372 |  0.00  0.00  0.00 |  1.15 (-0.89) | 0.06 |  1.66, 2.90; nan  (T_rad=1.93)
+Carina       6.60    5.57  -0.07 Y  |  208    2748 |  1.04  0.00  0.11 |  1.51 (-0.64) | 0.07 |  3.42, 1.45; 2.96  (T_rad=2.30)
+Sextans      7.90    4.64  -0.23 n  |  229    2468 |  0.00  0.00  0.00 |  0.77 (-1.01) | 0.03 |  1.68, 4.10; nan  (T_rad=2.81)
+LeoI         9.29   10.11  +0.04 Y  |  369    7383 |  1.24  0.00  0.45 |  4.68 (-0.30) | 0.21 | 23.21, 1.74; 3.96  (T_rad=5.94)
+LeoII        7.53    5.73  -0.12 n  |  299    4421 |  0.97  0.00  0.20 |  2.00 (-0.58) | 0.12 |  9.21, 1.69; 3.34  (T_rad=3.73)
+Sculptor     9.20    7.74  -0.08 Y  |  289    8262 |  0.82  0.00  0.19 |  2.92 (-0.50) | 0.14 |  5.20, 1.76; 3.24  (T_rad=2.41)
+Fornax      12.10   14.21  +0.07 Y  |  241    2834 |  2.17  0.42  0.66 |  8.01 (-0.18) | 0.15 | 10.76, 0.71; 2.50  (T_rad=2.87)
+isolated law (no EFE), core intact: 4/8 ; with per-domain stripping (force criterion): 0/8
+
+=== Upsilon_V = 2.5 ===
+name      sig_obs sig_iso   dlog ok |   Vp  rhoh_p | r_d/r12: dust  pdF   pdE | sig(r_d pdF) | f_bar(<r12) | t_drag(r12) Gyr, dE/E per orbit (r12; r_d dust)
+Draco        9.55    5.17  -0.27 n  |  235    4954 |  0.00  0.00  0.04 |  1.46 (-0.81) | 0.08 |  2.70, 1.91; nan  (T_rad=2.04)
+UrsaMinor    8.86    5.14  -0.24 n  |  234    5372 |  0.00  0.00  0.01 |  1.29 (-0.84) | 0.06 |  1.86, 2.58; nan  (T_rad=1.93)
+Carina       6.60    5.90  -0.05 Y  |  208    2748 |  1.21  0.00  0.18 |  1.68 (-0.59) | 0.08 |  3.85, 1.29; 2.87  (T_rad=2.30)
+Sextans      7.90    4.91  -0.21 n  |  229    2468 |  0.00  0.00  0.00 |  0.86 (-0.96) | 0.03 |  1.88, 3.66; nan  (T_rad=2.81)
+LeoI         9.29   10.78  +0.06 Y  |  369    7383 |  1.43  0.00  0.55 |  5.23 (-0.25) | 0.24 | 26.37, 1.53; 3.86  (T_rad=5.94)
+LeoII        7.53    6.08  -0.09 Y  |  299    4421 |  1.14  0.00  0.29 |  2.23 (-0.53) | 0.14 | 10.40, 1.50; 3.22  (T_rad=3.73)
+Sculptor     9.20    8.22  -0.05 Y  |  289    8262 |  0.99  0.00  0.27 |  3.27 (-0.45) | 0.16 |  5.88, 1.56; 3.10  (T_rad=2.41)
+Fornax      12.10   15.11  +0.10 Y  |  241    2834 |  2.44  0.59  0.76 | 10.61 (-0.06) | 0.17 | 12.17, 0.63; 2.48  (T_rad=2.87)
+isolated law (no EFE), core intact: 5/8 ; with per-domain stripping (force criterion): 1/8
+
+Drag with observed (Wolf) masses: M_sat = 2 * 3 sig_obs^2 r12/G, cross-section pi r12^2 (core retained):
+  Draco     M_wolf=1.64e+07  path to sweep own mass at peri =    953 kpc ; dE/E per orbit = 0.56 ; T_rad=2.04 Gyr
+  UrsaMinor M_wolf=1.83e+07  path to sweep own mass at peri =    584 kpc ; dE/E per orbit = 0.87 ; T_rad=1.93 Gyr
+  Carina    M_wolf=1.01e+07  path to sweep own mass at peri =    639 kpc ; dE/E per orbit = 1.03 ; T_rad=2.30 Gyr
+  Sextans   M_wolf=2.82e+07  path to sweep own mass at peri =    521 kpc ; dE/E per orbit = 1.42 ; T_rad=2.81 Gyr
+  LeoI      M_wolf=1.84e+07  path to sweep own mass at peri =    510 kpc ; dE/E per orbit = 2.06 ; T_rad=5.94 Gyr
+  LeoII     M_wolf=7.79e+06  path to sweep own mass at peri =    869 kpc ; dE/E per orbit = 0.98 ; T_rad=3.73 Gyr
+  Sculptor  M_wolf=1.76e+07  path to sweep own mass at peri =    459 kpc ; dE/E per orbit = 1.25 ; T_rad=2.41 Gyr
+  Fornax    M_wolf=9.47e+07  path to sweep own mass at peri =    743 kpc ; dE/E per orbit = 0.98 ; T_rad=2.87 Gyr
