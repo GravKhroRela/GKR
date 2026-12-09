@@ -1,0 +1,37 @@
+=== T1 ===
+kappa=1e-01 kpc2 m=1e-03 eV rho=0.01 Msun/pc3: a=3.237e-21 m, xi=5.689e+00 m = 1.844e-19 kpc, (xi/sqrt(kappa))^2=3.40e-37, lambda_dB(200km/s)=6.02e-20 kpc
+kappa=1e-01 kpc2 m=1e-03 eV rho=0.1 Msun/pc3: a=3.237e-21 m, xi=1.799e+00 m = 5.830e-20 kpc, (xi/sqrt(kappa))^2=3.40e-38, lambda_dB(200km/s)=6.02e-20 kpc
+kappa=1e-01 kpc2 m=1e-03 eV rho=1.0 Msun/pc3: a=3.237e-21 m, xi=5.689e-01 m = 1.844e-20 kpc, (xi/sqrt(kappa))^2=3.40e-39, lambda_dB(200km/s)=6.02e-20 kpc
+kappa=1e-01 kpc2 m=1e-22 eV rho=0.01 Msun/pc3: a=3.237e-78 m, xi=5.689e+19 m = 1.844e+00 kpc, (xi/sqrt(kappa))^2=3.40e+01, lambda_dB(200km/s)=6.02e-01 kpc
+kappa=1e-01 kpc2 m=1e-22 eV rho=0.1 Msun/pc3: a=3.237e-78 m, xi=1.799e+19 m = 5.830e-01 kpc, (xi/sqrt(kappa))^2=3.40e+00, lambda_dB(200km/s)=6.02e-01 kpc
+kappa=1e-01 kpc2 m=1e-22 eV rho=1.0 Msun/pc3: a=3.237e-78 m, xi=5.689e+18 m = 1.844e-01 kpc, (xi/sqrt(kappa))^2=3.40e-01, lambda_dB(200km/s)=6.02e-01 kpc
+kappa=1e-09 kpc2 m=1e-03 eV rho=0.01 Msun/pc3: a=3.237e-29 m, xi=5.689e+04 m = 1.844e-15 kpc, (xi/sqrt(kappa))^2=3.40e-21, lambda_dB(200km/s)=6.02e-20 kpc
+kappa=1e-09 kpc2 m=1e-03 eV rho=0.1 Msun/pc3: a=3.237e-29 m, xi=1.799e+04 m = 5.830e-16 kpc, (xi/sqrt(kappa))^2=3.40e-22, lambda_dB(200km/s)=6.02e-20 kpc
+kappa=1e-09 kpc2 m=1e-03 eV rho=1.0 Msun/pc3: a=3.237e-29 m, xi=5.689e+03 m = 1.844e-16 kpc, (xi/sqrt(kappa))^2=3.40e-23, lambda_dB(200km/s)=6.02e-20 kpc
+kappa=1e-09 kpc2 m=1e-22 eV rho=0.01 Msun/pc3: a=3.237e-86 m, xi=5.689e+23 m = 1.844e+04 kpc, (xi/sqrt(kappa))^2=3.40e+17, lambda_dB(200km/s)=6.02e-01 kpc
+kappa=1e-09 kpc2 m=1e-22 eV rho=0.1 Msun/pc3: a=3.237e-86 m, xi=1.799e+23 m = 5.830e+03 kpc, (xi/sqrt(kappa))^2=3.40e+16, lambda_dB(200km/s)=6.02e-01 kpc
+kappa=1e-09 kpc2 m=1e-22 eV rho=1.0 Msun/pc3: a=3.237e-86 m, xi=5.689e+22 m = 1.844e+03 kpc, (xi/sqrt(kappa))^2=3.40e+15, lambda_dB(200km/s)=6.02e-01 kpc
+
+=== T3 ===
+kappa=1.0e-01 kpc2: sigma/m(m=1e-3 eV)=1.477e+00 cm2/g; m(sigma/m=1.25)=9.671e-04 eV, m(1)=9.249e-04, m(0.4)=7.700e-04, m(0.1)=5.836e-04 eV
+kappa=2.3e-09 kpc2: sigma/m(m=1e-3 eV)=7.815e-16 cm2/g; m(sigma/m=1.25)=1.098e+00 eV, m(1)=1.051e+00, m(0.4)=8.746e-01, m(0.1)=6.629e-01 eV
+kappa=1.6e-09 kpc2: sigma/m(m=1e-3 eV)=3.782e-16 cm2/g; m(sigma/m=1.25)=1.270e+00 eV, m(1)=1.215e+00, m(0.4)=1.011e+00, m(0.1)=7.664e-01 eV
+kappa=8.8e-10 kpc2: sigma/m(m=1e-3 eV)=1.144e-16 cm2/g; m(sigma/m=1.25)=1.613e+00 eV, m(1)=1.543e+00, m(0.4)=1.284e+00, m(0.1)=9.734e-01 eV
+
+=== T4 ===
+NFW: r200=224.8 kpc rs=22.5 kpc
+m=1.00e-22 eV sigma/m=7.81e-111 cm2/g | SIS: r_th(noBose)=none (max N at 1 pc = 2.4e-102), r_th(Bose)=0 kpc, r_th(Bose, eps=1e-6)=0 kpc, f(8kpc)=5.1e+93, f(200kpc)=8.1e+90 | NFW: r_th(noBose)=none (max N at 1 pc = 4.1e-106), r_th(Bose)=0 kpc, r_th(Bose, eps=1e-6)=0 kpc, f(8kpc)=3.8e+93, f(200kpc)=2.8e+90
+m=1.00e-15 eV sigma/m=7.81e-76 cm2/g | SIS: r_th(noBose)=none (max N at 1 pc = 2.4e-67), r_th(Bose)=0.0528 kpc, r_th(Bose, eps=1e-6)=0.00167 kpc, f(8kpc)=5.1e+65, f(200kpc)=8.1e+62 | NFW: r_th(noBose)=none (max N at 1 pc = 4.1e-71), r_th(Bose)=0 kpc, r_th(Bose, eps=1e-6)=0 kpc, f(8kpc)=3.8e+65, f(200kpc)=2.8e+62
+m=1.00e-10 eV sigma/m=7.81e-51 cm2/g | SIS: r_th(noBose)=none (max N at 1 pc = 2.4e-42), r_th(Bose)=0.938 kpc, r_th(Bose, eps=1e-6)=0.0297 kpc, f(8kpc)=5.1e+45, f(200kpc)=8.1e+42 | NFW: r_th(noBose)=none (max N at 1 pc = 4.1e-46), r_th(Bose)=0.149 kpc, r_th(Bose, eps=1e-6)=0 kpc, f(8kpc)=3.8e+45, f(200kpc)=2.8e+42
+m=1.00e-06 eV sigma/m=7.81e-31 cm2/g | SIS: r_th(noBose)=none (max N at 1 pc = 2.4e-22), r_th(Bose)=9.37 kpc, r_th(Bose, eps=1e-6)=0.296 kpc, f(8kpc)=5.1e+29, f(200kpc)=8.1e+26 | NFW: r_th(noBose)=none (max N at 1 pc = 4.1e-26), r_th(Bose)=8.14 kpc, r_th(Bose, eps=1e-6)=0.0151 kpc, f(8kpc)=3.8e+29, f(200kpc)=2.8e+26
+m=1.00e-03 eV sigma/m=7.81e-16 cm2/g | SIS: r_th(noBose)=none (max N at 1 pc = 2.4e-07), r_th(Bose)=52.8 kpc, r_th(Bose, eps=1e-6)=1.67 kpc, f(8kpc)=5.1e+17, f(200kpc)=8.1e+14 | NFW: r_th(noBose)=none (max N at 1 pc = 4.1e-11), r_th(Bose)=48.1 kpc, r_th(Bose, eps=1e-6)=0.46 kpc, f(8kpc)=3.8e+17, f(200kpc)=2.8e+14
+m=6.63e-01 eV sigma/m=1.00e-01 cm2/g | SIS: r_th(noBose)=5.55 kpc, r_th(Bose)=268 kpc, r_th(Bose, eps=1e-6)=9.41 kpc, f(8kpc)=2.6e+06, f(200kpc)=4.2e+03 | NFW: r_th(noBose)=3.84 kpc, r_th(Bose)=169 kpc, r_th(Bose, eps=1e-6)=8.17 kpc, f(8kpc)=2.0e+06, f(200kpc)=1.5e+03
+m=1.05e+00 eV sigma/m=1.00e+00 cm2/g | SIS: r_th(noBose)=17.5 kpc, r_th(Bose)=301 kpc, r_th(Bose, eps=1e-6)=18.2 kpc, f(8kpc)=4.2e+05, f(200kpc)=6.6e+02 | NFW: r_th(noBose)=17.1 kpc, r_th(Bose)=183 kpc, r_th(Bose, eps=1e-6)=17.8 kpc, f(8kpc)=3.1e+05, f(200kpc)=2.3e+02
+SIS, kappa=2.3e-09, eps=1e+00: min m for r_th>=50 kpc (Bose) = 8.15e-04 eV
+SIS, kappa=2.3e-09, eps=1e-06: min m for r_th>=50 kpc (Bose) = nan eV
+SIS, kappa=2.3e-09, eps=1e+00: min m for r_th>=280 kpc (Bose) = nan eV
+SIS, kappa=2.3e-09, eps=1e-06: min m for r_th>=280 kpc (Bose) = nan eV
+no Bose, sigma/m=1.0 cm2/g: SIS r_th = 17.5 kpc
+no Bose, sigma/m=1.0 cm2/g: NFW r_th = 17.1 kpc
+no Bose, sigma/m=0.1 cm2/g: SIS r_th = 5.55 kpc
+no Bose, sigma/m=0.1 cm2/g: NFW r_th = 3.84 kpc

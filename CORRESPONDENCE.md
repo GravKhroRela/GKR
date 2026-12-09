@@ -160,3 +160,11 @@ The results of the studies before entry 787, and those of entries 897 to 920, ha
 | κ(q) = κ0 U1''(q)^n on SPARC (D, i, Υ_d free): n = 2 beats constant κ by Δχ² −269 (E) / −270 (V); n = 1 by −39/−40 | C | `computations/1092_stiffening_cohesion/E/e1092c.py`, `E/e1092_analyse.py`, `V/fit.py`, `V/analyse.py` | reproduced |
 | Per-galaxy κ0 versus M_b, κ0 continuous: Spearman 0.35 (E) / 0.33 (V) for n = 2, against 0.67/0.70 for constant κ (verdict PARTIEL) | C | `computations/1092_stiffening_cohesion/E/e1092d.py`, `V/fit_cont.py`, `V/analyse_cont.py` | reproduced |
 | Same with distance fixed at the catalogue value: Spearman 0.318 (E) / 0.312 (V) for n = 2, 0.62 for constant κ; 12 of 14 massive spirals keep κ0 ≈ 30 kpc² | C | `computations/1092_stiffening_cohesion/E/e1092e.py`, `V/fit_fixD.py`, `V/analyse_fixD.py` | reproduced |
+
+## Self-interaction of the condensate (study 1094, added 9 Dec. 2026)
+
+| Result | Status | Script | State |
+|---|---|---|---|
+| Mean-field pressure of lambda4|Psi|^4 equals the rotor cohesion for a bounded domain, kappa_eq = hbar^2 a/(G m^3) | D | — (derivation in PROTOCOL/report) | reproduced (E and V) |
+| Lyman-alpha (half-mode >= 44 h/Mpc) bounds kappa_eq <~ 1-2e-9 kpc^2; kappa = 0.1 kpc^2 gives k_1/2 ~ 0.13-0.21 h/Mpc | C | `computations/1094_self_interaction/E/e1094.py`, `V/t2_final.py` | reproduced |
+| Thermalisation radius without Bose factor <~ 17-23 kpc for a Milky-Way-like halo at the cluster bound | Ca | `E/e1094.py`, `V/t134_numbers.py`, `V/t4_cluster_bose.py` | reproduced |

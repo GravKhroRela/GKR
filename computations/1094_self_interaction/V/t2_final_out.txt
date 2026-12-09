@@ -1,0 +1,21 @@
+=== cap c_s^2 <= 0.333 c^2 ===
+kappa=1e-01 kpc2  z_nr=5.50e+04  k1/2=0.126 h/Mpc
+kappa=1e-02 kpc2  z_nr=1.19e+05  k1/2=0.239 h/Mpc
+kappa=1e-04 kpc2  z_nr=5.50e+05  k1/2=0.949 h/Mpc
+kappa=1e-06 kpc2  z_nr=2.55e+06  k1/2=4.174 h/Mpc
+kappa=1e-08 kpc2  z_nr=1.19e+07  k1/2=18.300 h/Mpc
+kappa=1e-09 kpc2  z_nr=2.55e+07  k1/2=38.370 h/Mpc
+kappa=1e-10 kpc2  z_nr=5.50e+07  k1/2=80.794 h/Mpc
+kappa_max = 8.79e-10 kpc^2 (sqrt = 2.964e-02 pc), z_nr=2.67e+07
+  check z=5 & baryons smooth: k1/2(z=5)=40.01, smooth=40.01
+=== cap c_s^2 <= 0.111 c^2 ===
+kappa=1e-01 kpc2  z_nr=3.81e+04  k1/2=0.162 h/Mpc
+kappa=1e-02 kpc2  z_nr=8.22e+04  k1/2=0.303 h/Mpc
+kappa=1e-04 kpc2  z_nr=3.81e+05  k1/2=1.171 h/Mpc
+kappa=1e-06 kpc2  z_nr=1.77e+06  k1/2=5.034 h/Mpc
+kappa=1e-08 kpc2  z_nr=8.22e+06  k1/2=22.303 h/Mpc
+kappa=1e-09 kpc2  z_nr=1.77e+07  k1/2=46.654 h/Mpc
+kappa=1e-10 kpc2  z_nr=3.81e+07  k1/2=98.051 h/Mpc
+kappa_max = 1.61e-09 kpc^2 (sqrt = 4.018e-02 pc), z_nr=1.51e+07
+  check z=5 & baryons smooth: k1/2(z=5)=40.00, smooth=40.00
+kappa=0.1: rho_psi/rho_r at z_nr = 5.219e-02, DeltaNeff ~ 0.389

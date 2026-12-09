@@ -1,0 +1,5 @@
+kappa=1e-01: k1/2(NR-only)=0.169 h/Mpc
+kappa=1e-02: k1/2(NR-only)=0.314 h/Mpc
+kappa=1e-04: k1/2(NR-only)=1.198 h/Mpc
+kappa=1e-06: k1/2(NR-only)=5.107 h/Mpc
+kappa_max (NR-only, permissive) = 2.31e-09 kpc^2
