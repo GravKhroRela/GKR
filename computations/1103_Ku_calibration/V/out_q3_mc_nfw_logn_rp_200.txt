@@ -1,0 +1,20 @@
+# MC N=2000 mode=nfw M200=logn rperi=varied Vh=200.0  (161s)
+P(window open) = 0.898 ;  sans Fornax = 0.980
+Vinf(Ku) when open: median 20.48, 16-84% 19.41-21.65
+Vinf lo: median 18.82 [16.90,21.50] ; hi: median nan [nan,nan]
+  UMi       Vinf(Ksp) median  14.17 16-84% [ 12.64, 15.88]
+  Draco     Vinf(Ksp) median  15.33 16-84% [ 14.07, 16.83]
+  Sculptor  Vinf(Ksp) median  15.17 16-84% [ 13.63, 16.85]
+  Sextans   Vinf(Ksp) median  13.52 16-84% [ 11.92, 15.10]
+  LeoI      Vinf(Ksp) median  16.33 16-84% [ 13.14, 19.01]
+  LeoII     Vinf(Ksp) median  13.93 16-84% [ 12.07, 15.88]
+  Carina    Vinf(Ksp) median  10.68 16-84% [  9.60, 11.88]
+  Fornax    Vinf(Ksp) median  17.35 16-84% [ 13.24, 21.21]
+  WLM       Vinf(Ksp) median  20.63 16-84% [ 19.20, 22.12]
+  DDO52     Vinf(Ksp) median  22.03 16-84% [ 20.42, 23.85]
+  DDO87     Vinf(Ksp) median  21.28 16-84% [ 19.63, 23.05]
+  DDO154    Vinf(Ksp) median  22.88 16-84% [ 22.11, 23.72]
+  Aquarius  Vinf(Ksp) median   9.88 16-84% [  7.23, 13.99]
+  NGC2366   Vinf(Ksp) median  25.87 16-84% [ 24.06, 27.91]
+  CVnIdwA   Vinf(Ksp) median  12.46 16-84% [ 10.88, 14.10]
+  DDO168    Vinf(Ksp) median  25.51 16-84% [ 23.58, 27.47]

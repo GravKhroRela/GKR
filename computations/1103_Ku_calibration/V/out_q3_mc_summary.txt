@@ -1,0 +1,8 @@
+mc_free_logn_fix_200.npy     N=2000 echecs ajustement={'Aquarius': 5}  P(open)=0.095  P(open sans Fornax)=0.999  Vinf(Ku|open) med=23.64  Vinf lo med=28.41 hi med=24.29 [23.65,24.40]
+mc_nfw_logn_fix_200.npy      N=2000 echecs ajustement={'DDO52': 1, 'DDO87': 3, 'Aquarius': 11}  P(open)=0.971  P(open sans Fornax)=0.998  Vinf(Ku|open) med=20.29  Vinf lo med=18.29 hi med=22.64 [22.07,23.09]
+mc_nfw_logn_rp_200.npy       N=2000 echecs ajustement={'DDO52': 1, 'DDO87': 8, 'Aquarius': 9, 'DDO168': 1}  P(open)=0.907  P(open sans Fornax)=0.989  Vinf(Ku|open) med=20.48  Vinf lo med=18.82 hi med=22.63 [22.07,23.09]
+mc_read_logn_fix_180.npy     N=2000 echecs ajustement={'Aquarius': 5}  P(open)=0.148  P(open sans Fornax)=0.999  Vinf(Ku|open) med=23.42  Vinf lo med=27.48 hi med=23.89 [23.65,24.40]
+mc_read_logn_fix_200.npy     N=2000 echecs ajustement={'Aquarius': 5}  P(open)=0.201  P(open sans Fornax)=0.999  Vinf(Ku|open) med=23.32  Vinf lo med=26.83 hi med=23.89 [23.65,24.40]
+mc_read_logn_fix_220.npy     N=2000 echecs ajustement={'Aquarius': 5}  P(open)=0.252  P(open sans Fornax)=1.000  Vinf(Ku|open) med=23.20  Vinf lo med=26.20 hi med=23.89 [23.65,24.40]
+mc_read_logn_rp_200.npy      N=2000 echecs ajustement={'Aquarius': 2}  P(open)=0.273  P(open sans Fornax)=1.000  Vinf(Ku|open) med=22.80  Vinf lo med=26.69 hi med=23.90 [23.65,24.40]
+mc_read_normt_fix_200.npy    N=2000 echecs ajustement={'Carina': 2}  P(open)=0.215  P(open sans Fornax)=1.000  Vinf(Ku|open) med=23.07  Vinf lo med=26.63 hi med=23.78 [23.65,24.40]

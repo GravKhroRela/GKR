@@ -1,0 +1,17 @@
+# window ]max Ksp(dSph) ; q05 Ksp(dIrr+SPARC Q1-2, N=171)[ in Vinf (km/s); Ku=sqrt(lo*hi)
+read  Vh=200 fac=2: lo=26.88 hi=24.21 CLOSED | sans Fornax lo=16.38 OPEN Vinf_c=19.92
+    UMi=15.44 Draco=15.54 Sculptor=16.38 Sextans=13.67 LeoI=15.42 LeoII=12.33 Carina=10.30 Fornax=26.88 WLM=24.41 DDO52=27.26 DDO87=25.87 DDO154=28.26 Aquarius=10.79 NGC2366=31.66 CVnIdwA=14.36 DDO168=31.98
+read  Vh=180 fac=2: lo=27.52 hi=24.21 CLOSED | sans Fornax lo=16.85 OPEN Vinf_c=20.20
+    UMi=15.75 Draco=15.77 Sculptor=16.85 Sextans=13.90 LeoI=15.85 LeoII=12.53 Carina=10.47 Fornax=27.52 WLM=24.41 DDO52=27.26 DDO87=25.87 DDO154=28.26 Aquarius=10.79 NGC2366=31.66 CVnIdwA=14.36 DDO168=31.98
+read  Vh=220 fac=2: lo=26.28 hi=24.21 CLOSED | sans Fornax lo=15.94 OPEN Vinf_c=19.64
+    UMi=15.14 Draco=15.32 Sculptor=15.94 Sextans=13.44 LeoI=15.02 LeoII=12.15 Carina=10.15 Fornax=26.28 WLM=24.41 DDO52=27.26 DDO87=25.87 DDO154=28.26 Aquarius=10.79 NGC2366=31.66 CVnIdwA=14.36 DDO168=31.98
+read  Vh=200 fac=3: lo=25.55 hi=24.21 CLOSED | sans Fornax lo=15.41 OPEN Vinf_c=19.32
+    UMi=14.78 Draco=15.06 Sculptor=15.41 Sextans=13.17 LeoI=14.56 LeoII=11.94 Carina=9.97 Fornax=25.55 WLM=24.41 DDO52=27.26 DDO87=25.87 DDO154=28.26 Aquarius=10.79 NGC2366=31.66 CVnIdwA=14.36 DDO168=31.98
+nfw   Vh=200 fac=2: lo=17.40 hi=22.38 OPEN Ku=8.748e+12 Vinf=19.73 | sans Fornax lo=16.53 OPEN Vinf_c=19.23
+    UMi=14.24 Draco=15.41 Sculptor=15.20 Sextans=13.48 LeoI=16.53 LeoII=13.93 Carina=10.77 Fornax=17.40 WLM=20.67 DDO52=21.93 DDO87=21.02 DDO154=22.81 Aquarius=9.83 NGC2366=25.66 CVnIdwA=12.41 DDO168=25.23
+nfw   Vh=180 fac=2: lo=18.13 hi=22.38 OPEN Ku=9.112e+12 Vinf=20.14 | sans Fornax lo=16.97 OPEN Vinf_c=19.49
+    UMi=14.56 Draco=15.64 Sculptor=15.67 Sextans=13.71 LeoI=16.97 LeoII=14.15 Carina=10.94 Fornax=18.13 WLM=20.67 DDO52=21.93 DDO87=21.02 DDO154=22.81 Aquarius=9.83 NGC2366=25.66 CVnIdwA=12.41 DDO168=25.23
+nfw   Vh=220 fac=2: lo=16.73 hi=22.38 OPEN Ku=8.409e+12 Vinf=19.35 | sans Fornax lo=16.12 OPEN Vinf_c=18.99
+    UMi=13.94 Draco=15.19 Sculptor=14.76 Sextans=13.25 LeoI=16.12 LeoII=13.71 Carina=10.61 Fornax=16.73 WLM=20.67 DDO52=21.93 DDO87=21.02 DDO154=22.81 Aquarius=9.83 NGC2366=25.66 CVnIdwA=12.41 DDO168=25.23
+free  Vh=200 fac=2: lo=28.48 hi=24.40 CLOSED | sans Fornax lo=17.41 OPEN Vinf_c=20.61
+    UMi=16.60 Draco=16.51 Sculptor=17.41 Sextans=14.42 LeoI=16.03 LeoII=12.57 Carina=10.72 Fornax=28.48 WLM=25.26 DDO52=28.17 DDO87=26.66 DDO154=29.26 Aquarius=11.25 NGC2366=32.27 CVnIdwA=14.82 DDO168=32.89

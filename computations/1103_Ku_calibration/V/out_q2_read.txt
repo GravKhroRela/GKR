@@ -1,0 +1,28 @@
+# mode=read; lambda from minimiser started at u=1, relaxed penalty D lam/(1+lam)
+UMi       tronque RJ     R=   5.38 Vinf(Ksp)= 15.44 :  [V=16.5: lam(R12)=0.000 max=0.000]  [V=19.92: lam(R12)=0.000 max=0.000]  [V=24.0: lam(R12)=0.000 max=0.000]
+UMi       Q4 avant chute R=  63.56 Vinf(Ksp)= 19.88 :  [V=16.5: lam(R12)=0.774 max=0.801]  [V=19.92: lam(R12)=0.000 max=0.000]  [V=24.0: lam(R12)=0.000 max=0.000]
+Draco     tronque RJ     R=   5.03 Vinf(Ksp)= 15.54 :  [V=16.5: lam(R12)=0.000 max=0.000]  [V=19.92: lam(R12)=0.000 max=0.000]  [V=24.0: lam(R12)=0.000 max=0.000]
+Draco     Q4 avant chute R=  53.28 Vinf(Ksp)= 18.71 :  [V=16.5: lam(R12)=0.595 max=0.689]  [V=19.92: lam(R12)=0.000 max=0.000]  [V=24.0: lam(R12)=0.000 max=0.000]
+Sculptor  tronque RJ     R=   5.17 Vinf(Ksp)= 16.39 :  [V=16.5: lam(R12)=0.000 max=0.000]  [V=19.92: lam(R12)=0.000 max=0.000]  [V=24.0: lam(R12)=0.000 max=0.000]
+Sculptor  Q4 avant chute R=  83.63 Vinf(Ksp)= 23.47 :  [V=16.5: lam(R12)=0.947 max=0.959]  [V=19.92: lam(R12)=0.732 max=0.769]  [V=24.0: lam(R12)=0.000 max=0.000]
+Sextans   tronque RJ     R=   6.65 Vinf(Ksp)= 13.67 :  [V=16.5: lam(R12)=0.000 max=0.000]  [V=19.92: lam(R12)=0.000 max=0.000]  [V=24.0: lam(R12)=0.000 max=0.000]
+Sextans   Q4 avant chute R=  58.82 Vinf(Ksp)= 16.85 :  [V=16.5: lam(R12)=0.105 max=0.183]  [V=19.92: lam(R12)=0.000 max=0.000]  [V=24.0: lam(R12)=0.000 max=0.000]
+LeoI      tronque RJ     R=   5.09 Vinf(Ksp)= 15.42 :  [V=16.5: lam(R12)=0.000 max=0.000]  [V=19.92: lam(R12)=0.000 max=0.000]  [V=24.0: lam(R12)=0.000 max=0.000]
+LeoI      Q4 avant chute R=  86.88 Vinf(Ksp)= 22.24 :  [V=16.5: lam(R12)=0.926 max=0.949]  [V=19.92: lam(R12)=0.610 max=0.673]  [V=24.0: lam(R12)=0.000 max=0.000]
+LeoII     tronque RJ     R=   4.46 Vinf(Ksp)= 12.33 :  [V=16.5: lam(R12)=0.000 max=0.000]  [V=19.92: lam(R12)=0.000 max=0.000]  [V=24.0: lam(R12)=0.000 max=0.000]
+LeoII     Q4 avant chute R=  57.62 Vinf(Ksp)= 15.43 :  [V=16.5: lam(R12)=0.000 max=0.000]  [V=19.92: lam(R12)=0.000 max=0.000]  [V=24.0: lam(R12)=0.000 max=0.000]
+Carina    tronque RJ     R=   4.63 Vinf(Ksp)= 10.31 :  [V=16.5: lam(R12)=0.000 max=0.000]  [V=19.92: lam(R12)=0.000 max=0.000]  [V=24.0: lam(R12)=0.000 max=0.000]
+Carina    Q4 avant chute R=  43.78 Vinf(Ksp)= 12.57 :  [V=16.5: lam(R12)=0.000 max=0.000]  [V=19.92: lam(R12)=0.000 max=0.000]  [V=24.0: lam(R12)=0.000 max=0.000]
+Fornax    tronque RJ     R=  13.61 Vinf(Ksp)= 26.89 :  [V=16.5: lam(R12)=0.973 max=0.983]  [V=19.92: lam(R12)=0.875 max=0.906]  [V=24.0: lam(R12)=0.526 max=0.581]
+Fornax    Q4 avant chute R= 131.27 Vinf(Ksp)= 35.30 :  [V=16.5: lam(R12)=0.999 max=0.999]  [V=19.92: lam(R12)=0.992 max=0.994]  [V=24.0: lam(R12)=0.953 max=0.962]
+WLM       isolee         R=  97.93 Vinf(Ksp)= 24.42 :  [V=16.5: lam(R12)=0.936 max=0.964]  [V=19.92: lam(R12)=0.735 max=0.809]  [V=24.0: lam(R12)=0.100 max=0.131]
+DDO52     isolee         R= 110.97 Vinf(Ksp)= 27.27 :  [V=16.5: lam(R12)=0.973 max=0.987]  [V=19.92: lam(R12)=0.878 max=0.922]  [V=24.0: lam(R12)=0.548 max=0.634]
+DDO87     isolee         R= 111.11 Vinf(Ksp)= 25.87 :  [V=16.5: lam(R12)=0.955 max=0.978]  [V=19.92: lam(R12)=0.810 max=0.878]  [V=24.0: lam(R12)=0.356 max=0.446]
+DDO154    isolee         R= 111.52 Vinf(Ksp)= 28.27 :  [V=16.5: lam(R12)=0.987 max=0.991]  [V=19.92: lam(R12)=0.927 max=0.944]  [V=24.0: lam(R12)=0.687 max=0.728]
+Aquarius  isolee         R=  42.27 Vinf(Ksp)= 10.80 :  [V=16.5: lam(R12)=0.000 max=0.000]  [V=19.92: lam(R12)=0.000 max=0.000]  [V=24.0: lam(R12)=0.000 max=0.000]
+NGC2366   isolee         R= 146.82 Vinf(Ksp)= 31.66 :  [V=16.5: lam(R12)=0.996 max=0.997]  [V=19.92: lam(R12)=0.973 max=0.980]  [V=24.0: lam(R12)=0.868 max=0.890]
+CVnIdwA   isolee         R=  57.79 Vinf(Ksp)= 14.36 :  [V=16.5: lam(R12)=0.000 max=0.000]  [V=19.92: lam(R12)=0.000 max=0.000]  [V=24.0: lam(R12)=0.000 max=0.000]
+DDO168    isolee         R= 135.57 Vinf(Ksp)= 31.98 :  [V=16.5: lam(R12)=0.996 max=0.998]  [V=19.92: lam(R12)=0.974 max=0.982]  [V=24.0: lam(R12)=0.875 max=0.901]
+# SPARC Q1-2 Vinf=16.5: 0.969 (158/163) ; echecs: CamB D564-8 UGC04483 UGC07559 UGC07577
+# SPARC Q1-2 Vinf=19.92: 0.933 (152/163) ; echecs: CamB D512-2 D564-8 KK98-251 UGC02487 UGC04483 UGC06628 UGC07559 UGC07577 UGC07866 UGC09992
+# SPARC Q1-2 Vinf=24.0: 0.902 (147/163) ; echecs: CamB D512-2 D564-8 DDO154 KK98-251 NGC4068 UGC02487 UGC04483 UGC05918 UGC06628 UGC07232 UGC07559 UGC07577 UGC07866 UGC09992 UGCA444
