@@ -1,0 +1,40 @@
+variant=base strict=False
+nominal: best isolated 12/13; window >=10/13: V_inf in [9.92,12.41]
+nominal window 12/13: [10.41,12.26]
+MC over sigma errors: P(best >= 10/13) = 0.98 ; P(>=12) = 0.39 ; median best = 11
+variant=base strict=True
+nominal: best isolated 9/13; no window >=10/13
+nominal window 9/13: [8.72,8.75]
+MC over sigma errors: P(best >= 10/13) = 0.18 ; P(>=12) = 0.00 ; median best = 9
+variant=jac3 strict=False
+nominal: best isolated 12/13; window >=10/13: V_inf in [9.92,12.41]
+nominal window 12/13: [10.41,12.26]
+MC over sigma errors: P(best >= 10/13) = 0.98 ; P(>=12) = 0.39 ; median best = 11
+variant=jac3 strict=True
+nominal: best isolated 9/13; no window >=10/13
+nominal window 9/13: [8.31,8.75]
+MC over sigma errors: P(best >= 10/13) = 0.22 ; P(>=12) = 0.00 ; median best = 9
+variant=V2s2 strict=False
+nominal: best isolated 12/13; window >=10/13: V_inf in [7.97,10.00]
+nominal window 12/13: [8.39,9.13]
+MC over sigma errors: P(best >= 10/13) = 0.98 ; P(>=12) = 0.39 ; median best = 11
+variant=V2s2 strict=True
+nominal: best isolated 9/13; no window >=10/13
+nominal window 9/13: [6.79,6.98]
+MC over sigma errors: P(best >= 10/13) = 0.18 ; P(>=12) = 0.00 ; median best = 9
+variant=relaxed strict=False
+nominal: best isolated 12/13; window >=10/13: V_inf in [9.92,12.41]
+nominal window 12/13: [10.41,12.26]
+MC over sigma errors: P(best >= 10/13) = 0.98 ; P(>=12) = 0.39 ; median best = 11
+variant=relaxed strict=True
+nominal: best isolated 9/13; no window >=10/13
+nominal window 9/13: [8.72,8.78]
+MC over sigma errors: P(best >= 10/13) = 0.20 ; P(>=12) = 0.00 ; median best = 9
+variant=satwall strict=False
+nominal: best isolated 9/13; no window >=10/13
+nominal window 9/13: [12.71,15.30]
+MC over sigma errors: P(best >= 10/13) = 0.56 ; P(>=12) = 0.04 ; median best = 10
+variant=satwall strict=True
+nominal: best isolated 8/13; no window >=10/13
+nominal window 8/13: [12.71,16.94]
+MC over sigma errors: P(best >= 10/13) = 0.00 ; P(>=12) = 0.00 ; median best = 8

@@ -1,0 +1,13 @@
+LMC rc=1.0 D=50.0 fac=2.0: R_J=15.1 kpc  V_inf(Ks)=45.2 km/s
+LMC rc=1.0 D=50.0 fac=3.0: R_J=12.2 kpc  V_inf(Ks)=43.1 km/s
+LMC rc=1.0 D=100.0 fac=2.0: R_J=31.0 kpc  V_inf(Ks)=51.4 km/s
+LMC rc=1.0 D=100.0 fac=3.0: R_J=25.2 kpc  V_inf(Ks)=49.7 km/s
+LMC rc=2.0 D=50.0 fac=2.0: R_J=14.2 kpc  V_inf(Ks)=37.3 km/s
+LMC rc=2.0 D=50.0 fac=3.0: R_J=11.3 kpc  V_inf(Ks)=34.5 km/s
+LMC rc=2.0 D=100.0 fac=2.0: R_J=30.2 kpc  V_inf(Ks)=45.3 km/s
+LMC rc=2.0 D=100.0 fac=3.0: R_J=24.3 kpc  V_inf(Ks)=43.2 km/s
+LMC rc=3.0 D=50.0 fac=2.0: R_J=13.3 kpc  V_inf(Ks)=31.5 km/s
+LMC rc=3.0 D=50.0 fac=3.0: R_J=10.3 kpc  V_inf(Ks)=28.2 km/s
+LMC rc=3.0 D=100.0 fac=2.0: R_J=29.3 kpc  V_inf(Ks)=40.9 km/s
+LMC rc=3.0 D=100.0 fac=3.0: R_J=23.5 kpc  V_inf(Ks)=38.4 km/s
+LMC-like isolated: R=599 Vinf(Ks)=63.4

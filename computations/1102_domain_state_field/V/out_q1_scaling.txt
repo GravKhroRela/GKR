@@ -1,0 +1,25 @@
+A0 = 3492.98976
+V= 10.0 rc= 0.1 R/rc=      10  K_spont=4.8728e+11  V^2/V_inf^2(K)= 4.610  approx 1+4pi^2/ln^2= 8.446
+V= 10.0 rc= 0.1 R/rc=      30  K_spont=7.7246e+11  V^2/V_inf^2(K)= 2.908  approx 1+4pi^2/ln^2= 4.413
+V= 10.0 rc= 0.1 R/rc=     100  K_spont=1.0472e+12  V^2/V_inf^2(K)= 2.145  approx 1+4pi^2/ln^2= 2.862
+V= 10.0 rc= 0.1 R/rc=    1000  K_spont=1.4301e+12  V^2/V_inf^2(K)= 1.571  approx 1+4pi^2/ln^2= 1.827
+V= 10.0 rc= 0.1 R/rc=   10000  K_spont=1.6703e+12  V^2/V_inf^2(K)= 1.345  approx 1+4pi^2/ln^2= 1.465
+V= 10.0 rc= 0.1 R/rc=  100000  K_spont=1.8237e+12  V^2/V_inf^2(K)= 1.232  approx 1+4pi^2/ln^2= 1.298
+V= 10.0 rc= 1.0 R/rc=      10  K_spont=4.8728e+11  V^2/V_inf^2(K)= 4.610  approx 1+4pi^2/ln^2= 8.446
+V= 10.0 rc= 1.0 R/rc=      30  K_spont=7.7246e+11  V^2/V_inf^2(K)= 2.908  approx 1+4pi^2/ln^2= 4.413
+V= 10.0 rc= 1.0 R/rc=     100  K_spont=1.0472e+12  V^2/V_inf^2(K)= 2.145  approx 1+4pi^2/ln^2= 2.862
+V= 10.0 rc= 1.0 R/rc=    1000  K_spont=1.4301e+12  V^2/V_inf^2(K)= 1.571  approx 1+4pi^2/ln^2= 1.827
+V= 10.0 rc= 1.0 R/rc=   10000  K_spont=1.6703e+12  V^2/V_inf^2(K)= 1.345  approx 1+4pi^2/ln^2= 1.465
+V= 10.0 rc= 1.0 R/rc=  100000  K_spont=1.8237e+12  V^2/V_inf^2(K)= 1.232  approx 1+4pi^2/ln^2= 1.298
+V= 20.0 rc= 0.1 R/rc=      10  K_spont=1.9491e+12  V^2/V_inf^2(K)= 4.610  approx 1+4pi^2/ln^2= 8.446
+V= 20.0 rc= 0.1 R/rc=      30  K_spont=3.0898e+12  V^2/V_inf^2(K)= 2.908  approx 1+4pi^2/ln^2= 4.413
+V= 20.0 rc= 0.1 R/rc=     100  K_spont=4.1889e+12  V^2/V_inf^2(K)= 2.145  approx 1+4pi^2/ln^2= 2.862
+V= 20.0 rc= 0.1 R/rc=    1000  K_spont=5.7206e+12  V^2/V_inf^2(K)= 1.571  approx 1+4pi^2/ln^2= 1.827
+V= 20.0 rc= 0.1 R/rc=   10000  K_spont=6.6813e+12  V^2/V_inf^2(K)= 1.345  approx 1+4pi^2/ln^2= 1.465
+V= 20.0 rc= 0.1 R/rc=  100000  K_spont=7.2948e+12  V^2/V_inf^2(K)= 1.232  approx 1+4pi^2/ln^2= 1.298
+V= 20.0 rc= 1.0 R/rc=      10  K_spont=1.9491e+12  V^2/V_inf^2(K)= 4.610  approx 1+4pi^2/ln^2= 8.446
+V= 20.0 rc= 1.0 R/rc=      30  K_spont=3.0898e+12  V^2/V_inf^2(K)= 2.908  approx 1+4pi^2/ln^2= 4.413
+V= 20.0 rc= 1.0 R/rc=     100  K_spont=4.1889e+12  V^2/V_inf^2(K)= 2.145  approx 1+4pi^2/ln^2= 2.862
+V= 20.0 rc= 1.0 R/rc=    1000  K_spont=5.7206e+12  V^2/V_inf^2(K)= 1.571  approx 1+4pi^2/ln^2= 1.827
+V= 20.0 rc= 1.0 R/rc=   10000  K_spont=6.6813e+12  V^2/V_inf^2(K)= 1.345  approx 1+4pi^2/ln^2= 1.465
+V= 20.0 rc= 1.0 R/rc=  100000  K_spont=7.2948e+12  V^2/V_inf^2(K)= 1.232  approx 1+4pi^2/ln^2= 1.298
