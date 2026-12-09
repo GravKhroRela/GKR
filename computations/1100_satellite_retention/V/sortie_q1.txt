@@ -1,0 +1,37 @@
+a0 = 3493.0 (km/s)^2/kpc
+p/a0=0.01  U1'-p=3.519430e-01  V'=3.519430e-01
+p/a0=0.10  U1'-p=3.778919e+01  V'=3.778919e+01
+p/a0=0.30  U1'-p=4.091616e+02  V'=4.091616e+02
+p/a0=0.60  U1'-p=2.435910e+03  V'=2.435910e+03
+p/a0=0.90  U1'-p=1.359515e+04  V'=1.359515e+04
+y=0.01  g_law(param)=2.157739e+02  g_b+q=2.157739e+02
+y=0.05  g_law(param)=1.193366e+03  g_b+q=1.193366e+03
+y=0.20  g_law(param)=6.009978e+03  g_b+q=6.009978e+03
+y=1.00  g_law(param)=3.851512e+04  g_b+q=3.851512e+04
+
+== Q1: host linear response coefficients at d_GC (M_MW=6e10, point mass) ==
+Draco     gbh/a0=0.0111 ph/a0=0.1013 nu_par=0.229 nu_perp=0.110 gh/a0=0.1124 gs_max/gh=0.068 M*/M_W=0.037  a_cm/gh=M*/M_W=0.037 t_sep=37 Myr
+UrsaMinor gbh/a0=0.0142 ph/a0=0.1140 nu_par=0.261 nu_perp=0.125 gh/a0=0.1282 gs_max/gh=0.036 M*/M_W=0.033  a_cm/gh=M*/M_W=0.033 t_sep=38 Myr
+Carina    gbh/a0=0.0064 ph/a0=0.0778 nu_par=0.171 nu_perp=0.083 gh/a0=0.0842 gs_max/gh=0.094 M*/M_W=0.102  a_cm/gh=M*/M_W=0.102 t_sep=49 Myr
+Sextans   gbh/a0=0.0093 ph/a0=0.0932 nu_par=0.208 nu_perp=0.100 gh/a0=0.1026 gs_max/gh=0.010 M*/M_W=0.019  a_cm/gh=M*/M_W=0.019 t_sep=59 Myr
+LeoI      gbh/a0=0.0011 ph/a0=0.0324 nu_par=0.067 nu_perp=0.033 gh/a0=0.0335 gs_max/gh=2.460 M*/M_W=0.496  a_cm/gh=M*/M_W=0.496 t_sep=inf Myr
+LeoII     gbh/a0=0.0017 ph/a0=0.0400 nu_par=0.084 nu_perp=0.041 gh/a0=0.0417 gs_max/gh=0.559 M*/M_W=0.138  a_cm/gh=M*/M_W=0.138 t_sep=77 Myr
+Sculptor  gbh/a0=0.0105 ph/a0=0.0984 nu_par=0.221 nu_perp=0.106 gh/a0=0.1089 gs_max/gh=0.303 M*/M_W=0.197  a_cm/gh=M*/M_W=0.197 t_sep=46 Myr
+Fornax    gbh/a0=0.0035 ph/a0=0.0581 nu_par=0.124 nu_perp=0.061 gh/a0=0.0617 gs_max/gh=0.618 M*/M_W=0.411  a_cm/gh=M*/M_W=0.411 t_sep=147 Myr
+
+== Q1: Lagrangian shell model of the inherited charge excess ==
+inherited charge: cored isothermal rho0/(1+(r/rc)^2), rc=r12/2, truncated at 10 r12,
+normalised so that M_c(<r12)+M*(<r12) = Wolf mass. Host isotropic-averaged support.
+Draco     ps_max/a0=0.307 Mc(<r12)=1.61e+07  M_eq=2.00e+06 (12%)  t_half=20 Myr  min Mc(<r12)=3.92e+05  Mc(<r12,2Gyr)=7.58e+05  t_est=(4piG rho nu)^-1/2=13 Myr nu_eff=0.43
+UrsaMinor ps_max/a0=0.204 Mc(<r12)=1.80e+07  M_eq=1.80e+06 (10%)  t_half=35 Myr  min Mc(<r12)=3.92e+05  Mc(<r12,2Gyr)=6.77e+05  t_est=(4piG rho nu)^-1/2=23 Myr nu_eff=0.30
+Carina    ps_max/a0=0.110 Mc(<r12)=9.53e+06  M_eq=4.29e+06 (45%)  t_half=60 Myr  min Mc(<r12)=2.56e+06  Mc(<r12,2Gyr)=3.75e+06  t_est=(4piG rho nu)^-1/2=42 Myr nu_eff=0.16
+Sextans   ps_max/a0=0.084 Mc(<r12)=2.79e+07  M_eq=1.97e+06 (7%)  t_half=100 Myr  min Mc(<r12)=4.17e+05  Mc(<r12,2Gyr)=6.10e+05  t_est=(4piG rho nu)^-1/2=67 Myr nu_eff=0.16
+LeoI      ps_max/a0=0.186 Mc(<r12)=1.37e+07  M_eq=1.70e+07 (124%)  t_half=0 Myr  min Mc(<r12)=1.37e+07  Mc(<r12,2Gyr)=1.65e+07  t_est=(4piG rho nu)^-1/2=27 Myr nu_eff=0.22
+LeoII     ps_max/a0=0.237 Mc(<r12)=7.24e+06  M_eq=3.80e+06 (53%)  t_half=20 Myr  min Mc(<r12)=2.16e+06  Mc(<r12,2Gyr)=3.23e+06  t_est=(4piG rho nu)^-1/2=17 Myr nu_eff=0.29
+Sculptor  ps_max/a0=0.226 Mc(<r12)=1.58e+07  M_eq=8.87e+06 (56%)  t_half=25 Myr  min Mc(<r12)=5.43e+06  Mc(<r12,2Gyr)=7.58e+06  t_est=(4piG rho nu)^-1/2=20 Myr nu_eff=0.31
+Fornax    ps_max/a0=0.110 Mc(<r12)=7.48e+07  M_eq=1.05e+08 (140%)  t_half=0 Myr  min Mc(<r12)=7.48e+07  Mc(<r12,2Gyr)=1.11e+08  t_est=(4piG rho nu)^-1/2=75 Myr nu_eff=0.14
+
+== m: quantum lengths (m enters nowhere else in the equilibrium) ==
+mc2=2.0e-20 eV  hbar/(m*10km/s)=9.59e-03 kpc  quantum Jeans (0.1 Msun/pc3)=6.80e-02 kpc
+mc2=4.0e-03 eV  hbar/(m*10km/s)=4.79e-20 kpc  quantum Jeans (0.1 Msun/pc3)=1.52e-10 kpc
+mc2=1.8e+00 eV  hbar/(m*10km/s)=1.07e-22 kpc  quantum Jeans (0.1 Msun/pc3)=7.17e-12 kpc
