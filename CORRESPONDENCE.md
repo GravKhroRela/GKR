@@ -159,3 +159,4 @@ The results of the studies before entry 787, and those of entries 897 to 920, ha
 |---|---|---|---|
 | κ(q) = κ0 U1''(q)^n on SPARC (D, i, Υ_d free): n = 2 beats constant κ by Δχ² −269 (E) / −270 (V); n = 1 by −39/−40 | C | `computations/1092_stiffening_cohesion/E/e1092c.py`, `E/e1092_analyse.py`, `V/fit.py`, `V/analyse.py` | reproduced |
 | Per-galaxy κ0 versus M_b, κ0 continuous: Spearman 0.35 (E) / 0.33 (V) for n = 2, against 0.67/0.70 for constant κ (verdict PARTIEL) | C | `computations/1092_stiffening_cohesion/E/e1092d.py`, `V/fit_cont.py`, `V/analyse_cont.py` | reproduced |
+| Same with distance fixed at the catalogue value: Spearman 0.318 (E) / 0.312 (V) for n = 2, 0.62 for constant κ; 12 of 14 massive spirals keep κ0 ≈ 30 kpc² | C | `computations/1092_stiffening_cohesion/E/e1092e.py`, `V/fit_fixD.py`, `V/analyse_fixD.py` | reproduced |

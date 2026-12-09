@@ -27,3 +27,14 @@ Résultat de la grille : E et V concordent (n = 2 : ρ = 0,239, p = 0,042, Δχ�
 Défaut identifié : grille de 5 valeurs, effets de bord (18 galaxies au sommet, 7 en bas) qui faussent les rangs.
 Test A : même ajustement, mais log10 κ0 continu et libre par galaxie (bornes κ0 ∈ [10⁻³, 30] kpc²), avec D, i, Υ_d libres, pour n = 2 et, en témoin, n = 0. Règle de sélection inchangée : galaxies dont le meilleur ajustement bat la loi seule de plus de 4 (loi seule reprise de la grille). Statistique : Spearman entre log κ0 ajusté et log M_b ; galaxies à la borne comptées et signalées.
 Critère inchangé : OUI si |ρ| ≤ 0,2 ou p > 0,05, sans perte de χ² ; sinon PARTIEL ou NON comme plus haut. Le témoin n = 0 doit garder une corrélation nette (sinon le test continu n'a pas de puissance).
+
+## Addendum B (9 décembre 2026, écrit avant le calcul)
+Constat de l'addendum A (E et V) : avec κ0 continu, n = 2 garde ρ ≈ 0,33–0,35 ; la tendance est portée par 14 galaxies collées à κ0 = 30 kpc² (12 massives), dont plusieurs ajustements tirent fortement sur la distance (f_D = 0,36 à 0,56).
+Question : cette préférence vient-elle des données ou d'un compromis distance–κ0 ?
+Test B : même ajustement continu (log κ0 libre dans [10⁻³, 30]), mais distance fixée à la valeur mesurée du catalogue (f_D = 1) ; inclinaison et Υ_d restent libres avec les mêmes a priori. La loi seule est réajustée de la même façon (D fixée). Pour n = 2 et le témoin n = 0, sur les 149 galaxies. Même règle de sélection (gain > 4 sur la loi, à D fixée).
+Rapporter : (a) pour les 14 galaxies, κ0 et Δχ²(κ0 = 30 − κ0 = 0,1) à D libre et à D fixée ; (b) Spearman log κ0 – log M_b pour n = 2 et n = 0.
+Lecture fixée d'avance :
+- Si à D fixée n = 2 donne |ρ| ≤ 0,2 ou p > 0,05, alors que le témoin n = 0 garde |ρ| > 0,4 : la tendance résiduelle de n = 2 vient du compromis avec la distance → n = 2 suffit (OUI conditionnel, à confirmer par V).
+- Si n = 2 garde |ρ| > 0,3 à D fixée : la tendance est dans les données → PARTIEL maintenu.
+- Entre les deux : indécis.
+Réserve écrite d'avance : D fixée n'est pas « la vérité » (incertitudes réelles du catalogue) ; le test dit seulement si la tendance a besoin de la liberté en distance.
