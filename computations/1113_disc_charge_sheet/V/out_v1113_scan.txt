@@ -1,0 +1,30 @@
+1260 models (Rd x Sigma* x Sigma_gas x M_bulge x thick fraction)
+
+V_c(R0) in [218,240] km/s : 417 models
+  Kz/2piG(1.1): min 81.7  median 92.1  max 100.0
+  Rd  Sig*  Sgas  Mb/1e10 fthick  Vb    Vc    nu0   Sb   Sb<1.1  KNz/2piG  Kz/2piG  sig(BR) sig(HF)
+  2.6  30.4  12.1   2.5  0.25  171.2  220.6 1.661  47.4  40.5    48.6    81.7  +3.4  +1.3
+  2.2  38.0  15.3   1.5  0.12  191.4  239.3 1.563  56.2  51.6    63.0   100.0  +8.0  +4.3
+   Rd=2.0: min Kz 84.4 (Sig* 30.4, gas 12.1, Mb 0.5, Vc 225, nu0 1.637, KN 50.7)
+   Rd=2.2: min Kz 83.2 (Sig* 30.4, gas 12.1, Mb 1.5, Vc 224, nu0 1.643, KN 49.9)
+   Rd=2.4: min Kz 82.2 (Sig* 30.4, gas 12.1, Mb 2.0, Vc 221, nu0 1.659, KN 48.9)
+   Rd=2.6: min Kz 81.7 (Sig* 30.4, gas 12.1, Mb 2.5, Vc 221, nu0 1.661, KN 48.6)
+   Rd=2.8: min Kz 84.8 (Sig* 33.4, gas 12.1, Mb 2.5, Vc 220, nu0 1.667, KN 50.3)
+   Rd=3.0: min Kz 88.0 (Sig* 36.4, gas 12.1, Mb 2.5, Vc 219, nu0 1.671, KN 52.2)
+
+V_c(R0) in [224,234] km/s : 202 models
+  Kz/2piG(1.1): min 82.8  median 92.3  max 99.5
+  Rd  Sig*  Sgas  Mb/1e10 fthick  Vb    Vc    nu0   Sb   Sb<1.1  KNz/2piG  Kz/2piG  sig(BR) sig(HF)
+  2.4  30.4  12.1   2.5  0.25  178.2  227.1 1.624  47.4  40.5    50.3    82.8  +3.7  +1.5
+  2.2  38.0  15.3   1.0  0.12  185.2  233.6 1.590  55.2  51.4    61.7    99.5  +7.9  +4.2
+   Rd=2.0: min Kz 84.4 (Sig* 30.4, gas 12.1, Mb 0.5, Vc 225, nu0 1.637, KN 50.7)
+   Rd=2.2: min Kz 83.8 (Sig* 30.4, gas 12.1, Mb 2.0, Vc 230, nu0 1.609, KN 51.3)
+   Rd=2.4: min Kz 82.8 (Sig* 30.4, gas 12.1, Mb 2.5, Vc 227, nu0 1.624, KN 50.3)
+   Rd=2.6: min Kz 85.6 (Sig* 33.4, gas 12.1, Mb 2.5, Vc 225, nu0 1.636, KN 51.7)
+   Rd=2.8: min Kz 90.6 (Sig* 38.0, gas 12.1, Mb 2.5, Vc 225, nu0 1.633, KN 54.8)
+
+Sigma*=33.4, gas=13.7, V_c in [218,240]: 34 models, Kz min 87.0 (Rd 2.8, Mb 2.5, fthick 0.25, Vc 220), median 90.0
+
+Sigma*=38.0, gas=13.7, V_c in [218,240]: 39 models, Kz min 92.1 (Rd 3.0, Mb 2.5, fthick 0.25, Vc 221), median 95.0
+
+All models (any V_c): min Kz = 79.8 at Vc = 192.1
