@@ -1,0 +1,32 @@
+=== check closed forms (numeric Schur vs analytic) ===
+mu=0.000 eta=     0: K=0.18300 (0.18300) B=1.00000 (1.00000) Cff=-1.00000 (-1.00000)  chi*nu=1.0000  w2/w2_v26=1.0000
+mu=0.000 eta=     1: K=0.19974 (0.19974) B=1.09150 (1.09150) Cff=-0.50000 (-0.50000)  chi*nu=1.0000  w2/w2_v26=1.0915
+mu=0.000 eta=  1000: K=0.21646 (0.21646) B=1.18282 (1.18282) Cff=-0.00100 (-0.00100)  chi*nu=1.0000  w2/w2_v26=1.1828
+mu=0.500 eta=     0: K=0.23525 (0.23525) B=1.00000 (1.00000) Cff=-1.00000 (-1.00000)  chi*nu=1.0000  w2/w2_v26=1.0000
+mu=0.500 eta=     1: K=0.27111 (0.27111) B=1.11762 (1.11762) Cff=-0.50000 (-0.50000)  chi*nu=0.9698  w2/w2_v26=1.1524
+mu=0.500 eta=  1000: K=8.48072 (8.48072) B=1.23501 (1.23501) Cff=-0.00100 (-0.00100)  chi*nu=0.0343  w2/w2_v26=36.0498
+mu=0.707 eta=     0: K=0.28750 (0.28750) B=1.00000 (1.00000) Cff=-1.00000 (-1.00000)  chi*nu=1.0000  w2/w2_v26=1.0000
+mu=0.707 eta=     1: K=0.33975 (0.33975) B=1.14375 (1.14375) Cff=-0.50000 (-0.50000)  chi*nu=0.9679  w2/w2_v26=1.1817
+mu=0.707 eta=  1000: K=11.29032 (11.29032) B=1.28721 (1.28721) Cff=-0.00100 (-0.00100)  chi*nu=0.0328  w2/w2_v26=39.2707
+mu=1.000 eta=     0: K=0.39200 (0.39200) B=1.00000 (1.00000) Cff=-1.00000 (-1.00000)  chi*nu=1.0000  w2/w2_v26=1.0000
+mu=1.000 eta=     1: K=0.46883 (0.46883) B=1.19600 (1.19600) Cff=-0.50000 (-0.50000)  chi*nu=1.0000  w2/w2_v26=1.1960
+mu=1.000 eta=  1000: K=0.54551 (0.54551) B=1.39161 (1.39161) Cff=-0.00100 (-0.00100)  chi*nu=1.0000  w2/w2_v26=1.3916
+
+=== eta scan, mode k perp p (mu=0) and k // p (mu=1): saturation at 1+nu ===
+eta=       0  mu=0: w2/w2_26=1.0000 B=1.0000 chi*nu=1.0000  mu=1: w2/w2_26=1.0000 B=1.0000 chi*nu=1.0000  G_eff(fast baryons)/G=1.00e+00
+eta=     0.1  mu=0: w2/w2_26=1.0166 B=1.0166 chi*nu=1.0000  mu=1: w2/w2_26=1.0356 B=1.0356 chi*nu=1.0000  G_eff(fast baryons)/G=9.09e-01
+eta=       1  mu=0: w2/w2_26=1.0915 B=1.0915 chi*nu=1.0000  mu=1: w2/w2_26=1.1960 B=1.1960 chi*nu=1.0000  G_eff(fast baryons)/G=5.00e-01
+eta=      10  mu=0: w2/w2_26=1.1664 B=1.1664 chi*nu=1.0000  mu=1: w2/w2_26=1.3564 B=1.3564 chi*nu=1.0000  G_eff(fast baryons)/G=9.09e-02
+eta=     100  mu=0: w2/w2_26=1.1812 B=1.1812 chi*nu=1.0000  mu=1: w2/w2_26=1.3881 B=1.3881 chi*nu=1.0000  G_eff(fast baryons)/G=9.90e-03
+eta=    1000  mu=0: w2/w2_26=1.1828 B=1.1828 chi*nu=1.0000  mu=1: w2/w2_26=1.3916 B=1.3916 chi*nu=1.0000  G_eff(fast baryons)/G=9.99e-04
+eta=   10000  mu=0: w2/w2_26=1.1830 B=1.1830 chi*nu=1.0000  mu=1: w2/w2_26=1.3920 B=1.3920 chi*nu=1.0000  G_eff(fast baryons)/G=1.00e-04
+eta=   1e+06  mu=0: w2/w2_26=1.1830 B=1.1830 chi*nu=1.0000  mu=1: w2/w2_26=1.3920 B=1.3920 chi*nu=1.0000  G_eff(fast baryons)/G=1.00e-06
+
+=== general theorem test: any symmetric Q(e,x) with Q(t)=0, grad Q(t)=0 on the law line t=(mL,1) ===
+max over random trials of (w2/w2_v26)/(1+nu) = 1.000000  (theorem: <= 1)
+
+=== outside the class: cross term 2b e x = charge active AND passive grav. mass x B=(1-b) ===
+c chosen so the observable static law e_s = F(1+1/nu) is kept; Newton for baryons kept (a=0)
+b=    0: B=   1.0 w2/w2_26=      1.0 (=B^2)  e_s/F=6.4645 (law 6.4645)  Cff=-1.00  gradQ on law line=[0. 0.] (nonzero: not 'nul a l equilibre')
+b=  -10: B=  11.0 w2/w2_26=    121.0 (=B^2)  e_s/F=6.4645 (law 6.4645)  Cff=-1.00  gradQ on law line=[-10.   130.13] (nonzero: not 'nul a l equilibre')
+b= -100: B= 101.0 w2/w2_26=  10201.0 (=B^2)  e_s/F=6.4645 (law 6.4645)  Cff=-1.00  gradQ on law line=[ -100.  11948.3] (nonzero: not 'nul a l equilibre')

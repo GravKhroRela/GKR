@@ -1,0 +1,43 @@
+=== A1: v26 stiffness vs Omega; closed form check ===
+ r   V    g/a0  nu_par nu_perp  w_perp/Om  closed(gN/g*(2+s))^.5  w_par/Om
+   2   196  5.51 44.429  5.003   1.258   1.258   3.749
+   5   213  2.59 10.093  2.301   1.096   1.096   2.295
+   8   212  1.61  4.779  1.434   0.953   0.953   1.739
+  20   195  0.54  1.214  0.504   0.630   0.630   0.977
+  50   182  0.19  0.392  0.183   0.407   0.407   0.595
+ 100   178  0.09  0.183  0.089   0.290   0.290   0.417
+ 200   176  0.04  0.089  0.044   0.206   0.206   0.294
+
+=== A1: required omega_min/Omega and factor on the stiffness (nu) ===
+criterion omega_min >= V_rel/b_min ; factor_nu = (required/omega_perp)^2
+clump z~2 (disc)   r=   3 b_min=0.5: need w/Om >=    6.0   v26 w_perp/Om=1.20  factor_omega=    5.0  factor_nu=       25
+clump              r=   5 b_min=0.5: need w/Om >=   10.0   v26 w_perp/Om=1.10  factor_omega=    9.1  factor_nu=       83
+clump              r=   8 b_min=1.0: need w/Om >=    8.0   v26 w_perp/Om=0.95  factor_omega=    8.4  factor_nu=       71
+satellite          r=  20 b_min=1.0: need w/Om >=   20.0   v26 w_perp/Om=0.63  factor_omega=   31.8  factor_nu=     1009
+satellite          r=  50 b_min=1.0: need w/Om >=   50.0   v26 w_perp/Om=0.41  factor_omega=  123.0  factor_nu=    15125
+satellite          r=  50 b_min=3.0: need w/Om >=   16.7   v26 w_perp/Om=0.41  factor_omega=   41.0  factor_nu=     1681
+LMC (b90~6)        r=  50 b_min=6.0: need w/Om >=    8.3   v26 w_perp/Om=0.41  factor_omega=   20.5  factor_nu=      420
+satellite          r= 100 b_min=3.0: need w/Om >=   33.3   v26 w_perp/Om=0.29  factor_omega=  114.9  factor_nu=    13195
+satellite          r= 200 b_min=3.0: need w/Om >=   66.7   v26 w_perp/Om=0.21  factor_omega=  323.3  factor_nu=   104507
+
+=== A1: bars (Omega_b = 38 km/s/kpc, forcing 2 Omega_b) ===
+r=  2  w_perp= 123.4  w_par= 367.9  2Ob=76.0  factor_nu to lift w_perp above 2Ob:     0.4
+r=  3  w_perp=  82.2  w_par= 206.6  2Ob=76.0  factor_nu to lift w_perp above 2Ob:     0.9
+r=  4  w_perp=  60.3  w_par= 136.3  2Ob=76.0  factor_nu to lift w_perp above 2Ob:     1.6
+r=  5  w_perp=  46.6  w_par=  97.6  2Ob=76.0  factor_nu to lift w_perp above 2Ob:     2.7
+r=  6  w_perp=  37.2  w_par=  73.5  2Ob=76.0  factor_nu to lift w_perp above 2Ob:     4.2
+r=  8  w_perp=  25.2  w_par=  46.1  2Ob=76.0  factor_nu to lift w_perp above 2Ob:     9.1
+r= 12  w_perp=  13.8  w_par=  23.0  2Ob=76.0  factor_nu to lift w_perp above 2Ob:    30.4
+r= 16  w_perp=   8.7  w_par=  13.9  2Ob=76.0  factor_nu to lift w_perp above 2Ob:    75.5
+r= 20  w_perp=   6.1  w_par=   9.5  2Ob=76.0  factor_nu to lift w_perp above 2Ob:   153.3
+
+=== A2: cohesion. need c_kappa = sqrt(G0 kappa) >= V  ->  kappa >= V^2/G0; core l_c^2 ~ kappa a0/(2q) ===
+r=   5: c_kappa(0.1)=  9.71 km/s  kappa_req=       48 kpc^2 (x     479)  l_c(kappa_req)=       6 kpc vs r=5
+r=   8: c_kappa(0.1)=  6.67 km/s  kappa_req=      101 kpc^2 (x    1011)  l_c(kappa_req)=       9 kpc vs r=8
+r=  20: c_kappa(0.1)=  2.73 km/s  kappa_req=      508 kpc^2 (x    5083)  l_c(kappa_req)=      27 kpc vs r=20
+r=  50: c_kappa(0.1)=  1.10 km/s  kappa_req=     2770 kpc^2 (x   27698)  l_c(kappa_req)=      93 kpc vs r=50
+r= 100: c_kappa(0.1)=  0.55 km/s  kappa_req=    10533 kpc^2 (x  105330)  l_c(kappa_req)=     252 kpc vs r=100
+
+=== A2: pressure. law needs sigma < 0.12 V (tau<0.03); subsonic needs c_s >= V ===
+gamma=1.00: c_s,max = 0.122 V  -> missing factor 8.2 in c_s, 67 in pressure
+gamma=1.67: c_s,max = 0.158 V  -> missing factor 6.3 in c_s, 40 in pressure

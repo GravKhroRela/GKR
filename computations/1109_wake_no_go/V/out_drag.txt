@@ -1,0 +1,18 @@
+r=50.0 V=182.0 b_min=3.0: ln(kmax/kmin)=2.813
+(a) isotropic w0: L vs w0 b_min/V  [Bohr: ln(V/(w0 b_min)) for V/r < w0 < V/b_min]
+   w0 b/V=0.01  w0/Om=  0.17  L=2.755  Bohr=2.813
+   w0 b/V=0.10  w0/Om=  1.67  L=2.300  Bohr=2.303
+   w0 b/V=0.30  w0/Om=  5.00  L=1.204  Bohr=1.204
+   w0 b/V=0.50  w0/Om=  8.33  L=0.693  Bohr=0.693
+   w0 b/V=0.90  w0/Om= 15.00  L=0.105  Bohr=0.105
+   w0 b/V=1.00  w0/Om= 16.67  L=0.000  Bohr=0.000
+   w0 b/V=1.50  w0/Om= 25.00  L=0.000  Bohr=0.000
+(b) R-term:   eta, L_fullR, L_RL-only (normalised to v26), static law error for mu=0.5 (full R)
+   eta=       0: L_full/L26=1.000  L_RL/L26=1.000  static response mu=0.5: chi*nu=1.000   G_fast/G=1.0e+00
+   eta=       1: L_full/L26=1.293  L_RL/L26=1.292  static response mu=0.5: chi*nu=0.970   G_fast/G=5.0e-01
+   eta=      10: L_full/L26=1.570  L_RL/L26=1.563  static response mu=0.5: chi*nu=0.777   G_fast/G=9.1e-02
+   eta=     100: L_full/L26=1.579  L_RL/L26=1.619  static response mu=0.5: chi*nu=0.262   G_fast/G=9.9e-03
+   eta=    1000: L_full/L26=1.199  L_RL/L26=1.626  static response mu=0.5: chi*nu=0.034   G_fast/G=1.0e-03
+   eta=   10000: L_full/L26=0.453  L_RL/L26=1.626  static response mu=0.5: chi*nu=0.004   G_fast/G=1.0e-04
+   eta=   1e+06: L_full/L26=0.040  L_RL/L26=1.626  static response mu=0.5: chi*nu=0.000   G_fast/G=1.0e-06
+   L26 = 2.774
