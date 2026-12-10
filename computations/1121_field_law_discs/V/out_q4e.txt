@@ -1,0 +1,12 @@
+Ud=0.4: Npt=2699; corr(Delta,T_U) within galaxies +0.58; Delta variance left after Upsilon template 0.19
+   var r_obs 0.0222 = galaxy offsets 0.0150 (Upsilon, D, i, a0 normalisation) + within 0.0072; within after free-Upsilon template 0.0035 (51% of within removed by Upsilon)
+   within-galaxy variance removed by Delta at slope 1: -8.2%; at best slope: 0.1%
+   slope (galaxy offsets + free Upsilon template): +0.63+-0.35
+Ud=0.5: Npt=2727; corr(Delta,T_U) within galaxies +0.56; Delta variance left after Upsilon template 0.21
+   var r_obs 0.0214 = galaxy offsets 0.0144 (Upsilon, D, i, a0 normalisation) + within 0.0070; within after free-Upsilon template 0.0036 (48% of within removed by Upsilon)
+   within-galaxy variance removed by Delta at slope 1: -2.8%; at best slope: 1.1%
+   slope (galaxy offsets + free Upsilon template): +0.73+-0.36
+Ud=0.6: Npt=2758; corr(Delta,T_U) within galaxies +0.54; Delta variance left after Upsilon template 0.22
+   var r_obs 0.0219 = galaxy offsets 0.0146 (Upsilon, D, i, a0 normalisation) + within 0.0073; within after free-Upsilon template 0.0038 (48% of within removed by Upsilon)
+   within-galaxy variance removed by Delta at slope 1: +1.2%; at best slope: 2.7%
+   slope (galaxy offsets + free Upsilon template): +0.75+-0.36

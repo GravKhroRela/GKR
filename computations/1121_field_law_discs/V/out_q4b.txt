@@ -1,0 +1,10 @@
+uncut sample: 3150 points; points with errV/V>=0.1: 462 in 115 galaxies
+  those points: median R/Rd 0.71 (others 2.65); median theta 25" (others 90")
+  mean r_obs -0.160 (others -0.012); mean Delta -0.097 (others -0.018)
+  uncut, theta>30"             Ngal=147 Npt=2432 slope +0.41+-0.27 (z=+1.5); Spearman +0.021+-0.055
+  uncut, theta>60"             Ngal=140 Npt=1908 slope +0.44+-0.33 (z=+1.3); Spearman +0.036+-0.062
+  uncut, D<10 Mpc              Ngal= 56 Npt=1126 slope +0.96+-0.26 (z=+3.7); Spearman +0.164+-0.070
+  uncut, R>0.5Rd               Ngal=149 Npt=2789 slope +0.31+-0.24 (z=+1.3); Spearman -0.001+-0.053
+  uncut, errV/V>=0.1 only      Ngal=115 Npt= 462 slope +0.83+-0.25 (z=+3.3); Spearman +0.172+-0.066
+  uncut, no bulge              Ngal=118 Npt=2018 slope +0.63+-0.20 (z=+3.2); Spearman +0.052+-0.056
+  uncut, error-weighted (floor 0.08 dex): slope +0.02+-0.23

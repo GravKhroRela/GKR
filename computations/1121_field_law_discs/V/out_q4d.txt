@@ -1,0 +1,12 @@
+  Vflat<100 (or no Vflat), all D     Ngal= 69 Npt= 776 slope +0.63+-0.39 (z=+1.6) Spearman +0.145+-0.088 | in-out obs -0.025+-0.025 pred -0.068 (N=43)
+  Vflat<100, D<10                    Ngal= 41 Npt= 522 slope +1.32+-0.46 (z=+2.9) Spearman +0.350+-0.099 | in-out obs -0.078+-0.031 pred -0.068 (N=27)
+  Vflat<100, D>=10                   Ngal= 28 Npt= 254 slope -1.31+-0.40 (z=-3.3) Spearman -0.287+-0.095 | in-out obs +0.065+-0.029 pred -0.067 (N=16)
+  Vflat>=100, D<10                   Ngal= 13 Npt= 367 slope -0.84+-0.72 (z=-1.2) Spearman -0.191+-0.144 | in-out obs -0.043+-0.022 pred -0.036 (N=11)
+  Vflat>=100, D>=10                  Ngal= 62 Npt=1584 slope +0.03+-0.47 (z=+0.1) Spearman -0.072+-0.066 | in-out obs -0.017+-0.017 pred -0.029 (N=57)
+  T>=8 (Sdm-BCD)                     Ngal= 55 Npt= 567 slope +0.70+-0.44 (z=+1.6) Spearman +0.103+-0.114 | in-out obs -0.020+-0.029 pred -0.069 (N=35)
+  T<8                                Ngal= 89 Npt=2160 slope -0.01+-0.26 (z=-0.0) Spearman -0.070+-0.064 | in-out obs -0.024+-0.014 pred -0.033 (N=76)
+  SB0<100 L/pc2 (LSB)                Ngal= 29 Npt= 308 slope +0.60+-0.71 (z=+0.8) Spearman +0.157+-0.129 | in-out obs -0.033+-0.057 pred -0.069 (N=15)
+  SB0>=100                           Ngal=115 Npt=2419 slope +0.39+-0.23 (z=+1.7) Spearman -0.015+-0.054 | in-out obs -0.021+-0.012 pred -0.041 (N=96)
+  Vflat<100, theta>60"               Ngal= 64 Npt= 544 slope +0.46+-0.55 (z=+0.8) Spearman +0.159+-0.099 | in-out obs -0.013+-0.028 pred -0.051 (N=16)
+  Vflat<100, theta<=60"              Ngal= 59 Npt= 232 slope +0.82+-0.54 (z=+1.5) Spearman +0.116+-0.081 | in-out obs -0.031+-0.043 pred -0.056 (N=6)
+  fraction of D<10 galaxies with Vflat<100: 0.76; D>=10: 0.31

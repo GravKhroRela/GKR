@@ -1,0 +1,68 @@
+(a) exponential thin disc: Y = 2piG Sigma / g_bR (shape only)
+  R/Rd= 0.10  Y=   6.912  deep-MOND delta=-1/4 log(1+Y^2) = -0.4220
+  R/Rd= 0.25  Y=   3.610  deep-MOND delta=-1/4 log(1+Y^2) = -0.2868
+  R/Rd= 0.50  Y=   2.218  deep-MOND delta=-1/4 log(1+Y^2) = -0.1931
+  R/Rd= 1.00  Y=   1.324  deep-MOND delta=-1/4 log(1+Y^2) = -0.1099
+  R/Rd= 1.50  Y=   0.936  deep-MOND delta=-1/4 log(1+Y^2) = -0.0683
+  R/Rd= 2.00  Y=   0.702  deep-MOND delta=-1/4 log(1+Y^2) = -0.0435
+  R/Rd= 3.00  Y=   0.416  deep-MOND delta=-1/4 log(1+Y^2) = -0.0173
+  R/Rd= 4.00  Y=   0.246  deep-MOND delta=-1/4 log(1+Y^2) = -0.0064
+  R/Rd= 6.00  Y=   0.076  deep-MOND delta=-1/4 log(1+Y^2) = -0.0006
+
+(c) calibration c = Delta_exact / delta_sheet   (Sigma = column of the thin disc only)
+  M=1e+11 Rd=3.0 hz=0.3 Mb=1e+00 (iters 91)
+    R/Rd=0.25  x=  2.223  Y=  4.79  exact=-0.0893  sheet=-0.0990  c=0.90
+    R/Rd=0.50  x=  3.046  Y=  2.77  exact=-0.0541  sheet=-0.0644  c=0.84
+    R/Rd=1.00  x=  3.366  Y=  1.52  exact=-0.0278  sheet=-0.0388  c=0.72
+    R/Rd=1.50  x=  2.997  Y=  1.04  exact=-0.0168  sheet=-0.0270  c=0.62
+    R/Rd=2.00  x=  2.481  Y=  0.76  exact=-0.0109  sheet=-0.0192  c=0.57
+    R/Rd=3.00  x=  1.582  Y=  0.44  exact=-0.0041  sheet=-0.0092  c=0.45
+  M=5e+10 Rd=3.0 hz=0.3 Mb=1e+00 (iters 43)
+    R/Rd=0.25  x=  1.111  Y=  4.79  exact=-0.1214  sheet=-0.1415  c=0.86
+    R/Rd=0.50  x=  1.523  Y=  2.77  exact=-0.0752  sheet=-0.0937  c=0.80
+    R/Rd=1.00  x=  1.683  Y=  1.52  exact=-0.0388  sheet=-0.0554  c=0.70
+    R/Rd=1.50  x=  1.498  Y=  1.04  exact=-0.0236  sheet=-0.0371  c=0.64
+    R/Rd=2.00  x=  1.240  Y=  0.76  exact=-0.0151  sheet=-0.0253  c=0.60
+    R/Rd=3.00  x=  0.791  Y=  0.44  exact=-0.0052  sheet=-0.0113  c=0.46
+  M=1e+10 Rd=3.0 hz=0.3 Mb=1e+00 (iters 20)
+    R/Rd=0.25  x=  0.222  Y=  4.79  exact=-0.1750  sheet=-0.2291  c=0.76
+    R/Rd=0.50  x=  0.305  Y=  2.77  exact=-0.1128  sheet=-0.1544  c=0.73
+    R/Rd=1.00  x=  0.337  Y=  1.52  exact=-0.0602  sheet=-0.0881  c=0.68
+    R/Rd=1.50  x=  0.300  Y=  1.04  exact=-0.0366  sheet=-0.0559  c=0.66
+    R/Rd=2.00  x=  0.248  Y=  0.76  exact=-0.0228  sheet=-0.0363  c=0.63
+    R/Rd=3.00  x=  0.158  Y=  0.44  exact=-0.0069  sheet=-0.0150  c=0.46
+  M=5e+09 Rd=4.0 hz=0.3 Mb=1e+00 (iters 18)
+    R/Rd=0.25  x=  0.064  Y=  4.71  exact=-0.2159  sheet=-0.2722  c=0.79
+    R/Rd=0.50  x=  0.090  Y=  2.63  exact=-0.1383  sheet=-0.1784  c=0.78
+    R/Rd=1.00  x=  0.097  Y=  1.47  exact=-0.0752  sheet=-0.1009  c=0.75
+    R/Rd=1.50  x=  0.086  Y=  1.01  exact=-0.0453  sheet=-0.0631  c=0.72
+    R/Rd=2.00  x=  0.071  Y=  0.74  exact=-0.0274  sheet=-0.0404  c=0.68
+    R/Rd=3.00  x=  0.045  Y=  0.43  exact=-0.0075  sheet=-0.0163  c=0.46
+  M=1e+09 Rd=2.0 hz=0.2 Mb=1e+00 (iters 18)
+    R/Rd=0.25  x=  0.047  Y=  5.24  exact=-0.2151  sheet=-0.2978  c=0.72
+    R/Rd=0.50  x=  0.068  Y=  2.81  exact=-0.1356  sheet=-0.1933  c=0.70
+    R/Rd=1.00  x=  0.076  Y=  1.53  exact=-0.0735  sheet=-0.1083  c=0.68
+    R/Rd=1.50  x=  0.068  Y=  1.04  exact=-0.0445  sheet=-0.0673  c=0.66
+    R/Rd=2.00  x=  0.056  Y=  0.76  exact=-0.0272  sheet=-0.0428  c=0.64
+    R/Rd=3.00  x=  0.036  Y=  0.44  exact=-0.0079  sheet=-0.0171  c=0.46
+  M=5e+08 Rd=1.5 hz=0.2 Mb=1e+00 (iters 17)
+    R/Rd=0.25  x=  0.040  Y=  5.47  exact=-0.1983  sheet=-0.3093  c=0.64
+    R/Rd=0.50  x=  0.058  Y=  2.85  exact=-0.1219  sheet=-0.1980  c=0.62
+    R/Rd=1.00  x=  0.065  Y=  1.60  exact=-0.0695  sheet=-0.1156  c=0.60
+    R/Rd=1.50  x=  0.058  Y=  1.05  exact=-0.0412  sheet=-0.0692  c=0.59
+    R/Rd=2.00  x=  0.049  Y=  0.78  exact=-0.0264  sheet=-0.0451  c=0.58
+    R/Rd=3.00  x=  0.031  Y=  0.45  exact=-0.0082  sheet=-0.0178  c=0.46
+  M=4e+10 Rd=3.0 hz=0.3 Mb=1e+10 (iters 119)
+    R/Rd=0.25  x=  8.927  Y=  0.48  exact=-0.0114  sheet=-0.0040  c=2.86
+    R/Rd=0.50  x=  4.492  Y=  0.75  exact=-0.0203  sheet=-0.0136  c=1.50
+    R/Rd=1.00  x=  2.388  Y=  0.86  exact=-0.0219  sheet=-0.0234  c=0.94
+    R/Rd=1.50  x=  1.704  Y=  0.73  exact=-0.0168  sheet=-0.0212  c=0.79
+    R/Rd=2.00  x=  1.290  Y=  0.58  exact=-0.0119  sheet=-0.0163  c=0.73
+    R/Rd=3.00  x=  0.772  Y=  0.36  exact=-0.0045  sheet=-0.0079  c=0.57
+  M=3e+10 Rd=3.0 hz=0.3 Mb=2e+10 (iters 119)
+    R/Rd=0.25  x= 16.742  Y=  0.19  exact=-0.0025  sheet=-0.0004  c=5.84
+    R/Rd=0.50  x=  7.462  Y=  0.34  exact=-0.0067  sheet=-0.0025  c=2.70
+    R/Rd=1.00  x=  3.093  Y=  0.50  exact=-0.0123  sheet=-0.0086  c=1.44
+    R/Rd=1.50  x=  1.910  Y=  0.49  exact=-0.0118  sheet=-0.0104  c=1.14
+    R/Rd=2.00  x=  1.339  Y=  0.42  exact=-0.0093  sheet=-0.0091  c=1.03
+    R/Rd=3.00  x=  0.752  Y=  0.28  exact=-0.0040  sheet=-0.0049  c=0.83

@@ -1,0 +1,16 @@
+per-galaxy chi^2 (all points with errV>0; chi2_nu = chi2/N incl. priors when free)
+  all        fixed: Ngal=149 median chi2_nu local  11.41 exact  11.58 | exact better in  79/149 (|dchi2|>6: better 65, worse 56) | sum dchi2 -2771, median -2.75
+  all        free: Ngal=149 median chi2_nu local   2.21 exact   2.08 | exact better in  67/149 (|dchi2|>6: better 40, worse 50) | sum dchi2 +552, median +1.26
+  no bulge   fixed: Ngal=118 median chi2_nu local   9.47 exact   8.99 | exact better in  63/118 (|dchi2|>6: better 52, worse 44) | sum dchi2 -2525, median -2.99
+  no bulge   free: Ngal=118 median chi2_nu local   2.13 exact   1.97 | exact better in  54/118 (|dchi2|>6: better 34, worse 41) | sum dchi2 +279, median +1.30
+  bulge      fixed: Ngal= 31 median chi2_nu local  35.23 exact  31.29 | exact better in  16/31 (|dchi2|>6: better 13, worse 12) | sum dchi2 -246, median -0.09
+  bulge      free: Ngal= 31 median chi2_nu local   2.38 exact   2.22 | exact better in  13/31 (|dchi2|>6: better 6, worse 9) | sum dchi2 +273, median +0.63
+  local free: median log(Ud/0.5) +0.009 (16-84 -0.175..+0.271); median log(Ub/0.7) -0.036; median log fD -0.018
+  exact free: median log(Ud/0.5) +0.057 (16-84 -0.133..+0.360); median log(Ub/0.7) -0.019; median log fD -0.023
+  exact - local fitted log Ud: median +0.056, mean +0.074 (Upsilon absorbs the field-law offset)
+
+RAR scatter of log(g_obs/g_model) over all points (std, and robust 1.4826*MAD)
+  fixed local: all 3150 pts std 0.1765 MAD 0.1272 mean -0.0334 | errV/V_mod<0.1: 2735 pts std 0.1472 MAD 0.1184
+  fixed exact: all 3150 pts std 0.1752 MAD 0.1333 mean -0.0040 | errV/V_mod<0.1: 2693 pts std 0.1445 MAD 0.1213
+  free  local: all 3149 pts std 0.1103 MAD 0.0395 mean -0.0130 | errV/V_mod<0.1: 2745 pts std 0.0701 MAD 0.0347
+  free  exact: all 3149 pts std 0.1073 MAD 0.0388 mean -0.0040 | errV/V_mod<0.1: 2723 pts std 0.0676 MAD 0.0344

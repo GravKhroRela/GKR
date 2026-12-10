@@ -1,0 +1,4 @@
+truth=local cut errV/V_obs  <0.1: mock slope mean -0.07 (sd 0.03, 30 mocks; expected 0)
+truth=local cut errV/V_model<0.1: mock slope mean -0.01 (sd 0.03, 30 mocks; expected 0)
+truth=exact cut errV/V_obs  <0.1: mock slope mean +0.93 (sd 0.04, 30 mocks; expected 1)
+truth=exact cut errV/V_model<0.1: mock slope mean +1.01 (sd 0.03, 30 mocks; expected 1)

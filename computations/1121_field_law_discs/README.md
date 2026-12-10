@@ -1,0 +1,3 @@
+# 1121 — The GKR law as a field equation in discs: sheet formula, distinctive prediction, SPARC test
+
+Verdict: NO (distinctive prediction not seen). Exact results: midplane sheet formula from jump conditions; exponential-disc y(R/R_d) universal; Milgrom's axis theorem (central surface density relation) holds exactly for GKR. SPARC: within-galaxy slope of residuals vs predicted field-law deviation -0.05 ± 0.26 (1 expected; excluded at 2-4 sigma); predicted inner-outer offset 2-4x too large in pure discs, bulge/bulgeless distribution reversed; sensitive to error cuts and M/L. Field law does not worsen fits (chi2, RAR scatter marginally better, mean offset removed).

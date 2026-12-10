@@ -1,0 +1,62 @@
+
+== cut errV/V_loc < 0.1
+  Ud=0.4 Ub=0.5                            Ngal=143 Npt=2691 | x-bin FE slope +0.49+-0.27 (z=+1.8) | Spearman +0.034+-0.050 (z=+0.7) | galaxy-FE +0.03+-0.23
+  Ud=0.4 Ub=0.7                            Ngal=143 Npt=2699 | x-bin FE slope +0.37+-0.27 (z=+1.4) | Spearman -0.030+-0.055 (z=-0.5) | galaxy-FE +0.07+-0.22
+  Ud=0.5 Ub=0.5                            Ngal=144 Npt=2719 | x-bin FE slope +0.64+-0.27 (z=+2.3) | Spearman +0.079+-0.052 (z=+1.5) | galaxy-FE +0.30+-0.23
+  Ud=0.5 Ub=0.7                            Ngal=144 Npt=2727 | x-bin FE slope +0.53+-0.25 (z=+2.2) | Spearman +0.014+-0.053 (z=+0.3) | galaxy-FE +0.35+-0.23
+  Ud=0.6 Ub=0.5                            Ngal=145 Npt=2754 | x-bin FE slope +0.75+-0.28 (z=+2.7) | Spearman +0.094+-0.055 (z=+1.7) | galaxy-FE +0.52+-0.24
+  Ud=0.6 Ub=0.7                            Ngal=145 Npt=2758 | x-bin FE slope +0.65+-0.27 (z=+2.4) | Spearman +0.049+-0.056 (z=+0.9) | galaxy-FE +0.57+-0.24
+  [Ud=0.5,Ub=0.7] 144 galaxies, 2727 points
+  gas B                                    Ngal=144 Npt=2727 | x-bin FE slope +0.38+-0.21 (z=+1.8) | Spearman +0.017+-0.051 (z=+0.3) | galaxy-FE +0.25+-0.19
+  gas x0                                   Ngal=144 Npt=2727 | x-bin FE slope +0.80+-0.32 (z=+2.5) | Spearman +0.034+-0.056 (z=+0.6) | galaxy-FE +0.61+-0.23
+  calib h=0.05                             Ngal=144 Npt=2727 | x-bin FE slope +0.46+-0.23 (z=+2.0) | Spearman +0.013+-0.052 (z=+0.2) | galaxy-FE +0.30+-0.20
+  calib h=0.2                              Ngal=144 Npt=2727 | x-bin FE slope +0.72+-0.36 (z=+2.0) | Spearman +0.018+-0.049 (z=+0.4) | galaxy-FE +0.47+-0.30
+  no bulge                                 Ngal=113 Npt=1637 | x-bin FE slope +0.44+-0.28 (z=+1.6) | Spearman +0.015+-0.060 (z=+0.2) | galaxy-FE +0.37+-0.24
+  with bulge                               Ngal= 31 Npt=1090 | x-bin FE slope -4.71+-3.34 (z=-1.4) | Spearman -0.170+-0.116 (z=-1.5) | galaxy-FE -0.37+-1.48
+  theta>30"                                Ngal=142 Npt=2245 | x-bin FE slope +0.41+-0.32 (z=+1.3) | Spearman +0.029+-0.059 (z=+0.5) | galaxy-FE +0.01+-0.30
+  theta>60"                                Ngal=137 Npt=1783 | x-bin FE slope +0.41+-0.36 (z=+1.1) | Spearman +0.037+-0.067 (z=+0.6) | galaxy-FE +0.09+-0.38
+  theta>120"                               Ngal=103 Npt=1113 | x-bin FE slope +0.96+-0.49 (z=+2.0) | Spearman +0.098+-0.087 (z=+1.1) | galaxy-FE +0.46+-0.51
+  D<10 Mpc                                 Ngal= 54 Npt= 889 | x-bin FE slope +0.98+-0.36 (z=+2.7) | Spearman +0.155+-0.080 (z=+1.9) | galaxy-FE +0.87+-0.28
+  D>=10 Mpc                                Ngal= 90 Npt=1838 | x-bin FE slope -0.23+-0.33 (z=-0.7) | Spearman -0.068+-0.060 (z=-1.1) | galaxy-FE -0.38+-0.34
+  R>0.5 Rd                                 Ngal=144 Npt=2528 | x-bin FE slope +0.37+-0.30 (z=+1.2) | Spearman +0.011+-0.057 (z=+0.2) | galaxy-FE +0.06+-0.26
+  R>1 Rd                                   Ngal=144 Npt=2220 | x-bin FE slope -0.02+-0.32 (z=-0.1) | Spearman -0.018+-0.058 (z=-0.3) | galaxy-FE -0.51+-0.26
+  theta<median                             Ngal=140 Npt=1363 | x-bin FE slope +0.46+-0.28 (z=+1.6) | Spearman -0.028+-0.058 (z=-0.5) | galaxy-FE +0.70+-0.27
+  theta>=median                            Ngal=124 Npt=1364 | x-bin FE slope +0.63+-0.46 (z=+1.4) | Spearman +0.066+-0.078 (z=+0.8) | galaxy-FE +0.36+-0.46
+  slope with log(theta) partialled: +0.27+-0.33
+  slope r~log(theta) at fixed x, Delta partialled: +0.041+-0.031
+  inner-outer all       N=111: obs -0.023+-0.013 (median -0.017); pred -0.045; slope obs~pred -0.35+-0.55
+  inner-outer no bulge  N= 85: obs -0.015+-0.016 (median -0.012); pred -0.055; slope obs~pred +0.06+-0.86
+  inner-outer with bulge N= 26: obs -0.049+-0.020 (median -0.048); pred -0.010; slope obs~pred -2.64+-3.22
+  inner-outer D<10      N= 38: obs -0.068+-0.023 (median -0.067); pred -0.059; slope obs~pred +1.04+-0.88
+  slope after per-galaxy offset + free Upsilon_d template: +0.73+-0.35
+
+== cut errV/V_loc < 0.2
+  Ud=0.4 Ub=0.5                            Ngal=149 Npt=3017 | x-bin FE slope +0.45+-0.23 (z=+2.0) | Spearman +0.031+-0.051 (z=+0.6) | galaxy-FE +0.07+-0.18
+  Ud=0.4 Ub=0.7                            Ngal=149 Npt=3021 | x-bin FE slope +0.36+-0.24 (z=+1.5) | Spearman -0.029+-0.055 (z=-0.5) | galaxy-FE +0.10+-0.18
+  Ud=0.5 Ub=0.5                            Ngal=149 Npt=3028 | x-bin FE slope +0.65+-0.23 (z=+2.8) | Spearman +0.077+-0.050 (z=+1.5) | galaxy-FE +0.36+-0.20
+  Ud=0.5 Ub=0.7                            Ngal=149 Npt=3032 | x-bin FE slope +0.57+-0.24 (z=+2.4) | Spearman +0.017+-0.048 (z=+0.4) | galaxy-FE +0.39+-0.19
+  Ud=0.6 Ub=0.5                            Ngal=149 Npt=3037 | x-bin FE slope +0.78+-0.24 (z=+3.3) | Spearman +0.104+-0.052 (z=+2.0) | galaxy-FE +0.55+-0.19
+  Ud=0.6 Ub=0.7                            Ngal=149 Npt=3041 | x-bin FE slope +0.71+-0.24 (z=+3.0) | Spearman +0.060+-0.048 (z=+1.3) | galaxy-FE +0.58+-0.19
+  [Ud=0.5,Ub=0.7] 149 galaxies, 3032 points
+  gas B                                    Ngal=149 Npt=3032 | x-bin FE slope +0.44+-0.20 (z=+2.3) | Spearman +0.020+-0.051 (z=+0.4) | galaxy-FE +0.28+-0.15
+  gas x0                                   Ngal=149 Npt=3032 | x-bin FE slope +0.84+-0.28 (z=+2.9) | Spearman +0.036+-0.049 (z=+0.7) | galaxy-FE +0.60+-0.19
+  calib h=0.05                             Ngal=149 Npt=3032 | x-bin FE slope +0.49+-0.21 (z=+2.3) | Spearman +0.016+-0.048 (z=+0.3) | galaxy-FE +0.33+-0.16
+  calib h=0.2                              Ngal=149 Npt=3032 | x-bin FE slope +0.76+-0.32 (z=+2.4) | Spearman +0.021+-0.049 (z=+0.4) | galaxy-FE +0.52+-0.24
+  no bulge                                 Ngal=118 Npt=1917 | x-bin FE slope +0.51+-0.24 (z=+2.1) | Spearman +0.025+-0.058 (z=+0.4) | galaxy-FE +0.40+-0.18
+  with bulge                               Ngal= 31 Npt=1115 | x-bin FE slope -4.72+-3.49 (z=-1.4) | Spearman -0.163+-0.104 (z=-1.6) | galaxy-FE -0.41+-1.39
+  theta>30"                                Ngal=147 Npt=2409 | x-bin FE slope +0.45+-0.30 (z=+1.5) | Spearman +0.021+-0.059 (z=+0.4) | galaxy-FE +0.08+-0.28
+  theta>60"                                Ngal=140 Npt=1897 | x-bin FE slope +0.49+-0.36 (z=+1.4) | Spearman +0.038+-0.062 (z=+0.6) | galaxy-FE +0.11+-0.32
+  theta>120"                               Ngal=104 Npt=1187 | x-bin FE slope +1.07+-0.47 (z=+2.3) | Spearman +0.106+-0.078 (z=+1.4) | galaxy-FE +0.39+-0.40
+  D<10 Mpc                                 Ngal= 56 Npt=1070 | x-bin FE slope +1.00+-0.31 (z=+3.3) | Spearman +0.150+-0.076 (z=+2.0) | galaxy-FE +0.71+-0.20
+  D>=10 Mpc                                Ngal= 93 Npt=1962 | x-bin FE slope -0.07+-0.33 (z=-0.2) | Spearman -0.064+-0.062 (z=-1.0) | galaxy-FE -0.17+-0.34
+  R>0.5 Rd                                 Ngal=149 Npt=2752 | x-bin FE slope +0.31+-0.26 (z=+1.2) | Spearman -0.003+-0.053 (z=-0.1) | galaxy-FE +0.05+-0.21
+  R>1 Rd                                   Ngal=149 Npt=2383 | x-bin FE slope +0.01+-0.31 (z=+0.0) | Spearman -0.029+-0.059 (z=-0.5) | galaxy-FE -0.39+-0.24
+  theta<median                             Ngal=146 Npt=1516 | x-bin FE slope +0.55+-0.28 (z=+2.0) | Spearman -0.018+-0.055 (z=-0.3) | galaxy-FE +0.67+-0.25
+  theta>=median                            Ngal=130 Npt=1516 | x-bin FE slope +0.67+-0.43 (z=+1.6) | Spearman +0.067+-0.072 (z=+0.9) | galaxy-FE +0.19+-0.38
+  slope with log(theta) partialled: +0.34+-0.29
+  slope r~log(theta) at fixed x, Delta partialled: +0.035+-0.030
+  inner-outer all       N=131: obs -0.026+-0.013 (median -0.016); pred -0.056; slope obs~pred -0.22+-0.42
+  inner-outer no bulge  N=105: obs -0.020+-0.015 (median -0.011); pred -0.068; slope obs~pred +0.06+-0.63
+  inner-outer with bulge N= 26: obs -0.051+-0.020 (median -0.054); pred -0.010; slope obs~pred -2.79+-3.33
+  inner-outer D<10      N= 48: obs -0.066+-0.021 (median -0.061); pred -0.075; slope obs~pred +0.60+-0.63
+  slope after per-galaxy offset + free Upsilon_d template: +0.84+-0.30

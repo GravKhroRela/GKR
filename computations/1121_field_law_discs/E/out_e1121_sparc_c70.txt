@@ -1,0 +1,67 @@
+calibration constant c = 0.7
+
+== Ud=0.5 Ub=0.7 gas x1.0: 149 galaxies, 3150 points
+  [all        ] n=3150  pooled slope=-0.14±0.27  within-galaxy slope=-0.08±0.19 (-0.5σ)  corr=+0.16  <D_pred>=-0.032
+  [theta>30'' ] n=2432  pooled slope=+0.11±0.37  within-galaxy slope=-0.27±0.27 (-1.0σ)  corr=+0.11  <D_pred>=-0.022
+  [D<10 Mpc   ] n=1126  pooled slope=+0.22±0.33  within-galaxy slope=+0.42±0.20 (+2.2σ)  corr=+0.21  <D_pred>=-0.050
+  [bulgeless  ] n=2018  pooled slope=-0.31±0.26  within-galaxy slope=-0.05±0.18 (-0.3σ)  corr=+0.14  <D_pred>=-0.048
+  [with bulge ] n=1132  pooled slope=-4.07±2.68  within-galaxy slope=-2.46±1.35 (-1.8σ)  corr=-0.21  <D_pred>=-0.005
+  inner-outer [all       ] n_gal=149: observed -0.040±0.015 (median -0.035); predicted -0.077 (median -0.064)
+  inner-outer [bulgeless ] n_gal=118: observed -0.041±0.019 (median -0.036); predicted -0.096 (median -0.083)
+  inner-outer [with bulge] n_gal=31: observed -0.036±0.020 (median -0.011); predicted -0.006 (median -0.004)
+  RAR scatter: local 0.177 dex ; field-law 0.177 dex ; mean offset local -0.033, field -0.001
+
+== Ud=0.4 Ub=0.7 gas x1.0: 149 galaxies, 3150 points
+  [all        ] n=3150  pooled slope=-0.27±0.26  within-galaxy slope=-0.31±0.18 (-1.7σ)  corr=+0.11  <D_pred>=-0.034
+  [theta>30'' ] n=2432  pooled slope=-0.00±0.36  within-galaxy slope=-0.52±0.26 (-2.0σ)  corr=+0.08  <D_pred>=-0.024
+  [D<10 Mpc   ] n=1126  pooled slope=+0.09±0.31  within-galaxy slope=+0.19±0.19 (+1.0σ)  corr=+0.17  <D_pred>=-0.053
+  [bulgeless  ] n=2018  pooled slope=-0.40±0.25  within-galaxy slope=-0.27±0.17 (-1.6σ)  corr=+0.10  <D_pred>=-0.051
+  [with bulge ] n=1132  pooled slope=-5.11±2.69  within-galaxy slope=-3.23±1.13 (-2.9σ)  corr=-0.25  <D_pred>=-0.005
+  inner-outer [all       ] n_gal=149: observed -0.022±0.016 (median -0.010); predicted -0.083 (median -0.069)
+  inner-outer [bulgeless ] n_gal=118: observed -0.016±0.019 (median -0.006); predicted -0.103 (median -0.090)
+  inner-outer [with bulge] n_gal=31: observed -0.042±0.021 (median -0.020); predicted -0.006 (median -0.003)
+  RAR scatter: local 0.178 dex ; field-law 0.182 dex ; mean offset local +0.005, field +0.040
+
+== Ud=0.6 Ub=0.7 gas x1.0: 149 galaxies, 3150 points
+  [all        ] n=3150  pooled slope=-0.03±0.29  within-galaxy slope=+0.11±0.20 (+0.6σ)  corr=+0.18  <D_pred>=-0.031
+  [theta>30'' ] n=2432  pooled slope=+0.19±0.39  within-galaxy slope=-0.05±0.28 (-0.2σ)  corr=+0.12  <D_pred>=-0.021
+  [D<10 Mpc   ] n=1126  pooled slope=+0.31±0.34  within-galaxy slope=+0.62±0.21 (+3.0σ)  corr=+0.24  <D_pred>=-0.047
+  [bulgeless  ] n=2018  pooled slope=-0.23±0.28  within-galaxy slope=+0.15±0.19 (+0.8σ)  corr=+0.16  <D_pred>=-0.045
+  [with bulge ] n=1132  pooled slope=-3.34±2.68  within-galaxy slope=-1.95±1.51 (-1.3σ)  corr=-0.18  <D_pred>=-0.005
+  inner-outer [all       ] n_gal=149: observed -0.054±0.015 (median -0.050); predicted -0.074 (median -0.062)
+  inner-outer [bulgeless ] n_gal=118: observed -0.060±0.018 (median -0.056); predicted -0.091 (median -0.078)
+  inner-outer [with bulge] n_gal=31: observed -0.031±0.020 (median -0.019); predicted -0.007 (median -0.005)
+  RAR scatter: local 0.177 dex ; field-law 0.175 dex ; mean offset local -0.067, field -0.036
+
+== Ud=0.5 Ub=0.5 gas x1.0: 149 galaxies, 3150 points
+  [all        ] n=3150  pooled slope=+0.08±0.29  within-galaxy slope=-0.11±0.19 (-0.6σ)  corr=+0.19  <D_pred>=-0.033
+  [theta>30'' ] n=2432  pooled slope=+0.24±0.37  within-galaxy slope=-0.30±0.27 (-1.1σ)  corr=+0.13  <D_pred>=-0.022
+  [D<10 Mpc   ] n=1126  pooled slope=+0.24±0.32  within-galaxy slope=+0.42±0.19 (+2.2σ)  corr=+0.22  <D_pred>=-0.050
+  [bulgeless  ] n=2018  pooled slope=-0.31±0.26  within-galaxy slope=-0.05±0.18 (-0.3σ)  corr=+0.14  <D_pred>=-0.048
+  [with bulge ] n=1132  pooled slope=-3.14±2.09  within-galaxy slope=-2.77±1.11 (-2.5σ)  corr=-0.19  <D_pred>=-0.006
+  inner-outer [all       ] n_gal=149: observed -0.030±0.015 (median -0.014); predicted -0.078 (median -0.064)
+  inner-outer [bulgeless ] n_gal=118: observed -0.041±0.019 (median -0.036); predicted -0.096 (median -0.083)
+  inner-outer [with bulge] n_gal=31: observed +0.012±0.019 (median +0.038); predicted -0.009 (median -0.007)
+  RAR scatter: local 0.181 dex ; field-law 0.179 dex ; mean offset local -0.017, field +0.016
+
+== Ud=0.5 Ub=0.7 gas x0.5: 149 galaxies, 3150 points
+  [all        ] n=3150  pooled slope=-0.18±0.31  within-galaxy slope=-0.02±0.20 (-0.1σ)  corr=+0.16  <D_pred>=-0.026
+  [theta>30'' ] n=2432  pooled slope=+0.07±0.45  within-galaxy slope=-0.24±0.31 (-0.8σ)  corr=+0.10  <D_pred>=-0.016
+  [D<10 Mpc   ] n=1126  pooled slope=+0.29±0.35  within-galaxy slope=+0.50±0.21 (+2.4σ)  corr=+0.21  <D_pred>=-0.039
+  [bulgeless  ] n=2018  pooled slope=-0.31±0.29  within-galaxy slope=+0.02±0.20 (+0.1σ)  corr=+0.15  <D_pred>=-0.038
+  [with bulge ] n=1132  pooled slope=-4.53±2.58  within-galaxy slope=-2.23±1.51 (-1.5σ)  corr=-0.23  <D_pred>=-0.004
+  inner-outer [all       ] n_gal=149: observed -0.040±0.015 (median -0.035); predicted -0.069 (median -0.058)
+  inner-outer [bulgeless ] n_gal=118: observed -0.041±0.019 (median -0.036); predicted -0.085 (median -0.070)
+  inner-outer [with bulge] n_gal=31: observed -0.036±0.020 (median -0.011); predicted -0.006 (median -0.005)
+  RAR scatter: local 0.177 dex ; field-law 0.175 dex ; mean offset local -0.033, field -0.008
+
+== Ud=0.5 Ub=0.7 gas x2.0: 149 galaxies, 3150 points
+  [all        ] n=3150  pooled slope=-0.08±0.22  within-galaxy slope=-0.15±0.17 (-0.9σ)  corr=+0.14  <D_pred>=-0.044
+  [theta>30'' ] n=2432  pooled slope=+0.12±0.27  within-galaxy slope=-0.30±0.22 (-1.3σ)  corr=+0.11  <D_pred>=-0.034
+  [D<10 Mpc   ] n=1126  pooled slope=+0.09±0.28  within-galaxy slope=+0.34±0.18 (+1.9σ)  corr=+0.20  <D_pred>=-0.070
+  [bulgeless  ] n=2018  pooled slope=-0.27±0.22  within-galaxy slope=-0.11±0.16 (-0.7σ)  corr=+0.11  <D_pred>=-0.066
+  [with bulge ] n=1132  pooled slope=-2.95±2.75  within-galaxy slope=-3.07±1.03 (-3.0σ)  corr=-0.17  <D_pred>=-0.006
+  inner-outer [all       ] n_gal=149: observed -0.040±0.015 (median -0.035); predicted -0.086 (median -0.071)
+  inner-outer [bulgeless ] n_gal=118: observed -0.041±0.019 (median -0.036); predicted -0.107 (median -0.095)
+  inner-outer [with bulge] n_gal=31: observed -0.036±0.020 (median -0.011); predicted -0.006 (median -0.004)
+  RAR scatter: local 0.177 dex ; field-law 0.180 dex ; mean offset local -0.033, field +0.011

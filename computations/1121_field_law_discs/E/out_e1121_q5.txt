@@ -1,0 +1,10 @@
+Q5: 149 galaxies
+ [all] median chi2_nu: local fixed 11.41, field fixed 11.52 | local Ufree 3.77, field Ufree 4.03
+     field better (dchi2<-4) / worse (>4): fixed 68/63, Ufree 55/57;  sum dchi2 fixed -855, Ufree 1607
+     median fitted U_disk: local 0.43, field 0.49
+ [bulgeless] median chi2_nu: local fixed 9.47, field fixed 9.20 | local Ufree 3.79, field Ufree 4.07
+     field better (dchi2<-4) / worse (>4): fixed 55/51, Ufree 46/50;  sum dchi2 fixed -2096, Ufree 1578
+     median fitted U_disk: local 0.41, field 0.48
+ [with bulge] median chi2_nu: local fixed 35.23, field fixed 32.06 | local Ufree 3.77, field Ufree 3.76
+     field better (dchi2<-4) / worse (>4): fixed 13/12, Ufree 9/7;  sum dchi2 fixed 1241, Ufree 29
+     median fitted U_disk: local 0.50, field 0.50

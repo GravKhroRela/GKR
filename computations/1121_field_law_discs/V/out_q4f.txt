@@ -1,0 +1,16 @@
+in model-cut only :  101 pts,  57 gal; mean r -0.342, mean Delta -0.069, median R/Rd 1.16, median theta 37", frac no-bulge 0.89
+in obs-cut only   :   54 pts,  17 gal; mean r +0.249, mean Delta -0.070, median R/Rd 1.44, median theta 46", frac no-bulge 1.00
+in both           : 2634 pts, 143 gal; mean r -0.017, mean Delta -0.017, median R/Rd 2.68, median theta 93", frac no-bulge 0.59
+slope on points common to both cuts: -0.05+-0.25 (N=2634)
+
+common-points sample (errV/V_obs<0.1 AND errV/V_loc<0.1), Upsilon variants and free-Upsilon template
+  Ud=0.4 Ub=0.5: N=2615 | x-bin FE slope -0.05+-0.26 | Spearman -0.017+-0.054 | galaxy-FE -0.43+-0.23 | free-Upsilon -0.11+-0.33
+  Ud=0.4 Ub=0.7: N=2618 | x-bin FE slope -0.18+-0.25 | Spearman -0.083+-0.054 | galaxy-FE -0.39+-0.22 | free-Upsilon +0.15+-0.30
+  Ud=0.5 Ub=0.5: N=2631 | x-bin FE slope +0.06+-0.27 | Spearman +0.022+-0.054 | galaxy-FE -0.20+-0.23 | free-Upsilon -0.08+-0.36
+  Ud=0.5 Ub=0.7: N=2634 | x-bin FE slope -0.05+-0.26 | Spearman -0.045+-0.054 | galaxy-FE -0.14+-0.23 | free-Upsilon +0.21+-0.32
+  Ud=0.6 Ub=0.5: N=2646 | x-bin FE slope +0.11+-0.26 | Spearman +0.034+-0.055 | galaxy-FE -0.01+-0.23 | free-Upsilon -0.04+-0.34
+  Ud=0.6 Ub=0.7: N=2648 | x-bin FE slope +0.01+-0.27 | Spearman -0.014+-0.052 | galaxy-FE +0.06+-0.24 | free-Upsilon +0.27+-0.33
+  no bulge : slope -0.19+-0.27 (N=1555, 112 gal)
+  bulge    : slope -5.17+-3.50 (N=1079, 31 gal)
+  D<10     : slope +0.43+-0.36 (N=839, 52 gal)
+  theta>60 : slope +0.15+-0.34 (N=1746, 133 gal)

@@ -1,0 +1,25 @@
+"""1121 V -- Q4: is the D<10 Mpc signal a distance effect or a galaxy-type effect? (unbiased cut errV/V_loc<0.1)"""
+import sys; sys.path.insert(0, "/home/claude/gkr/dossier_1121/V")
+from v1121_q4 import *
+out = []
+def P(s=""): print(s, flush=True); out.append(s)
+T = build(ecut=0.1, emode="model")
+Vf = np.array([gals[i]["Vf"] for i in T["gal"]]); Tt = np.array([gals[i]["T"] for i in T["gal"]])
+SB0 = np.array([gals[i]["SB0"] for i in T["gal"]])
+def rep(lab, sel):
+    s, se, n, ng = test_slope(T, sel); sp, spe = test_spearman(T, sel)
+    nio = inner_outer(T, sel)
+    P(f"  {lab:34s} Ngal={ng:3d} Npt={n:4d} slope {s:+.2f}+-{se:.2f} (z={s/se:+.1f}) Spearman {sp:+.3f}+-{spe:.3f} | in-out obs {nio[1]:+.3f}+-{nio[2]:.3f} pred {nio[4]:+.3f} (N={nio[0]})")
+small = (Vf > 0) & (Vf < 100)
+rep("Vflat<100 (or no Vflat), all D", (Vf < 100))
+rep("Vflat<100, D<10", (Vf < 100) & (T["Dist"] < 10))
+rep("Vflat<100, D>=10", (Vf < 100) & (T["Dist"] >= 10))
+rep("Vflat>=100, D<10", (Vf >= 100) & (T["Dist"] < 10))
+rep("Vflat>=100, D>=10", (Vf >= 100) & (T["Dist"] >= 10))
+rep("T>=8 (Sdm-BCD)", Tt >= 8); rep("T<8", Tt < 8)
+rep("SB0<100 L/pc2 (LSB)", SB0 < 100); rep("SB0>=100", SB0 >= 100)
+med = np.median(T["theta"])
+rep("Vflat<100, theta>60\"", (Vf < 100) & (T["theta"] > 60))
+rep("Vflat<100, theta<=60\"", (Vf < 100) & (T["theta"] <= 60))
+P(f"  fraction of D<10 galaxies with Vflat<100: {np.mean([gals[i]['Vf']<100 for i in np.unique(T['gal'][T['Dist']<10])]):.2f}; D>=10: {np.mean([gals[i]['Vf']<100 for i in np.unique(T['gal'][T['Dist']>=10])]):.2f}")
+open("/home/claude/gkr/dossier_1121/V/out_q4d.txt", "w").write("\n".join(out) + "\n")

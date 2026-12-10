@@ -1,0 +1,19 @@
+fit on pure discs h=0.1Rd (5 models, 0.1-6 Rd): c(rho) = 0.752 -0.059 rho (clipped 0.3-1), tail t0 = +0.0057 (1-exp(-(rho/3.5)^3))
+   rms residual 0.0033 dex ; constant-c alternative:
+   best constant c = 0.718, rms 0.0045
+
+per-model check (0.2-2 Rd mean, and rms over 0.1-6 Rd):  exact | calibrated | 0.7*sheet
+  exp S0/SM=0.08 h=0.1                          -0.0871 | -0.0898 | -0.0897   rms(cal-exact) 0.0030  max|.| 0.0138
+  exp S0/SM=0.25 h=0.1                          -0.0817 | -0.0834 | -0.0833   rms(cal-exact) 0.0018  max|.| 0.0065
+  exp S0/SM=1.0 h=0.1                           -0.0708 | -0.0707 | -0.0708   rms(cal-exact) 0.0014  max|.| 0.0110
+  exp S0/SM=3.0 h=0.1                           -0.0576 | -0.0559 | -0.0560   rms(cal-exact) 0.0034  max|.| 0.0251
+  exp S0/SM=8.0 h=0.1                           -0.0419 | -0.0391 | -0.0393   rms(cal-exact) 0.0044  max|.| 0.0316
+  exp S0/SM=1.0 h=0.05                          -0.0781 | -0.0653 | -0.0653   rms(cal-exact) 0.0094  max|.| 0.0500
+  exp S0/SM=1.0 h=0.2                           -0.0579 | -0.0807 | -0.0806   rms(cal-exact) 0.0145  max|.| 0.0562
+  exp S0/SM=8.0 h=0.05                          -0.0440 | -0.0355 | -0.0358   rms(cal-exact) 0.0068  max|.| 0.0422
+  exp S0/SM=8.0 h=0.2                           -0.0371 | -0.0457 | -0.0459   rms(cal-exact) 0.0050  max|.| 0.0117
+  exp S0/SM=8.0 h=0.1 B/D=0.1                   -0.0234 | -0.0188 | -0.0194   rms(cal-exact) 0.0031  max|.| 0.0139
+  exp S0/SM=8.0 h=0.1 B/D=0.3                   -0.0126 | -0.0083 | -0.0088   rms(cal-exact) 0.0013  max|.| 0.0073
+  exp S0/SM=1.0 h=0.1 B/D=0.3                   -0.0295 | -0.0176 | -0.0183   rms(cal-exact) 0.0054  max|.| 0.0197
+  dwarf S0/SM=0.08 + gas 0.06 SM (2Rd, hole)    -0.1576 | -0.1472 | -0.1472   rms(cal-exact) 0.0049  max|.| 0.0378
+  LSB S0/SM=0.25 + gas 0.05 SM                  -0.1048 | -0.0969 | -0.0970   rms(cal-exact) 0.0020  max|.| 0.0165
