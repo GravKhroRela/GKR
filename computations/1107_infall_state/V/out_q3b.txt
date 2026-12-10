@@ -1,0 +1,6 @@
+# name  R  Q=|int V (C(w=1)-C(w=0))|/(K_u R)  Qmax_core=max_r (pi^2/2) r^2 C_w(1)/(2K_u) [Hardy needs >1/4]  s_trap(joint) s_trap(separable)
+  Draco         R= 4.44  Q=3.73e-02  Hardy_core=5.14e-03  s_trap joint=   2246.8  separable=   1512.5
+  Fornax        R=10.26  Q=4.97e-02  Hardy_core=8.84e-03  s_trap joint=   1684.9  separable=   1134.2
+  Carina        R= 4.32  Q=1.76e-02  Hardy_core=1.62e-03  s_trap joint=   4613.8  separable=   3219.7
+  LMC rc1 D50   R=16.26  Q=2.57e-01  Hardy_core=1.32e+00  s_trap joint=    514.0  separable=    117.6
+  LMC rc3 D100  R=32.53  Q=1.99e-01  Hardy_core=1.30e+00  s_trap joint=    736.5  separable=    105.5

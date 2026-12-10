@@ -1,0 +1,21 @@
+# Planck18 H0=67.36 Om=0.3153; age=13.801 Gyr; K_u=6.10e+12 -> Vinf=16.48
+# thresholds coex(z)=3.89+8.66/(1+z)^3: z=0 12.55 z=1 4.97 z=3 4.03
+# name ttrunc z_inf M200 c r200 R_edge R/r200 Vmax Ksp Vinf(Ksp) pol?  [lam(R12) at K_u relaxed; F_min/scale]
+UMi       12.40  4.32 2.80e+09  3.16    8.2   24.0 2.92  38.8 1.50e+13  25.9 POL  lam(R12)=0.98 F=-1.30e-01 | z=0: c=15.1 Vinf= 19.5 lam=0.75
+Draco     11.70  3.05 1.80e+09  4.16    9.2   25.3 2.75  30.1 9.45e+12  20.5 POL  lam(R12)=0.82 F=-3.45e-02 | z=0: c=15.8 Vinf= 17.1 lam=0.23
+Sculptor  11.80  3.19 5.70e+09  3.94   13.1   36.5 2.78  44.6 2.04e+13  30.1 POL  lam(R12)=1.00 F=-2.03e-01 | z=0: c=14.1 Vinf= 24.1 lam=0.96
+Sextans   10.60  2.05 2.00e+09  5.57   12.5   32.4 2.58  28.2 8.68e+12  19.7 POL  lam(R12)=0.64 F=-2.20e-02 | z=0: c=15.7 Vinf= 17.6 lam=0.28
+LeoI       3.10  0.26 5.60e+09 12.33   34.4   77.1 2.24  33.5 1.31e+13  24.2 POL  lam(R12)=0.96 F=-7.97e-02 | z=0: c=14.1 Vinf= 24.0 lam=0.96
+LeoII      6.30  0.66 1.60e+09 10.78   19.2   44.1 2.29  23.2 6.26e+12  16.7 POL  lam(R12)=0.10 F=-1.19e-04 | z=0: c=16.0 Vinf= 16.5 lam=0.00
+Carina     2.80  0.23 8.00e+08 15.09   18.2   39.5 2.18  18.3 4.01e+12  13.4 non  lam(R12)=0.00 F=+2.95e-13 | z=0: c=17.2 Vinf= 13.4 lam=0.00
+Fornax     1.75  0.13 2.19e+10 11.58   56.6  128.2 2.26  50.8 2.96e+13  36.3 POL  lam(R12)=1.00 F=-2.64e-01 | z=0: c=12.3 Vinf= 36.1 lam=1.00
+
+# sensitivity at z_inf: Vinf(Ksp) for M200 x (1-e/M,1+e/M) and c x 10^(+-0.11)
+UMi       z=4.32 M-1s  21.9 M+1s  28.9 c-0.11dex  25.0 c+0.11dex  26.9
+Draco     z=3.05 M-1s  17.5 M+1s  22.8 c-0.11dex  19.7 c+0.11dex  21.5
+Sculptor  z=3.19 M-1s  25.5 M+1s  33.6 c-0.11dex  29.0 c+0.11dex  31.6
+Sextans   z=2.05 M-1s  16.7 M+1s  21.9 c-0.11dex  18.7 c+0.11dex  20.8
+LeoI      z=0.26 M-1s  20.8 M+1s  26.7 c-0.11dex  22.6 c+0.11dex  26.0
+LeoII     z=0.66 M-1s  14.0 M+1s  18.7 c-0.11dex  15.6 c+0.11dex  17.9
+Carina    z=0.23 M-1s  11.6 M+1s  14.7 c-0.11dex  12.4 c+0.11dex  14.4
+Fornax    z=0.13 M-1s  32.1 M+1s  39.6 c-0.11dex  34.0 c+0.11dex  38.9

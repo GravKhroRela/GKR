@@ -1,0 +1,39 @@
+# energies in units K_u R (relative to dust u=0). s_trap = factor on the rotor-cost term needed
+# for a polarised state to survive descent (equivalently K_u -> K_u/s_trap). s_trap > 1: no trap.
+# name           D   V_s  R=r_J   E(pol)    E(end)  <w>end   umax path mono   s_trap
+  Draco       81.5  16.5   4.77 2261.910  1.26e-26 2.2e-28  0.000      True   2246.8  (now)
+  Draco       58.0  16.5   3.39 2261.908  7.37e-27 2.3e-29  0.000      True   2167.4  (peri)
+  UrsaMinor   72.1  15.3   3.91 2261.914  2.90e-27 5.6e-29  0.000      True   2594.6  (now)
+  UrsaMinor   55.7  15.3   3.02 2261.913  4.44e-27 2.4e-29  0.000      True   2502.9  (peri)
+  Carina     107.2  11.4   4.33 2261.929  3.92e-27 8.7e-29  0.000      True   4613.8  (now)
+  Carina      77.9  11.4   3.15 2261.929  1.15e-26 2.0e-28  0.000      True   4450.8  (peri)
+  Sextans     88.9  13.7   4.30 2261.921  5.42e-27 1.3e-28  0.000      True   3219.7  (now)
+  Sextans     82.2  13.7   3.98 2261.921  2.87e-27 1.2e-29  0.000      True   3219.7  (peri)
+  LeoI       262.0  16.1  14.91 2261.914  2.00e-27 1.8e-29  0.000      True   2502.9  (now)
+  LeoI        47.5  16.1   2.70 2261.909  2.68e-17 1.9e-19  0.000      True   2246.8  (peri)
+  LeoII      211.5  13.0   9.75 2261.925  3.54e-27 8.6e-29  0.000      True   3718.0  (now)
+  LeoII       61.4  13.0   2.83 2261.923  8.25e-27 2.5e-29  0.000      True   3459.9  (peri)
+  Sculptor    84.0  15.9   4.73 2261.912  3.42e-27 2.0e-29  0.000      True   2414.4  (now)
+  Sculptor    44.9  15.9   2.53 2261.909  2.34e-26 3.6e-28  0.000      True   2246.8  (peri)
+  Fornax     144.6  21.0  10.71 2261.891  1.65e-27 2.8e-30  0.000      True   1512.5  (now)
+  Fornax      76.7  21.0   5.68 2261.888  9.22e-27 1.7e-28  0.000      True   1407.5  (peri)
+  LMC rc=1     50.0  92.0  16.26 2261.689  5.57e-15 1.3e-16  0.000      True    514.0
+  LMC rc=3     50.0  92.0  16.26 2261.376  2.37e-27 8.3e-30  0.000      True    278.8
+  LMC rc=1    100.0  92.0  32.53 2261.925  5.16e-28 8.2e-30  0.000      True    881.7
+  LMC rc=3    100.0  92.0  32.53 2261.747  8.94e-28 2.7e-30  0.000      True    736.5
+  LMC rc=1    300.0  92.0  97.58 2262.109  5.36e-16 2.8e-17  0.000      True   1459.0
+  LMC rc=3    300.0  92.0  97.58 2262.045  1.88e-15 5.0e-17  0.000      True   1459.0
+# variants (Draco, Fornax, LMC rc=1 D=50)
+  Draco   {'qh_mode': 'b'}: s_trap=2689.6  E(pol)=2261.916  <w>end=4.1e-29
+  Draco   {'Rfac': 2.0}: s_trap=532.8  E(pol)=2261.794  <w>end=6.1e-29
+  Draco   {'Nr': 140, 'Nm': 28}: s_trap=2246.8  E(pol)=3518.546  <w>end=2.3e-29
+  Fornax  {'qh_mode': 'b'}: s_trap=1876.9  E(pol)=2261.902  <w>end=2.4e-18
+  Fornax  {'Rfac': 2.0}: s_trap=385.4  E(pol)=2261.741  <w>end=7.7e-30
+  Fornax  {'Nr': 140, 'Nm': 28}: s_trap=1684.9  E(pol)=3518.534  <w>end=3.6e-29
+  LMC     {'qh_mode': 'b'}: s_trap=2502.9  E(pol)=2262.016  <w>end=5.8e-18
+  LMC     {'Rfac': 2.0}: s_trap=25.9  E(pol)=2258.030  <w>end=7.3e-15
+  LMC     {'Nr': 140, 'Nm': 28}: s_trap=514.0  E(pol)=3518.326  <w>end=1.4e-17
+# Draco straight path E(t)/(K_u R), t=0..1: [2261.909 1832.14  1447.609 1108.318  814.267  565.458  361.889  203.56
+   90.471   22.618    0.   ]
+# LMC   straight path E(t)/(K_u R), t=0..1: [2261.689 1831.866 1447.201 1107.753  813.592  564.763  361.282  203.126
+   90.241   22.554    0.   ]

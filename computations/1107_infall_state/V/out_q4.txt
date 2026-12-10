@@ -1,0 +1,19 @@
+# LMC: M200, t_entry(Gyr ago), z, c, Vmax, R_edge, Vinf(Ksp), polarised?, lam at 5 kpc (relaxed, K_u)
+  1.0e+11 1.0 0.073 10.26   81.2  221.2   56.3 POL lam5=1.000 lam(R/2)=0.21
+  1.0e+11 2.0 0.154  9.88   81.6  216.4   56.6 POL lam5=1.000 lam(R/2)=0.23
+  1.0e+11 3.0 0.245  9.44   82.2  210.9   56.8 POL lam5=1.000 lam(R/2)=0.24
+  1.4e+11 1.0 0.073  9.93   90.1  248.8   61.9 POL lam5=1.000 lam(R/2)=0.28
+  1.4e+11 2.0 0.154  9.56   90.7  243.4   62.2 POL lam5=1.000 lam(R/2)=0.29
+  1.4e+11 3.0 0.245  9.14   91.3  237.2   62.5 POL lam5=1.000 lam(R/2)=0.30
+  2.5e+11 1.0 0.073  9.37  108.0  304.7   72.4 POL lam5=1.000 lam(R/2)=0.40
+  2.5e+11 2.0 0.154  9.04  108.7  298.1   72.7 POL lam5=1.000 lam(R/2)=0.41
+  2.5e+11 3.0 0.245  8.65  109.5  290.5   73.1 POL lam5=1.000 lam(R/2)=0.42
+# light-crossing times r/c (kyr)
+  Carina r_J                4.3 kpc      14.0 kyr
+  Draco r_J                 4.8 kpc      15.7 kyr
+  Fornax r_J               10.7 kpc      34.9 kyr
+  LMC r_J(D=50)            16.3 kpc      53.2 kyr
+  LMC pre-infall edge ~   300.0 kpc     978.4 kyr
+  1101 stopping length 95.00 kpc at 300 km/s:   309.61 Myr
+  1101 stopping length  9.50 kpc at 300 km/s:    30.96 Myr
+  1101 stopping length  0.95 kpc at 300 km/s:     3.10 Myr
