@@ -1,0 +1,16 @@
+bar GKR  m= 0.006  Sigma_c= 30 Msun/pc2: tau_layer= 7.2e+01  a_z/g_z= 0.015
+bar GKR  m= 0.006  Sigma_c=100 Msun/pc2: tau_layer= 2.4e+02  a_z/g_z= 0.008
+bar GKR  m= 0.008  Sigma_c= 30 Msun/pc2: tau_layer= 3.0e+02  a_z/g_z= 0.061
+bar GKR  m= 0.008  Sigma_c=100 Msun/pc2: tau_layer= 1.0e+03  a_z/g_z= 0.032
+bar GKR  m=  0.01  Sigma_c= 30 Msun/pc2: tau_layer= 9.3e+02  a_z/g_z= 0.178
+bar GKR  m=  0.01  Sigma_c=100 Msun/pc2: tau_layer= 3.1e+03  a_z/g_z= 0.095
+bar GKR  m= 0.012  Sigma_c= 30 Msun/pc2: tau_layer= 2.3e+03  a_z/g_z= 0.431
+bar GKR  m= 0.012  Sigma_c=100 Msun/pc2: tau_layer= 7.7e+03  a_z/g_z= 0.230
+bar obs  m= 0.006  Sigma_c= 30 Msun/pc2: tau_layer= 7.2e+01  a_z/g_z= 0.005
+bar obs  m= 0.006  Sigma_c=100 Msun/pc2: tau_layer= 2.4e+02  a_z/g_z= 0.003
+bar obs  m= 0.008  Sigma_c= 30 Msun/pc2: tau_layer= 3.0e+02  a_z/g_z= 0.019
+bar obs  m= 0.008  Sigma_c=100 Msun/pc2: tau_layer= 1.0e+03  a_z/g_z= 0.010
+bar obs  m=  0.01  Sigma_c= 30 Msun/pc2: tau_layer= 9.3e+02  a_z/g_z= 0.056
+bar obs  m=  0.01  Sigma_c=100 Msun/pc2: tau_layer= 3.1e+03  a_z/g_z= 0.030
+bar obs  m= 0.012  Sigma_c= 30 Msun/pc2: tau_layer= 2.3e+03  a_z/g_z= 0.136
+bar obs  m= 0.012  Sigma_c=100 Msun/pc2: tau_layer= 7.7e+03  a_z/g_z= 0.072

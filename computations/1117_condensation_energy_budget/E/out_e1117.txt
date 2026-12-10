@@ -1,0 +1,132 @@
+=== Q1: closed equilibrium after condensation (all heat in the normal cloud) ===
+ MW V=175 m=0.006 r=10kpc herite 0.75V^2      : kTc/mc2=3.90e+02 kT/mc2=9.18e-02 f_n=3.62e-06 v_th/c=0.525 f_ev~1.4e-06
+ MW V=175 m=0.006 r=10kpc latente 0.7s*^2     : kTc/mc2=3.90e+02 kT/mc2=1.18e-01 f_n=5.27e-06 v_th/c=0.595 f_ev~2.0e-06
+ MW V=175 m=0.006 r=10kpc paroi s*^2+0.75V^2  : kTc/mc2=3.90e+02 kT/mc2=1.55e-01 f_n=7.90e-06 v_th/c=0.681 f_ev~3.0e-06
+ MW V=175 m=0.006 r=50kpc herite 0.75V^2      : kTc/mc2=4.56e+01 kT/mc2=2.53e-02 f_n=1.31e-05 v_th/c=0.276 f_ev~5.0e-06
+ MW V=175 m=0.006 r=50kpc latente 0.7s*^2     : kTc/mc2=4.56e+01 kT/mc2=3.26e-02 f_n=1.91e-05 v_th/c=0.313 f_ev~7.4e-06
+ MW V=175 m=0.006 r=50kpc paroi s*^2+0.75V^2  : kTc/mc2=4.56e+01 kT/mc2=4.26e-02 f_n=2.86e-05 v_th/c=0.358 f_ev~1.1e-05
+ MW V=175 m=0.006 r=100kpc herite 0.75V^2      : kTc/mc2=1.81e+01 kT/mc2=1.45e-02 f_n=2.28e-05 v_th/c=0.209 f_ev~8.8e-06
+ MW V=175 m=0.006 r=100kpc latente 0.7s*^2     : kTc/mc2=1.81e+01 kT/mc2=1.87e-02 f_n=3.33e-05 v_th/c=0.237 f_ev~1.3e-05
+ MW V=175 m=0.006 r=100kpc paroi s*^2+0.75V^2  : kTc/mc2=1.81e+01 kT/mc2=2.45e-02 f_n=4.98e-05 v_th/c=0.271 f_ev~1.9e-05
+ MW V=175 m=0.01 r=10kpc herite 0.75V^2      : kTc/mc2=9.98e+01 kT/mc2=4.05e-02 f_n=8.19e-06 v_th/c=0.349 f_ev~3.2e-06
+ MW V=175 m=0.01 r=10kpc latente 0.7s*^2     : kTc/mc2=9.98e+01 kT/mc2=5.21e-02 f_n=1.19e-05 v_th/c=0.395 f_ev~4.6e-06
+ MW V=175 m=0.01 r=10kpc paroi s*^2+0.75V^2  : kTc/mc2=9.98e+01 kT/mc2=6.83e-02 f_n=1.79e-05 v_th/c=0.453 f_ev~6.9e-06
+ MW V=175 m=0.01 r=50kpc herite 0.75V^2      : kTc/mc2=1.17e+01 kT/mc2=1.12e-02 f_n=2.97e-05 v_th/c=0.183 f_ev~1.1e-05
+ MW V=175 m=0.01 r=50kpc latente 0.7s*^2     : kTc/mc2=1.17e+01 kT/mc2=1.44e-02 f_n=4.32e-05 v_th/c=0.208 f_ev~1.7e-05
+ MW V=175 m=0.01 r=50kpc paroi s*^2+0.75V^2  : kTc/mc2=1.17e+01 kT/mc2=1.88e-02 f_n=6.48e-05 v_th/c=0.238 f_ev~2.5e-05
+ MW V=175 m=0.01 r=100kpc herite 0.75V^2      : kTc/mc2=4.63e+00 kT/mc2=6.43e-03 f_n=5.17e-05 v_th/c=0.139 f_ev~2.0e-05
+ MW V=175 m=0.01 r=100kpc latente 0.7s*^2     : kTc/mc2=4.63e+00 kT/mc2=8.26e-03 f_n=7.53e-05 v_th/c=0.157 f_ev~2.9e-05
+ MW V=175 m=0.01 r=100kpc paroi s*^2+0.75V^2  : kTc/mc2=4.63e+00 kT/mc2=1.08e-02 f_n=1.13e-04 v_th/c=0.180 f_ev~4.3e-05
+ MW V=175 m=0.012 r=10kpc herite 0.75V^2      : kTc/mc2=6.14e+01 kT/mc2=3.03e-02 f_n=1.10e-05 v_th/c=0.301 f_ev~4.2e-06
+ MW V=175 m=0.012 r=10kpc latente 0.7s*^2     : kTc/mc2=6.14e+01 kT/mc2=3.89e-02 f_n=1.60e-05 v_th/c=0.342 f_ev~6.2e-06
+ MW V=175 m=0.012 r=10kpc paroi s*^2+0.75V^2  : kTc/mc2=6.14e+01 kT/mc2=5.10e-02 f_n=2.39e-05 v_th/c=0.391 f_ev~9.2e-06
+ MW V=175 m=0.012 r=50kpc herite 0.75V^2      : kTc/mc2=7.18e+00 kT/mc2=8.36e-03 f_n=3.97e-05 v_th/c=0.158 f_ev~1.5e-05
+ MW V=175 m=0.012 r=50kpc latente 0.7s*^2     : kTc/mc2=7.18e+00 kT/mc2=1.07e-02 f_n=5.79e-05 v_th/c=0.180 f_ev~2.2e-05
+ MW V=175 m=0.012 r=50kpc paroi s*^2+0.75V^2  : kTc/mc2=7.18e+00 kT/mc2=1.41e-02 f_n=8.68e-05 v_th/c=0.205 f_ev~3.3e-05
+ MW V=175 m=0.012 r=100kpc herite 0.75V^2      : kTc/mc2=2.85e+00 kT/mc2=4.80e-03 f_n=6.91e-05 v_th/c=0.120 f_ev~2.7e-05
+ MW V=175 m=0.012 r=100kpc latente 0.7s*^2     : kTc/mc2=2.85e+00 kT/mc2=6.17e-03 f_n=1.01e-04 v_th/c=0.136 f_ev~3.9e-05
+ MW V=175 m=0.012 r=100kpc paroi s*^2+0.75V^2  : kTc/mc2=2.85e+00 kT/mc2=8.08e-03 f_n=1.51e-04 v_th/c=0.156 f_ev~5.8e-05
+ naine V=50 m=0.006 r=1kpc herite 0.75V^2      : kTc/mc2=1.58e+03 kT/mc2=7.80e-02 f_n=3.47e-07 v_th/c=0.484 f_ev~1.3e-07
+ naine V=50 m=0.006 r=1kpc latente 0.7s*^2     : kTc/mc2=1.58e+03 kT/mc2=2.73e-01 f_n=2.28e-06 v_th/c=0.906 f_ev~8.8e-07
+ naine V=50 m=0.006 r=1kpc paroi s*^2+0.75V^2  : kTc/mc2=1.58e+03 kT/mc2=3.19e-01 f_n=2.87e-06 v_th/c=0.978 f_ev~1.1e-06
+ naine V=50 m=0.006 r=5kpc herite 0.75V^2      : kTc/mc2=1.85e+02 kT/mc2=2.15e-02 f_n=1.26e-06 v_th/c=0.254 f_ev~4.8e-07
+ naine V=50 m=0.006 r=5kpc latente 0.7s*^2     : kTc/mc2=1.85e+02 kT/mc2=7.54e-02 f_n=8.25e-06 v_th/c=0.476 f_ev~3.2e-06
+ naine V=50 m=0.006 r=5kpc paroi s*^2+0.75V^2  : kTc/mc2=1.85e+02 kT/mc2=8.81e-02 f_n=1.04e-05 v_th/c=0.514 f_ev~4.0e-06
+ naine V=50 m=0.006 r=20kpc herite 0.75V^2      : kTc/mc2=2.91e+01 kT/mc2=7.10e-03 f_n=3.81e-06 v_th/c=0.146 f_ev~1.5e-06
+ naine V=50 m=0.006 r=20kpc latente 0.7s*^2     : kTc/mc2=2.91e+01 kT/mc2=2.49e-02 f_n=2.50e-05 v_th/c=0.273 f_ev~9.6e-06
+ naine V=50 m=0.006 r=20kpc paroi s*^2+0.75V^2  : kTc/mc2=2.91e+01 kT/mc2=2.90e-02 f_n=3.15e-05 v_th/c=0.295 f_ev~1.2e-05
+ naine V=50 m=0.01 r=1kpc herite 0.75V^2      : kTc/mc2=4.05e+02 kT/mc2=3.45e-02 f_n=7.86e-07 v_th/c=0.322 f_ev~3.0e-07
+ naine V=50 m=0.01 r=1kpc latente 0.7s*^2     : kTc/mc2=4.05e+02 kT/mc2=1.21e-01 f_n=5.15e-06 v_th/c=0.602 f_ev~2.0e-06
+ naine V=50 m=0.01 r=1kpc paroi s*^2+0.75V^2  : kTc/mc2=4.05e+02 kT/mc2=1.41e-01 f_n=6.50e-06 v_th/c=0.650 f_ev~2.5e-06
+ naine V=50 m=0.01 r=5kpc herite 0.75V^2      : kTc/mc2=4.73e+01 kT/mc2=9.51e-03 f_n=2.85e-06 v_th/c=0.169 f_ev~1.1e-06
+ naine V=50 m=0.01 r=5kpc latente 0.7s*^2     : kTc/mc2=4.73e+01 kT/mc2=3.33e-02 f_n=1.87e-05 v_th/c=0.316 f_ev~7.2e-06
+ naine V=50 m=0.01 r=5kpc paroi s*^2+0.75V^2  : kTc/mc2=4.73e+01 kT/mc2=3.89e-02 f_n=2.36e-05 v_th/c=0.342 f_ev~9.1e-06
+ naine V=50 m=0.01 r=20kpc herite 0.75V^2      : kTc/mc2=7.45e+00 kT/mc2=3.14e-03 f_n=8.64e-06 v_th/c=0.097 f_ev~3.3e-06
+ naine V=50 m=0.01 r=20kpc latente 0.7s*^2     : kTc/mc2=7.45e+00 kT/mc2=1.10e-02 f_n=5.66e-05 v_th/c=0.182 f_ev~2.2e-05
+ naine V=50 m=0.01 r=20kpc paroi s*^2+0.75V^2  : kTc/mc2=7.45e+00 kT/mc2=1.28e-02 f_n=7.14e-05 v_th/c=0.196 f_ev~2.7e-05
+ naine V=50 m=0.012 r=1kpc herite 0.75V^2      : kTc/mc2=2.49e+02 kT/mc2=2.57e-02 f_n=1.05e-06 v_th/c=0.278 f_ev~4.1e-07
+ naine V=50 m=0.012 r=1kpc latente 0.7s*^2     : kTc/mc2=2.49e+02 kT/mc2=9.02e-02 f_n=6.90e-06 v_th/c=0.520 f_ev~2.7e-06
+ naine V=50 m=0.012 r=1kpc paroi s*^2+0.75V^2  : kTc/mc2=2.49e+02 kT/mc2=1.05e-01 f_n=8.70e-06 v_th/c=0.562 f_ev~3.3e-06
+ naine V=50 m=0.012 r=5kpc herite 0.75V^2      : kTc/mc2=2.91e+01 kT/mc2=7.10e-03 f_n=3.81e-06 v_th/c=0.146 f_ev~1.5e-06
+ naine V=50 m=0.012 r=5kpc latente 0.7s*^2     : kTc/mc2=2.91e+01 kT/mc2=2.49e-02 f_n=2.50e-05 v_th/c=0.273 f_ev~9.6e-06
+ naine V=50 m=0.012 r=5kpc paroi s*^2+0.75V^2  : kTc/mc2=2.91e+01 kT/mc2=2.90e-02 f_n=3.15e-05 v_th/c=0.295 f_ev~1.2e-05
+ naine V=50 m=0.012 r=20kpc herite 0.75V^2      : kTc/mc2=4.58e+00 kT/mc2=2.34e-03 f_n=1.16e-05 v_th/c=0.084 f_ev~4.5e-06
+ naine V=50 m=0.012 r=20kpc latente 0.7s*^2     : kTc/mc2=4.58e+00 kT/mc2=8.21e-03 f_n=7.58e-05 v_th/c=0.157 f_ev~2.9e-05
+ naine V=50 m=0.012 r=20kpc paroi s*^2+0.75V^2  : kTc/mc2=4.58e+00 kT/mc2=9.58e-03 f_n=9.56e-05 v_th/c=0.170 f_ev~3.7e-05
+
+=== Q2: speed of the cascade (C12 collisions hot quantum + condensate) ===
+ MW V=175 m=0.006 r=10kpc: 1/G12=4.95e+02 yr, 1/Gnn=1.37e-01 Gyr, doublings V^2->kT/m=18.0, conservative cascade=2.47e+00 Gyr, mfp=7.34e+01 pc
+ MW V=175 m=0.006 r=50kpc: 1/G12=2.36e+04 yr, 1/Gnn=1.80e+00 Gyr, doublings V^2->kT/m=16.2, conservative cascade=2.91e+01 Gyr, mfp=1.84e+03 pc
+ MW V=175 m=0.006 r=200kpc: 1/G12=6.57e+05 yr, 1/Gnn=1.65e+01 Gyr, doublings V^2->kT/m=14.6, conservative cascade=2.41e+02 Gyr, mfp=2.94e+04 pc
+ MW V=175 m=0.01 r=10kpc: 1/G12=5.80e+01 yr, 1/Gnn=7.08e-03 Gyr, doublings V^2->kT/m=16.9, conservative cascade=1.19e-01 Gyr, mfp=5.71e+00 pc
+ MW V=175 m=0.01 r=50kpc: 1/G12=2.76e+03 yr, 1/Gnn=9.30e-02 Gyr, doublings V^2->kT/m=15.0, conservative cascade=1.40e+00 Gyr, mfp=1.43e+02 pc
+ MW V=175 m=0.01 r=200kpc: 1/G12=7.68e+04 yr, 1/Gnn=8.55e-01 Gyr, doublings V^2->kT/m=13.4, conservative cascade=1.15e+01 Gyr, mfp=2.28e+03 pc
+ MW V=175 m=0.012 r=10kpc: 1/G12=2.70e+01 yr, 1/Gnn=2.46e-03 Gyr, doublings V^2->kT/m=16.4, conservative cascade=4.04e-02 Gyr, mfp=2.29e+00 pc
+ MW V=175 m=0.012 r=50kpc: 1/G12=1.28e+03 yr, 1/Gnn=3.23e-02 Gyr, doublings V^2->kT/m=14.6, conservative cascade=4.71e-01 Gyr, mfp=5.74e+01 pc
+ MW V=175 m=0.012 r=200kpc: 1/G12=3.57e+04 yr, 1/Gnn=2.97e-01 Gyr, doublings V^2->kT/m=13.0, conservative cascade=3.85e+00 Gyr, mfp=9.18e+02 pc
+ naine V=50 m=0.006 r=1kpc: 1/G12=6.58e+01 yr, 1/Gnn=1.90e-01 Gyr, doublings V^2->kT/m=21.4, conservative cascade=4.06e+00 Gyr, mfp=9.00e+00 pc
+ naine V=50 m=0.006 r=5kpc: 1/G12=3.13e+03 yr, 1/Gnn=2.49e+00 Gyr, doublings V^2->kT/m=19.6, conservative cascade=4.87e+01 Gyr, mfp=2.25e+02 pc
+ naine V=50 m=0.006 r=50kpc: 1/G12=7.87e+05 yr, 1/Gnn=9.91e+01 Gyr, doublings V^2->kT/m=16.9, conservative cascade=1.68e+03 Gyr, mfp=2.25e+04 pc
+ naine V=50 m=0.01 r=1kpc: 1/G12=7.70e+00 yr, 1/Gnn=9.80e-03 Gyr, doublings V^2->kT/m=20.2, conservative cascade=1.98e-01 Gyr, mfp=7.00e-01 pc
+ naine V=50 m=0.01 r=5kpc: 1/G12=3.67e+02 yr, 1/Gnn=1.29e-01 Gyr, doublings V^2->kT/m=18.4, conservative cascade=2.37e+00 Gyr, mfp=1.75e+01 pc
+ naine V=50 m=0.01 r=50kpc: 1/G12=9.21e+04 yr, 1/Gnn=5.12e+00 Gyr, doublings V^2->kT/m=15.7, conservative cascade=8.05e+01 Gyr, mfp=1.75e+03 pc
+ naine V=50 m=0.012 r=1kpc: 1/G12=3.58e+00 yr, 1/Gnn=3.40e-03 Gyr, doublings V^2->kT/m=19.8, conservative cascade=6.74e-02 Gyr, mfp=2.81e-01 pc
+ naine V=50 m=0.012 r=5kpc: 1/G12=1.70e+02 yr, 1/Gnn=4.47e-02 Gyr, doublings V^2->kT/m=18.0, conservative cascade=8.03e-01 Gyr, mfp=7.03e+00 pc
+ naine V=50 m=0.012 r=50kpc: 1/G12=4.28e+04 yr, 1/Gnn=1.78e+00 Gyr, doublings V^2->kT/m=15.3, conservative cascade=2.72e+01 Gyr, mfp=7.03e+02 pc
+
+=== Q3: end of evaporative cooling without heating (cooling time = 10 Gyr) ===
+ MW V=175 m=0.006 r=10kpc: stop at eta=3.1, sqrt(kT/m)=172 km/s, f_n=2.4e-14, e_left/V^2=1.8e-14, tau_eq=4e/3V^2=2.4e-14, condensate=1.0000000000
+ MW V=175 m=0.006 r=50kpc: stop at eta=3.1, sqrt(kT/m)=172 km/s, f_n=6.1e-13, e_left/V^2=4.5e-13, tau_eq=4e/3V^2=6.0e-13, condensate=1.0000000000
+ MW V=175 m=0.006 r=100kpc: stop at eta=3.1, sqrt(kT/m)=172 km/s, f_n=2.4e-12, e_left/V^2=1.8e-12, tau_eq=4e/3V^2=2.4e-12, condensate=1.0000000000
+ MW V=175 m=0.01 r=10kpc: stop at eta=0.7, sqrt(kT/m)=366 km/s, f_n=1.8e-12, e_left/V^2=6.2e-12, tau_eq=4e/3V^2=8.2e-12, condensate=1.0000000000
+ MW V=175 m=0.01 r=50kpc: stop at eta=0.7, sqrt(kT/m)=366 km/s, f_n=4.6e-11, e_left/V^2=1.5e-10, tau_eq=4e/3V^2=2.1e-10, condensate=1.0000000000
+ MW V=175 m=0.01 r=100kpc: stop at eta=0.7, sqrt(kT/m)=366 km/s, f_n=1.8e-10, e_left/V^2=6.2e-10, tau_eq=4e/3V^2=8.2e-10, condensate=0.9999999998
+ MW V=175 m=0.012 r=10kpc: stop at eta=0.2, sqrt(kT/m)=684 km/s, f_n=2.5e-11, e_left/V^2=2.9e-10, tau_eq=4e/3V^2=3.9e-10, condensate=1.0000000000
+ MW V=175 m=0.012 r=50kpc: stop at eta=0.2, sqrt(kT/m)=684 km/s, f_n=6.2e-10, e_left/V^2=7.3e-09, tau_eq=4e/3V^2=9.7e-09, condensate=0.9999999994
+ MW V=175 m=0.012 r=100kpc: stop at eta=0.2, sqrt(kT/m)=684 km/s, f_n=2.5e-09, e_left/V^2=2.9e-08, tau_eq=4e/3V^2=3.9e-08, condensate=0.9999999975
+ naine V=50 m=0.006 r=1kpc: stop at eta=5.6, sqrt(kT/m)=107 km/s, f_n=7.3e-16, e_left/V^2=2.6e-15, tau_eq=4e/3V^2=3.5e-15, condensate=1.0000000000
+ naine V=50 m=0.006 r=5kpc: stop at eta=5.6, sqrt(kT/m)=107 km/s, f_n=1.8e-14, e_left/V^2=6.5e-14, tau_eq=4e/3V^2=8.7e-14, condensate=1.0000000000
+ naine V=50 m=0.006 r=20kpc: stop at eta=5.6, sqrt(kT/m)=107 km/s, f_n=2.9e-13, e_left/V^2=1.0e-12, tau_eq=4e/3V^2=1.4e-12, condensate=1.0000000000
+ naine V=50 m=0.01 r=1kpc: stop at eta=2.9, sqrt(kT/m)=149 km/s, f_n=1.5e-14, e_left/V^2=1.0e-13, tau_eq=4e/3V^2=1.4e-13, condensate=1.0000000000
+ naine V=50 m=0.01 r=5kpc: stop at eta=2.9, sqrt(kT/m)=149 km/s, f_n=3.8e-13, e_left/V^2=2.6e-12, tau_eq=4e/3V^2=3.4e-12, condensate=1.0000000000
+ naine V=50 m=0.01 r=20kpc: stop at eta=2.9, sqrt(kT/m)=149 km/s, f_n=6.0e-12, e_left/V^2=4.1e-11, tau_eq=4e/3V^2=5.5e-11, condensate=1.0000000000
+ naine V=50 m=0.012 r=1kpc: stop at eta=2.0, sqrt(kT/m)=181 km/s, f_n=5.6e-14, e_left/V^2=5.6e-13, tau_eq=4e/3V^2=7.5e-13, condensate=1.0000000000
+ naine V=50 m=0.012 r=5kpc: stop at eta=2.0, sqrt(kT/m)=181 km/s, f_n=1.4e-12, e_left/V^2=1.4e-11, tau_eq=4e/3V^2=1.9e-11, condensate=1.0000000000
+ naine V=50 m=0.012 r=20kpc: stop at eta=2.0, sqrt(kT/m)=181 km/s, f_n=2.2e-11, e_left/V^2=2.2e-10, tau_eq=4e/3V^2=3.0e-10, condensate=1.0000000000
+
+  quantum zero point: ground-state velocity spread hbar/(m r) and de Broglie length hbar/(m V)
+   m=0.006: hbar/(m*10kpc)=3.2e-17 m/s ; hbar/(m*175km/s)=5.64e-02 m
+   m=0.01: hbar/(m*10kpc)=1.9e-17 m/s ; hbar/(m*175km/s)=3.38e-02 m
+   m=0.012: hbar/(m*10kpc)=1.6e-17 m/s ; hbar/(m*175km/s)=2.82e-02 m
+
+=== Q4: steady state under heating by the baryons (P_in = Lambda) ===
+  P_bar = 534 (km/s)^2/Gyr
+  MW bar (1115 torque), r=10 kpc     m=0.006: P_in=534, eta=0.00, t_leak=0.03 Gyr, e_ss/V^2=1.9e-04, tau_eq=2.6e-04, f_n=2.5e-08, v_th/c=0.100
+  MW bar (1115 torque), r=10 kpc     m=0.01: P_in=534, eta=0.00, t_leak=0.34 Gyr, e_ss/V^2=2.3e-03, tau_eq=3.0e-03, f_n=2.5e-07, v_th/c=0.109
+  MW bar (1115 torque), r=10 kpc     m=0.012: P_in=534, eta=0.00, t_leak=0.82 Gyr, e_ss/V^2=5.5e-03, tau_eq=7.3e-03, f_n=5.7e-07, v_th/c=0.113
+  MW mean accretion, r=100 kpc       m=0.006: P_in=430, eta=0.00, t_leak=0.06 Gyr, e_ss/V^2=3.5e-04, tau_eq=4.6e-04, f_n=2.3e-07, v_th/c=0.045
+  MW mean accretion, r=100 kpc       m=0.01: P_in=430, eta=0.00, t_leak=0.76 Gyr, e_ss/V^2=4.1e-03, tau_eq=5.5e-03, f_n=2.3e-06, v_th/c=0.049
+  MW mean accretion, r=100 kpc       m=0.012: P_in=430, eta=0.00, t_leak=1.83 Gyr, e_ss/V^2=9.9e-03, tau_eq=1.3e-02, f_n=5.2e-06, v_th/c=0.051
+  LMC sinking (2 Gyr), r=70 kpc      m=0.006: P_in=2000, eta=0.00, t_leak=0.04 Gyr, e_ss/V^2=1.1e-03, tau_eq=1.5e-03, f_n=3.4e-07, v_th/c=0.065
+  LMC sinking (2 Gyr), r=70 kpc      m=0.01: P_in=2000, eta=0.00, t_leak=0.52 Gyr, e_ss/V^2=1.3e-02, tau_eq=1.7e-02, f_n=3.4e-06, v_th/c=0.071
+  LMC sinking (2 Gyr), r=70 kpc      m=0.012: P_in=2000, eta=0.00, t_leak=1.26 Gyr, e_ss/V^2=3.2e-02, tau_eq=4.2e-02, f_n=7.8e-06, v_th/c=0.073
+  major merger (1 Gyr), r=50 kpc     m=0.006: P_in=30000, eta=0.00, t_leak=0.03 Gyr, e_ss/V^2=9.5e-03, tau_eq=1.3e-02, f_n=9.5e-07, v_th/c=0.115
+  major merger (1 Gyr), r=50 kpc     m=0.01: P_in=30000, eta=0.00, t_leak=0.30 Gyr, e_ss/V^2=1.1e-01, tau_eq=1.5e-01, f_n=9.5e-06, v_th/c=0.125
+  major merger (1 Gyr), r=50 kpc     m=0.012: P_in=30000, eta=0.00, t_leak=0.72 Gyr, e_ss/V^2=2.7e-01, tau_eq=3.6e-01, f_n=2.2e-05, v_th/c=0.129
+  dwarf feedback, r=1 kpc            m=0.006: P_in=75, eta=0.00, t_leak=0.00 Gyr, e_ss/V^2=4.0e-05, tau_eq=5.4e-05, f_n=9.5e-10, v_th/c=0.068
+  dwarf feedback, r=1 kpc            m=0.01: P_in=75, eta=0.00, t_leak=0.04 Gyr, e_ss/V^2=4.8e-04, tau_eq=6.3e-04, f_n=9.5e-09, v_th/c=0.074
+  dwarf feedback, r=1 kpc            m=0.012: P_in=75, eta=0.00, t_leak=0.10 Gyr, e_ss/V^2=1.1e-03, tau_eq=1.5e-03, f_n=2.2e-08, v_th/c=0.076
+
+=== Q5: outside the window ===
+  m=0.003 MW V=175: tau_core=r1/r_ex=0.12, t_leak=0.00017 Gyr, f_n=1.2e-06, sqrt(kT/m)=158155 km/s (hot cloud: sigma/V=904)
+  m=0.003 naine V=50: tau_core=r1/r_ex=0.035, t_leak=1.4e-05 Gyr, f_n=1.1e-07, sqrt(kT/m)=145824 km/s (hot cloud: sigma/V=2916)
+  m=0.02 MW V=175: tau_core=r1/r_ex=1.6e+03, t_leak=5.9 Gyr, f_n=2.5e-05, sqrt(kT/m)=34670 km/s (hot cloud: sigma/V=198)
+  m=0.02 naine V=50: tau_core=r1/r_ex=4.6e+02, t_leak=0.53 Gyr, f_n=2.4e-06, sqrt(kT/m)=31967 km/s (hot cloud: sigma/V=639)
+  m=0.05 MW V=175: tau_core=r1/r_ex=1.5e+05, t_leak=1.2e+03 Gyr, f_n=1.1e-04, sqrt(kT/m)=16657 km/s (hot cloud: sigma/V=95)
+  m=0.05 naine V=50: tau_core=r1/r_ex=4.5e+04, t_leak=1.1e+02 Gyr, f_n=1.0e-05, sqrt(kT/m)=15359 km/s (hot cloud: sigma/V=307)
+  degeneracy f_occ = 6 pi^2 n (hbar/(m V))^3 at MW 10 kpc:
+   m=0.01 eV: f_occ=4.9e+13
+   m=1.8 eV: f_occ=4.7e+04
+   m=10 eV: f_occ=4.9e+01
+   m=30 eV: f_occ=6.1e-01
+   m=100 eV: f_occ=4.9e-03

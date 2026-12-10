@@ -1,0 +1,15 @@
+m (eV) at which a_P/g = 0.03 and = 1
+  bar MW GKR (r=5 kpc)                 L= 5.89e+13:  a_P/g=0.03 at m=9.90e-03   a_P/g=1 at m=2.04e-02
+  bar MW GKR (r=10 kpc)                L= 5.89e+13:  a_P/g=0.03 at m=1.06e-02   a_P/g=1 at m=2.20e-02
+  bar MW obs (r=5 kpc)                 L= 1.47e+13:  a_P/g=0.03 at m=1.26e-02   a_P/g=1 at m=2.60e-02
+  LMC-like 2 Gyr (r=20 kpc)            L= 3.70e+15:  a_P/g=0.03 at m=5.60e-03   a_P/g=1 at m=1.16e-02
+  LMC-like 2 Gyr (r=50 kpc)            L= 3.70e+15:  a_P/g=0.03 at m=6.15e-03   a_P/g=1 at m=1.27e-02
+  feedback dwarf 0.1 Gyr (r=1 kpc)     L= 1.96e+11:  a_P/g=0.03 at m=1.22e-02   a_P/g=1 at m=2.53e-02
+  instantaneous LMC-class dynamical-friction power at r=50 kpc: 4.16e+16 Msun (km/s)^2/Gyr
+     m=0.006: a_P/g at r=50: 0.200
+     m=0.008: a_P/g at r=50: 0.802
+     m=0.01: a_P/g at r=50: 2.358
+  instantaneous LMC-class dynamical-friction power at r=30 kpc: 1.15e+17 Msun (km/s)^2/Gyr
+     m=0.006: a_P/g at r=30: 0.604
+     m=0.008: a_P/g at r=30: 2.425
+     m=0.01: a_P/g at r=30: 7.132

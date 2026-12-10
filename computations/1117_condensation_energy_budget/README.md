@@ -1,0 +1,4 @@
+# 1117 — Energy budget of condensation: does the charge end at rest?
+
+Verdict: PARTIAL. The budget closes with no hidden sink: a tiny, very hot normal fraction (1e-7–2e-4 of the mass, escaping at 0.05–0.18 c) carries away all the heat. Rest is due to Bose degeneracy (n lambda_T^3 ~ 1e10–1e15), not to collisional efficiency: after evaporation the normal component is warm (kT/m ~ (70–700 km/s)^2) but holds <= 1e-9 of the mass. Deviations from rest are dominated by rotation (vortices) and bulk motions.
+New failure (V): heat injected by baryons leaves through an opaque condensate and pushes it, a_P/g = 2(sigma/m)L/(4 pi r vbar V^2) ~ m^5; it reaches 0.03 near 1e-2 eV under a bar and from ~6e-3 eV during the infall of a massive satellite, so the clean window shrinks towards its lower edge. No regime makes the charge's mass warm (sigma ~ 0.2–0.9 V).
