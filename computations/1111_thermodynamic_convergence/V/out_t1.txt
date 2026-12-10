@@ -1,0 +1,7 @@
+=== T1: closed box, contact kernel ===
+UU: N drift 8.9e-16, E drift 3.2e-15, min dS = -1.71e-13 (S0=234.938 -> S=444.556), steps with dS<-1e-9*|S|: 0
+    final ln(1+1/n) = beta*eps - beta*mu : beta=0.0155, beta*mu=0.0055, max rel. dev from linear 4.8e-10; n_1/N = 0.129
+RJ: N drift 1.0e-15, E drift 1.8e-15, min dS = -5.68e-14 (S0=-754.121 -> S=165.930), steps with dS<-1e-9*|S|: 0
+    final 1/n = beta*eps - beta*mu : beta=0.0199, beta*mu=0.0126, max rel. dev from linear 1.1e-09; n_1/N = 0.180
+
+=== T4 toy: evaporation over a barrier eps_b (open box) ===

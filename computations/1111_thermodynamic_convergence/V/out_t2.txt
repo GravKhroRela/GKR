@@ -1,0 +1,21 @@
+[1] max rel |U1' - (p + V')| = 3.3e-07;  max rel |U1 - p^2/2 - V| = 7.1e-04
+    min V'' on (0,a0) = 5.195e-05 (>= 0: convex);  U1''min = 1.000 (article: >= 1)
+[2] M_b = 6.0e+10, R_w = 300.0 kpc, M_law(R_w) = 2.072e+12 Msun
+  M_tot = 0.5 M_law: energy spread over starts 2.48e-07 (units s*^2 M), max mass-profile spread 8.9e-03; held inside wall 1.001; last shell holds 0.000; max |M/M_law-1| in law zone 0.019
+     exhaustion radius: minimizer 158 kpc vs law r_ex 152 kpc
+  M_tot = 1.0 M_law: energy spread over starts 5.29e-08 (units s*^2 M), max mass-profile spread 1.3e-03; held inside wall 1.000; last shell holds 0.101; max |M/M_law-1| in law zone 0.004
+  M_tot = 1.5 M_law: energy spread over starts 2.00e-08 (units s*^2 M), max mass-profile spread 4.1e-03; held inside wall 1.000; last shell holds 0.487; max |M/M_law-1| in law zone 0.142
+[3] K_u layer (outer 0.8 in ln r), M_tot = M_law(R_w):
+  energies over starts: [-1.128748 -1.128748 -1.128748 -1.128748 -1.128748 -1.128748]
+  shells where (1-lam)^2 > lam V''(q) (local non-convexity): 5 / 60; max q/a0 in layer 0.113; mass fraction in layer 0.000
+   r=    0.5 lam=1.000 q/a0=0.634 M/M_law=0.635
+   r=    1.0 lam=1.000 q/a0=1.000 M/M_law=1.000
+   r=    1.9 lam=1.000 q/a0=0.992 M/M_law=1.000
+   r=    3.6 lam=1.000 q/a0=0.939 M/M_law=1.000
+   r=    6.8 lam=1.000 q/a0=0.760 M/M_law=0.999
+   r=   12.9 lam=1.000 q/a0=0.512 M/M_law=0.999
+   r=   24.5 lam=1.000 q/a0=0.306 M/M_law=1.000
+   r=   46.4 lam=1.000 q/a0=0.173 M/M_law=1.000
+   r=   88.0 lam=1.000 q/a0=0.095 M/M_law=1.007
+   r=  166.9 lam=0.834 q/a0=0.092 M/M_law=1.814
+   held inside wall: 1.001

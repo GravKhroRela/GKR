@@ -1,0 +1,7 @@
+grid M=36, eps_b=9.0
+e0/eps_b=0.250  gamma=   30: f_ev=0.174  <eps_esc>/eps_b=1.55  excess removed=1.00  f_ev/(e0/eps_b)=0.69  lowest-bin frac=0.99
+e0/eps_b=0.250  gamma=    1: f_ev=0.168  <eps_esc>/eps_b=1.58  excess removed=0.98  f_ev/(e0/eps_b)=0.67  lowest-bin frac=0.97
+e0/eps_b=0.250  gamma= 0.03: f_ev=0.085  <eps_esc>/eps_b=1.70  excess removed=0.54  f_ev/(e0/eps_b)=0.34  lowest-bin frac=0.75
+e0/eps_b=0.403  gamma=   30: f_ev=0.232  <eps_esc>/eps_b=1.84  excess removed=1.00  f_ev/(e0/eps_b)=0.58  lowest-bin frac=1.00
+e0/eps_b=0.403  gamma=    1: f_ev=0.230  <eps_esc>/eps_b=1.86  excess removed=1.00  f_ev/(e0/eps_b)=0.57  lowest-bin frac=0.99
+e0/eps_b=0.403  gamma= 0.03: f_ev=0.141  <eps_esc>/eps_b=1.99  excess removed=0.66  f_ev/(e0/eps_b)=0.35  lowest-bin frac=0.78
