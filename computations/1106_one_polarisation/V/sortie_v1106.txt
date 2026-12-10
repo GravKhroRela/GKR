@@ -1,0 +1,67 @@
+=== A. Algebra checks
+  lam=0.3: max rel diff U_lam(lam q) vs appendix formula = 4.47e-15
+  lam=0.7: max rel diff U_lam(lam q) vs appendix formula = 4.34e-15
+  lam=1.0: max rel diff U_lam(lam q) vs appendix formula = 4.38e-15
+  U1(a0)/a0^2 = 2.166667 (13/6 = 2.166667)
+  w   joint(aligned)/a0^2   separable/a0^2
+  0.0  0.00535   0.00535
+  0.2  0.01079   0.02346
+  0.4  0.01837   0.03758
+  0.6  0.02827   0.04769
+  0.8  0.04070   0.05380
+  1.0  0.05591   0.05591
+  anti-aligned: w*=0.250, |X|=0, joint cost 0 < min vertex 0.0054 a0^2
+
+=== B/C. Crossing radius r_x (q_s = q_h) and Jacobi radius r_J
+  isothermal satellite V_s^2 = 3 sigma^2, host isothermal 200 km/s; q_h variant a = V_h^2/D, b = minus MW baryons 6e10
+  name            D    V_s  r_x(a)  r_x(b)    r_J r_x/r_J r_x/rh   M(<r_x)   M(<r_J) r_x@peri
+  Draco        81.5   16.5   0.558   0.606   4.77   0.117   2.89  3.55e+07  3.03e+08    0.397
+  UrsaMinor    72.1   15.3   0.424   0.466   3.91   0.109   1.69  2.32e+07  2.14e+08    0.328
+  Carina      107.2   11.4   0.350   0.373   4.33   0.081   1.41  1.06e+07  1.32e+08    0.254
+  Sextans      88.9   13.7   0.416   0.449   4.30   0.097   0.86  1.81e+07  1.87e+08    0.385
+  LeoI        262.0   16.1   1.696   1.739  14.91   0.114   7.40  1.02e+08  8.97e+08    0.307
+  LeoII       211.5   13.0   0.899   0.928   9.75   0.092   6.09  3.56e+07  3.86e+08    0.261
+  Sculptor     84.0   15.9   0.533   0.578   4.73   0.113   2.39  3.15e+07  2.80e+08    0.285
+  Fornax      144.6   21.0   1.588   1.662  10.71   0.148   2.28  1.62e+08  1.09e+09    0.842
+
+  LMC (V = 92 km/s isothermal; baryons 3.3e9 Hernquist a = 1.5 kpc variant)
+  D=   50 q_h(a)  r_x= 10.58 (charge only   9.15) r_J= 16.26  M_ch(<r_x)=1.56e+10  M_ch(<r_J)=2.92e+10  reflex(r_x)= 2.3- 2.8  reflex(r_J)= 4.4- 5.2 km/s
+  D=   50 q_h(b)  r_x= 12.15 (charge only  10.68) r_J= 16.26  M_ch(<r_x)=1.85e+10  M_ch(<r_J)=2.92e+10  reflex(r_x)= 2.8- 3.3  reflex(r_J)= 4.4- 5.2 km/s
+  D=  100 q_h(a)  r_x= 21.16 (charge only  19.60) r_J= 32.53  M_ch(<r_x)=3.57e+10  M_ch(<r_J)=6.10e+10  reflex(r_x)= 5.4- 6.4  reflex(r_J)= 9.1-10.9 km/s
+  D=  100 q_h(b)  r_x= 22.62 (charge only  21.05) r_J= 32.53  M_ch(<r_x)=3.85e+10  M_ch(<r_J)=6.10e+10  reflex(r_x)= 5.8- 6.9  reflex(r_J)= 9.1-10.9 km/s
+  D=  150 q_h(a)  r_x= 31.74 (charge only  30.14) r_J= 48.79  M_ch(<r_x)=5.63e+10  M_ch(<r_J)=9.29e+10  reflex(r_x)= 8.4-10.1  reflex(r_J)=13.9-16.6 km/s
+  D=  150 q_h(b)  r_x= 33.17 (charge only  31.56) r_J= 48.79  M_ch(<r_x)=5.91e+10  M_ch(<r_J)=9.29e+10  reflex(r_x)= 8.9-10.6  reflex(r_J)=13.9-16.6 km/s
+  D=  250 q_h(a)  r_x= 52.90 (charge only  51.27) r_J= 81.32  M_ch(<r_x)=9.78e+10  M_ch(<r_J)=1.57e+11  reflex(r_x)=14.7-17.5  reflex(r_J)=23.5-28.0 km/s
+  D=  250 q_h(b)  r_x= 54.30 (charge only  52.67) r_J= 81.32  M_ch(<r_x)=1.01e+11  M_ch(<r_J)=1.57e+11  reflex(r_x)=15.1-18.0  reflex(r_J)=23.5-28.0 km/s
+  NFW LMC 1.4e11 c=10 (r200=107): D=50 r_J=15.8 M(<r_J)=2.91e+10; r_x=8.4 M(<r_x)=1.31e+10; reflex(r_J)~4-5 km/s
+  NFW LMC 1.4e11 c=10 (r200=107): D=100 r_J=31.7 M(<r_J)=5.91e+10; r_x=20.3 M(<r_x)=3.85e+10; reflex(r_J)~9-11 km/s
+
+=== D. Global stability of 'satellite charge = dust everywhere' (u_s = 0 on r < r_J)
+  s_crit = factor on the gain needed to destabilise; > 1 means u_s = 0 is the
+  global minimum (P1 bounds) / stable (P0). Doubled stiffness K_u (u_h = 1 - u_s).
+  name        R=r_J   P1 sep   P1 vec P1 vec(2R)       P0
+  Draco        4.77   482.01   205.11      51.95    4.481
+  UrsaMinor    3.91   539.96   234.28      59.20    5.883
+  Carina       4.33   980.14   449.40     113.04   10.261
+  Sextans      4.30   675.66   305.78      77.01    9.023
+  LeoI        14.91   550.04   240.09      60.80    3.923
+  LeoII        9.75   802.21   363.64      91.69    5.954
+  Sculptor     4.73   515.92   222.34      56.25    5.013
+  Fornax      10.71   327.98   135.16      34.45    3.171
+  LMC D= 50 rc=1 R= 16.3     98.35     4.84       1.39    0.165
+  LMC D= 50 rc=3 R= 16.3     60.30     5.15       1.41    0.254
+  LMC D=100 rc=1 R= 32.5    146.66     5.30       1.56    0.140
+  LMC D=100 rc=3 R= 32.5    134.63     5.44       1.57    0.188
+  convergence Draco vec N=250 L=10: 205.113
+  convergence Draco vec N=500 L=16: 205.113
+  convergence Draco vec N=800 L=24: 205.113
+  analytic ball bound (gain U1(q_h)~q_h^2/2 uniform): s_crit >= (4 pi sig* V_inf / (q_h R))^2 = (4 pi sig* V_inf sqrt2 / (V_h V_s))^2 for R=r_J
+    Fornax  V_s= 21.0: >=  301.0  (V_s crit ~ 364 km/s)
+    Draco   V_s= 16.5: >=  483.2  (V_s crit ~ 364 km/s)
+    LMC     V_s= 92.0: >=   15.6  (V_s crit ~ 364 km/s)
+Fornax 0.1 [np.float64(341.2), np.float64(134.87), np.float64(2.06)]
+Fornax 0.3 [np.float64(338.36), np.float64(134.9), np.float64(2.41)]
+Fornax 1.0 [np.float64(327.99), np.float64(135.16), np.float64(3.17)]
+Draco 0.1 [np.float64(497.4), np.float64(204.97), np.float64(4.6)]
+Draco 0.3 [np.float64(488.99), np.float64(204.98), np.float64(3.58)]
+Draco 1.0 [np.float64(482.0), np.float64(205.1), np.float64(4.48)]
