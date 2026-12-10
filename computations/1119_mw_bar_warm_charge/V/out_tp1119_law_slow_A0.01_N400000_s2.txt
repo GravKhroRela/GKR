@@ -1,0 +1,5 @@
+[validated DF; negative f clamped on 0.0 % of E grid] halo=law sched=slow A=0.01 N=400000 Mhalo(<40.0)=2.748e+11 I_bar=2.90e+10 runtime 260s
+  t 0.3-0.6 Gyr  Om_p 40.9->39.5: torque on halo 8.85e+10 Msun(km/s)^2 -> dOm_p/dt = -3.12 km/s/kpc/Gyr
+  t 0.6-0.9 Gyr  Om_p 39.5->38.2: torque on halo 5.82e+10 Msun(km/s)^2 -> dOm_p/dt = -2.05 km/s/kpc/Gyr
+  t 0.9-1.2 Gyr  Om_p 38.2->36.9: torque on halo 5.46e+10 Msun(km/s)^2 -> dOm_p/dt = -1.93 km/s/kpc/Gyr
+  t 1.2-1.5 Gyr  Om_p 36.9->35.5: torque on halo 5.35e+10 Msun(km/s)^2 -> dOm_p/dt = -1.89 km/s/kpc/Gyr

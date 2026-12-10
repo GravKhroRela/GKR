@@ -1,0 +1,35 @@
+Resonances of circular orbits, Omega_p = 35.5 km/s/kpc:
+  1115 model E potential: {'ILR': [np.float64(0.536929199754354), np.float64(0.9987432354327154), np.float64(1.5105462502251372)], 'CR': [np.float64(6.38575463644558)], 'OLR': [np.float64(10.506589684600224)]}
+  McM17 + law          : {'ILR': [np.float64(0.8362261320760546)], 'CR': [np.float64(6.330182321088401)], 'OLR': [np.float64(10.507671370380164)]}
+  McM17 + NFW          : {'ILR': [np.float64(0.8508397908399318)], 'CR': [np.float64(6.525976331216482)], 'OLR': [np.float64(10.991915998587825)]}
+
+Density ratio warm charge / 1115 reference halo, and scaled dOm/dt (km/s/kpc/Gyr)
+  case                 | rho(6.6) Msun/pc3 | ratio at: 2    4    5.1  6.6  8    10 kpc | shell 4-9 kpc | Chandra(5 kpc) | dOm/dt A=0.02 [rho(6.6)] [shell] | A=0.01
+  reference (1115 E)   | 0.0113 | sigma_Jeans(6.6) = 168 km/s
+  ('McM17', 'law')       | 0.0123 | 1.08 1.08 1.07 1.09 1.12 1.09 | 1.07 | 1.21 | -4.2 to -4.7  [-4.2 to -4.6] | -2.8
+  ('McM17', 'lawscaled') | 0.0132 | 1.16 1.16 1.14 1.17 1.20 1.17 | 1.15 | 1.25 | -4.5 to -5.0  [-4.5 to -4.9] | -3.0
+  ('disc-20%', 'law')    | 0.0116 | 1.06 1.03 1.01 1.02 1.05 1.02 | 1.01 | 1.33 | -4.0 to -4.4  [-3.9 to -4.3] | -2.7
+  ('disc+20%', 'law')    | 0.0130 | 1.10 1.12 1.11 1.14 1.18 1.16 | 1.13 | 1.10 | -4.5 to -4.9  [-4.4 to -4.8] | -3.0
+  ('McM17', 'eilers')    | 0.0093 | 1.59 1.58 0.70 0.82 1.00 1.13 | 0.98 | 1.57 | -3.2 to -3.5  [-3.8 to -4.2] | -2.1
+  ('McM17', 'nfw')       | 0.0142 | 1.32 1.27 1.23 1.25 1.31 1.33 | 1.25 | 1.22 | -4.9 to -5.4  [-4.9 to -5.4] | -3.3
+
+Local densities from Eilers et al. 2019 (Q1), scaled on rho(6.6) only:
+  baryons McM17    : rho_obs(6.6) = 0.0093 -> ratio 0.82 -> dOm/dt(A=0.02) = -3.2 to -3.5;  A=0.01: -2.1
+  baryons disc-20% : rho_obs(6.6) = 0.0113 -> ratio 0.99 -> dOm/dt(A=0.02) = -3.9 to -4.3;  A=0.01: -2.6
+  baryons disc+20% : rho_obs(6.6) = 0.0074 -> ratio 0.65 -> dOm/dt(A=0.02) = -2.5 to -2.8;  A=0.01: -1.7
+  Vc(6.6) -/+3 %: rho = 0.0081 -> -2.8 to -3.1
+  Vc(6.6) -/+3 %: rho = 0.0107 -> -3.7 to -4.1
+
+Window: Chiba, Friske & Schoenrich 2021: -4.5 +- 1.4 (2 sigma: -7.3 .. -1.7); Archer et al.: -2.2 (+1.5/-2.5)
+
+Area law (spherical): q_sph/a0 = G Mc(<r)/(a0 r^2) must stay <= 1
+  ('McM17', 'law')      : max q_sph/a0 = 0.977 at r = 0.15 kpc; at 0.1/1/6.6 kpc: 0.976, 0.949, 0.744
+  ('McM17', 'lawscaled'): max q_sph/a0 = 1.047 at r = 0.15 kpc; at 0.1/1/6.6 kpc: 1.046, 1.018, 0.798
+  ('McM17', 'eilers')   : max q_sph/a0 = 1.431 at r = 0.15 kpc; at 0.1/1/6.6 kpc: 1.429, 1.390, 0.871
+  ('disc-20%', 'law')   : max q_sph/a0 = 0.977 at r = 0.14 kpc; at 0.1/1/6.6 kpc: 0.976, 0.946, 0.712
+  ('McM17', 'nfw')      : max q_sph/a0 = 1.294 at r = 0.01 kpc; at 0.1/1/6.6 kpc: 1.286, 1.212, 0.875
+
+Vertical force at R0 = 8.122 kpc, |z| = 1.1 kpc (slab approximation, Ca): K_z/2piG = Sigma_b(<1.1) + 2*1.1kpc*rho_c(R0)
+  ('McM17', 'law')      : Sigma_b(<1.1) = 55.0, rho_c(R0) = 0.0088, K_z/2piG ~ 74.3 Msun/pc^2  (Bovy & Rix 2013: 68 +- 4)
+  ('McM17', 'lawscaled'): Sigma_b(<1.1) = 55.0, rho_c(R0) = 0.0094, K_z/2piG ~ 75.7 Msun/pc^2  (Bovy & Rix 2013: 68 +- 4)
+  ('McM17', 'nfw')      : Sigma_b(<1.1) = 55.0, rho_c(R0) = 0.0103, K_z/2piG ~ 77.7 Msun/pc^2  (Bovy & Rix 2013: 68 +- 4)

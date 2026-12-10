@@ -1,0 +1,5 @@
+1115 routine on Hernquist: f<0 on 40 % of grid; sign(F) of the integral: -1 (should be +)
+  E/Emax=0.2: f1115 = +3.632e-02, exact = 7.747e-03
+  E/Emax=0.5: f1115 = +4.443e-01, exact = 1.448e-01
+  E/Emax=0.8: f1115 = +4.724e+00, exact = 2.585e+00
+  E/Emax=0.95: f1115 = -1.358e+02, exact = 9.102e+01

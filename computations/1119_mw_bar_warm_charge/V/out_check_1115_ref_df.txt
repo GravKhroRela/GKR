@@ -1,0 +1,28 @@
+== 1115 reference (model E law density)
+  raw f(E) of the 1115 code negative (then clamped to 0) at 53 % of its energy grid; sign agreement with validated f(E): 40 %
+   r bin      N   sigma_1D sampled   sigma_Jeans (isotropic, target)
+   0.5- 1.0     43     183.7            187.8
+   1.0- 2.0    210     181.7            189.2
+   2.0- 3.0    355     175.7            186.1
+   3.0- 4.0    478     161.3            182.6
+   4.0- 5.0    516     161.2            178.1
+   5.0- 6.0    605     159.3            174.3
+   6.0- 7.0    654     157.1            170.2
+   7.0- 8.0    686     154.8            167.6
+   8.0-10.0   1495     151.5            163.1
+  10.0-15.0   3849     158.9            160.6
+  15.0-25.0   8008     157.9            159.6
+== 1115 code, McMillan NFW
+  raw f(E) of the 1115 code negative (then clamped to 0) at 53 % of its energy grid; sign agreement with validated f(E): 47 %
+   r bin      N   sigma_1D sampled   sigma_Jeans (isotropic, target)
+   0.5- 1.0     47     184.4            180.6
+   1.0- 2.0    213     182.8            184.0
+   2.0- 3.0    351     176.2            183.2
+   3.0- 4.0    463     162.6            181.0
+   4.0- 5.0    501     162.6            177.7
+   5.0- 6.0    591     160.6            173.9
+   6.0- 7.0    645     156.8            170.1
+   7.0- 8.0    692     153.1            166.6
+   8.0-10.0   1519     150.0            162.1
+  10.0-15.0   4141     150.0            155.3
+  15.0-25.0   8529     143.6            147.6
