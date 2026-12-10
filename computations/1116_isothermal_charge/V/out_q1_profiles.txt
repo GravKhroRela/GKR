@@ -1,0 +1,17 @@
+a0 = 3493.0 (km/s)^2/kpc
+Mb=5e+10 a/rM=0.25: TF sigma rms=0.166; free sigma: sigma^2/(Vf^2/2)=1.30 rms=0.074
+   r/rM      :    0.1    0.3    1.0    3.0   10.0   30.0
+   Viso/Vlaw TF  :  1.138  1.085  0.899  0.747  0.841  1.028
+   Viso/Vlaw free:  1.068  1.066  0.972  0.927  1.075  1.174
+Mb=5e+10 a/rM=1.0: TF sigma rms=0.106; free sigma: sigma^2/(Vf^2/2)=0.90 rms=0.094
+   r/rM      :    0.1    0.3    1.0    3.0   10.0   30.0
+   Viso/Vlaw TF  :  0.848  0.963  1.134  1.124  1.015  0.981
+   Viso/Vlaw free:  0.859  0.978  1.114  1.063  0.951  0.929
+Mb=1e+09 a/rM=0.5: TF sigma rms=0.037; free sigma: sigma^2/(Vf^2/2)=1.05 rms=0.025
+   r/rM      :    0.1    0.3    1.0    3.0   10.0   30.0
+   Viso/Vlaw TF  :  0.976  1.018  0.991  0.938  0.959  1.006
+   Viso/Vlaw free:  0.967  1.010  1.002  0.967  0.992  1.030
+Mb=1e+09 a/rM=2.0: TF sigma rms=0.218; free sigma: sigma^2/(Vf^2/2)=0.70 rms=0.178
+   r/rM      :    0.1    0.3    1.0    3.0   10.0   30.0
+   Viso/Vlaw TF  :  0.738  0.933  1.293  1.327  1.094  0.984
+   Viso/Vlaw free:  0.770  0.985  1.238  1.119  0.886  0.813

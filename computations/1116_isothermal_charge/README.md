@@ -1,0 +1,3 @@
+# 1116 — Can an isothermal (not static) charge realise the law?
+
+Verdict: NO for the present GKR construction (not from data). Equilibrium data constrain only the potential (baryons are the isothermal tracers). A self-gravitating isothermal charge realises the law in the flat region iff sigma^4 = G M_b a0/4; it would brake bars like a usual halo (F -> 1), remove the in-plane sheet (K_z ~ 65–72 Msun/pc^2) and supply rho sigma^2 = q^2/8piG at the wall. But no admissible local mechanism sets sigma from the baryons, the law is only exact in the flat region, and the mass window keeping the charge isothermal is disjoint from the thermalisation window of dossier 1111.

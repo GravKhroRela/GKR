@@ -1,0 +1,76 @@
+a0 = 3493.0 (km/s)^2/kpc
+
+=== Q1: isothermal charge, Hernquist baryons, sigma^4 = G Mb a0/4
+Mb=5e+10 a/rM=0.25 Vf= 165.6 support=none: best rho0=6.25e+09 rms dlnV=0.166; max|dV/V| r<rM 0.152, r>3rM 0.260
+Mb=5e+10 a/rM=0.25 Vf= 165.6 support=Vp  : best rho0=1.06e+09 rms dlnV=0.160; max|dV/V| r<rM 0.166, r>3rM 0.263
+   v26 (support U1'): rho(inf)/rho(0) >= exp(-G Mb/(a sig^2)) = 3.35e-04 -> finite-mass equilibrium impossible without wall
+Mb=5e+10 a/rM=1.00 Vf= 165.6 support=none: best rho0=6.49e+07 rms dlnV=0.106; max|dV/V| r<rM 0.188, r>3rM 0.120
+Mb=5e+10 a/rM=1.00 Vf= 165.6 support=Vp  : best rho0=1.68e+07 rms dlnV=0.193; max|dV/V| r<rM 0.224, r>3rM 0.254
+   v26 (support U1'): rho(inf)/rho(0) >= exp(-G Mb/(a sig^2)) = 1.35e-01 -> finite-mass equilibrium impossible without wall
+Mb=1e+09 a/rM=0.50 Vf=  62.3 support=none: best rho0=2.08e+09 rms dlnV=0.037; max|dV/V| r<rM 0.053, r>3rM 0.067
+Mb=1e+09 a/rM=0.50 Vf=  62.3 support=Vp  : best rho0=7.54e+08 rms dlnV=0.095; max|dV/V| r<rM 0.094, r>3rM 0.153
+   v26 (support U1'): rho(inf)/rho(0) >= exp(-G Mb/(a sig^2)) = 1.83e-02 -> finite-mass equilibrium impossible without wall
+Mb=1e+09 a/rM=2.00 Vf=  62.3 support=none: best rho0=1.95e+08 rms dlnV=0.218; max|dV/V| r<rM 0.325, r>3rM 0.317
+Mb=1e+09 a/rM=2.00 Vf=  62.3 support=Vp  : best rho0=4.63e+07 rms dlnV=0.309; max|dV/V| r<rM 0.375, r>3rM 0.372
+   v26 (support U1'): rho(inf)/rho(0) >= exp(-G Mb/(a sig^2)) = 3.68e-01 -> finite-mass equilibrium impossible without wall
+
+--- compact baryons: rho_c(0)/rho_c(inf) >= exp(G Mb/(a sigma^2)) = exp(2 rM/a) for sigma^4 = G Mb a0/4
+  a/rM=0.05: exp(2rM/a) = 2.4e+17  (law: area-law cusp rho ~ a0/(2 pi G r), bounded)
+  a/rM=0.1: exp(2rM/a) = 4.9e+08  (law: area-law cusp rho ~ a0/(2 pi G r), bounded)
+  a/rM=0.25: exp(2rM/a) = 3.0e+03  (law: area-law cusp rho ~ a0/(2 pi G r), bounded)
+  a/rM=1.0: exp(2rM/a) = 7.4e+00  (law: area-law cusp rho ~ a0/(2 pi G r), bounded)
+
+--- required support S_req(q)/U1'(q) at sigma^2 = Vf^2/2 (universality test)
+  Mb=5e+10 a/rM=0.1: q/a0=0.03: +0.02; q/a0=0.1: +0.05; q/a0=0.3: +0.16; q/a0=0.6: +0.35; q/a0=0.9: +0.64
+  Mb=5e+10 a/rM=1.0: q/a0=0.03: -0.01; q/a0=0.1: -0.03; q/a0=0.3: -0.09; q/a0=0.6: -1.27; q/a0=0.9: -44.59
+  Mb=1e+09 a/rM=0.1: q/a0=0.03: +0.02; q/a0=0.1: +0.05; q/a0=0.3: +0.16; q/a0=0.6: +0.35; q/a0=0.9: +0.64
+  Mb=1e+09 a/rM=3.0: q/a0=0.03: -0.07; q/a0=0.1: -0.25; q/a0=0.3: -185.27; q/a0=0.6: -185.27; q/a0=0.9: -185.27
+
+=== Q4 wall: rho sigma^2 = tau q^2/8piG in flat zone; at tau=1 compare to U1(q_b)/4piG + B
+  V= 50 r_w=150: q_b/a0=0.005  q^2/8piG=2.57e+06  V(q)/4piG=8.20e+03  B=2.57e+07  -> isotherm covers 9%; tau needed at wall 11.00
+  V=100 r_w=250: q_b/a0=0.011  q^2/8piG=1.48e+07  V(q)/4piG=1.14e+05  B=2.57e+07  -> isotherm covers 36%; tau needed at wall 2.74
+  V=150 r_w=300: q_b/a0=0.021  q^2/8piG=5.20e+07  V(q)/4piG=7.54e+05  B=2.57e+07  -> isotherm covers 66%; tau needed at wall 1.51
+  V=200 r_w=360: q_b/a0=0.032  q^2/8piG=1.14e+08  V(q)/4piG=2.47e+06  B=2.57e+07  -> isotherm covers 80%; tau needed at wall 1.25
+
+=== Q3 / A1: collision and condensation times
+  check sigma/m at 1 eV: 1.48e+15 cm^2/g (article 1.5e15)
+  -- MW 8 kpc (0.01 Msun/pc3, v=200): rho=6.77e-22 kg/m3
+    m= 2.0e-20 eV: sigma/m= 4.7e-84  f= 1.5e+85  t_cl= 5.0e+83 Gyr  t_Bose= 3.2e-02 Gyr  t_grav(Levkov)= 1.0e+10 Gyr
+    m= 1.0e-06 eV: sigma/m= 1.5e-15  f= 2.4e+30  t_cl= 1.6e+15 Gyr  t_Bose= 6.5e-16 Gyr  t_grav(Levkov)= 3.1e+50 Gyr
+    m= 1.0e-04 eV: sigma/m= 1.5e-05  f= 2.4e+22  t_cl= 1.6e+05 Gyr  t_Bose= 6.5e-18 Gyr  t_grav(Levkov)= 2.8e+56 Gyr
+    m= 1.0e-03 eV: sigma/m= 1.5e+00  f= 2.4e+18  t_cl= 1.6e+00 Gyr  t_Bose= 6.5e-19 Gyr  t_grav(Levkov)= 2.6e+59 Gyr
+    m= 6.0e-03 eV: sigma/m= 1.1e+04  f= 1.9e+15  t_cl= 2.0e-04 Gyr  t_Bose= 1.1e-19 Gyr  t_grav(Levkov)= 5.5e+61 Gyr
+    m= 1.2e-02 eV: sigma/m= 3.7e+05  f= 1.2e+14  t_cl= 6.4e-06 Gyr  t_Bose= 5.4e-20 Gyr  t_grav(Levkov)= 4.3e+62 Gyr
+    m= 1.0e-01 eV: sigma/m= 1.5e+10  f= 2.4e+10  t_cl= 1.6e-10 Gyr  t_Bose= 6.5e-21 Gyr  t_grav(Levkov)= 2.4e+65 Gyr
+    m= 1.8e+00 eV: sigma/m= 2.8e+16  f= 2.3e+05  t_cl= 8.4e-17 Gyr  t_Bose= 3.6e-22 Gyr  t_grav(Levkov)= 1.3e+69 Gyr
+    t(classical) = t_H at m = 6.5e-04 eV
+    t(Bose) = t_H at m = 4.7e-23 eV
+    t_grav = t_H at m = 1.4e-23 eV ; f=1 at m = 4.0e+01 eV
+  -- MW 100 kpc (rho=V^2/4piGr^2, v=200): rho=5.01e-24 kg/m3
+    m= 2.0e-20 eV: sigma/m= 4.7e-84  f= 1.1e+83  t_cl= 6.7e+85 Gyr  t_Bose= 5.9e+02 Gyr  t_grav(Levkov)= 1.9e+14 Gyr
+    m= 1.0e-06 eV: sigma/m= 1.5e-15  f= 1.8e+28  t_cl= 2.1e+17 Gyr  t_Bose= 1.2e-11 Gyr  t_grav(Levkov)= 5.6e+54 Gyr
+    m= 1.0e-04 eV: sigma/m= 1.5e-05  f= 1.8e+20  t_cl= 2.1e+07 Gyr  t_Bose= 1.2e-13 Gyr  t_grav(Levkov)= 5.1e+60 Gyr
+    m= 1.0e-03 eV: sigma/m= 1.5e+00  f= 1.8e+16  t_cl= 2.1e+02 Gyr  t_Bose= 1.2e-14 Gyr  t_grav(Levkov)= 4.8e+63 Gyr
+    m= 6.0e-03 eV: sigma/m= 1.1e+04  f= 1.4e+13  t_cl= 2.8e-02 Gyr  t_Bose= 2.0e-15 Gyr  t_grav(Levkov)= 1.0e+66 Gyr
+    m= 1.2e-02 eV: sigma/m= 3.7e+05  f= 8.7e+11  t_cl= 8.6e-04 Gyr  t_Bose= 9.9e-16 Gyr  t_grav(Levkov)= 7.9e+66 Gyr
+    m= 1.0e-01 eV: sigma/m= 1.5e+10  f= 1.8e+08  t_cl= 2.1e-08 Gyr  t_Bose= 1.2e-16 Gyr  t_grav(Levkov)= 4.4e+69 Gyr
+    m= 1.8e+00 eV: sigma/m= 2.8e+16  f= 1.7e+03  t_cl= 1.1e-14 Gyr  t_Bose= 6.6e-18 Gyr  t_grav(Levkov)= 2.4e+73 Gyr
+    t(classical) = t_H at m = 1.7e-03 eV
+    t(Bose) = t_H at m = 8.6e-19 eV
+    t_grav = t_H at m = 5.1e-25 eV ; f=1 at m = 1.2e+01 eV
+  -- dwarf 5 kpc (V=50): rho=1.25e-22 kg/m3
+    m= 2.0e-20 eV: sigma/m= 4.7e-84  f= 1.8e+86  t_cl= 1.1e+85 Gyr  t_Bose= 5.9e-02 Gyr  t_grav(Levkov)= 8.5e+07 Gyr
+    m= 1.0e-06 eV: sigma/m= 1.5e-15  f= 2.9e+31  t_cl= 3.4e+16 Gyr  t_Bose= 1.2e-15 Gyr  t_grav(Levkov)= 2.3e+48 Gyr
+    m= 1.0e-04 eV: sigma/m= 1.5e-05  f= 2.9e+23  t_cl= 3.4e+06 Gyr  t_Bose= 1.2e-17 Gyr  t_grav(Levkov)= 2.0e+54 Gyr
+    m= 1.0e-03 eV: sigma/m= 1.5e+00  f= 2.9e+19  t_cl= 3.4e+01 Gyr  t_Bose= 1.2e-18 Gyr  t_grav(Levkov)= 1.9e+57 Gyr
+    m= 6.0e-03 eV: sigma/m= 1.1e+04  f= 2.2e+16  t_cl= 4.4e-03 Gyr  t_Bose= 2.0e-19 Gyr  t_grav(Levkov)= 4.0e+59 Gyr
+    m= 1.2e-02 eV: sigma/m= 3.7e+05  f= 1.4e+15  t_cl= 1.4e-04 Gyr  t_Bose= 9.9e-20 Gyr  t_grav(Levkov)= 3.2e+60 Gyr
+    m= 1.0e-01 eV: sigma/m= 1.5e+10  f= 2.9e+11  t_cl= 3.4e-09 Gyr  t_Bose= 1.2e-20 Gyr  t_grav(Levkov)= 1.8e+63 Gyr
+    m= 1.8e+00 eV: sigma/m= 2.8e+16  f= 2.8e+06  t_cl= 1.8e-15 Gyr  t_Bose= 6.6e-22 Gyr  t_grav(Levkov)= 9.7e+66 Gyr
+    t(classical) = t_H at m = 1.2e-03 eV
+    t(Bose) = t_H at m = 8.6e-23 eV
+    t_grav = t_H at m = 7.7e-23 eV ; f=1 at m = 7.3e+01 eV
+
+=== Q4: Chandrasekhar velocity factor at sigma=V/sqrt2: 0.428
+  isotherm sigma=117.0: Phi(1.1kpc)-Phi(0) ~ 2081 (km/s)^2 -> rho(0)/rho(1.1)-1 = 0.16; scale height sigma^2/(2piG Sigma) = 7 kpc
+  isotherm sigma=163.0: Phi(1.1kpc)-Phi(0) ~ 2081 (km/s)^2 -> rho(0)/rho(1.1)-1 = 0.08; scale height sigma^2/(2piG Sigma) = 14 kpc
