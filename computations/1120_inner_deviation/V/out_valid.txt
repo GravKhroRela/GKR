@@ -1,0 +1,60 @@
+fine=1.0 Plummer M=5e10 a=3: grid 290x160, it=38, last res 2.1e-07, dq 8.5e-09, 9s
+   r=  0.25  g_b num/an=0.9999  g_b/a0=  0.564  delta_exact-alg = -0.0007 dex
+   r=  0.55  g_b num/an=1.0000  g_b/a0=  1.193  delta_exact-alg = -0.0001 dex
+   r=  0.95  g_b num/an=1.0001  g_b/a0=  1.877  delta_exact-alg = +0.0000 dex
+   r=  1.95  g_b num/an=1.0004  g_b/a0=  2.622  delta_exact-alg = +0.0000 dex
+   r=  2.95  g_b num/an=1.0006  g_b/a0=  2.440  delta_exact-alg = +0.0000 dex
+   r=  5.95  g_b num/an=1.0008  g_b/a0=  1.239  delta_exact-alg = +0.0000 dex
+   r=  8.95  g_b num/an=1.0007  g_b/a0=  0.656  delta_exact-alg = +0.0000 dex
+   r= 14.95  g_b num/an=1.0005  g_b/a0=  0.260  delta_exact-alg = +0.0000 dex
+   r= 23.95  g_b num/an=0.9999  g_b/a0=  0.105  delta_exact-alg = +0.0000 dex
+fine=1.0 Plummer M=2e9 a=3 (deep): grid 290x160, it=17, last res 1.2e-07, dq 1.0e-08, 4s
+   r=  0.25  g_b num/an=0.9999  g_b/a0=  0.023  delta_exact-alg = -0.0012 dex
+   r=  0.55  g_b num/an=1.0000  g_b/a0=  0.048  delta_exact-alg = -0.0002 dex
+   r=  0.95  g_b num/an=1.0001  g_b/a0=  0.075  delta_exact-alg = +0.0000 dex
+   r=  1.95  g_b num/an=1.0004  g_b/a0=  0.105  delta_exact-alg = +0.0000 dex
+   r=  2.95  g_b num/an=1.0006  g_b/a0=  0.098  delta_exact-alg = +0.0000 dex
+   r=  5.95  g_b num/an=1.0008  g_b/a0=  0.050  delta_exact-alg = -0.0000 dex
+   r=  8.95  g_b num/an=1.0007  g_b/a0=  0.026  delta_exact-alg = -0.0000 dex
+   r= 14.95  g_b num/an=1.0005  g_b/a0=  0.010  delta_exact-alg = -0.0000 dex
+   r= 23.95  g_b num/an=0.9999  g_b/a0=  0.004  delta_exact-alg = -0.0000 dex
+fine=1.0 Hernquist M=5e10 a=1: grid 290x160, it=150, last res 1.3e+02, dq 4.5e-03, 35s
+   r=  0.25  g_b num/an=1.0518  g_b/a0= 41.443  delta_exact-alg = -0.0000 dex
+   r=  0.55  g_b num/an=1.0233  g_b/a0= 26.223  delta_exact-alg = +0.0000 dex
+   r=  0.95  g_b num/an=1.0151  g_b/a0= 16.436  delta_exact-alg = +0.0000 dex
+   r=  1.95  g_b num/an=1.0100  g_b/a0=  7.145  delta_exact-alg = +0.0001 dex
+   r=  2.95  g_b num/an=1.0086  g_b/a0=  3.980  delta_exact-alg = +0.0002 dex
+   r=  5.95  g_b num/an=1.0075  g_b/a0=  1.284  delta_exact-alg = +0.0002 dex
+   r=  8.95  g_b num/an=1.0071  g_b/a0=  0.626  delta_exact-alg = +0.0002 dex
+   r= 14.95  g_b num/an=1.0067  g_b/a0=  0.244  delta_exact-alg = +0.0001 dex
+   r= 23.95  g_b num/an=1.0059  g_b/a0=  0.099  delta_exact-alg = +0.0001 dex
+fine=1.5 Plummer M=5e10 a=3: grid 435x240, it=36, last res 2.8e-07, dq 9.9e-09, 28s
+   r=  0.30  g_b num/an=1.0000  g_b/a0=  0.674  delta_exact-alg = -0.0002 dex
+   r=  0.57  g_b num/an=1.0000  g_b/a0=  1.226  delta_exact-alg = -0.0000 dex
+   r=  1.03  g_b num/an=1.0001  g_b/a0=  1.992  delta_exact-alg = +0.0000 dex
+   r=  1.97  g_b num/an=1.0003  g_b/a0=  2.624  delta_exact-alg = +0.0000 dex
+   r=  2.97  g_b num/an=1.0004  g_b/a0=  2.433  delta_exact-alg = +0.0000 dex
+   r=  5.97  g_b num/an=1.0004  g_b/a0=  1.234  delta_exact-alg = +0.0000 dex
+   r=  8.97  g_b num/an=1.0004  g_b/a0=  0.653  delta_exact-alg = +0.0000 dex
+   r= 14.97  g_b num/an=1.0003  g_b/a0=  0.259  delta_exact-alg = +0.0000 dex
+   r= 23.97  g_b num/an=1.0000  g_b/a0=  0.105  delta_exact-alg = +0.0000 dex
+fine=1.5 Plummer M=2e9 a=3 (deep): grid 435x240, it=18, last res 7.1e-08, dq 8.4e-09, 13s
+   r=  0.30  g_b num/an=1.0000  g_b/a0=  0.027  delta_exact-alg = -0.0004 dex
+   r=  0.57  g_b num/an=1.0000  g_b/a0=  0.049  delta_exact-alg = -0.0001 dex
+   r=  1.03  g_b num/an=1.0001  g_b/a0=  0.080  delta_exact-alg = +0.0000 dex
+   r=  1.97  g_b num/an=1.0003  g_b/a0=  0.105  delta_exact-alg = +0.0000 dex
+   r=  2.97  g_b num/an=1.0004  g_b/a0=  0.097  delta_exact-alg = +0.0000 dex
+   r=  5.97  g_b num/an=1.0004  g_b/a0=  0.049  delta_exact-alg = -0.0000 dex
+   r=  8.97  g_b num/an=1.0004  g_b/a0=  0.026  delta_exact-alg = -0.0000 dex
+   r= 14.97  g_b num/an=1.0003  g_b/a0=  0.010  delta_exact-alg = -0.0000 dex
+   r= 23.97  g_b num/an=1.0000  g_b/a0=  0.004  delta_exact-alg = -0.0000 dex
+fine=1.5 Hernquist M=5e10 a=1: grid 435x240, it=150, last res 5.9e+02, dq 2.9e-01, 103s
+   r=  0.30  g_b num/an=1.0246  g_b/a0= 37.324  delta_exact-alg = -0.0000 dex
+   r=  0.57  g_b num/an=1.0144  g_b/a0= 25.444  delta_exact-alg = +0.0000 dex
+   r=  1.03  g_b num/an=1.0101  g_b/a0= 15.041  delta_exact-alg = +0.0000 dex
+   r=  1.97  g_b num/an=1.0079  g_b/a0=  7.051  delta_exact-alg = +0.0001 dex
+   r=  2.97  g_b num/an=1.0073  g_b/a0=  3.941  delta_exact-alg = +0.0001 dex
+   r=  5.97  g_b num/an=1.0067  g_b/a0=  1.277  delta_exact-alg = +0.0001 dex
+   r=  8.97  g_b num/an=1.0065  g_b/a0=  0.624  delta_exact-alg = +0.0001 dex
+   r= 14.97  g_b num/an=1.0063  g_b/a0=  0.243  delta_exact-alg = +0.0001 dex
+   r= 23.97  g_b num/an=1.0060  g_b/a0=  0.099  delta_exact-alg = +0.0001 dex

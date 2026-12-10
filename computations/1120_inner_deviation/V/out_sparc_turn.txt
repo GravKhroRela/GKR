@@ -1,0 +1,9 @@
+Ud=0.5 gas x1 all      : N_in= 750 N_out=1938 | obs <d>_in=-0.035+-0.006 <d>_out=-0.003+-0.003 in-out=-0.033 | pred(A) in=-0.061 out=-0.008 in-out=-0.053 | median obs in-out=-0.019
+Ud=0.5 gas x1 no bulge : N_in= 623 N_out= 986 | obs <d>_in=-0.027+-0.007 <d>_out=-0.016+-0.004 in-out=-0.010 | pred(A) in=-0.071 out=-0.011 in-out=-0.060 | median obs in-out=-0.003
+Ud=0.5 gas x1 bulge    : N_in= 127 N_out= 952 | obs <d>_in=-0.077+-0.017 <d>_out=+0.012+-0.003 in-out=-0.089 | pred(A) in=-0.011 out=-0.004 in-out=-0.006 | median obs in-out=-0.050
+Ud=0.5 gas x0 all      : N_in= 750 N_out=1938 | obs <d>_in=-0.035+-0.006 <d>_out=-0.003+-0.003 in-out=-0.033 | pred(A) in=-0.032 out=-0.004 in-out=-0.028 | median obs in-out=-0.019
+Ud=0.5 gas x0 no bulge : N_in= 623 N_out= 986 | obs <d>_in=-0.027+-0.007 <d>_out=-0.016+-0.004 in-out=-0.010 | pred(A) in=-0.037 out=-0.004 in-out=-0.033 | median obs in-out=-0.003
+Ud=0.5 gas x0 bulge    : N_in= 127 N_out= 952 | obs <d>_in=-0.077+-0.017 <d>_out=+0.012+-0.003 in-out=-0.089 | pred(A) in=-0.009 out=-0.004 in-out=-0.005 | median obs in-out=-0.050
+Ud=0.6 gas x1 all      : N_in= 750 N_out=1938 | obs <d>_in=-0.073+-0.006 <d>_out=-0.034+-0.003 in-out=-0.039 | pred(A) in=-0.057 out=-0.008 in-out=-0.049 | median obs in-out=-0.027
+Ud=0.6 gas x1 no bulge : N_in= 623 N_out= 986 | obs <d>_in=-0.067+-0.007 <d>_out=-0.049+-0.004 in-out=-0.019 | pred(A) in=-0.066 out=-0.010 in-out=-0.056 | median obs in-out=-0.012
+Ud=0.6 gas x1 bulge    : N_in= 127 N_out= 952 | obs <d>_in=-0.100+-0.017 <d>_out=-0.019+-0.003 in-out=-0.081 | pred(A) in=-0.011 out=-0.005 in-out=-0.007 | median obs in-out=-0.042

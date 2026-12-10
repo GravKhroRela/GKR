@@ -1,0 +1,4 @@
+# 1120 — Inner deviation of spirals from the local law: non-locality vs trapped heat
+
+The GKR law is a field equation (AQUAL-like: div[V'(|q|) q_hat] = div g_b, q irrotational), not a pointwise formula. In a thin disc midplane g_R = nu(|W0|) g_bR with |W0| = sqrt(g_bR^2 + (2 pi G Sigma_d)^2), so inner parts fall below the algebraic relation (-0.013 dex with a bulge to ~-0.1 dex for LSB discs; +0.003-0.005 dex beyond 4-6 R_d). Exact axisymmetric solver validated on spheres (<1e-3 dex). SPARC split (rising vs flat parts, fixed M/L): -0.033 ± 0.007 dex observed vs -0.028 to -0.053 predicted; distribution between bulge/bulgeless galaxies not reproduced (open).
+Author's trapped-heat hypothesis: heat-flux push changes g_obs by <= 0.001-0.005 dex in the allowed mass window (wrong sign in HSB centres): rejected.

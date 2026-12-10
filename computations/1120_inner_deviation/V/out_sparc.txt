@@ -1,0 +1,29 @@
+SPARC Q<=2, Inc>=30: 149 galaxies, 3152 points
+
+vertical residual to the algebraic law at fixed Upsilon; inner = R < 2 R_d, outer = R >= 2 R_d; err(V)/V<0.1
+  Ud=0.4 Ub=0.7 gas x1 c_curl=0.7                            N_gal=106 | inner-outer per galaxy: obs median +0.005 (mean +0.014+-0.012)  pred(A) median -0.046 (mean -0.050) | obs-pred median +0.044 (mean +0.064) | slope obs~pred -1.24, r=-0.42 | inner-pts rms 0.157 -> 0.177
+  Ud=0.4 Ub=0.7 gas x0 c_curl=0.7                            N_gal=106 | inner-outer per galaxy: obs median +0.005 (mean +0.014+-0.012)  pred(A) median -0.032 (mean -0.032) | obs-pred median +0.017 (mean +0.045) | slope obs~pred -1.88, r=-0.35 | inner-pts rms 0.157 -> 0.167
+  Ud=0.5 Ub=0.7 gas x1 c_curl=0.7                            N_gal=106 | inner-outer per galaxy: obs median +0.008 (mean +0.001+-0.012)  pred(A) median -0.043 (mean -0.047) | obs-pred median +0.024 (mean +0.048) | slope obs~pred -1.13, r=-0.36 | inner-pts rms 0.153 -> 0.169
+  Ud=0.5 Ub=0.7 gas x0 c_curl=0.7                            N_gal=106 | inner-outer per galaxy: obs median +0.008 (mean +0.001+-0.012)  pred(A) median -0.032 (mean -0.031) | obs-pred median +0.021 (mean +0.033) | slope obs~pred -1.62, r=-0.30 | inner-pts rms 0.153 -> 0.160
+  Ud=0.6 Ub=0.7 gas x1 c_curl=0.7                            N_gal=106 | inner-outer per galaxy: obs median -0.005 (mean -0.008+-0.011)  pred(A) median -0.040 (mean -0.044) | obs-pred median +0.025 (mean +0.036) | slope obs~pred -1.03, r=-0.32 | inner-pts rms 0.152 -> 0.165
+  Ud=0.6 Ub=0.7 gas x0 c_curl=0.7                            N_gal=106 | inner-outer per galaxy: obs median -0.005 (mean -0.008+-0.011)  pred(A) median -0.031 (mean -0.031) | obs-pred median +0.022 (mean +0.023) | slope obs~pred -1.40, r=-0.26 | inner-pts rms 0.152 -> 0.158
+
+-- subsamples (Ud=0.5, gas x1, c_curl=0.7)
+  no bulge                                                   N_gal= 81 | inner-outer per galaxy: obs median +0.015 (mean +0.014+-0.014)  pred(A) median -0.055 (mean -0.059) | obs-pred median +0.058 (mean +0.073) | slope obs~pred -1.13, r=-0.32 | inner-pts rms 0.170 -> 0.188
+  with bulge                                                 N_gal= 25 | inner-outer per galaxy: obs median -0.043 (mean -0.039+-0.019)  pred(A) median -0.005 (mean -0.006) | obs-pred median -0.045 (mean -0.034) | slope obs~pred -6.78, r=-0.51 | inner-pts rms 0.134 -> 0.137
+  HSB SB0>200 L/pc2                                          N_gal= 75 | inner-outer per galaxy: obs median -0.017 (mean -0.010+-0.012)  pred(A) median -0.036 (mean -0.037) | obs-pred median +0.018 (mean +0.027) | slope obs~pred -0.89, r=-0.25 | inner-pts rms 0.148 -> 0.159
+  LSB SB0<100 L/pc2                                          N_gal= 13 | inner-outer per galaxy: obs median +0.085 (mean +0.021+-0.055)  pred(A) median -0.086 (mean -0.086) | obs-pred median +0.086 (mean +0.107) | slope obs~pred -2.06, r=-0.59 | inner-pts rms 0.211 -> 0.250
+  T<=4 (Sa-Sbc)                                              N_gal= 35 | inner-outer per galaxy: obs median -0.016 (mean -0.017+-0.016)  pred(A) median -0.008 (mean -0.014) | obs-pred median +0.016 (mean -0.003) | slope obs~pred -1.95, r=-0.36 | inner-pts rms 0.131 -> 0.135
+  T 5-7 (Sc-Sd)                                              N_gal= 41 | inner-outer per galaxy: obs median -0.017 (mean -0.001+-0.020)  pred(A) median -0.047 (mean -0.049) | obs-pred median +0.028 (mean +0.048) | slope obs~pred -1.33, r=-0.28 | inner-pts rms 0.156 -> 0.172
+  T>=8 (Sdm-BCD)                                             N_gal= 30 | inner-outer per galaxy: obs median +0.017 (mean +0.027+-0.024)  pred(A) median -0.073 (mean -0.082) | obs-pred median +0.068 (mean +0.108) | slope obs~pred -1.57, r=-0.47 | inner-pts rms 0.209 -> 0.237
+  f_gas<0.3                                                  N_gal= 45 | inner-outer per galaxy: obs median -0.017 (mean -0.004+-0.014)  pred(A) median -0.015 (mean -0.022) | obs-pred median -0.001 (mean +0.018) | slope obs~pred -1.26, r=-0.28 | inner-pts rms 0.116 -> 0.118
+  f_gas>0.6                                                  N_gal= 29 | inner-outer per galaxy: obs median -0.028 (mean -0.001+-0.027)  pred(A) median -0.073 (mean -0.083) | obs-pred median +0.047 (mean +0.082) | slope obs~pred -1.86, r=-0.51 | inner-pts rms 0.217 -> 0.242
+
+-- c_curl bracket (Ud=0.5, gas x1): 0.6 and 0.75
+  c_curl=0.6                                                 N_gal=106 | inner-outer per galaxy: obs median +0.008 (mean +0.001+-0.012)  pred(A) median -0.036 (mean -0.040) | obs-pred median +0.021 (mean +0.042) | slope obs~pred -1.31, r=-0.36 | inner-pts rms 0.153 -> 0.166
+  c_curl=0.75                                                N_gal=106 | inner-outer per galaxy: obs median +0.008 (mean +0.001+-0.012)  pred(A) median -0.046 (mean -0.050) | obs-pred median +0.028 (mean +0.052) | slope obs~pred -1.05, r=-0.36 | inner-pts rms 0.153 -> 0.171
+
+-- per-galaxy (inner-outer) residual after removing (A): Spearman correlations
+   vs Hubble T     : obs rho=+0.10 (p=0.33) ; after (A) rho=+0.30 (p=0.0019)
+   vs gas fraction : obs rho=+0.06 (p=0.58) ; after (A) rho=+0.23 (p=0.016)
+   vs log SB0      : obs rho=-0.10 (p=0.32) ; after (A) rho=-0.21 (p=0.033)
