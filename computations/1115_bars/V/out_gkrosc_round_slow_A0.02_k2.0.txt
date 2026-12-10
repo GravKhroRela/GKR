@@ -1,0 +1,5 @@
+GKR oscillators [round] sched=slow A=0.02 N=20000 M(1-12kpc)=4.84e+10 kfac=2.0
+  t 0.3-0.6  Om_p 40.9->39.5: torque(P/Om) 5.34e+11 -> dOm/dt -9.4 km/s/kpc/Gyr ; rms xi 0.26 kpc
+  t 0.6-0.9  Om_p 39.5->38.2: torque(P/Om) 5.09e+11 -> dOm/dt -9.0 km/s/kpc/Gyr ; rms xi 0.32 kpc
+  t 0.9-1.2  Om_p 38.2->36.9: torque(P/Om) 6.42e+11 -> dOm/dt -11.3 km/s/kpc/Gyr ; rms xi 0.36 kpc
+  t 1.2-1.5  Om_p 36.9->35.5: torque(P/Om) 1.02e+12 -> dOm/dt -17.9 km/s/kpc/Gyr ; rms xi 0.42 kpc

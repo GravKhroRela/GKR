@@ -1,0 +1,5 @@
+halo=gkr sched=const A=0.02 N=400000 Mhalo(<40.0)=2.824e+11 I_bar=5.80e+10 runtime 257s
+  t 0.3-0.6 Gyr  Om_p 35.5->35.5: torque on halo 1.97e+11 Msun(km/s)^2 -> dOm_p/dt = -3.47 km/s/kpc/Gyr
+  t 0.6-0.9 Gyr  Om_p 35.5->35.5: torque on halo 1.72e+11 Msun(km/s)^2 -> dOm_p/dt = -3.03 km/s/kpc/Gyr
+  t 0.9-1.2 Gyr  Om_p 35.5->35.5: torque on halo 9.46e+10 Msun(km/s)^2 -> dOm_p/dt = -1.67 km/s/kpc/Gyr
+  t 1.2-1.5 Gyr  Om_p 35.5->35.5: torque on halo 4.72e+10 Msun(km/s)^2 -> dOm_p/dt = -0.83 km/s/kpc/Gyr

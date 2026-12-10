@@ -1,0 +1,4 @@
+osc Md=2e+09 N=40000 A=0.02 GAM=0.0 seed=1: R_CR=4.80 V=72.3 Om_end=15.07 I_bar=2.22e+09 M=1.39e+10 (20s)
+  t 0.5-1.0 Gyr, Om 15.9->15.5: T = 3.20e+10 (round 1.65e+10, layer 1.55e+10)  eta = T/(I Om^2) = 0.0584  dOm/dt = -14.73 km/s/kpc/Gyr
+  t 1.0-1.5 Gyr, Om 15.5->15.1: T = 2.27e+10 (round 1.85e+10, layer 4.23e+09)  eta = T/(I Om^2) = 0.0437  dOm/dt = -10.44 km/s/kpc/Gyr
+  t 0.5-1.5 Gyr, Om 15.9->15.1: T = 2.60e+10 (round 1.73e+10, layer 8.70e+09)  eta = T/(I Om^2) = 0.0488  dOm/dt = -11.97 km/s/kpc/Gyr

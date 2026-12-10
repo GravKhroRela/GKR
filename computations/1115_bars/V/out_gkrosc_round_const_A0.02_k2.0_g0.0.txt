@@ -1,0 +1,5 @@
+GKR oscillators [round] sched=const A=0.02 N=60000 M(1-12kpc)=4.84e+10 kfac=2.0 damping=0.0 (torque = bar work rate / Omega_p)
+  t 0.3-0.6  Om_p 35.5->35.5: torque(P/Om) 3.90e+11 -> dOm/dt -6.9 km/s/kpc/Gyr ; rms xi 0.34 kpc
+  t 0.6-0.9  Om_p 35.5->35.5: torque(P/Om) 3.71e+11 -> dOm/dt -6.5 km/s/kpc/Gyr ; rms xi 0.36 kpc
+  t 0.9-1.2  Om_p 35.5->35.5: torque(P/Om) 2.54e+11 -> dOm/dt -4.5 km/s/kpc/Gyr ; rms xi 0.38 kpc
+  t 1.2-1.5  Om_p 35.5->35.5: torque(P/Om) 3.35e+11 -> dOm/dt -5.9 km/s/kpc/Gyr ; rms xi 0.41 kpc

@@ -1,0 +1,4 @@
+osc E (Rd 2.4, Sthin 33, bulge 1.5e10) N=40000 A=0.01 GAM=0.0 seed=1: R_CR=6.60 V=226.8 Om_end=34.37 I_bar=2.84e+10 M=6.19e+10 (20s)
+  t 0.5-1.0 Gyr, Om 39.2->36.6: T = 4.13e+11 (round 3.03e+11, layer 1.10e+11)  eta = T/(I Om^2) = 0.0101  dOm/dt = -14.86 km/s/kpc/Gyr
+  t 1.0-1.5 Gyr, Om 36.6->34.4: T = 5.11e+11 (round 3.93e+11, layer 1.19e+11)  eta = T/(I Om^2) = 0.0143  dOm/dt = -18.39 km/s/kpc/Gyr
+  t 0.5-1.5 Gyr, Om 39.2->34.4: T = 4.29e+11 (round 3.19e+11, layer 1.10e+11)  eta = T/(I Om^2) = 0.0112  dOm/dt = -15.44 km/s/kpc/Gyr

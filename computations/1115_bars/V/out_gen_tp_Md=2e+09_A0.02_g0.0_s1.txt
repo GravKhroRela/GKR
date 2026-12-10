@@ -1,0 +1,4 @@
+tp Md=2e+09 N=40000 A=0.02 GAM=0.0 seed=1: R_CR=4.80 V=72.3 Om_end=15.07 I_bar=2.22e+09 M=3.86e+10 (26s)
+  t 0.5-1.0 Gyr, Om 15.9->15.5: T = 5.85e+09  eta = T/(I Om^2) = 0.0107  dOm/dt = -2.69 km/s/kpc/Gyr
+  t 1.0-1.5 Gyr, Om 15.5->15.1: T = 5.79e+09  eta = T/(I Om^2) = 0.0112  dOm/dt = -2.66 km/s/kpc/Gyr
+  t 0.5-1.5 Gyr, Om 15.9->15.1: T = 5.55e+09  eta = T/(I Om^2) = 0.0104  dOm/dt = -2.55 km/s/kpc/Gyr

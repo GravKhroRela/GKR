@@ -1,0 +1,54 @@
+Model E: local frequencies vs 2 Omega_p = 71 km/s/kpc
+   r   Omega  w_par  w_perp (round) | sheet k=2/R: s_par s_perp | V''  V'/q  | Phi2 (A=0.02)
+   1.0  194.2  180.5   92.4           |  142.6   73.0       |  7.07  1.85 | -2764.7
+   2.0  100.2  123.3   63.0           |  110.3   56.3       |  7.17  1.87 | -2456.1
+   3.0   70.2  100.9   50.8           |   91.7   46.1       |  7.76  1.96 | -1740.9
+   4.0   54.7   85.6   43.0           |   74.8   37.6       |  7.84  1.98 | -1211.8
+   5.0   44.7   72.1   36.6           |   60.1   30.5       |  7.38  1.90 |  -860.0
+   6.0   37.7   60.3   31.2           |   47.8   24.8       |  6.62  1.78 |  -626.4
+   7.0   32.4   50.5   26.8           |   38.0   20.2       |  5.79  1.63 |  -468.1
+   8.0   28.3   42.5   23.1           |   30.5   16.6       |  5.01  1.48 |  -357.9
+   9.0   25.0   36.0   20.0           |   24.6   13.7       |  4.33  1.34 |  -279.3
+  10.0   22.4   30.8   17.5           |   20.1   11.4       |  3.76  1.21 |  -221.9
+  11.0   20.2   26.5   15.4           |   16.7    9.7       |  3.29  1.10 |  -179.0
+  12.0   18.3   23.2   13.6           |   14.0    8.2       |  2.90  1.01 |  -146.5
+
+A = 0.02: K = 524 (km/s)^2, I_bar = 5.80e+10 Msun kpc^2, L_bar = 2.06e+12
+  BASE (Rd 2.6, bulge 1e10)      [round] T_round=1.25e+13 (par@3.41:7.0e+11, perp@1.32:1.2e+13) | T_sheet k=2,3,4/R: 6.3e+11, 9.9e+12, 7.2e+12 (par@3.30) | dOm/dt round -220.9, sheet -11.2/-174.2/-126.4, total(k=2) -232.1 km/s/kpc/Gyr
+  BASE (Rd 2.6, bulge 1e10)      [sph  ] T_round=1.09e+13 (par@4.42:2.6e+11, perp@1.76:1.1e+13) | T_sheet k=2,3,4/R: 6.3e+11, 9.9e+12, 7.2e+12 (par@3.30) | dOm/dt round -191.8, sheet -11.2/-174.2/-126.4, total(k=2) -203.0 km/s/kpc/Gyr
+  D (McKee, Rd 2.0, bulge 1.5e10 [round] T_round=2.80e+13 (par@6.39:1.2e+11, perp@1.75:2.8e+13) | T_sheet k=2,3,4/R: 1.8e+13, 4.6e+12, 1.7e+12 (par@4.98, perp@1.38) | dOm/dt round -494.7, sheet -316.4/-81.6/-30.5, total(k=2) -811.1 km/s/kpc/Gyr
+  D (McKee, Rd 2.0, bulge 1.5e10 [sph  ] T_round=4.59e+12 (par@6.86:6.7e+10, perp@2.91:4.5e+12) | T_sheet k=2,3,4/R: 1.8e+13, 4.6e+12, 1.7e+12 (par@4.98, perp@1.38) | dOm/dt round -81.0, sheet -316.4/-81.6/-30.5, total(k=2) -397.4 km/s/kpc/Gyr
+  E (Rd 2.4, Sthin 33, bulge 1.5 [round] T_round=1.43e+13 (par@5.08:2.8e+11, perp@1.60:1.4e+13) | T_sheet k=2,3,4/R: 9.0e+12, 8.3e+12, 4.0e+12 (par@4.25, perp@1.08) | dOm/dt round -252.3, sheet -158.1/-145.8/-70.4, total(k=2) -410.4 km/s/kpc/Gyr
+  E (Rd 2.4, Sthin 33, bulge 1.5 [sph  ] T_round=7.91e+12 (par@5.87:1.1e+11, perp@2.29:7.8e+12) | T_sheet k=2,3,4/R: 9.0e+12, 8.3e+12, 4.0e+12 (par@4.25, perp@1.08) | dOm/dt round -139.5, sheet -158.1/-145.8/-70.4, total(k=2) -297.6 km/s/kpc/Gyr
+  F (Rd 2.2, bulge 2e10)         [round] T_round=1.13e+13 (par@5.90:1.6e+11, perp@2.15:1.1e+13) | T_sheet k=2,3,4/R: 1.0e+13, 5.6e+12, 2.6e+12 (par@4.57, perp@1.26) | dOm/dt round -199.5, sheet -181.6/-99.4/-45.7, total(k=2) -381.2 km/s/kpc/Gyr
+  F (Rd 2.2, bulge 2e10)         [sph  ] T_round=4.70e+12 (par@6.41:8.4e+10, perp@2.84:4.6e+12) | T_sheet k=2,3,4/R: 1.0e+13, 5.6e+12, 2.6e+12 (par@4.57, perp@1.26) | dOm/dt round -83.0, sheet -181.6/-99.4/-45.7, total(k=2) -264.6 km/s/kpc/Gyr
+
+A = 0.01: K = 262 (km/s)^2, I_bar = 2.90e+10 Msun kpc^2, L_bar = 1.03e+12
+  BASE (Rd 2.6, bulge 1e10)      [round] T_round=3.13e+12 (par@3.41:1.7e+11, perp@1.32:3.0e+12) | T_sheet k=2,3,4/R: 1.6e+11, 2.5e+12, 1.8e+12 (par@3.30) | dOm/dt round -110.5, sheet -5.6/-87.1/-63.2, total(k=2) -116.1 km/s/kpc/Gyr
+  BASE (Rd 2.6, bulge 1e10)      [sph  ] T_round=2.72e+12 (par@4.42:6.5e+10, perp@1.76:2.7e+12) | T_sheet k=2,3,4/R: 1.6e+11, 2.5e+12, 1.8e+12 (par@3.30) | dOm/dt round -95.9, sheet -5.6/-87.1/-63.2, total(k=2) -101.5 km/s/kpc/Gyr
+  D (McKee, Rd 2.0, bulge 1.5e10 [round] T_round=7.01e+12 (par@6.39:3.1e+10, perp@1.75:7.0e+12) | T_sheet k=2,3,4/R: 4.5e+12, 1.2e+12, 4.3e+11 (par@4.98, perp@1.38) | dOm/dt round -247.4, sheet -158.2/-40.8/-15.2, total(k=2) -405.5 km/s/kpc/Gyr
+  D (McKee, Rd 2.0, bulge 1.5e10 [sph  ] T_round=1.15e+12 (par@6.86:1.7e+10, perp@2.91:1.1e+12) | T_sheet k=2,3,4/R: 4.5e+12, 1.2e+12, 4.3e+11 (par@4.98, perp@1.38) | dOm/dt round -40.5, sheet -158.2/-40.8/-15.2, total(k=2) -198.7 km/s/kpc/Gyr
+  E (Rd 2.4, Sthin 33, bulge 1.5 [round] T_round=3.57e+12 (par@5.08:6.9e+10, perp@1.60:3.5e+12) | T_sheet k=2,3,4/R: 2.2e+12, 2.1e+12, 1.0e+12 (par@4.25, perp@1.08) | dOm/dt round -126.1, sheet -79.1/-72.9/-35.2, total(k=2) -205.2 km/s/kpc/Gyr
+  E (Rd 2.4, Sthin 33, bulge 1.5 [sph  ] T_round=1.98e+12 (par@5.87:2.8e+10, perp@2.29:1.9e+12) | T_sheet k=2,3,4/R: 2.2e+12, 2.1e+12, 1.0e+12 (par@4.25, perp@1.08) | dOm/dt round -69.7, sheet -79.1/-72.9/-35.2, total(k=2) -148.8 km/s/kpc/Gyr
+  F (Rd 2.2, bulge 2e10)         [round] T_round=2.83e+12 (par@5.90:4.1e+10, perp@2.15:2.8e+12) | T_sheet k=2,3,4/R: 2.6e+12, 1.4e+12, 6.5e+11 (par@4.57, perp@1.26) | dOm/dt round -99.8, sheet -90.8/-49.7/-22.9, total(k=2) -190.6 km/s/kpc/Gyr
+  F (Rd 2.2, bulge 2e10)         [sph  ] T_round=1.18e+12 (par@6.41:2.1e+10, perp@2.84:1.2e+12) | T_sheet k=2,3,4/R: 2.6e+12, 1.4e+12, 6.5e+11 (par@4.57, perp@1.26) | dOm/dt round -41.5, sheet -90.8/-49.7/-22.9, total(k=2) -132.3 km/s/kpc/Gyr
+
+A = 0.03: K = 787 (km/s)^2, I_bar = 8.69e+10 Msun kpc^2, L_bar = 3.09e+12
+  BASE (Rd 2.6, bulge 1e10)      [round] T_round=2.82e+13 (par@3.41:1.6e+12, perp@1.32:2.7e+13) | T_sheet k=2,3,4/R: 1.4e+12, 2.2e+13, 1.6e+13 (par@3.30) | dOm/dt round -331.4, sheet -16.8/-261.3/-189.6, total(k=2) -348.2 km/s/kpc/Gyr
+  BASE (Rd 2.6, bulge 1e10)      [sph  ] T_round=2.45e+13 (par@4.42:5.8e+11, perp@1.76:2.4e+13) | T_sheet k=2,3,4/R: 1.4e+12, 2.2e+13, 1.6e+13 (par@3.30) | dOm/dt round -287.8, sheet -16.8/-261.3/-189.6, total(k=2) -304.5 km/s/kpc/Gyr
+  D (McKee, Rd 2.0, bulge 1.5e10 [round] T_round=6.31e+13 (par@6.39:2.8e+11, perp@1.75:6.3e+13) | T_sheet k=2,3,4/R: 4.0e+13, 1.0e+13, 3.9e+12 (par@4.98, perp@1.38) | dOm/dt round -742.1, sheet -474.5/-122.4/-45.7, total(k=2) -1216.6 km/s/kpc/Gyr
+  D (McKee, Rd 2.0, bulge 1.5e10 [sph  ] T_round=1.03e+13 (par@6.86:1.5e+11, perp@2.91:1.0e+13) | T_sheet k=2,3,4/R: 4.0e+13, 1.0e+13, 3.9e+12 (par@4.98, perp@1.38) | dOm/dt round -121.6, sheet -474.5/-122.4/-45.7, total(k=2) -596.1 km/s/kpc/Gyr
+  E (Rd 2.4, Sthin 33, bulge 1.5 [round] T_round=3.22e+13 (par@5.08:6.2e+11, perp@1.60:3.2e+13) | T_sheet k=2,3,4/R: 2.0e+13, 1.9e+13, 9.0e+12 (par@4.25, perp@1.08) | dOm/dt round -378.4, sheet -237.2/-218.8/-105.6, total(k=2) -615.5 km/s/kpc/Gyr
+  E (Rd 2.4, Sthin 33, bulge 1.5 [sph  ] T_round=1.78e+13 (par@5.87:2.5e+11, perp@2.29:1.8e+13) | T_sheet k=2,3,4/R: 2.0e+13, 1.9e+13, 9.0e+12 (par@4.25, perp@1.08) | dOm/dt round -209.2, sheet -237.2/-218.8/-105.6, total(k=2) -446.4 km/s/kpc/Gyr
+  F (Rd 2.2, bulge 2e10)         [round] T_round=2.54e+13 (par@5.90:3.7e+11, perp@2.15:2.5e+13) | T_sheet k=2,3,4/R: 2.3e+13, 1.3e+13, 5.8e+12 (par@4.57, perp@1.26) | dOm/dt round -299.3, sheet -272.5/-149.1/-68.6, total(k=2) -571.8 km/s/kpc/Gyr
+  F (Rd 2.2, bulge 2e10)         [sph  ] T_round=1.06e+13 (par@6.41:1.9e+11, perp@2.84:1.0e+13) | T_sheet k=2,3,4/R: 2.3e+13, 1.3e+13, 5.8e+12 (par@4.57, perp@1.26) | dOm/dt round -124.5, sheet -272.5/-149.1/-68.6, total(k=2) -397.0 km/s/kpc/Gyr
+
+Model E, A=0.02: torque vs Omega_p (round sph-density bracket), sheet k=2/R
+  Om_p= 80.0: T_round 7.56e+06 (sph 3.81e+11), T_sheet 0.00e+00  res: [('par', np.float64(1.24))] []
+  Om_p= 70.0: T_round 5.64e+10 (sph 2.04e+11), T_sheet 1.92e+10  res: [('par', np.float64(1.57))] [('par', np.float64(1.05))]
+  Om_p= 60.0: T_round 2.94e+11 (sph 2.42e+11), T_sheet 8.77e+10  res: [('par', np.float64(2.12))] [('par', np.float64(1.58))]
+  Om_p= 50.0: T_round 5.81e+11 (sph 1.82e+13), T_sheet 4.45e+11  res: [('par', np.float64(3.06))] [('par', np.float64(2.54))]
+  Om_p= 45.0: T_round 1.08e+13 (sph 8.77e+12), T_sheet 4.26e+11  res: [('par', np.float64(3.69)), ('perp', np.float64(1.06))] [('par', np.float64(3.1))]
+  Om_p= 40.0: T_round 1.31e+13 (sph 9.41e+12), T_sheet 3.69e+11  res: [('par', np.float64(4.39)), ('perp', np.float64(1.3))] [('par', np.float64(3.69))]
+  Om_p= 35.5: T_round 1.43e+13 (sph 7.91e+12), T_sheet 8.96e+12  res: [('par', np.float64(5.08)), ('perp', np.float64(1.6))] [('par', np.float64(4.25)), ('perp', np.float64(1.08))]
+  Om_p= 30.0: T_round 1.33e+13 (sph 4.88e+12), T_sheet 1.26e+13  res: [('par', np.float64(6.03)), ('perp', np.float64(2.2))] [('par', np.float64(5.01)), ('perp', np.float64(1.7))]

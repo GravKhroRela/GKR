@@ -1,0 +1,56 @@
+osc Md=2e+09 N=40000 A=0.02 GAM=0.0 seed=1: R_CR=4.80 V=72.3 Om_end=15.07 I_bar=2.22e+09 M=1.39e+10 (20s)
+  t 0.5-1.0 Gyr, Om 15.9->15.5: T = 3.20e+10 (round 1.65e+10, layer 1.55e+10)  eta = T/(I Om^2) = 0.0584  dOm/dt = -14.73 km/s/kpc/Gyr
+  t 1.0-1.5 Gyr, Om 15.5->15.1: T = 2.27e+10 (round 1.85e+10, layer 4.23e+09)  eta = T/(I Om^2) = 0.0437  dOm/dt = -10.44 km/s/kpc/Gyr
+  t 0.5-1.5 Gyr, Om 15.9->15.1: T = 2.60e+10 (round 1.73e+10, layer 8.70e+09)  eta = T/(I Om^2) = 0.0488  dOm/dt = -11.97 km/s/kpc/Gyr
+tp Md=2e+09 N=40000 A=0.02 GAM=0.0 seed=1: R_CR=4.80 V=72.3 Om_end=15.07 I_bar=2.22e+09 M=3.86e+10 (26s)
+  t 0.5-1.0 Gyr, Om 15.9->15.5: T = 5.85e+09  eta = T/(I Om^2) = 0.0107  dOm/dt = -2.69 km/s/kpc/Gyr
+  t 1.0-1.5 Gyr, Om 15.5->15.1: T = 5.79e+09  eta = T/(I Om^2) = 0.0112  dOm/dt = -2.66 km/s/kpc/Gyr
+  t 0.5-1.5 Gyr, Om 15.9->15.1: T = 5.55e+09  eta = T/(I Om^2) = 0.0104  dOm/dt = -2.55 km/s/kpc/Gyr
+osc Md=5e+09 N=40000 A=0.02 GAM=0.0 seed=1: R_CR=4.80 V=94.8 Om_end=19.75 I_bar=3.82e+09 M=2.12e+10 (20s)
+  t 0.5-1.0 Gyr, Om 21.3->20.5: T = 6.66e+10 (round 2.45e+10, layer 4.21e+10)  eta = T/(I Om^2) = 0.0400  dOm/dt = -17.82 km/s/kpc/Gyr
+  t 1.0-1.5 Gyr, Om 20.5->19.8: T = 6.24e+10 (round 3.12e+10, layer 3.13e+10)  eta = T/(I Om^2) = 0.0404  dOm/dt = -16.71 km/s/kpc/Gyr
+  t 0.5-1.5 Gyr, Om 21.3->19.8: T = 6.22e+10 (round 2.83e+10, layer 3.38e+10)  eta = T/(I Om^2) = 0.0388  dOm/dt = -16.64 km/s/kpc/Gyr
+tp Md=5e+09 N=40000 A=0.02 GAM=0.0 seed=1: R_CR=4.80 V=94.8 Om_end=19.75 I_bar=3.82e+09 M=6.02e+10 (29s)
+  t 0.5-1.0 Gyr, Om 21.3->20.5: T = 1.54e+10  eta = T/(I Om^2) = 0.0093  dOm/dt = -4.13 km/s/kpc/Gyr
+  t 1.0-1.5 Gyr, Om 20.5->19.8: T = 7.63e+09  eta = T/(I Om^2) = 0.0049  dOm/dt = -2.04 km/s/kpc/Gyr
+  t 0.5-1.5 Gyr, Om 21.3->19.8: T = 1.12e+10  eta = T/(I Om^2) = 0.0070  dOm/dt = -2.99 km/s/kpc/Gyr
+osc Md=1e+10 N=40000 A=0.02 GAM=0.0 seed=1: R_CR=4.80 V=117.8 Om_end=24.55 I_bar=5.90e+09 M=2.88e+10 (22s)
+  t 0.5-1.0 Gyr, Om 26.9->25.7: T = 1.22e+11 (round 4.00e+10, layer 8.22e+10)  eta = T/(I Om^2) = 0.0300  dOm/dt = -21.19 km/s/kpc/Gyr
+  t 1.0-1.5 Gyr, Om 25.7->24.5: T = 1.06e+11 (round 2.45e+10, layer 8.14e+10)  eta = T/(I Om^2) = 0.0285  dOm/dt = -18.35 km/s/kpc/Gyr
+  t 0.5-1.5 Gyr, Om 26.9->24.5: T = 1.09e+11 (round 2.92e+10, layer 8.03e+10)  eta = T/(I Om^2) = 0.0281  dOm/dt = -18.97 km/s/kpc/Gyr
+tp Md=1e+10 N=40000 A=0.02 GAM=0.0 seed=1: R_CR=4.80 V=117.8 Om_end=24.55 I_bar=5.90e+09 M=8.39e+10 (28s)
+  t 0.5-1.0 Gyr, Om 26.9->25.7: T = 2.83e+10  eta = T/(I Om^2) = 0.0069  dOm/dt = -4.90 km/s/kpc/Gyr
+  t 1.0-1.5 Gyr, Om 25.7->24.5: T = 3.68e+10  eta = T/(I Om^2) = 0.0099  dOm/dt = -6.39 km/s/kpc/Gyr
+  t 0.5-1.5 Gyr, Om 26.9->24.5: T = 2.81e+10  eta = T/(I Om^2) = 0.0072  dOm/dt = -4.87 km/s/kpc/Gyr
+osc Md=2e+10 N=40000 A=0.02 GAM=0.0 seed=1: R_CR=4.80 V=148.5 Om_end=30.94 I_bar=9.38e+09 M=3.84e+10 (20s)
+  t 0.5-1.0 Gyr, Om 34.8->32.8: T = 2.16e+11 (round 9.85e+10, layer 1.17e+11)  eta = T/(I Om^2) = 0.0202  dOm/dt = -23.53 km/s/kpc/Gyr
+  t 1.0-1.5 Gyr, Om 32.8->30.9: T = 3.36e+11 (round 1.35e+11, layer 2.01e+11)  eta = T/(I Om^2) = 0.0353  dOm/dt = -36.65 km/s/kpc/Gyr
+  t 0.5-1.5 Gyr, Om 34.8->30.9: T = 2.65e+11 (round 1.11e+11, layer 1.54e+11)  eta = T/(I Om^2) = 0.0263  dOm/dt = -28.92 km/s/kpc/Gyr
+tp Md=2e+10 N=40000 A=0.02 GAM=0.0 seed=1: R_CR=4.80 V=148.5 Om_end=30.94 I_bar=9.38e+09 M=1.16e+11 (28s)
+  t 0.5-1.0 Gyr, Om 34.8->32.8: T = 6.20e+10  eta = T/(I Om^2) = 0.0058  dOm/dt = -6.76 km/s/kpc/Gyr
+  t 1.0-1.5 Gyr, Om 32.8->30.9: T = 5.59e+10  eta = T/(I Om^2) = 0.0059  dOm/dt = -6.10 km/s/kpc/Gyr
+  t 0.5-1.5 Gyr, Om 34.8->30.9: T = 5.06e+10  eta = T/(I Om^2) = 0.0050  dOm/dt = -5.52 km/s/kpc/Gyr
+osc Md=4e+10 N=40000 A=0.02 GAM=0.0 seed=1: R_CR=4.80 V=190.4 Om_end=39.67 I_bar=1.54e+10 M=4.97e+10 (23s)
+  t 0.5-1.0 Gyr, Om 46.2->42.7: T = 4.19e+11 (round 2.10e+11, layer 2.08e+11)  eta = T/(I Om^2) = 0.0138  dOm/dt = -27.77 km/s/kpc/Gyr
+  t 1.0-1.5 Gyr, Om 42.7->39.7: T = 6.03e+11 (round 2.74e+11, layer 3.29e+11)  eta = T/(I Om^2) = 0.0231  dOm/dt = -39.98 km/s/kpc/Gyr
+  t 0.5-1.5 Gyr, Om 46.2->39.7: T = 5.48e+11 (round 2.53e+11, layer 2.95e+11)  eta = T/(I Om^2) = 0.0194  dOm/dt = -36.38 km/s/kpc/Gyr
+tp Md=4e+10 N=40000 A=0.02 GAM=0.0 seed=1: R_CR=4.80 V=190.4 Om_end=39.67 I_bar=1.54e+10 M=1.59e+11 (29s)
+  t 0.5-1.0 Gyr, Om 46.2->42.7: T = 7.61e+10  eta = T/(I Om^2) = 0.0025  dOm/dt = -5.05 km/s/kpc/Gyr
+  t 1.0-1.5 Gyr, Om 42.7->39.7: T = 1.20e+11  eta = T/(I Om^2) = 0.0046  dOm/dt = -7.96 km/s/kpc/Gyr
+  t 0.5-1.5 Gyr, Om 46.2->39.7: T = 1.04e+11  eta = T/(I Om^2) = 0.0037  dOm/dt = -6.92 km/s/kpc/Gyr
+osc Md=7e+10 N=40000 A=0.02 GAM=0.0 seed=1: R_CR=4.80 V=236.2 Om_end=49.21 I_bar=2.37e+10 M=5.97e+10 (22s)
+  t 0.5-1.0 Gyr, Om 59.7->54.0: T = 7.69e+11 (round 3.46e+11, layer 4.23e+11)  eta = T/(I Om^2) = 0.0101  dOm/dt = -33.14 km/s/kpc/Gyr
+  t 1.0-1.5 Gyr, Om 54.0->49.2: T = 8.50e+11 (round 4.11e+11, layer 4.40e+11)  eta = T/(I Om^2) = 0.0135  dOm/dt = -36.66 km/s/kpc/Gyr
+  t 0.5-1.5 Gyr, Om 59.7->49.2: T = 8.58e+11 (round 4.07e+11, layer 4.51e+11)  eta = T/(I Om^2) = 0.0123  dOm/dt = -37.00 km/s/kpc/Gyr
+tp Md=7e+10 N=40000 A=0.02 GAM=0.0 seed=1: R_CR=4.80 V=236.2 Om_end=49.21 I_bar=2.37e+10 M=2.04e+11 (28s)
+  t 0.5-1.0 Gyr, Om 59.7->54.0: T = 1.20e+11  eta = T/(I Om^2) = 0.0016  dOm/dt = -5.18 km/s/kpc/Gyr
+  t 1.0-1.5 Gyr, Om 54.0->49.2: T = 4.14e+11  eta = T/(I Om^2) = 0.0066  dOm/dt = -17.84 km/s/kpc/Gyr
+  t 0.5-1.5 Gyr, Om 59.7->49.2: T = 3.03e+11  eta = T/(I Om^2) = 0.0044  dOm/dt = -13.05 km/s/kpc/Gyr
+osc Md=1e+11 N=40000 A=0.02 GAM=0.0 seed=1: R_CR=4.80 V=294.7 Om_end=61.39 I_bar=3.69e+10 M=6.91e+10 (23s)
+  t 0.5-1.0 Gyr, Om 78.7->69.0: T = 1.32e+12 (round 6.36e+11, layer 6.88e+11)  eta = T/(I Om^2) = 0.0066  dOm/dt = -36.67 km/s/kpc/Gyr
+  t 1.0-1.5 Gyr, Om 69.0->61.4: T = 1.47e+12 (round 7.68e+11, layer 7.00e+11)  eta = T/(I Om^2) = 0.0094  dOm/dt = -40.65 km/s/kpc/Gyr
+  t 0.5-1.5 Gyr, Om 78.7->61.4: T = 1.44e+12 (round 7.22e+11, layer 7.14e+11)  eta = T/(I Om^2) = 0.0081  dOm/dt = -39.78 km/s/kpc/Gyr
+tp Md=1e+11 N=40000 A=0.02 GAM=0.0 seed=1: R_CR=4.80 V=294.7 Om_end=61.39 I_bar=3.69e+10 M=2.56e+11 (28s)
+  t 0.5-1.0 Gyr, Om 78.7->69.0: T = 5.62e+11  eta = T/(I Om^2) = 0.0028  dOm/dt = -15.57 km/s/kpc/Gyr
+  t 1.0-1.5 Gyr, Om 69.0->61.4: T = 2.30e+11  eta = T/(I Om^2) = 0.0015  dOm/dt = -6.37 km/s/kpc/Gyr
+  t 0.5-1.5 Gyr, Om 78.7->61.4: T = 3.88e+11  eta = T/(I Om^2) = 0.0022  dOm/dt = -10.76 km/s/kpc/Gyr

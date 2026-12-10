@@ -1,0 +1,20 @@
+fit eta_GKR  = 0.0264 (g/a0)^-0.61
+fit eta_halo = 0.0059 (g/a0)^-0.48   F = eta_GKR/eta_halo: 4.7, 5.5, 3.9, 5.3, 5.2, 2.8, 3.7  (median 4.7)
+corr: d ln eta_GKR / d ln f_ph = 1.14
+
+R after 5 Gyr from R0 = 1.2 (eta held at its value; Om0 = Om_end x (scaled to R0)):
+  g/a0  f_ph  | GKR: beta=1  beta=0.5 | halo same rho: beta=1  beta=0.5
+  0.31  0.77  |    5.71      2.62     |    2.16       1.61
+  0.54  0.67  |    5.90      2.66     |    2.05       1.57
+  0.83  0.57  |    5.43      2.55     |    2.28       1.66
+  1.32  0.46  |    6.19      2.73     |    2.15       1.61
+  2.18  0.34  |    5.92      2.67     |    2.10       1.59
+  3.35  0.25  |    4.91      2.43     |    2.53       1.74
+  5.22  0.17  |    4.25      2.26     |    2.03       1.56
+
+Observed bars: law f_ph at R_CR, GKR eta (fit), time for R to grow from 1.0 (beta=1) to observed value,
+and present dOm/dt = -eta Om^2:
+  Voie lactee  g=2.27 a0  f_ph(law)=0.33  eta_GKR=0.0159 eta_halo=0.0040 | GKR: t(1.0->R)=0.52 Gyr, 1/(eta Om)=1.73 Gyr, dOm/dt=-20.5 | halo: t=2.09 Gyr, 1/(eta Om)=6.96 Gyr, dOm/dt=-5.1
+  NGC 4264     g=3.65 a0  f_ph(law)=0.23  eta_GKR=0.0119 eta_halo=0.0032 | GKR: t(1.0->R)=0.00 Gyr, 1/(eta Om)=1.15 Gyr, dOm/dt=-61.5 | halo: t=0.00 Gyr, 1/(eta Om)=4.37 Gyr, dOm/dt=-16.3
+  NGC 4277     g=1.05 a0  f_ph(law)=0.51  eta_GKR=0.0257 eta_halo=0.0057 | GKR: t(1.0->R)=0.68 Gyr, 1/(eta Om)=1.52 Gyr, dOm/dt=-16.4 | halo: t=3.03 Gyr, 1/(eta Om)=6.81 Gyr, dOm/dt=-3.7
+  UGC 628      g=0.36 a0  f_ph(law)=0.75  eta_GKR=0.0494 eta_halo=0.0096 | GKR: t(1.0->R)=0.88 Gyr, 1/(eta Om)=1.75 Gyr, dOm/dt=-6.4 | halo: t=4.53 Gyr, 1/(eta Om)=9.05 Gyr, dOm/dt=-1.2

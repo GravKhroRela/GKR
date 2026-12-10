@@ -1,0 +1,30 @@
+halo=gkr sched=slow A=0.02 N=400000 Mhalo(<40.0)=2.824e+11 I_bar=5.80e+10 runtime 263s
+  t 0.3-0.6 Gyr  Om_p 40.9->39.5: torque on halo 2.64e+11 Msun(km/s)^2 -> dOm_p/dt = -4.67 km/s/kpc/Gyr
+  t 0.6-0.9 Gyr  Om_p 39.5->38.2: torque on halo 1.52e+11 Msun(km/s)^2 -> dOm_p/dt = -2.69 km/s/kpc/Gyr
+  t 0.9-1.2 Gyr  Om_p 38.2->36.9: torque on halo 1.81e+11 Msun(km/s)^2 -> dOm_p/dt = -3.19 km/s/kpc/Gyr
+  t 1.2-1.5 Gyr  Om_p 36.9->35.5: torque on halo 2.88e+11 Msun(km/s)^2 -> dOm_p/dt = -5.09 km/s/kpc/Gyr
+halo=gkr sched=const A=0.02 N=400000 Mhalo(<40.0)=2.824e+11 I_bar=5.80e+10 runtime 257s
+  t 0.3-0.6 Gyr  Om_p 35.5->35.5: torque on halo 1.97e+11 Msun(km/s)^2 -> dOm_p/dt = -3.47 km/s/kpc/Gyr
+  t 0.6-0.9 Gyr  Om_p 35.5->35.5: torque on halo 1.72e+11 Msun(km/s)^2 -> dOm_p/dt = -3.03 km/s/kpc/Gyr
+  t 0.9-1.2 Gyr  Om_p 35.5->35.5: torque on halo 9.46e+10 Msun(km/s)^2 -> dOm_p/dt = -1.67 km/s/kpc/Gyr
+  t 1.2-1.5 Gyr  Om_p 35.5->35.5: torque on halo 4.72e+10 Msun(km/s)^2 -> dOm_p/dt = -0.83 km/s/kpc/Gyr
+halo=mcm sched=slow A=0.02 N=400000 Mhalo(<40.0)=3.541e+11 I_bar=5.80e+10 runtime 249s
+  t 0.3-0.6 Gyr  Om_p 40.9->39.5: torque on halo 2.75e+11 Msun(km/s)^2 -> dOm_p/dt = -4.85 km/s/kpc/Gyr
+  t 0.6-0.9 Gyr  Om_p 39.5->38.2: torque on halo 1.94e+11 Msun(km/s)^2 -> dOm_p/dt = -3.43 km/s/kpc/Gyr
+  t 0.9-1.2 Gyr  Om_p 38.2->36.9: torque on halo 2.24e+11 Msun(km/s)^2 -> dOm_p/dt = -3.96 km/s/kpc/Gyr
+  t 1.2-1.5 Gyr  Om_p 36.9->35.5: torque on halo 3.84e+11 Msun(km/s)^2 -> dOm_p/dt = -6.77 km/s/kpc/Gyr
+halo=mcm sched=const A=0.02 N=400000 Mhalo(<40.0)=3.541e+11 I_bar=5.80e+10 runtime 242s
+  t 0.3-0.6 Gyr  Om_p 35.5->35.5: torque on halo 2.98e+11 Msun(km/s)^2 -> dOm_p/dt = -5.27 km/s/kpc/Gyr
+  t 0.6-0.9 Gyr  Om_p 35.5->35.5: torque on halo 2.04e+11 Msun(km/s)^2 -> dOm_p/dt = -3.60 km/s/kpc/Gyr
+  t 0.9-1.2 Gyr  Om_p 35.5->35.5: torque on halo 1.03e+11 Msun(km/s)^2 -> dOm_p/dt = -1.81 km/s/kpc/Gyr
+  t 1.2-1.5 Gyr  Om_p 35.5->35.5: torque on halo -2.66e+10 Msun(km/s)^2 -> dOm_p/dt = 0.47 km/s/kpc/Gyr
+halo=gkr sched=slow A=0.02 N=400000 Mhalo(<40.0)=2.824e+11 I_bar=5.80e+10 runtime 251s
+  t 0.3-0.6 Gyr  Om_p 40.9->39.5: torque on halo 2.97e+11 Msun(km/s)^2 -> dOm_p/dt = -5.24 km/s/kpc/Gyr
+  t 0.6-0.9 Gyr  Om_p 39.5->38.2: torque on halo 2.31e+11 Msun(km/s)^2 -> dOm_p/dt = -4.07 km/s/kpc/Gyr
+  t 0.9-1.2 Gyr  Om_p 38.2->36.9: torque on halo 1.71e+11 Msun(km/s)^2 -> dOm_p/dt = -3.01 km/s/kpc/Gyr
+  t 1.2-1.5 Gyr  Om_p 36.9->35.5: torque on halo 2.78e+11 Msun(km/s)^2 -> dOm_p/dt = -4.91 km/s/kpc/Gyr
+halo=gkr sched=slow A=0.01 N=400000 Mhalo(<40.0)=2.824e+11 I_bar=2.90e+10 runtime 253s
+  t 0.3-0.6 Gyr  Om_p 40.9->39.5: torque on halo 6.90e+10 Msun(km/s)^2 -> dOm_p/dt = -2.43 km/s/kpc/Gyr
+  t 0.6-0.9 Gyr  Om_p 39.5->38.2: torque on halo 7.06e+10 Msun(km/s)^2 -> dOm_p/dt = -2.49 km/s/kpc/Gyr
+  t 0.9-1.2 Gyr  Om_p 38.2->36.9: torque on halo 6.39e+10 Msun(km/s)^2 -> dOm_p/dt = -2.26 km/s/kpc/Gyr
+  t 1.2-1.5 Gyr  Om_p 36.9->35.5: torque on halo 8.72e+10 Msun(km/s)^2 -> dOm_p/dt = -3.08 km/s/kpc/Gyr

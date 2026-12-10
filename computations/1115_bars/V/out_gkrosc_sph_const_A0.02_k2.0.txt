@@ -1,0 +1,5 @@
+GKR oscillators [sph] sched=const A=0.02 N=20000 M(1-12kpc)=6.19e+10 kfac=2.0
+  t 0.3-0.6  Om_p 35.5->35.5: torque(P/Om) 3.01e+12 -> dOm/dt -53.0 km/s/kpc/Gyr ; rms xi 0.46 kpc
+  t 0.6-0.9  Om_p 35.5->35.5: torque(P/Om) 7.84e+11 -> dOm/dt -13.8 km/s/kpc/Gyr ; rms xi 0.47 kpc
+  t 0.9-1.2  Om_p 35.5->35.5: torque(P/Om) 7.85e+11 -> dOm/dt -13.9 km/s/kpc/Gyr ; rms xi 0.51 kpc
+  t 1.2-1.5  Om_p 35.5->35.5: torque(P/Om) -1.63e+12 -> dOm/dt 28.8 km/s/kpc/Gyr ; rms xi 0.46 kpc

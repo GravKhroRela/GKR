@@ -1,0 +1,24 @@
+A=0.02, K=524, I_bar=5.80e+10, L_bar=2.06e+12; 2 Om_p = 71.0
+  BASE (Rd 2.6, bulge 1e10 round round par  r= 3.41  T_lin=6.99e+11  dOm/dt_lin=   -12.3  F=   547  |w'|= 13.2  t_nl=  137 Myr  xi(t_nl)=0.54 kpc
+  BASE (Rd 2.6, bulge 1e10 round round perp r= 1.32  T_lin=1.18e+13  dOm/dt_lin=  -208.6  F=  4269  |w'|= 39.7  t_nl=   28 Myr  xi(t_nl)=0.87 kpc
+  BASE (Rd 2.6, bulge 1e10 round layer par  r= 3.30  T_lin=6.34e+11  dOm/dt_lin=   -11.2  F=   570  |w'|= 14.4  t_nl=  129 Myr  xi(t_nl)=0.53 kpc
+  BASE (Rd 2.6, bulge 1e10 sph   round par  r= 4.42  T_lin=2.60e+11  dOm/dt_lin=    -4.6  F=   361  |w'|= 12.6  t_nl=  173 Myr  xi(t_nl)=0.45 kpc
+  BASE (Rd 2.6, bulge 1e10 sph   round perp r= 1.76  T_lin=1.06e+13  dOm/dt_lin=  -187.3  F=  2983  |w'|= 23.4  t_nl=   44 Myr  xi(t_nl)=0.95 kpc
+  D (McKee, Rd 2.0, bulge  round round par  r= 6.39  T_lin=1.23e+11  dOm/dt_lin=    -2.2  F=   164  |w'|= 15.0  t_nl=  235 Myr  xi(t_nl)=0.28 kpc
+  D (McKee, Rd 2.0, bulge  round round perp r= 1.75  T_lin=2.79e+13  dOm/dt_lin=  -492.6  F=  2998  |w'|= 11.6  t_nl=   63 Myr  xi(t_nl)=1.35 kpc
+  D (McKee, Rd 2.0, bulge  round layer par  r= 4.98  T_lin=1.15e+11  dOm/dt_lin=    -2.0  F=   286  |w'|= 19.3  t_nl=  157 Myr  xi(t_nl)=0.32 kpc
+  D (McKee, Rd 2.0, bulge  round layer perp r= 1.38  T_lin=1.78e+13  dOm/dt_lin=  -314.3  F=  4072  |w'|= 13.2  t_nl=   50 Myr  xi(t_nl)=1.47 kpc
+  D (McKee, Rd 2.0, bulge  sph   round par  r= 6.86  T_lin=6.67e+10  dOm/dt_lin=    -1.2  F=   138  |w'|= 15.4  t_nl=  253 Myr  xi(t_nl)=0.25 kpc
+  D (McKee, Rd 2.0, bulge  sph   round perp r= 2.91  T_lin=4.53e+12  dOm/dt_lin=   -79.9  F=  1233  |w'|= 10.9  t_nl=  101 Myr  xi(t_nl)=0.89 kpc
+  E (Rd 2.4, Sthin 33, bul round round par  r= 5.08  T_lin=2.77e+11  dOm/dt_lin=    -4.9  F=   275  |w'|= 12.4  t_nl=  199 Myr  xi(t_nl)=0.39 kpc
+  E (Rd 2.4, Sthin 33, bul round round perp r= 1.60  T_lin=1.40e+13  dOm/dt_lin=  -247.4  F=  3392  |w'|= 25.2  t_nl=   40 Myr  xi(t_nl)=0.97 kpc
+  E (Rd 2.4, Sthin 33, bul round layer par  r= 4.25  T_lin=2.95e+11  dOm/dt_lin=    -5.2  F=   388  |w'|= 15.3  t_nl=  151 Myr  xi(t_nl)=0.42 kpc
+  E (Rd 2.4, Sthin 33, bul round layer perp r= 1.08  T_lin=8.66e+12  dOm/dt_lin=  -152.9  F=  5206  |w'|= 23.9  t_nl=   33 Myr  xi(t_nl)=1.24 kpc
+  E (Rd 2.4, Sthin 33, bul sph   round par  r= 5.87  T_lin=1.12e+11  dOm/dt_lin=    -2.0  F=   200  |w'|= 13.7  t_nl=  223 Myr  xi(t_nl)=0.32 kpc
+  E (Rd 2.4, Sthin 33, bul sph   round perp r= 2.29  T_lin=7.79e+12  dOm/dt_lin=  -137.5  F=  1961  |w'|= 15.0  t_nl=   68 Myr  xi(t_nl)=0.96 kpc
+  F (Rd 2.2, bulge 2e10)   round round par  r= 5.90  T_lin=1.64e+11  dOm/dt_lin=    -2.9  F=   198  |w'|= 14.5  t_nl=  217 Myr  xi(t_nl)=0.31 kpc
+  F (Rd 2.2, bulge 2e10)   round round perp r= 2.15  T_lin=1.11e+13  dOm/dt_lin=  -196.6  F=  2184  |w'|= 17.3  t_nl=   60 Myr  xi(t_nl)=0.94 kpc
+  F (Rd 2.2, bulge 2e10)   round layer par  r= 4.57  T_lin=1.81e+11  dOm/dt_lin=    -3.2  F=   339  |w'|= 17.7  t_nl=  150 Myr  xi(t_nl)=0.37 kpc
+  F (Rd 2.2, bulge 2e10)   round layer perp r= 1.26  T_lin=1.01e+13  dOm/dt_lin=  -178.4  F=  4498  |w'|= 24.9  t_nl=   35 Myr  xi(t_nl)=1.13 kpc
+  F (Rd 2.2, bulge 2e10)   sph   round par  r= 6.41  T_lin=8.44e+10  dOm/dt_lin=    -1.5  F=   163  |w'|= 15.2  t_nl=  234 Myr  xi(t_nl)=0.27 kpc
+  F (Rd 2.2, bulge 2e10)   sph   round perp r= 2.84  T_lin=4.62e+12  dOm/dt_lin=   -81.5  F=  1301  |w'|= 14.1  t_nl=   86 Myr  xi(t_nl)=0.81 kpc
