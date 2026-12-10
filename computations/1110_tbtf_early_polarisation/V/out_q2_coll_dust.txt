@@ -1,0 +1,24 @@
+V0=30 Mb=1e+05 mode=dust z=[3.62,2.0] f_pol=0.00 rho150= 1.18 [NFW  1.76] M300= 12.6 [NFW  14.3] Vmax= 26.3 [NFW  27.0] Vmax_peak= 27.0 Mtot=1.46e+09 in r200=0.76
+V0=30 Mb=1e+05 mode=dust z=[2.00,1.0] f_pol=0.00 rho150= 1.17 [NFW  1.71] M300= 12.3 [NFW  13.9] Vmax= 26.3 [NFW  27.9] Vmax_peak= 26.6 Mtot=2.33e+09 in r200=0.67
+V0=30 Mb=1e+05 mode=dust z=[1.00,0.0] f_pol=0.00 rho150= 1.13 [NFW  1.84] M300= 11.4 [NFW  15.0] Vmax= 26.4 [NFW  29.2] Vmax_peak= 26.8 Mtot=3.50e+09 in r200=0.66
+   flips=0
+V0=30 Mb=1e+07 mode=dust z=[3.62,2.0] f_pol=0.00 rho150= 1.49 [NFW  1.76] M300= 14.9 [NFW  14.3] Vmax= 26.8 [NFW  27.0] Vmax_peak= 27.5 Mtot=1.46e+09 in r200=0.77
+V0=30 Mb=1e+07 mode=dust z=[2.00,1.0] f_pol=0.00 rho150= 1.49 [NFW  1.71] M300= 14.7 [NFW  13.9] Vmax= 26.8 [NFW  27.9] Vmax_peak= 27.1 Mtot=2.33e+09 in r200=0.68
+V0=30 Mb=1e+07 mode=dust z=[1.00,0.0] f_pol=0.00 rho150= 1.43 [NFW  1.84] M300= 13.9 [NFW  15.0] Vmax= 26.9 [NFW  29.2] Vmax_peak= 27.4 Mtot=3.50e+09 in r200=0.66
+   flips=0
+V0=40 Mb=1e+05 mode=dust z=[3.31,2.0] f_pol=0.00 rho150= 1.30 [NFW  2.33] M300= 14.2 [NFW  19.1] Vmax= 35.1 [NFW  35.7] Vmax_peak= 36.1 Mtot=3.56e+09 in r200=0.79
+V0=40 Mb=1e+05 mode=dust z=[2.00,1.0] f_pol=0.00 rho150= 1.25 [NFW  2.20] M300= 13.2 [NFW  18.2] Vmax= 35.1 [NFW  37.1] Vmax_peak= 35.6 Mtot=5.67e+09 in r200=0.68
+V0=40 Mb=1e+05 mode=dust z=[1.00,0.0] f_pol=0.00 rho150= 1.16 [NFW  2.30] M300= 12.4 [NFW  19.0] Vmax= 35.3 [NFW  38.9] Vmax_peak= 35.7 Mtot=8.79e+09 in r200=0.66
+   flips=0
+V0=40 Mb=1e+07 mode=dust z=[3.31,2.0] f_pol=0.00 rho150= 1.77 [NFW  2.33] M300= 17.0 [NFW  19.1] Vmax= 35.4 [NFW  35.7] Vmax_peak= 36.3 Mtot=3.56e+09 in r200=0.79
+V0=40 Mb=1e+07 mode=dust z=[2.00,1.0] f_pol=0.00 rho150= 1.59 [NFW  2.20] M300= 16.5 [NFW  18.2] Vmax= 35.4 [NFW  37.1] Vmax_peak= 35.8 Mtot=5.67e+09 in r200=0.68
+V0=40 Mb=1e+07 mode=dust z=[1.00,0.0] f_pol=0.00 rho150= 1.54 [NFW  2.30] M300= 15.4 [NFW  19.0] Vmax= 35.5 [NFW  38.9] Vmax_peak= 36.0 Mtot=8.79e+09 in r200=0.66
+   flips=0
+V0=60 Mb=1e+05 mode=dust z=[2.91,2.0] f_pol=0.00 rho150= 2.03 [NFW  3.34] M300= 17.6 [NFW  27.8] Vmax= 52.1 [NFW  52.9] Vmax_peak= 53.3 Mtot=1.23e+10 in r200=0.82
+V0=60 Mb=1e+05 mode=dust z=[2.00,1.0] f_pol=0.00 rho150= 1.90 [NFW  3.09] M300= 17.5 [NFW  25.7] Vmax= 52.7 [NFW  55.1] Vmax_peak= 53.7 Mtot=1.94e+10 in r200=0.69
+V0=60 Mb=1e+05 mode=dust z=[1.00,0.0] f_pol=0.00 rho150= 1.61 [NFW  3.08] M300= 15.4 [NFW  25.7] Vmax= 52.9 [NFW  58.2] Vmax_peak= 53.7 Mtot=3.20e+10 in r200=0.65
+   flips=0
+V0=60 Mb=1e+07 mode=dust z=[2.91,2.0] f_pol=0.00 rho150= 2.13 [NFW  3.34] M300= 19.2 [NFW  27.8] Vmax= 52.2 [NFW  52.9] Vmax_peak= 53.4 Mtot=1.23e+10 in r200=0.82
+V0=60 Mb=1e+07 mode=dust z=[2.00,1.0] f_pol=0.00 rho150= 1.80 [NFW  3.09] M300= 17.4 [NFW  25.7] Vmax= 52.8 [NFW  55.1] Vmax_peak= 53.9 Mtot=1.94e+10 in r200=0.69
+V0=60 Mb=1e+07 mode=dust z=[1.00,0.0] f_pol=0.00 rho150= 1.45 [NFW  3.08] M300= 15.0 [NFW  25.7] Vmax= 52.9 [NFW  58.2] Vmax_peak= 53.9 Mtot=3.20e+10 in r200=0.65
+   flips=0

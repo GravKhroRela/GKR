@@ -1,0 +1,40 @@
+# a0=3703 (km/s)^2/kpc  K_u=6.10e+12  Vinf=16.48
+# history  Vmax0  M200(0)  | z_pol  t_pol(Gyr)  M(z_pol)/M0  Vmax(z_pol)  Vmax(z_pol)/Vmax0 | z at which M=0.5M0 ; Ksp/Ku at z=1,2,3,4
+Fakhouri10   15 4.22e+08 |   nan    nan    nan    nan   nan | z_half=2.22 ;   0.38   0.35   0.32   0.30
+Fakhouri10   20 1.08e+09 |   nan    nan    nan    nan   nan | z_half=2.02 ;   0.67   0.61   0.56   0.52
+Fakhouri10   23 1.71e+09 |  0.19  11.37  0.934   22.6  0.98 | z_half=1.93 ;   0.88   0.81   0.74   0.67
+Fakhouri10   25 2.24e+09 |  1.40   4.51  0.596   23.3  0.93 | z_half=1.88 ;   1.04   0.95   0.87   0.79
+Fakhouri10   30 4.05e+09 |  4.83   1.22  0.162   24.9  0.83 | z_half=1.78 ;   1.49   1.35   1.23   1.10
+Fakhouri10   35 6.69e+09 |  6.91   0.77  0.072   26.0  0.74 | z_half=1.69 ;   2.01   1.81   1.64   1.47
+Fakhouri10   40 1.03e+10 |  8.00   0.64  0.044   27.7  0.69 | z_half=1.62 ;   2.60   2.34   2.11   1.87
+Fakhouri10   50 2.13e+10 |  8.00   0.64  0.036   32.8  0.66 | z_half=1.51 ;   3.99   3.56   3.18   2.79
+Fakhouri10   60 3.84e+10 |  8.00   0.64  0.031   37.6  0.63 | z_half=1.43 ;   5.63   5.00   4.42   3.85
+Fakhouri10   80 9.72e+10 |  8.00   0.64  0.023   46.5  0.58 | z_half=1.30 ;   9.58   8.41   7.35   6.31
+Wechsler02   15 4.22e+08 |   nan    nan    nan    nan   nan | z_half=1.94 ;   0.37   0.33   0.29   0.26
+Wechsler02   20 1.08e+09 |   nan    nan    nan    nan   nan | z_half=1.76 ;   0.65   0.57   0.51   0.44
+Wechsler02   23 1.71e+09 |  0.16  11.68  0.935   22.6  0.98 | z_half=1.68 ;   0.86   0.75   0.66   0.57
+Wechsler02   25 2.24e+09 |  1.05   5.65  0.641   23.1  0.92 | z_half=1.64 ;   1.01   0.88   0.77   0.66
+Wechsler02   30 4.05e+09 |  3.50   1.80  0.207   24.3  0.81 | z_half=1.54 ;   1.44   1.25   1.08   0.92
+Wechsler02   35 6.69e+09 |  4.94   1.19  0.097   24.9  0.71 | z_half=1.47 ;   1.93   1.67   1.43   1.20
+Wechsler02   40 1.03e+10 |  5.92   0.95  0.054   25.4  0.64 | z_half=1.40 ;   2.50   2.15   1.83   1.52
+Wechsler02   50 2.13e+10 |  7.22   0.73  0.022   26.2  0.52 | z_half=1.30 ;   3.82   3.24   2.72   2.22
+Wechsler02   60 3.84e+10 |  8.00   0.64  0.011   26.9  0.45 | z_half=1.23 ;   5.38   4.51   3.73   3.00
+Wechsler02   80 9.72e+10 |  8.00   0.64  0.007   31.5  0.39 | z_half=1.12 ;   9.10   7.51   6.07   4.75
+
+# Top-hat: final M200-like mass M, collapse (theta=2pi) at z_c ; first theta at which Ksp(uniform sphere, edge=its radius)>Ku
+z_c=1.0 M=3e+08 Vc_vir= 10.9 Ksp_vir/Ku=   0.03 | first pol at theta/pi=1.92 z= 1.00 rho/rho_m=6442508.1 (collapsing)
+z_c=1.0 M=1e+09 Vc_vir= 16.3 Ksp_vir/Ku=   0.07 | first pol at theta/pi=1.88 z= 1.00 rho/rho_m=512706.8 (collapsing)
+z_c=1.0 M=3e+09 Vc_vir= 23.5 Ksp_vir/Ku=   0.15 | first pol at theta/pi=1.82 z= 1.01 rho/rho_m=54452.2 (collapsing)
+z_c=1.0 M=1e+10 Vc_vir= 35.1 Ksp_vir/Ku=   0.33 | first pol at theta/pi=1.73 z= 1.02 rho/rho_m=4664.5 (collapsing)
+z_c=2.0 M=3e+08 Vc_vir= 13.4 Ksp_vir/Ku=   0.05 | first pol at theta/pi=1.90 z= 2.00 rho/rho_m=1826421.2 (collapsing)
+z_c=2.0 M=1e+09 Vc_vir= 20.0 Ksp_vir/Ku=   0.11 | first pol at theta/pi=1.85 z= 2.01 rho/rho_m=149871.3 (collapsing)
+z_c=2.0 M=3e+09 Vc_vir= 28.8 Ksp_vir/Ku=   0.22 | first pol at theta/pi=1.78 z= 2.02 rho/rho_m=15716.1 (collapsing)
+z_c=2.0 M=1e+10 Vc_vir= 43.0 Ksp_vir/Ku=   0.50 | first pol at theta/pi=1.66 z= 2.06 rho/rho_m=1264.9 (collapsing)
+z_c=4.0 M=3e+08 Vc_vir= 17.3 Ksp_vir/Ku=   0.08 | first pol at theta/pi=1.87 z= 4.01 rho/rho_m=330314.1 (collapsing)
+z_c=4.0 M=1e+09 Vc_vir= 25.8 Ksp_vir/Ku=   0.18 | first pol at theta/pi=1.81 z= 4.02 rho/rho_m=30286.2 (collapsing)
+z_c=4.0 M=3e+09 Vc_vir= 37.2 Ksp_vir/Ku=   0.37 | first pol at theta/pi=1.71 z= 4.06 rho/rho_m=3185.8 (collapsing)
+z_c=4.0 M=1e+10 Vc_vir= 55.5 Ksp_vir/Ku=   0.83 | first pol at theta/pi=1.55 z= 4.24 rho/rho_m= 264.9 (collapsing)
+z_c=6.0 M=3e+08 Vc_vir= 20.4 Ksp_vir/Ku=   0.11 | first pol at theta/pi=1.85 z= 6.01 rho/rho_m=124969.5 (collapsing)
+z_c=6.0 M=1e+09 Vc_vir= 30.5 Ksp_vir/Ku=   0.25 | first pol at theta/pi=1.77 z= 6.05 rho/rho_m=10974.1 (collapsing)
+z_c=6.0 M=3e+09 Vc_vir= 44.0 Ksp_vir/Ku=   0.52 | first pol at theta/pi=1.65 z= 6.15 rho/rho_m=1087.3 (collapsing)
+z_c=6.0 M=1e+10 Vc_vir= 65.7 Ksp_vir/Ku=   1.16 | first pol at theta/pi=1.46 z= 6.56 rho/rho_m= 102.9 (collapsing)

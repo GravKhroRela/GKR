@@ -1,0 +1,6 @@
+Vinf=30 z_inf=1.0 mode=dust rho150_after= 1.33 Vmax_after= 26.8 NFW_analytic= 1.81
+Vinf=30 z_inf=3.0 mode=dust rho150_after= 1.42 Vmax_after= 24.3 NFW_analytic= 2.02
+Vinf=45 z_inf=1.0 mode=dust rho150_after= 1.57 Vmax_after= 40.2 NFW_analytic= 2.53
+Vinf=45 z_inf=3.0 mode=dust rho150_after= 1.92 Vmax_after= 36.6 NFW_analytic= 3.08
+Vinf=60 z_inf=1.0 mode=dust rho150_after= 1.77 Vmax_after= 53.4 NFW_analytic= 3.18
+Vinf=60 z_inf=3.0 mode=dust rho150_after= 2.25 Vmax_after= 48.8 NFW_analytic= 4.10

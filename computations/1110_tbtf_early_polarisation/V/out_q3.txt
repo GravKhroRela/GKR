@@ -1,0 +1,23 @@
+# name z_inf M200 Mb R12 | Ksp/Ku | NFW rho150 | thermal-eq rho150 Vmax | after collapse rho150 (eps=0.1, 0.3) [1e8] | obs rho150 +/-
+UMi      4.32 2.8e+09 2.9e+05 0.18 |  2.56 POL | NFW  2.96 | eq  1.07 Vmax  97.4 | 360.71+/-5.86 (Vmax 197.9, M300   2328e6) 179.76+/-5.49 (Vmax 148.2, M300   1514e6) | obs 1.53 +0.35/-0.32
+Draco    3.05 1.8e+09 2.9e+05 0.22 |  1.61 POL | NFW  2.04 | eq  1.55 Vmax  84.6 | 173.52+/-2.28 (Vmax 177.4, M300   1685e6) 164.28+/-2.32 (Vmax 139.0, M300   1176e6) | obs 2.36 +0.29/-0.29
+Sculptor 3.19 5.7e+09 2.3e+06 0.28 |  3.48 POL | NFW  3.11 | eq  1.14 Vmax 111.1 | 491.38+/-10.21 (Vmax 232.3, M300   3756e6)  85.52+/-3.81 (Vmax 148.7, M300    892e6) | obs 1.49 +0.28/-0.23
+Sextans  2.05 2.0e+09 4.4e+05 0.69 |  1.48 POL | NFW  1.78 | eq  1.47 Vmax  85.0 | 172.60+/-3.24 (Vmax 174.2, M300   1620e6) 165.50+/-2.91 (Vmax 138.7, M300   1163e6) | obs 1.28 +0.34/-0.29
+LeoI     0.26 5.6e+09 5.5e+06 0.25 |  2.24 POL | NFW  2.07 | eq  1.71 Vmax 103.1 | 448.20+/-4.92 (Vmax 208.2, M300   2900e6) 121.67+/-3.61 (Vmax 142.5, M300   1167e6) | obs 1.77 +0.33/-0.34
+LeoII    0.66 1.6e+09 7.4e+05 0.18 |  1.07 POL | NFW  1.47 | eq  2.18 Vmax  77.4 |  45.16+/-1.64 (Vmax 201.4, M300   1050e6)  97.50+/-1.93 (Vmax 138.7, M300    940e6) | obs 1.84 +0.17/-0.16
+Carina   0.23 8.0e+08 3.8e+05 0.25 |  0.68 non-pol | NFW  1.26 | -- | stays NFW  1.26 | obs 1.16 +0.20/-0.22
+Fornax   0.13 2.2e+10 4.3e+07 0.71 |  5.07 POL | NFW  2.84 | eq  1.36 Vmax 136.1 | 126.44+/-11.99 (Vmax 276.0, M300   1753e6)  41.73+/-5.68 (Vmax 174.5, M300    416e6) | obs 0.79 +0.27/-0.19
+
+# LCDM massive subhaloes: NFW of Vmax(infall) at z_inf, Mb grid
+Vinf=30 z=1.0 Mb=1e+05 |  1.75 POL | NFW  1.81 | eq  1.07 Vmax  93.3 | collapse(eps=0.3) 294.89+/-4.30 Vmax 189.1
+Vinf=30 z=1.0 Mb=1e+07 |  1.75 POL | NFW  1.81 | eq  1.80 Vmax  93.4 | collapse(eps=0.3) 280.03+/-3.84 Vmax 187.4
+Vinf=30 z=3.0 Mb=1e+05 |  1.60 POL | NFW  2.02 | eq  1.50 Vmax  84.6 | collapse(eps=0.3) 171.02+/-2.68 Vmax 175.1
+Vinf=30 z=3.0 Mb=1e+07 |  1.60 POL | NFW  2.02 | eq  2.08 Vmax  84.7 | collapse(eps=0.3) 169.52+/-2.73 Vmax 182.0
+Vinf=45 z=1.0 Mb=1e+05 |  3.85 POL | NFW  2.53 | eq  0.50 Vmax 123.0 | collapse(eps=0.3) 256.96+/-13.49 Vmax 254.1
+Vinf=45 z=1.0 Mb=1e+07 |  3.85 POL | NFW  2.53 | eq  1.50 Vmax 123.0 | collapse(eps=0.3) 279.36+/-19.02 Vmax 255.1
+Vinf=45 z=3.0 Mb=1e+05 |  3.56 POL | NFW  3.08 | eq  0.64 Vmax 113.8 | collapse(eps=0.3) 475.03+/-15.05 Vmax 235.6
+Vinf=45 z=3.0 Mb=1e+07 |  3.56 POL | NFW  3.08 | eq  1.56 Vmax 113.9 | collapse(eps=0.3) 478.49+/-10.85 Vmax 235.3
+Vinf=60 z=1.0 Mb=1e+05 |  6.70 POL | NFW  3.18 | eq  0.38 Vmax 147.7 | collapse(eps=0.3)  59.95+/-8.11 Vmax 313.0
+Vinf=60 z=1.0 Mb=1e+07 |  6.70 POL | NFW  3.18 | eq  1.44 Vmax 147.7 | collapse(eps=0.3)  70.50+/-9.48 Vmax 312.3
+Vinf=60 z=3.0 Mb=1e+05 |  6.22 POL | NFW  4.10 | eq  0.44 Vmax 135.8 | collapse(eps=0.3) 140.96+/-11.38 Vmax 275.4
+Vinf=60 z=3.0 Mb=1e+07 |  6.22 POL | NFW  4.10 | eq  1.47 Vmax 135.8 | collapse(eps=0.3) 162.01+/-14.94 Vmax 274.0

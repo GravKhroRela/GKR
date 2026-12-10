@@ -1,0 +1,24 @@
+V0=30 Mb=1e+05 mode=C z=[3.62,2.0] f_pol=0.90 rho150= 0.86 [NFW  1.76] M300=  9.5 [NFW  14.3] Vmax= 26.0 [NFW  27.0] Vmax_peak= 26.5 Mtot=1.46e+09 in r200=0.76
+V0=30 Mb=1e+05 mode=C z=[2.00,1.0] f_pol=1.00 rho150= 0.63 [NFW  1.71] M300=  6.3 [NFW  13.9] Vmax= 25.5 [NFW  27.9] Vmax_peak= 25.8 Mtot=2.33e+09 in r200=0.67
+V0=30 Mb=1e+05 mode=C z=[1.00,0.0] f_pol=1.00 rho150= 0.47 [NFW  1.84] M300=  5.0 [NFW  15.0] Vmax= 25.2 [NFW  29.2] Vmax_peak= 25.5 Mtot=3.50e+09 in r200=0.65
+   flips=3
+V0=30 Mb=1e+07 mode=C z=[3.62,2.0] f_pol=0.97 rho150= 1.07 [NFW  1.76] M300= 10.8 [NFW  14.3] Vmax= 26.3 [NFW  27.0] Vmax_peak= 26.8 Mtot=1.46e+09 in r200=0.76
+V0=30 Mb=1e+07 mode=C z=[2.00,1.0] f_pol=1.00 rho150= 0.84 [NFW  1.71] M300=  8.3 [NFW  13.9] Vmax= 25.8 [NFW  27.9] Vmax_peak= 26.1 Mtot=2.33e+09 in r200=0.67
+V0=30 Mb=1e+07 mode=C z=[1.00,0.0] f_pol=1.00 rho150= 0.67 [NFW  1.84] M300=  6.9 [NFW  15.0] Vmax= 25.5 [NFW  29.2] Vmax_peak= 25.8 Mtot=3.50e+09 in r200=0.65
+   flips=1
+V0=40 Mb=1e+05 mode=C z=[3.31,2.0] f_pol=0.89 rho150= 0.14 [NFW  2.33] M300=  1.4 [NFW  19.1] Vmax= 31.5 [NFW  35.7] Vmax_peak= 34.6 Mtot=3.56e+09 in r200=0.75
+V0=40 Mb=1e+05 mode=C z=[2.00,1.0] f_pol=1.00 rho150= 0.11 [NFW  2.20] M300=  1.2 [NFW  18.2] Vmax= 30.2 [NFW  37.1] Vmax_peak= 31.3 Mtot=5.67e+09 in r200=0.64
+V0=40 Mb=1e+05 mode=C z=[1.00,0.0] f_pol=1.00 rho150= 0.08 [NFW  2.30] M300=  0.8 [NFW  19.0] Vmax= 29.2 [NFW  38.9] Vmax_peak= 29.9 Mtot=8.79e+09 in r200=0.62
+   flips=3
+V0=40 Mb=1e+07 mode=C z=[3.31,2.0] f_pol=0.93 rho150= 0.20 [NFW  2.33] M300=  2.3 [NFW  19.1] Vmax= 31.7 [NFW  35.7] Vmax_peak= 34.7 Mtot=3.56e+09 in r200=0.75
+V0=40 Mb=1e+07 mode=C z=[2.00,1.0] f_pol=1.00 rho150= 0.17 [NFW  2.20] M300=  1.8 [NFW  18.2] Vmax= 30.3 [NFW  37.1] Vmax_peak= 31.5 Mtot=5.67e+09 in r200=0.64
+V0=40 Mb=1e+07 mode=C z=[1.00,0.0] f_pol=1.00 rho150= 0.13 [NFW  2.30] M300=  1.4 [NFW  19.0] Vmax= 29.3 [NFW  38.9] Vmax_peak= 30.0 Mtot=8.79e+09 in r200=0.62
+   flips=3
+V0=60 Mb=1e+05 mode=C z=[2.91,2.0] f_pol=1.00 rho150= 0.00 [NFW  3.34] M300=  0.1 [NFW  27.8] Vmax= 40.3 [NFW  52.9] Vmax_peak= 51.1 Mtot=1.23e+10 in r200=0.60
+V0=60 Mb=1e+05 mode=C z=[2.00,1.0] f_pol=1.00 rho150= 0.05 [NFW  3.09] M300=  0.4 [NFW  25.7] Vmax= 37.0 [NFW  55.1] Vmax_peak= 38.6 Mtot=1.94e+10 in r200=0.52
+V0=60 Mb=1e+05 mode=C z=[1.00,0.0] f_pol=1.00 rho150= 0.03 [NFW  3.08] M300=  0.2 [NFW  25.7] Vmax= 34.8 [NFW  58.2] Vmax_peak= 36.4 Mtot=3.20e+10 in r200=0.50
+   flips=1
+V0=60 Mb=1e+07 mode=C z=[2.91,2.0] f_pol=1.00 rho150= 0.00 [NFW  3.34] M300=  0.1 [NFW  27.8] Vmax= 40.4 [NFW  52.9] Vmax_peak= 51.2 Mtot=1.23e+10 in r200=0.60
+V0=60 Mb=1e+07 mode=C z=[2.00,1.0] f_pol=1.00 rho150= 0.04 [NFW  3.09] M300=  0.4 [NFW  25.7] Vmax= 37.1 [NFW  55.1] Vmax_peak= 38.7 Mtot=1.94e+10 in r200=0.52
+V0=60 Mb=1e+07 mode=C z=[1.00,0.0] f_pol=1.00 rho150= 0.03 [NFW  3.08] M300=  0.3 [NFW  25.7] Vmax= 34.8 [NFW  58.2] Vmax_peak= 36.5 Mtot=3.20e+10 in r200=0.50
+   flips=1

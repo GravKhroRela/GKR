@@ -1,0 +1,8 @@
+UMi      mode=C z_start=7.98 z_inf=4.32 f_pol=0.88 nflips=3 | last Gyr before infall: rho150= 0.76 M300=  7.8 Vmax= 30.9 | 0.7-2 Gyr after: rho150= 1.45 Vmax= 29.8 | obs 1.53
+Draco    mode=C z_start=6.89 z_inf=3.05 f_pol=0.43 nflips=1 | last Gyr before infall: rho150= 1.36 M300= 12.9 Vmax= 25.7 | 0.7-2 Gyr after: rho150= 1.36 Vmax= 24.2 | obs 2.36
+Sculptor mode=C z_start=6.60 z_inf=3.19 f_pol=0.96 nflips=3 | last Gyr before infall: rho150= 0.22 M300=  2.4 Vmax= 34.5 | 0.7-2 Gyr after: rho150= 1.01 Vmax= 33.5 | obs 1.49
+Sextans  mode=C z_start=5.85 z_inf=2.05 f_pol=0.28 nflips=7 | last Gyr before infall: rho150= 1.24 M300= 12.0 Vmax= 24.8 | 0.7-2 Gyr after: rho150= 1.26 Vmax= 24.1 | obs 1.28
+LeoI     mode=C z_start=3.75 z_inf=0.26 f_pol=1.00 nflips=1 | last Gyr before infall: rho150= 0.40 M300=  3.8 Vmax= 27.0 | 0.7-2 Gyr after: rho150= 1.34 Vmax= 29.1 | obs 1.77
+LeoII    mode=C z_start=4.60 z_inf=0.66 f_pol=0.00 nflips=0 | last Gyr before infall: rho150= 1.11 M300= 10.6 Vmax= 20.9 | 0.7-2 Gyr after: rho150= 1.12 Vmax= 20.8 | obs 1.84
+Carina   mode=C z_start=4.46 z_inf=0.23 f_pol=0.00 nflips=0 | last Gyr before infall: rho150= 0.87 M300=  7.9 Vmax= 16.1 | 0.7-2 Gyr after: rho150= 0.87 Vmax= 16.2 | obs 1.16
+Fornax   mode=C z_start=3.20 z_inf=0.13 f_pol=1.00 nflips=3 | last Gyr before infall: rho150= 0.12 M300=  0.9 Vmax= 32.1 | 0.7-2 Gyr after: rho150= 0.40 Vmax= 36.7 | obs 0.79

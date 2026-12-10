@@ -1,0 +1,24 @@
+V0=30 z=4.0 M=8.84e+08 R_edge=17.1 Ksp/Ku=1.10 | max ratio inf at r=0.0 kpc (lam=0.37)
+   r=0.3: lam=0.27 F_lat=  16244 g=   698 ratio= 23.3
+   r=1: lam=0.14 F_lat=   7447 g=   466 ratio= 16.0
+   r=2: lam=0.07 F_lat=   2854 g=   302 ratio=  9.5
+   r=5: lam=0.01 F_lat=    344 g=   128 ratio=  2.7
+   r=10: lam=0.00 F_lat=     31 g=    55 ratio=  0.6
+V0=40 z=4.0 M=1.96e+09 R_edge=22.3 Ksp/Ku=1.87 | max ratio inf at r=0.0 kpc (lam=0.95)
+   r=0.3: lam=0.91 F_lat=   8457 g=   956 ratio=  8.8
+   r=1: lam=0.79 F_lat=  10983 g=   687 ratio= 16.0
+   r=2: lam=0.60 F_lat=  10901 g=   474 ratio= 23.0
+   r=5: lam=0.22 F_lat=   4593 g=   219 ratio= 20.9
+   r=10: lam=0.04 F_lat=    805 g=   101 ratio=  8.0
+V0=40 z=2.0 M=4.41e+09 R_edge=43.0 Ksp/Ku=2.34 | max ratio inf at r=0.0 kpc (lam=0.98)
+   r=0.3: lam=0.97 F_lat=   2552 g=   887 ratio=  2.9
+   r=1: lam=0.93 F_lat=   3955 g=   682 ratio=  5.8
+   r=2: lam=0.86 F_lat=   5381 g=   504 ratio= 10.7
+   r=5: lam=0.57 F_lat=   5617 g=   258 ratio= 21.7
+   r=10: lam=0.24 F_lat=   2626 g=   128 ratio= 20.5
+V0=60 z=3.0 M=9.21e+09 R_edge=44.5 Ksp/Ku=4.42 | max ratio inf at r=0.0 kpc (lam=1.00)
+   r=0.3: lam=1.00 F_lat=    101 g=  1389 ratio=  0.1
+   r=1: lam=1.00 F_lat=    255 g=  1131 ratio=  0.2
+   r=2: lam=0.99 F_lat=    618 g=   877 ratio=  0.7
+   r=5: lam=0.92 F_lat=   2203 g=   498 ratio=  4.4
+   r=10: lam=0.66 F_lat=   3746 g=   261 ratio= 14.4
