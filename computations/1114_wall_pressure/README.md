@@ -1,0 +1,3 @@
+# 1114 — K_u layer and latent-heat force: wall pressure instability
+
+Verdict: NO. With a free wall, a polarised domain with cold charge has no stable static equilibrium at the law, whatever K_u: the first integral of the state-field equation gives an inward wall pressure U1(q_b)/4piG + Pi(1), transmitted to the charge by the latent-heat potential, which the support of a cold charge (at most V(q_b)/4piG) cannot balance. Force-balanced pockets are saddle points; the energy decreases monotonically under compression down to the area law. Options tested (smaller K_u, interface-only boundary cost, thin walls, local recouplings) fail; KiDS lensing Delta chi^2 tabulated in V/.

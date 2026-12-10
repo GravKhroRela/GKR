@@ -1,0 +1,26 @@
+== resolution / initial state (fac=2) ==
+V=100 K/KU=1.0 n=300 init=law: r_edge=32.7 bump=2.53 qmax/a0=0.837 held=1.00
+V=100 K/KU=1.0 n=600 init=law: r_edge=30.6 bump=2.61 qmax/a0=0.837 held=1.00
+V=100 K/KU=1.0 n=300 init=nfw: r_edge=31.8 bump=2.53 qmax/a0=0.837 held=1.00
+V=100 K/KU=0.2 n=300 init=law: r_edge=52.5 bump=2.00 qmax/a0=0.837 held=1.00
+V=100 K/KU=0.2 n=600 init=law: r_edge=50.4 bump=2.03 qmax/a0=0.837 held=1.00
+V=100 K/KU=0.2 n=300 init=nfw: r_edge=51.0 bump=2.03 qmax/a0=0.837 held=1.00
+V=50 K/KU=1.0 n=300 init=law: r_edge=15.6 bump=3.86 qmax/a0=0.690 held=1.00
+V=50 K/KU=1.0 n=600 init=law: r_edge=14.4 bump=3.98 qmax/a0=0.769 held=1.00
+V=50 K/KU=1.0 n=300 init=nfw: r_edge=15.6 bump=3.83 qmax/a0=0.656 held=1.00
+== literal BC: u=0 at the moving charge edge (fac=2) ==
+V=50 K/KU=1.0: R(it=40,80,..)=[np.float64(15.4), np.float64(13.3), np.float64(13.3), np.float64(13.3), np.float64(13.3)] r_edge=12.8 bump=4.25 qmax/a0=0.999 pol=True
+V=100 K/KU=1.0: R(it=40,80,..)=[np.float64(39.5), np.float64(28.7), np.float64(25.2), np.float64(25.2), np.float64(25.2)] r_edge=24.2 bump=2.91 qmax/a0=0.994 pol=True
+V=200 K/KU=1.0: R(it=40,80,..)=[np.float64(193.7), np.float64(146.8), np.float64(124.4), np.float64(112.9), np.float64(102.7)] r_edge=102.7 bump=2.29 qmax/a0=0.960 pol=True
+V=50 K/KU=0.2: R(it=40,80,..)=[np.float64(32.1), np.float64(21.7), np.float64(17.1), np.float64(14.7), np.float64(13.1)] r_edge=12.9 bump=4.22 qmax/a0=0.962 pol=True
+V=100 K/KU=0.2: R(it=40,80,..)=[np.float64(73.5), np.float64(53.8), np.float64(44.1), np.float64(38.2), np.float64(34.8)] r_edge=33.3 bump=2.51 qmax/a0=0.837 pol=True
+V=200 K/KU=0.2: R(it=40,80,..)=[np.float64(286.9), np.float64(237.8), np.float64(205.5), np.float64(184.7), np.float64(172.2)] r_edge=167.6 bump=1.80 qmax/a0=0.960 pol=True
+== rim balance at the final state (fac=2, fixed BC) ==
+V=100 K/KU=1.0 r_edge=32.7
+   r=  19.8 lam=1.000 rho=5.636e+05 q/a0=0.130 support lamV'=    65.3 pull sig^2|lam'|=     3.8 g_b=  61.5 selfgrav=    0.0
+   r=  27.7 lam=0.998 rho=1.384e+06 q/a0=0.136 support lamV'=    72.4 pull sig^2|lam'|=    40.4 g_b=  33.0 selfgrav=    0.0
+   r=  38.6 lam=0.188 rho=1.719e-05 q/a0=0.388 support lamV'=   141.8 pull sig^2|lam'|=  3589.1 g_b=  17.5 selfgrav=  894.0
+V=100 K/KU=0.2 r_edge=52.5
+   r=  31.8 lam=1.000 rho=1.881e+05 q/a0=0.083 support lamV'=    25.4 pull sig^2|lam'|=     0.0 g_b=  25.4 selfgrav=    0.0
+   r=  44.4 lam=1.000 rho=1.802e+05 q/a0=0.064 support lamV'=    15.3 pull sig^2|lam'|=     2.3 g_b=  13.4 selfgrav=    0.0
+   r=  62.0 lam=0.086 rho=2.456e-04 q/a0=0.151 support lamV'=     7.7 pull sig^2|lam'|=  1533.9 g_b=   7.0 selfgrav=  439.4

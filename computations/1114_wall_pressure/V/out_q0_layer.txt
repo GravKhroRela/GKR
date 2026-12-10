@@ -1,0 +1,10 @@
+V_inf(K_u) = 16.48 km/s ; V_inf(K_u/5) = 7.37
+V=  30 K/KU=1.0: Delta(lam=0.9)=4.913  Delta*V/V_inf=8.94  lam_max=0.968
+V=  30 K/KU=0.2: Delta(lam=0.9)=1.672  Delta*V/V_inf=6.81  lam_max=1.000
+V=  50 K/KU=1.0: Delta(lam=0.9)=2.057  Delta*V/V_inf=6.24  lam_max=1.000
+V=  50 K/KU=0.2: Delta(lam=0.9)=0.784  Delta*V/V_inf=5.32  lam_max=1.000
+V= 100 K/KU=1.0: Delta(lam=0.9)=0.799  Delta*V/V_inf=4.85  lam_max=1.000
+V= 100 K/KU=0.2: Delta(lam=0.9)=0.311  Delta*V/V_inf=4.22  lam_max=1.000
+V= 200 K/KU=1.0: Delta(lam=0.9)=0.385  Delta*V/V_inf=4.67  lam_max=1.000
+V= 200 K/KU=0.2: Delta(lam=0.9)=0.148  Delta*V/V_inf=4.02  lam_max=1.000
+slab analytic coefficient (lam=0.9): 3.6368929184641337
