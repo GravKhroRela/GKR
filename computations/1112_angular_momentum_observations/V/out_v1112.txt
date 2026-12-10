@@ -1,0 +1,90 @@
+
+=== z~2 clumpy disk: Md=5.0e+10 Rd=3.0 hz=0.8 Mb=5.0e+09  cap(area law)=137 Msun/pc^2
+ R    V_c   nu    Sigma_b  Sigma_ph  rho_disk_ph  rho_sph   rho_all   ratio_disk/sph  f_ph(<R)  Mph_disk/Mph_tot
+   2    162  1.28      453    127.9     0.0800    0.0191    0.0510       4.20     0.22     0.58
+   3    183  1.33      325    107.7     0.0673    0.0146    0.0325       4.62     0.25     0.58
+   4    198  1.38      233     88.0     0.0550    0.0121    0.0231       4.55     0.27     0.55
+   5    208  1.43      167     71.6     0.0448    0.0102    0.0173       4.39     0.30     0.52
+   6    214  1.49      119     58.2     0.0364    0.0086    0.0135       4.23     0.33     0.48
+   8    218  1.62       61     38.3     0.0239    0.0062    0.0086       3.86     0.38     0.42
+  10    217  1.79       32     24.9     0.0156    0.0045    0.0058       3.44     0.44     0.37
+  15    206  2.30        6      7.8     0.0049    0.0022    0.0025       2.18     0.57     0.28
+  20    197  2.91        1      2.2     0.0013    0.0013    0.0013       1.05     0.66     0.22
+
+=== z=0 Milky Way: Md=5.0e+10 Rd=2.6 hz=0.3 Mb=1.0e+10  cap(area law)=137 Msun/pc^2
+ R    V_c   nu    Sigma_b  Sigma_ph  rho_disk_ph  rho_sph   rho_all   ratio_disk/sph  f_ph(<R)  Mph_disk/Mph_tot
+   2    193  1.20      545    108.9     0.1815    0.0272    0.0544       6.67     0.17     0.45
+   3    211  1.25      371     92.9     0.1548    0.0189    0.0344       8.19     0.20     0.47
+   4    222  1.30      252     75.7     0.1262    0.0148    0.0242       8.53     0.23     0.45
+   5    229  1.35      172     60.9     0.1015    0.0120    0.0181       8.46     0.26     0.42
+   6    231  1.42      117     48.6     0.0809    0.0099    0.0139       8.20     0.29     0.39
+   8    230  1.56       54     30.3     0.0505    0.0068    0.0087       7.38     0.36     0.34
+  10    225  1.73       25     18.4     0.0307    0.0049    0.0058       6.30     0.42     0.29
+  15    210  2.26        4      4.6     0.0077    0.0023    0.0025       3.30     0.56     0.21
+  20    200  2.86        1      1.0     0.0017    0.0013    0.0014       1.23     0.65     0.16
+
+=== Clump migration: rates per t_d (DSC09 disk friction vs charge/halo)
+ model  R  b_min  mu   delta  t_mig,disk  t_sph(cold)  t_slab  t_LCDM-halo  alpha_L  alpha_G  F_charge/F_halo  speed-up  t_d[Myr]
+ z2   3  0.5  0.01   0.57      3.0        123       43        129    0.022    0.084     4.04    1.068     16
+ z2   3  0.5  0.03   0.57      3.0         41       14         43    0.064    0.217     4.04    1.195     16
+ z2   3  1.0  0.01   0.57      3.0        201       94        211    0.014    0.044     3.29    1.032     16
+ z2   3  1.0  0.03   0.57      3.0         67       31         70    0.040    0.121     3.29    1.092     16
+ z2   5  0.5  0.01   0.49      3.8        136       65        187    0.020    0.081     4.27    1.066     24
+ z2   5  0.5  0.03   0.49      3.8         45       22         62    0.058    0.208     4.27    1.190     24
+ z2   5  1.0  0.01   0.49      3.8        195      140        268    0.014    0.045     3.28    1.032     24
+ z2   5  1.0  0.03   0.49      3.8         65       47         89    0.041    0.124     3.28    1.094     24
+ z2   8  0.5  0.01   0.42      5.3        141       92        238    0.022    0.087     4.28    1.071     36
+ z2   8  0.5  0.03   0.42      5.3         47       31         79    0.063    0.222     4.28    1.205     36
+ z2   8  1.0  0.01   0.42      5.3        188      199        318    0.016    0.052     3.28    1.037     36
+ z2   8  1.0  0.03   0.42      5.3         63       66        106    0.048    0.141     3.28    1.109     36
+
+=== Angular-momentum capacity of the inner charge (v_rot^2 = tau V_c^2), in units of J_disk
+ z2 R< 10  tau=0.03  L_max/J_d= 0.133   Delta g/g at Rmax/2 ~ -0.005
+ z2 R< 10  tau=0.10  L_max/J_d= 0.243   Delta g/g at Rmax/2 ~ -0.015
+ z2 R< 10  tau=0.30  L_max/J_d= 0.420   Delta g/g at Rmax/2 ~ -0.045
+ z2 R< 20  tau=0.03  L_max/J_d= 0.581   Delta g/g at Rmax/2 ~ -0.007
+ z2 R< 20  tau=0.10  L_max/J_d= 1.060   Delta g/g at Rmax/2 ~ -0.022
+ z2 R< 20  tau=0.30  L_max/J_d= 1.836   Delta g/g at Rmax/2 ~ -0.066
+ z2 R< 40  tau=0.03  L_max/J_d= 1.239   Delta g/g at Rmax/2 ~ -0.010
+ z2 R< 40  tau=0.10  L_max/J_d= 2.262   Delta g/g at Rmax/2 ~ -0.033
+ z2 R< 40  tau=0.30  L_max/J_d= 3.917   Delta g/g at Rmax/2 ~ -0.098
+ MW R< 10  tau=0.03  L_max/J_d= 0.159   Delta g/g at Rmax/2 ~ -0.004
+ MW R< 10  tau=0.10  L_max/J_d= 0.290   Delta g/g at Rmax/2 ~ -0.013
+ MW R< 10  tau=0.30  L_max/J_d= 0.502   Delta g/g at Rmax/2 ~ -0.039
+ MW R< 20  tau=0.03  L_max/J_d= 0.662   Delta g/g at Rmax/2 ~ -0.006
+ MW R< 20  tau=0.10  L_max/J_d= 1.208   Delta g/g at Rmax/2 ~ -0.021
+ MW R< 20  tau=0.30  L_max/J_d= 2.092   Delta g/g at Rmax/2 ~ -0.063
+ MW R< 40  tau=0.03  L_max/J_d= 1.425   Delta g/g at Rmax/2 ~ -0.010
+ MW R< 40  tau=0.10  L_max/J_d= 2.602   Delta g/g at Rmax/2 ~ -0.033
+ MW R< 40  tau=0.30  L_max/J_d= 4.507   Delta g/g at Rmax/2 ~ -0.098
+
+=== Friction vs charge spin (cold medium, perturber on circular orbit at R, b_min)
+ (V_rel = V(1 - s), F ~ ln(min(r, V_rel/omega)/b)/V_rel^2, omega ~ Omega ; resonance lost when V_rel < omega b)
+  R=5 b=0.7  v_rot/V=0.00  F/F(s=0)= 1.00
+  R=5 b=0.7  v_rot/V=0.10  F/F(s=0)= 1.17
+  R=5 b=0.7  v_rot/V=0.17  F/F(s=0)= 1.31
+  R=5 b=0.7  v_rot/V=0.30  F/F(s=0)= 1.67
+  R=5 b=0.7  v_rot/V=0.50  F/F(s=0)= 2.59
+  R=5 b=0.7  v_rot/V=0.70  F/F(s=0)= 4.31
+  R=5 b=0.7  v_rot/V=0.85  F/F(s=0)= 1.56
+  R=8 b=1.0  v_rot/V=0.00  F/F(s=0)= 1.00
+  R=8 b=1.0  v_rot/V=0.10  F/F(s=0)= 1.17
+  R=8 b=1.0  v_rot/V=0.17  F/F(s=0)= 1.32
+  R=8 b=1.0  v_rot/V=0.30  F/F(s=0)= 1.69
+  R=8 b=1.0  v_rot/V=0.50  F/F(s=0)= 2.67
+  R=8 b=1.0  v_rot/V=0.70  F/F(s=0)= 4.68
+  R=8 b=1.0  v_rot/V=0.85  F/F(s=0)= 3.90
+
+=== Bars: R(t) with d ln Omega_b/dt = -F Gamma, bar length fixed or growing as R_bar ~ Omega_b^-p
+  R_LCDM=1.3 -> GKR (F=1.3,p=0|.5; 2.0; 2.9):  1.33  1.33  1.41  1.41  1.51  1.51
+  R_LCDM=1.4 -> GKR (F=1.3,p=0|.5; 2.0; 2.9):  1.47  1.47  1.63  1.63  1.88  1.88
+  R_LCDM=1.6 -> GKR (F=1.3,p=0|.5; 2.0; 2.9):  1.74  1.74  2.13  2.13  2.76  2.76
+  R_LCDM=2.0 -> GKR (F=1.3,p=0|.5; 2.0; 2.9):  2.33  2.33  3.33  3.33  5.28  5.28
+  R_LCDM=2.4 -> GKR (F=1.3,p=0|.5; 2.0; 2.9):  2.95  2.95  4.80  4.80  8.96  8.96
+  R_LCDM=3.0 -> GKR (F=1.3,p=0|.5; 2.0; 2.9):  3.95  3.95  7.50  7.50 17.11 17.11
+
+=== Minor mergers (FMBK10 mean merger rate fit, coefficients quoted from memory: A=0.0104, alpha=0.133, beta=-1.995, gamma=0.263, eta=0.0993, xi~=9.72e-3)
+  xi in [0.010,0.033], 0<z<2, M=1e12: N = 4.83  halo mass brought / M = 0.086
+  xi in [0.033,0.100], 0<z<2, M=1e12: N = 2.10  halo mass brought / M = 0.121
+  xi in [0.100,0.333], 0<z<2, M=1e12: N = 1.29  halo mass brought / M = 0.237
+  xi in [0.333,1.000], 0<z<2, M=1e12: N = 0.80  halo mass brought / M = 0.473
