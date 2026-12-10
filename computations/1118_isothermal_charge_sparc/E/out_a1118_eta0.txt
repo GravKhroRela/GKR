@@ -1,0 +1,19 @@
+== eta0  n=149
+  L: median chi2_nu = 11.41
+  I1: median chi2_nu = 5.27
+  I2: median chi2_nu = 0.95
+  NFW: median chi2_nu = 1.47
+  P1: median chi2_nu = 4.40
+  P2: median chi2_nu = 1.15
+  dBIC P1-L: sum=61442  P1 better(<-6)=94  L better(>6)=40
+  dBIC P2-L: sum=-109833  P2 better(<-6)=126  L better(>6)=7
+  dBIC P1-P2: sum=171275  P1 better(<-6)=0  P2 better(>6)=104
+  dBIC P2-I2: sum=23018  P2 better(<-6)=8  I2 better(>6)=38
+  dBIC P1-I1: sum=-511002  P1 better(<-6)=59  I1 better(>6)=48
+  log(sP2/sBTF): median=-0.055, std=0.202, MAD*1.48=0.113, 16-84%=[-0.177  0.108]
+  slope log sigma vs log Mb = 0.256
+  galaxies compatible with sigma_BTF (dchi2<4): 26/149
+   logMb 7-9: n=27 median log(s2/sB)=-0.044 std=0.196 frac compat=0.48
+   logMb 9-10: n=58 median log(s2/sB)=-0.098 std=0.165 frac compat=0.21
+   logMb 10-10.7: n=27 median log(s2/sB)=-0.043 std=0.165 frac compat=0.04
+   logMb 10.7-12: n=37 median log(s2/sB)=-0.031 std=0.254 frac compat=0.00

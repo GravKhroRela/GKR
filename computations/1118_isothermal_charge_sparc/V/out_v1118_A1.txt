@@ -1,0 +1,93 @@
+N galaxies with A1 fits = 153 ; without edge treatment = 0
+
+==== A1 config: Y fixes, errV, eta=0.0 (N=153 galaxies)
+  median chi2_nu: L=10.92  I1=4.82  I2=0.90  P1=4.12  P2=1.11   (L, I1, I2: same Upsilon/errors, eta-independent)
+  dBIC(P1-L): sum +116849, median -55.9 ; P1 better 94 ; L better 41 ; undecided 18
+  dBIC(P2-L): sum -94101, median -95.7 ; P2 better 127 ; L better 9 ; undecided 17
+  dBIC(P1-I1): sum -454530, median +0.0 ; P1 better 59 ; I1 better 49 ; undecided 45
+  dBIC(P2-I2): sum +39795, median +0.7 ; P2 better 8 ; I2 better 42 ; undecided 103
+  dBIC(P1-P2): sum +210949, median +25.6 ; P1 better 0 ; P2 better 101 ; undecided 52
+  log(sigma_P2/sigma_BTF) [all, n=153]: median -0.051, median|.| 0.100, sd 0.698, 1.48MAD 0.120 ; slope log sigma vs log Mb: OLS 0.143, Theil-Sen 0.278
+  log(sigma_P2/sigma_BTF) [sigma not at grid bound, n=150]: median -0.052, median|.| 0.097, sd 0.173, 1.48MAD 0.119 ; slope log sigma vs log Mb: OLS 0.278, Theil-Sen 0.283
+  fraction compatible with sigma_BTF (chi2(P1)-chi2(P2) < 4): 0.24 (36/153)
+  P1: best at the edge rho0->rho0_c: 22 (t<1e-3: 21) ; grid optimum inadmissible on extended grid: 4 ; improvement over grid: median 0, max 2.04e+05 ; runaway exists below 1e14: 153/153
+  P2: best at the edge rho0->rho0_c: 50 (t<1e-3: 43) ; grid optimum inadmissible on extended grid: 24 ; improvement over grid: median 0, max 1.84e+04 ; runaway exists below 1e14: 153/153
+  RAR scatter (all points): L sd=0.177, I1 sd=0.185, I2 sd=0.102, P1 sd=0.156, P2 sd=0.110
+  transition [rM,3rM] median residual: L=+0.035  I1=-0.047  I2=+0.004  P1=-0.051  P2=-0.002
+  bulge  n=25 med chi2nu L=35.23 I1=139.00 I2=5.00 P1=43.14 P2=22.53 ; med log(sigP2/sigBTF) +0.064
+  dwarf  n=30 med chi2nu L=7.54 I1=1.33 I2=0.25 P1=1.16 P2=0.28 ; med log(sigP2/sigBTF) -0.052
+  LSB    n=35 med chi2nu L=11.51 I1=1.40 I2=0.35 P1=1.85 P2=0.48 ; med log(sigP2/sigBTF) -0.082
+
+==== A1 config: Y fixes, plancher 5%, eta=0.0 (N=153 galaxies)
+  median chi2_nu: L=2.92  I1=1.67  I2=0.37  P1=1.72  P2=0.54   (L, I1, I2: same Upsilon/errors, eta-independent)
+  dBIC(P1-L): sum -3715, median -19.6 ; P1 better 85 ; L better 40 ; undecided 28
+  dBIC(P2-L): sum -12583, median -34.4 ; P2 better 110 ; L better 10 ; undecided 33
+  dBIC(P1-I1): sum -12646, median +0.2 ; P1 better 44 ; I1 better 44 ; undecided 65
+  dBIC(P2-I2): sum +1821, median +0.4 ; P2 better 4 ; I2 better 33 ; undecided 116
+  dBIC(P1-P2): sum +8868, median +8.1 ; P1 better 0 ; P2 better 84 ; undecided 69
+  log(sigma_P2/sigma_BTF) [all, n=153]: median -0.055, median|.| 0.103, sd 0.686, 1.48MAD 0.123 ; slope log sigma vs log Mb: OLS 0.149, Theil-Sen 0.282
+  log(sigma_P2/sigma_BTF) [sigma not at grid bound, n=150]: median -0.057, median|.| 0.102, sd 0.174, 1.48MAD 0.117 ; slope log sigma vs log Mb: OLS 0.283, Theil-Sen 0.288
+  fraction compatible with sigma_BTF (chi2(P1)-chi2(P2) < 4): 0.36 (55/153)
+  P1: best at the edge rho0->rho0_c: 21 (t<1e-3: 20) ; grid optimum inadmissible on extended grid: 4 ; improvement over grid: median 0, max 2.89e+03 ; runaway exists below 1e14: 153/153
+  P2: best at the edge rho0->rho0_c: 47 (t<1e-3: 41) ; grid optimum inadmissible on extended grid: 23 ; improvement over grid: median 0, max 172 ; runaway exists below 1e14: 153/153
+  RAR scatter (all points): L sd=0.177, I1 sd=0.181, I2 sd=0.096, P1 sd=0.154, P2 sd=0.107
+  transition [rM,3rM] median residual: L=+0.035  I1=-0.048  I2=+0.002  P1=-0.047  P2=-0.003
+  bulge  n=25 med chi2nu L=2.65 I1=14.54 I2=0.93 P1=4.84 P2=2.00 ; med log(sigP2/sigBTF) +0.073
+  dwarf  n=30 med chi2nu L=6.08 I1=0.80 I2=0.18 P1=0.73 P2=0.18 ; med log(sigP2/sigBTF) -0.050
+  LSB    n=35 med chi2nu L=4.58 I1=0.79 I2=0.26 P1=1.24 P2=0.26 ; med log(sigP2/sigBTF) -0.090
+
+==== A1 config: V2 (Y libres), errV, eta=0.0 (N=43 galaxies)
+  median chi2_nu: L=5.46  I1=3.40  I2=0.94  P1=1.86  P2=1.01   (L, I1, I2: same Upsilon/errors, eta-independent)
+  dBIC(P1-L): sum -6495, median -54.3 ; P1 better 31 ; L better 7 ; undecided 5
+  dBIC(P2-L): sum -8521, median -55.5 ; P2 better 35 ; L better 4 ; undecided 4
+  dBIC(P1-I1): sum -33702, median -3.5 ; P1 better 20 ; I1 better 7 ; undecided 16
+  dBIC(P2-I2): sum +1272, median +0.2 ; P2 better 2 ; I2 better 10 ; undecided 31
+  dBIC(P1-P2): sum +2025, median +2.8 ; P1 better 1 ; P2 better 16 ; undecided 26
+  log(sigma_P2/sigma_BTF) [all, n=43]: median -0.049, median|.| 0.062, sd 0.866, 1.48MAD 0.067 ; slope log sigma vs log Mb: OLS -0.028, Theil-Sen 0.236
+  log(sigma_P2/sigma_BTF) [sigma not at grid bound, n=41]: median -0.050, median|.| 0.061, sd 0.119, 1.48MAD 0.063 ; slope log sigma vs log Mb: OLS 0.225, Theil-Sen 0.241
+  fraction compatible with sigma_BTF (chi2(P1)-chi2(P2) < 4): 0.42 (18/43)
+  P1: best at the edge rho0->rho0_c: 5 (t<1e-3: 3) ; grid optimum inadmissible on extended grid: 1 ; improvement over grid: median -7.1e-15, max 5.12e+03 ; runaway exists below 1e14: 43/43
+  P2: best at the edge rho0->rho0_c: 9 (t<1e-3: 5) ; grid optimum inadmissible on extended grid: 1 ; improvement over grid: median 0, max 76.8 ; runaway exists below 1e14: 43/43
+  RAR scatter (all points): L sd=0.171, I1 sd=0.151, I2 sd=0.090, P1 sd=0.119, P2 sd=0.110
+  transition [rM,3rM] median residual: L=+0.004  I1=-0.017  I2=+0.004  P1=-0.002  P2=+0.002
+  bulge  n=4 med chi2nu L=5.58 I1=43.01 I2=5.37 P1=16.67 P2=5.83 ; med log(sigP2/sigBTF) -0.132
+  dwarf  n=10 med chi2nu L=17.63 I1=2.31 I2=0.63 P1=1.31 P2=0.66 ; med log(sigP2/sigBTF) +0.005
+  LSB    n=17 med chi2nu L=9.88 I1=2.51 I2=1.00 P1=2.44 P2=1.01 ; med log(sigP2/sigBTF) -0.067
+
+==== A1 config: Y fixes, errV, eta=0.5 (N=153 galaxies)
+  median chi2_nu: L=10.92  I1=4.82  I2=0.90  P1=4.46  P2=1.36   (L, I1, I2: same Upsilon/errors, eta-independent)
+  dBIC(P1-L): sum +578009, median -30.1 ; P1 better 99 ; L better 37 ; undecided 17
+  dBIC(P2-L): sum +6718, median -80.6 ; P2 better 123 ; L better 16 ; undecided 14
+  dBIC(P1-I1): sum +6630, median +0.9 ; P1 better 44 ; I1 better 60 ; undecided 49
+  dBIC(P2-I2): sum +140613, median +3.3 ; P2 better 8 ; I2 better 61 ; undecided 84
+  dBIC(P1-P2): sum +571292, median +22.5 ; P1 better 1 ; P2 better 101 ; undecided 51
+  log(sigma_P2/sigma_BTF) [all, n=153]: median -0.042, median|.| 0.142, sd 0.715, 1.48MAD 0.178 ; slope log sigma vs log Mb: OLS 0.172, Theil-Sen 0.310
+  log(sigma_P2/sigma_BTF) [sigma not at grid bound, n=150]: median -0.046, median|.| 0.140, sd 0.187, 1.48MAD 0.170 ; slope log sigma vs log Mb: OLS 0.311, Theil-Sen 0.318
+  fraction compatible with sigma_BTF (chi2(P1)-chi2(P2) < 4): 0.25 (39/153)
+  P1: best at the edge rho0->rho0_c: 43 (t<1e-3: 42) ; grid optimum inadmissible on extended grid: 12 ; improvement over grid: median 0, max 2.69e+04 ; runaway exists below 1e14: 153/153
+  P2: best at the edge rho0->rho0_c: 78 (t<1e-3: 59) ; grid optimum inadmissible on extended grid: 42 ; improvement over grid: median 0, max 8.6e+03 ; runaway exists below 1e14: 153/153
+  RAR scatter (all points): L sd=0.177, I1 sd=0.185, I2 sd=0.102, P1 sd=0.191, P2 sd=0.120
+  transition [rM,3rM] median residual: L=+0.035  I1=-0.047  I2=+0.004  P1=-0.056  P2=-0.006
+  bulge  n=25 med chi2nu L=35.23 I1=139.00 I2=5.00 P1=89.33 P2=39.10 ; med log(sigP2/sigBTF) +0.170
+  dwarf  n=30 med chi2nu L=7.54 I1=1.33 I2=0.25 P1=1.23 P2=0.31 ; med log(sigP2/sigBTF) -0.041
+  LSB    n=35 med chi2nu L=11.51 I1=1.40 I2=0.35 P1=2.30 P2=0.45 ; med log(sigP2/sigBTF) -0.062
+
+==== A1 config: Y fixes, plancher 5%, eta=0.5 (N=43 galaxies)
+  median chi2_nu: L=5.06  I1=1.32  I2=0.47  P1=1.23  P2=0.49   (L, I1, I2: same Upsilon/errors, eta-independent)
+  dBIC(P1-L): sum -3974, median -28.2 ; P1 better 30 ; L better 6 ; undecided 7
+  dBIC(P2-L): sum -5218, median -54.5 ; P2 better 33 ; L better 2 ; undecided 8
+  dBIC(P1-I1): sum -2568, median -0.2 ; P1 better 15 ; I1 better 8 ; undecided 20
+  dBIC(P2-I2): sum +660, median +0.7 ; P2 better 1 ; I2 better 10 ; undecided 32
+  dBIC(P1-P2): sum +1244, median +4.5 ; P1 better 0 ; P2 better 20 ; undecided 23
+  log(sigma_P2/sigma_BTF) [all, n=43]: median -0.038, median|.| 0.081, sd 0.796, 1.48MAD 0.120 ; slope log sigma vs log Mb: OLS 0.016, Theil-Sen 0.251
+  log(sigma_P2/sigma_BTF) [sigma not at grid bound, n=42]: median -0.041, median|.| 0.079, sd 0.148, 1.48MAD 0.113 ; slope log sigma vs log Mb: OLS 0.270, Theil-Sen 0.265
+  fraction compatible with sigma_BTF (chi2(P1)-chi2(P2) < 4): 0.37 (16/43)
+  P1: best at the edge rho0->rho0_c: 11 (t<1e-3: 11) ; grid optimum inadmissible on extended grid: 5 ; improvement over grid: median 0, max 1.13e+03 ; runaway exists below 1e14: 43/43
+  P2: best at the edge rho0->rho0_c: 18 (t<1e-3: 16) ; grid optimum inadmissible on extended grid: 8 ; improvement over grid: median 0, max 153 ; runaway exists below 1e14: 43/43
+  RAR scatter (all points): L sd=0.214, I1 sd=0.174, I2 sd=0.114, P1 sd=0.156, P2 sd=0.130
+  transition [rM,3rM] median residual: L=+0.062  I1=-0.035  I2=+0.002  P1=-0.039  P2=-0.007
+  bulge  n=4 med chi2nu L=8.10 I1=19.94 I2=2.27 P1=9.77 P2=5.87 ; med log(sigP2/sigBTF) +0.170
+  dwarf  n=11 med chi2nu L=6.37 I1=0.89 I2=0.30 P1=0.82 P2=0.23 ; med log(sigP2/sigBTF) -0.038
+  LSB    n=17 med chi2nu L=6.29 I1=0.79 I2=0.22 P1=0.82 P2=0.24 ; med log(sigP2/sigBTF) -0.037
+
+csv: /home/claude/gkr/dossier_1118/V/v1118_fits_A1.csv

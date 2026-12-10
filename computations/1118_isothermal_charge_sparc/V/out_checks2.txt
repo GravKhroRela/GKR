@@ -1,0 +1,4 @@
+(d) out-of-sample transition, N=149 galaxies: median <ln(V/Vobs)> I1(pred) = -0.087, L = +0.038 ; median |.| I1 0.129, L 0.107 ; I1 closer than L in 74/149
+(e) observed: log(Vflat/sqrt2) - log sigma_TF over 123 galaxies with Vflat: median +0.029, sd 0.063, 1.48 MAD 0.061
+    I2 sigma vs Vflat/sqrt2: median log ratio +0.009, 1.48 MAD 0.084, Spearman 0.94
+    observed slope d log(Vflat)/d log Mb = 0.264 (OLS)

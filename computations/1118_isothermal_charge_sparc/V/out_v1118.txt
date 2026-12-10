@@ -1,0 +1,142 @@
+N galaxies = 153 ; N points = 3168
+with bulge component: 31
+
+==== config: Y fixes, errV
+median chi2_nu: L=10.92  I1=4.82  I2=0.90  NFW=1.56
+  ratio med I1/L = 0.44 ; I2/L = 0.08 ; NFW/L = 0.14
+  quartiles: L=[3.53,36.52]  I1=[1.08,20.10]  I2=[0.29,3.24]  NFW=[0.70,4.18]
+  sum dBIC(I1-L) = +571379 ; median -30.5 ; I1 better (dBIC<-6): 95 ; L better (>6): 42 ; undecided 16
+  sum dBIC(I2-L) = -133895 ; median -143.7 ; I2 better (dBIC<-6): 128 ; L better (>6): 6 ; undecided 19
+  sum dBIC(NFW-L) = -140906 ; median -133.0 ; NFW better (dBIC<-6): 133 ; L better (>6): 6 ; undecided 14
+  sum dBIC(I2-I1) = -705274 ; median -35.5 ; I2 better (dBIC<-6): 105 ; I1 better (>6): 0 ; undecided 48
+  sum dBIC(I2-NFW) = +7011 ; median -2.3 ; I2 better (dBIC<-6): 61 ; NFW better (>6): 35 ; undecided 57
+
+==== config: Y fixes, plancher 5%
+median chi2_nu: L=2.92  I1=1.67  I2=0.37  NFW=0.64
+  ratio med I1/L = 0.57 ; I2/L = 0.13 ; NFW/L = 0.22
+  quartiles: L=[1.65,7.28]  I1=[0.68,4.78]  I2=[0.15,0.88]  NFW=[0.32,1.29]
+  sum dBIC(I1-L) = +8931 ; median -9.2 ; I1 better (dBIC<-6): 81 ; L better (>6): 45 ; undecided 27
+  sum dBIC(I2-L) = -14404 ; median -35.9 ; I2 better (dBIC<-6): 119 ; L better (>6): 8 ; undecided 26
+  sum dBIC(NFW-L) = -13863 ; median -35.1 ; NFW better (dBIC<-6): 115 ; L better (>6): 6 ; undecided 32
+  sum dBIC(I2-I1) = -23335 ; median -8.7 ; I2 better (dBIC<-6): 82 ; I1 better (>6): 0 ; undecided 71
+  sum dBIC(I2-NFW) = -541 ; median -1.8 ; I2 better (dBIC<-6): 49 ; NFW better (>6): 24 ; undecided 80
+
+==== config: V2 (Y libres), errV
+median chi2_nu: L=3.57  I1=2.76  I2=0.77  NFW=1.20
+  ratio med I1/L = 0.77 ; I2/L = 0.22 ; NFW/L = 0.34
+  quartiles: L=[1.68,8.33]  I1=[0.98,9.47]  I2=[0.27,2.06]  NFW=[0.60,3.09]
+  sum dBIC(I1-L) = +135910 ; median -3.6 ; I1 better (dBIC<-6): 72 ; L better (>6): 59 ; undecided 22
+  sum dBIC(I2-L) = -20414 ; median -29.9 ; I2 better (dBIC<-6): 118 ; L better (>6): 8 ; undecided 27
+  sum dBIC(NFW-L) = -20073 ; median -23.3 ; NFW better (dBIC<-6): 110 ; L better (>6): 9 ; undecided 34
+  sum dBIC(I2-I1) = -156325 ; median -14.7 ; I2 better (dBIC<-6): 98 ; I1 better (>6): 1 ; undecided 54
+  sum dBIC(I2-NFW) = -341 ; median -2.6 ; I2 better (dBIC<-6): 58 ; NFW better (>6): 26 ; undecided 69
+
+==== config: V2 (Y libres), plancher 5%
+median chi2_nu: L=1.52  I1=1.31  I2=0.31  NFW=0.50
+  ratio med I1/L = 0.86 ; I2/L = 0.20 ; NFW/L = 0.33
+  quartiles: L=[0.83,3.07]  I1=[0.55,3.30]  I2=[0.14,0.66]  NFW=[0.24,1.17]
+  sum dBIC(I1-L) = +5040 ; median -0.9 ; I1 better (dBIC<-6): 64 ; L better (>6): 55 ; undecided 34
+  sum dBIC(I2-L) = -4936 ; median -12.3 ; I2 better (dBIC<-6): 94 ; L better (>6): 7 ; undecided 52
+  sum dBIC(NFW-L) = -4036 ; median -6.6 ; NFW better (dBIC<-6): 79 ; L better (>6): 10 ; undecided 64
+  sum dBIC(I2-I1) = -9976 ; median -4.2 ; I2 better (dBIC<-6): 73 ; I1 better (>6): 0 ; undecided 80
+  sum dBIC(I2-NFW) = -901 ; median -1.6 ; I2 better (dBIC<-6): 48 ; NFW better (>6): 17 ; undecided 88
+
+==== residuals median over galaxies of <ln(Vmod/Vobs)>_bin, config Y fixes, errV
+r/rM bin              L       I1       I2      NFW   Ngal
+[ 0.00, 0.25)   +0.086   +0.053   +0.044   +0.146   69
+[ 0.25,  0.5)   +0.080   +0.031   +0.019   +0.106   107
+[ 0.50,    1)   +0.049   -0.016   -0.003   +0.036   144
+[ 1.00,    2)   +0.018   -0.041   +0.002   -0.001   151
+[ 2.00,    3)   +0.023   -0.051   +0.003   -0.004   138
+[ 3.00,    5)   +0.061   -0.027   +0.000   -0.002   125
+[ 5.00,   10)   +0.056   -0.008   -0.007   +0.000   68
+[10.00,1e+09)   +0.205   +0.062   +0.008   +0.022   5
+gb/a0 bin             L       I1       I2      NFW   Ngal
+[ 0.001,  0.01)   +0.162   -0.033   -0.046   +0.126   12
+[  0.01,0.0316)   +0.038   -0.014   +0.003   +0.017   51
+[0.0316,   0.1)   +0.050   -0.043   +0.002   +0.005   115
+[   0.1, 0.316)   +0.007   -0.091   +0.002   +0.008   98
+[ 0.316,     1)   +0.047   -0.063   -0.007   +0.003   73
+[     1,  3.16)   +0.044   -0.006   +0.018   +0.019   52
+[  3.16,    10)   +0.064   +0.059   +0.086   +0.060   32
+[    10, 1e+03)   +0.033   +0.123   +0.042   +0.036   16
+transition r in [rM,3rM]: median over galaxies (N=152): L=+0.035  I1=-0.047  I2=+0.004  NFW=-0.003
+   median |resid| in transition: L=0.106  I1=0.062  I2=0.013  NFW=0.016
+   fraction of galaxies with |resid|>0.05 in transition: L=0.73  I1=0.57  I2=0.10  NFW=0.18
+   median (I1 - L) transition residual: -0.138
+
+==== residuals median over galaxies of <ln(Vmod/Vobs)>_bin, config V2 (Y libres), errV
+r/rM bin              L       I1       I2      NFW   Ngal
+[ 0.00, 0.25)   +0.033   +0.005   -0.010   +0.082   69
+[ 0.25,  0.5)   +0.027   +0.049   +0.014   +0.074   109
+[ 0.50,    1)   +0.008   +0.018   -0.003   +0.020   142
+[ 1.00,    2)   -0.002   -0.012   +0.001   -0.003   150
+[ 2.00,    3)   +0.000   -0.027   +0.003   -0.001   138
+[ 3.00,    5)   +0.037   -0.013   -0.000   -0.001   127
+[ 5.00,   10)   +0.075   -0.012   -0.006   +0.000   64
+[10.00,1e+09)   +0.171   +0.062   +0.008   +0.021   8
+gb/a0 bin             L       I1       I2      NFW   Ngal
+[ 0.001,  0.01)   +0.109   -0.051   -0.040   +0.155   15
+[  0.01,0.0316)   +0.063   -0.018   +0.002   +0.012   57
+[0.0316,   0.1)   +0.030   -0.011   -0.001   +0.006   112
+[   0.1, 0.316)   +0.001   -0.048   -0.001   +0.006   98
+[ 0.316,     1)   -0.001   -0.003   +0.001   +0.002   74
+[     1,  3.16)   +0.015   +0.039   +0.008   +0.010   53
+[  3.16,    10)   +0.017   +0.051   +0.009   +0.011   28
+[    10, 1e+03)   -0.016   -0.098   -0.050   -0.009   17
+transition r in [rM,3rM]: median over galaxies (N=152): L=-0.002  I1=-0.024  I2=+0.001  NFW=-0.002
+   median |resid| in transition: L=0.032  I1=0.038  I2=0.010  NFW=0.014
+   fraction of galaxies with |resid|>0.05 in transition: L=0.36  I1=0.44  I2=0.08  NFW=0.16
+   median (I1 - L) transition residual: -0.049
+
+==== RAR scatter of log g_obs - log g_mod (dex), config Y fixes, errV
+  [all points] L: sd=0.177 mad*1.48=0.127 mean=-0.033 (n=3166) | I1: sd=0.185 mad*1.48=0.121 mean=+0.073 (n=3166) | I2: sd=0.102 mad*1.48=0.037 mean=-0.009 (n=3166) | NFW: sd=0.115 mad*1.48=0.038 mean=-0.022 (n=3168)
+  [errV/V<0.1] L: sd=0.132 mad*1.48=0.117 mean=-0.012 (n=2696) | I1: sd=0.169 mad*1.48=0.120 mean=+0.086 (n=2696) | I2: sd=0.061 mad*1.48=0.033 mean=-0.009 (n=2696) | NFW: sd=0.061 mad*1.48=0.033 mean=-0.007 (n=2696)
+
+==== RAR scatter of log g_obs - log g_mod (dex), config V2 (Y libres), errV
+  [all points] L: sd=0.132 mad*1.48=0.057 mean=-0.023 (n=3165) | I1: sd=0.149 mad*1.48=0.075 mean=+0.024 (n=3166) | I2: sd=0.085 mad*1.48=0.028 mean=+0.002 (n=3166) | NFW: sd=0.107 mad*1.48=0.029 mean=-0.015 (n=3168)
+  [errV/V<0.1] L: sd=0.075 mad*1.48=0.049 mean=-0.009 (n=2696) | I1: sd=0.118 mad*1.48=0.070 mean=+0.024 (n=2696) | I2: sd=0.043 mad*1.48=0.025 mean=+0.000 (n=2696) | NFW: sd=0.048 mad*1.48=0.025 mean=-0.001 (n=2696)
+
+==== I2: log sigma = alpha + beta log Mb  (expected beta=0.25, alpha=0.25 log(G a0/4) = -0.606)
+  Y fixes, errV                all          N=153  OLS beta=0.163+-0.112 (Theil-Sen 0.301, orth 0.820, inverse 5.742)  alpha=0.492  scatter=0.909 dex ; offset from TF sigma: median +0.040 mean +0.241 sd 0.913
+  Y fixes, errV                constrained  N=141  OLS beta=0.310+-0.008 (Theil-Sen 0.308, orth 0.313, inverse 0.344)  alpha=-1.159  scatter=0.093 dex ; offset from TF sigma: median +0.035 mean +0.040 sd 0.108
+      log Mb in [6,9): n=24 median offset -0.004
+      log Mb in [9,10): n=58 median offset -0.005
+      log Mb in [10,10.5): n=11 median offset +0.023
+      log Mb in [10.5,12): n=48 median offset +0.123
+  Y fixes, plancher 5%         all          N=153  OLS beta=0.176+-0.113 (Theil-Sen 0.302, orth 0.942, inverse 5.555)  alpha=0.372  scatter=0.929 dex ; offset from TF sigma: median +0.040 mean +0.253 sd 0.931
+  Y fixes, plancher 5%         constrained  N=139  OLS beta=0.309+-0.008 (Theil-Sen 0.307, orth 0.312, inverse 0.339)  alpha=-1.157  scatter=0.087 dex ; offset from TF sigma: median +0.033 mean +0.036 sd 0.103
+  V2 (Y libres), errV          all          N=153  OLS beta=0.130+-0.107 (Theil-Sen 0.298, orth 0.209, inverse 3.141)  alpha=0.713  scatter=0.578 dex ; offset from TF sigma: median +0.048 mean +0.138 sd 0.588
+  V2 (Y libres), errV          constrained  N=141  OLS beta=0.314+-0.011 (Theil-Sen 0.305, orth 0.321, inverse 0.389)  alpha=-1.188  scatter=0.135 dex ; offset from TF sigma: median +0.040 mean +0.050 sd 0.147
+  V2 (Y libres), plancher 5%   all          N=153  OLS beta=0.083+-0.112 (Theil-Sen 0.295, orth 0.175, inverse 6.486)  alpha=1.188  scatter=0.680 dex ; offset from TF sigma: median +0.044 mean +0.157 sd 0.698
+  V2 (Y libres), plancher 5%   constrained  N=139  OLS beta=0.305+-0.008 (Theil-Sen 0.302, orth 0.308, inverse 0.334)  alpha=-1.116  scatter=0.084 dex ; offset from TF sigma: median +0.038 mean +0.032 sd 0.097
+
+==== subgroups, config Y fixes, errV
+  bulge  n= 25 med chi2nu: L=35.23 I1=139.00 I2=5.00 NFW=4.46 | I1 vs L: I1 wins 6, L wins 19 | I2 vs L: I2 19, L 3 | transition resid: L=-0.001  I1=-0.270  I2=+0.003  NFW=+0.001
+  dwarf  n= 30 med chi2nu: L=7.54 I1=1.33 I2=0.25 NFW=0.95 | I1 vs L: I1 wins 22, L wins 1 | I2 vs L: I2 25, L 0 | transition resid: L=+0.159  I1=-0.006  I2=+0.013  NFW=+0.038
+  LSB    n= 35 med chi2nu: L=11.51 I1=1.40 I2=0.35 NFW=0.67 | I1 vs L: I1 wins 27, L wins 4 | I2 vs L: I2 30, L 0 | transition resid: L=+0.114  I1=-0.042  I2=+0.012  NFW=+0.005
+  HSB    n=118 med chi2nu: L=10.46 I1=6.10 I2=0.96 NFW=1.92 | I1 vs L: I1 wins 68, L wins 38 | I2 vs L: I2 98, L 6 | transition resid: L=+0.017  I1=-0.049  I2=+0.003  NFW=-0.005
+
+==== subgroups, config V2 (Y libres), errV
+  bulge  n= 25 med chi2nu: L=3.93 I1=23.75 I2=2.14 NFW=2.52 | I1 vs L: I1 wins 2, L wins 23 | I2 vs L: I2 16, L 6 | transition resid: L=-0.006  I1=-0.092  I2=-0.001  NFW=+0.001
+  dwarf  n= 29 med chi2nu: L=5.88 I1=1.23 I2=0.24 NFW=0.93 | I1 vs L: I1 wins 20, L wins 2 | I2 vs L: I2 22, L 0 | transition resid: L=+0.130  I1=-0.002  I2=+0.010  NFW=+0.045
+  LSB    n= 35 med chi2nu: L=7.12 I1=1.28 I2=0.34 NFW=0.59 | I1 vs L: I1 wins 24, L wins 7 | I2 vs L: I2 28, L 2 | transition resid: L=+0.047  I1=-0.028  I2=+0.008  NFW=+0.006
+  HSB    n=118 med chi2nu: L=3.14 I1=3.39 I2=0.84 NFW=1.33 | I1 vs L: I1 wins 48, L wins 52 | I2 vs L: I2 90, L 6 | transition resid: L=-0.003  I1=-0.021  I2=+0.001  NFW=-0.003
+
+==== sanity
+  Y fixes, errV                I1 rho0 at lower bound 1, upper 0 ; I2 sigma at bound 8 ; I2 rho0 at lower bound 0
+  Y fixes, plancher 5%         I1 rho0 at lower bound 1, upper 0 ; I2 sigma at bound 7 ; I2 rho0 at lower bound 0
+  V2 (Y libres), errV          I1 rho0 at lower bound 2, upper 0 ; I2 sigma at bound 5 ; I2 rho0 at lower bound 0
+  V2 (Y libres), plancher 5%   I1 rho0 at lower bound 3, upper 2 ; I2 sigma at bound 4 ; I2 rho0 at lower bound 0
+  V2 worse than fixed-Y (optimiser failure count), floor 0.00: {'L': 0, 'I1': 0, 'I2': 0, 'NFW': 0}
+  I2 worse than I1 (nested, should be 0), floor 0.00: 0
+  V2 worse than fixed-Y (optimiser failure count), floor 0.05: {'L': 0, 'I1': 0, 'I2': 0, 'NFW': 0}
+  I2 worse than I1 (nested, should be 0), floor 0.05: 0
+
+csv written: /home/claude/gkr/dossier_1118/V/v1118_fits.csv
+
+==== transition bump test: per galaxy, mean over r in [rM,3rM] of x=ln(V_I1/V_L) (predicted bump) and y=ln(Vobs/V_L)
+  Y fixes, errV            N=152 median x=-0.138 median |x|=0.174 ; median y=-0.035 ; OLS slope y on x=0.79 (Theil-Sen 0.77), Spearman 0.67
+     fraction |x|>0.05: 0.87 ; |x|>0.10: 0.70
+  V2 (Y libres), errV      N=152 median x=-0.028 median |x|=0.048 ; median y=+0.002 ; OLS slope y on x=0.97 (Theil-Sen 0.64), Spearman 0.56
+     fraction |x|>0.05: 0.49 ; |x|>0.10: 0.25

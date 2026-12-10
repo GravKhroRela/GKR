@@ -1,0 +1,4 @@
+NGC3198   rho0=5.0e+07 sig= 90.0 eta=0.0 valid=True  max rel diff M_c(data radii) = 5.59e-08  (gc_max/a0=0.35)
+DDO154    rho0=2.0e+07 sig= 30.0 eta=0.0 valid=True  max rel diff M_c(data radii) = 6.46e-08  (gc_max/a0=0.12)
+NGC3198   rho0=5.0e+07 sig= 70.0 eta=0.5 valid=True  max rel diff M_c(data radii) = 7.78e-08  (gc_max/a0=0.20)
+UGC02953  rho0=1.0e+09 sig=200.0 eta=0.0 PSolver valid=False ; solve_ivp stopped at r=0.17 kpc (Required step size is less than spacing between numbers.) -> consistent if valid=False

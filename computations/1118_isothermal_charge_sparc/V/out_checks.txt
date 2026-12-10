@@ -1,0 +1,5 @@
+(a) ODE step check: max |chi2(h=0.01)/chi2(h=0.03)-1| over 32 fits = 1.72e-07
+    max |chi2(h=0.03) - stored chi2| = 3.64e-12
+(b/c) I1 variant base    : median chi2nu = 4.82 (ratio to median L 0.44) ; I1 better than L in chi2 for 104/153
+(b/c) I1 variant Mb_dyn  : median chi2nu = 3.87 (ratio to median L 0.35) ; I1 better than L in chi2 for 107/153
+(b/c) I1 variant a0_1.2  : median chi2nu = 4.33 (ratio to median L 0.40) ; I1 better than L in chi2 for 107/153
