@@ -1,0 +1,177 @@
+
+== m = 0.01 eV
+  energy content e = 0.1 sigma*^2 = 6150 (km/s)^2
+    R=   0.3 kpc  D(sigma=V)= 5.27e+15  sqrt(kTc/m)= 12500254 km/s  f_n=6.69e-07  sqrt(kT/m)_normal=   109303 km/s (1105.19 V)  kT/mc2=1.3e-01
+    R=   1.1 kpc  D(sigma=V)= 3.23e+14  sqrt(kTc/m)=  8027654 km/s  f_n=1.14e-06  sqrt(kT/m)_normal=    83798 km/s (519.84 V)  kT/mc2=7.8e-02
+    R=   1.6 kpc  D(sigma=V)= 1.51e+14  sqrt(kTc/m)=  7003155 km/s  f_n=1.34e-06  sqrt(kT/m)_normal=    77207 km/s (426.09 V)  kT/mc2=6.6e-02
+    R=   4.3 kpc  D(sigma=V)= 2.63e+13  sqrt(kTc/m)=  4789402 km/s  f_n=2.11e-06  sqrt(kT/m)_normal=    61468 km/s (277.01 V)  kT/mc2=4.2e-02
+    R=   6.6 kpc  D(sigma=V)= 1.27e+13  sqrt(kTc/m)=  3900900 km/s  f_n=2.70e-06  sqrt(kT/m)_normal=    54348 km/s (235.78 V)  kT/mc2=3.3e-02
+    R=   8.1 kpc  D(sigma=V)= 8.98e+12  sqrt(kTc/m)=  3471897 km/s  f_n=3.11e-06  sqrt(kT/m)_normal=    50678 km/s (220.34 V)  kT/mc2=2.9e-02
+    R=  20.0 kpc  D(sigma=V)= 2.08e+12  sqrt(kTc/m)=  1912675 km/s  f_n=6.36e-06  sqrt(kT/m)_normal=    35438 km/s (171.61 V)  kT/mc2=1.4e-02
+    R=  50.0 kpc  D(sigma=V)= 4.23e+11  sqrt(kTc/m)=  1032883 km/s  f_n=1.33e-05  sqrt(kT/m)_normal=    24486 km/s (129.21 V)  kT/mc2=6.7e-03
+    R= 100.0 kpc  D(sigma=V)= 1.17e+11  sqrt(kTc/m)=   650750 km/s  f_n=2.32e-05  sqrt(kT/m)_normal=    18558 km/s (101.35 V)  kT/mc2=3.8e-03
+  energy content e = 0.3 sigma*^2 = 18451 (km/s)^2
+    R=   0.3 kpc  D(sigma=V)= 5.27e+15  sqrt(kTc/m)= 12500254 km/s  f_n=1.29e-06  sqrt(kT/m)_normal=   136163 km/s (1376.77 V)  kT/mc2=2.1e-01
+    R=   1.1 kpc  D(sigma=V)= 3.23e+14  sqrt(kTc/m)=  8027654 km/s  f_n=2.20e-06  sqrt(kT/m)_normal=   104390 km/s (647.58 V)  kT/mc2=1.2e-01
+    R=   1.6 kpc  D(sigma=V)= 1.51e+14  sqrt(kTc/m)=  7003155 km/s  f_n=2.59e-06  sqrt(kT/m)_normal=    96180 km/s (530.79 V)  kT/mc2=1.0e-01
+    R=   4.3 kpc  D(sigma=V)= 2.63e+13  sqrt(kTc/m)=  4789402 km/s  f_n=4.09e-06  sqrt(kT/m)_normal=    76573 km/s (345.08 V)  kT/mc2=6.5e-02
+    R=   6.6 kpc  D(sigma=V)= 1.27e+13  sqrt(kTc/m)=  3900900 km/s  f_n=5.23e-06  sqrt(kT/m)_normal=    67703 km/s (293.72 V)  kT/mc2=5.1e-02
+    R=   8.1 kpc  D(sigma=V)= 8.98e+12  sqrt(kTc/m)=  3471897 km/s  f_n=6.01e-06  sqrt(kT/m)_normal=    63132 km/s (274.49 V)  kT/mc2=4.4e-02
+    R=  20.0 kpc  D(sigma=V)= 2.08e+12  sqrt(kTc/m)=  1912675 km/s  f_n=1.23e-05  sqrt(kT/m)_normal=    44146 km/s (213.78 V)  kT/mc2=2.2e-02
+    R=  50.0 kpc  D(sigma=V)= 4.23e+11  sqrt(kTc/m)=  1032883 km/s  f_n=2.58e-05  sqrt(kT/m)_normal=    30503 km/s (160.96 V)  kT/mc2=1.0e-02
+    R= 100.0 kpc  D(sigma=V)= 1.17e+11  sqrt(kTc/m)=   650750 km/s  f_n=4.48e-05  sqrt(kT/m)_normal=    23118 km/s (126.26 V)  kT/mc2=5.9e-03
+  energy content e = 1.0 sigma*^2 = 61504 (km/s)^2
+    R=   0.3 kpc  D(sigma=V)= 5.27e+15  sqrt(kTc/m)= 12500254 km/s  f_n=2.66e-06  sqrt(kT/m)_normal=   173234 km/s (1751.61 V)  kT/mc2=3.3e-01
+    R=   1.1 kpc  D(sigma=V)= 3.23e+14  sqrt(kTc/m)=  8027654 km/s  f_n=4.53e-06  sqrt(kT/m)_normal=   132812 km/s (823.89 V)  kT/mc2=2.0e-01
+    R=   1.6 kpc  D(sigma=V)= 1.51e+14  sqrt(kTc/m)=  7003155 km/s  f_n=5.33e-06  sqrt(kT/m)_normal=   122365 km/s (675.31 V)  kT/mc2=1.7e-01
+    R=   4.3 kpc  D(sigma=V)= 2.63e+13  sqrt(kTc/m)=  4789402 km/s  f_n=8.42e-06  sqrt(kT/m)_normal=    97421 km/s (439.03 V)  kT/mc2=1.1e-01
+    R=   6.6 kpc  D(sigma=V)= 1.27e+13  sqrt(kTc/m)=  3900900 km/s  f_n=1.08e-05  sqrt(kT/m)_normal=    86135 km/s (373.69 V)  kT/mc2=8.3e-02
+    R=   8.1 kpc  D(sigma=V)= 8.98e+12  sqrt(kTc/m)=  3471897 km/s  f_n=1.24e-05  sqrt(kT/m)_normal=    80320 km/s (349.22 V)  kT/mc2=7.2e-02
+    R=  20.0 kpc  D(sigma=V)= 2.08e+12  sqrt(kTc/m)=  1912675 km/s  f_n=2.53e-05  sqrt(kT/m)_normal=    56165 km/s (271.99 V)  kT/mc2=3.5e-02
+    R=  50.0 kpc  D(sigma=V)= 4.23e+11  sqrt(kTc/m)=  1032883 km/s  f_n=5.30e-05  sqrt(kT/m)_normal=    38807 km/s (204.79 V)  kT/mc2=1.7e-02
+    R= 100.0 kpc  D(sigma=V)= 1.17e+11  sqrt(kTc/m)=   650750 km/s  f_n=9.23e-05  sqrt(kT/m)_normal=    29412 km/s (160.64 V)  kT/mc2=9.6e-03
+
+== m = 0.3 eV
+  energy content e = 0.1 sigma*^2 = 6150 (km/s)^2
+    R=   0.3 kpc  D(sigma=V)= 6.51e+09  sqrt(kTc/m)=   134098 km/s  f_n=1.54e-04  sqrt(kT/m)_normal=     7193 km/s ( 72.73 V)  kT/mc2=5.8e-04
+    R=   1.1 kpc  D(sigma=V)= 3.98e+08  sqrt(kTc/m)=    86118 km/s  f_n=2.63e-04  sqrt(kT/m)_normal=     5515 km/s ( 34.21 V)  kT/mc2=3.4e-04
+    R=   1.6 kpc  D(sigma=V)= 1.86e+08  sqrt(kTc/m)=    75127 km/s  f_n=3.09e-04  sqrt(kT/m)_normal=     5081 km/s ( 28.04 V)  kT/mc2=2.9e-04
+    R=   4.3 kpc  D(sigma=V)= 3.24e+07  sqrt(kTc/m)=    51379 km/s  f_n=4.88e-04  sqrt(kT/m)_normal=     4045 km/s ( 18.23 V)  kT/mc2=1.8e-04
+    R=   6.6 kpc  D(sigma=V)= 1.56e+07  sqrt(kTc/m)=    41848 km/s  f_n=6.24e-04  sqrt(kT/m)_normal=     3577 km/s ( 15.52 V)  kT/mc2=1.4e-04
+    R=   8.1 kpc  D(sigma=V)= 1.11e+07  sqrt(kTc/m)=    37245 km/s  f_n=7.18e-04  sqrt(kT/m)_normal=     3335 km/s ( 14.50 V)  kT/mc2=1.2e-04
+    R=  20.0 kpc  D(sigma=V)= 2.56e+06  sqrt(kTc/m)=    20519 km/s  f_n=1.47e-03  sqrt(kT/m)_normal=     2332 km/s ( 11.29 V)  kT/mc2=6.1e-05
+    R=  50.0 kpc  D(sigma=V)= 5.22e+05  sqrt(kTc/m)=    11080 km/s  f_n=3.08e-03  sqrt(kT/m)_normal=     1611 km/s (  8.50 V)  kT/mc2=2.9e-05
+    R= 100.0 kpc  D(sigma=V)= 1.45e+05  sqrt(kTc/m)=     6981 km/s  f_n=5.35e-03  sqrt(kT/m)_normal=     1221 km/s (  6.67 V)  kT/mc2=1.7e-05
+  energy content e = 0.3 sigma*^2 = 18451 (km/s)^2
+    R=   0.3 kpc  D(sigma=V)= 6.51e+09  sqrt(kTc/m)=   134098 km/s  f_n=2.98e-04  sqrt(kT/m)_normal=     8961 km/s ( 90.61 V)  kT/mc2=8.9e-04
+    R=   1.1 kpc  D(sigma=V)= 3.98e+08  sqrt(kTc/m)=    86118 km/s  f_n=5.08e-04  sqrt(kT/m)_normal=     6870 km/s ( 42.62 V)  kT/mc2=5.3e-04
+    R=   1.6 kpc  D(sigma=V)= 1.86e+08  sqrt(kTc/m)=    75127 km/s  f_n=5.98e-04  sqrt(kT/m)_normal=     6330 km/s ( 34.93 V)  kT/mc2=4.5e-04
+    R=   4.3 kpc  D(sigma=V)= 3.24e+07  sqrt(kTc/m)=    51379 km/s  f_n=9.44e-04  sqrt(kT/m)_normal=     5039 km/s ( 22.71 V)  kT/mc2=2.8e-04
+    R=   6.6 kpc  D(sigma=V)= 1.56e+07  sqrt(kTc/m)=    41848 km/s  f_n=1.21e-03  sqrt(kT/m)_normal=     4456 km/s ( 19.33 V)  kT/mc2=2.2e-04
+    R=   8.1 kpc  D(sigma=V)= 1.11e+07  sqrt(kTc/m)=    37245 km/s  f_n=1.39e-03  sqrt(kT/m)_normal=     4155 km/s ( 18.06 V)  kT/mc2=1.9e-04
+    R=  20.0 kpc  D(sigma=V)= 2.56e+06  sqrt(kTc/m)=    20519 km/s  f_n=2.84e-03  sqrt(kT/m)_normal=     2905 km/s ( 14.07 V)  kT/mc2=9.4e-05
+    R=  50.0 kpc  D(sigma=V)= 5.22e+05  sqrt(kTc/m)=    11080 km/s  f_n=5.95e-03  sqrt(kT/m)_normal=     2007 km/s ( 10.59 V)  kT/mc2=4.5e-05
+    R= 100.0 kpc  D(sigma=V)= 1.45e+05  sqrt(kTc/m)=     6981 km/s  f_n=1.04e-02  sqrt(kT/m)_normal=     1521 km/s (  8.31 V)  kT/mc2=2.6e-05
+  energy content e = 1.0 sigma*^2 = 61504 (km/s)^2
+    R=   0.3 kpc  D(sigma=V)= 6.51e+09  sqrt(kTc/m)=   134098 km/s  f_n=6.15e-04  sqrt(kT/m)_normal=    11401 km/s (115.28 V)  kT/mc2=1.4e-03
+    R=   1.1 kpc  D(sigma=V)= 3.98e+08  sqrt(kTc/m)=    86118 km/s  f_n=1.05e-03  sqrt(kT/m)_normal=     8741 km/s ( 54.22 V)  kT/mc2=8.5e-04
+    R=   1.6 kpc  D(sigma=V)= 1.86e+08  sqrt(kTc/m)=    75127 km/s  f_n=1.23e-03  sqrt(kT/m)_normal=     8053 km/s ( 44.44 V)  kT/mc2=7.2e-04
+    R=   4.3 kpc  D(sigma=V)= 3.24e+07  sqrt(kTc/m)=    51379 km/s  f_n=1.94e-03  sqrt(kT/m)_normal=     6411 km/s ( 28.89 V)  kT/mc2=4.6e-04
+    R=   6.6 kpc  D(sigma=V)= 1.56e+07  sqrt(kTc/m)=    41848 km/s  f_n=2.49e-03  sqrt(kT/m)_normal=     5669 km/s ( 24.59 V)  kT/mc2=3.6e-04
+    R=   8.1 kpc  D(sigma=V)= 1.11e+07  sqrt(kTc/m)=    37245 km/s  f_n=2.86e-03  sqrt(kT/m)_normal=     5286 km/s ( 22.98 V)  kT/mc2=3.1e-04
+    R=  20.0 kpc  D(sigma=V)= 2.56e+06  sqrt(kTc/m)=    20519 km/s  f_n=5.85e-03  sqrt(kT/m)_normal=     3696 km/s ( 17.90 V)  kT/mc2=1.5e-04
+    R=  50.0 kpc  D(sigma=V)= 5.22e+05  sqrt(kTc/m)=    11080 km/s  f_n=1.22e-02  sqrt(kT/m)_normal=     2554 km/s ( 13.48 V)  kT/mc2=7.3e-05
+    R= 100.0 kpc  D(sigma=V)= 1.45e+05  sqrt(kTc/m)=     6981 km/s  f_n=2.13e-02  sqrt(kT/m)_normal=     1936 km/s ( 10.57 V)  kT/mc2=4.2e-05
+
+== m = 1.0 eV
+  energy content e = 0.1 sigma*^2 = 6150 (km/s)^2
+    R=   0.3 kpc  D(sigma=V)= 5.27e+07  sqrt(kTc/m)=    26931 km/s  f_n=1.06e-03  sqrt(kT/m)_normal=     2746 km/s ( 27.76 V)  kT/mc2=8.4e-05
+    R=   1.1 kpc  D(sigma=V)= 3.23e+06  sqrt(kTc/m)=    17295 km/s  f_n=1.80e-03  sqrt(kT/m)_normal=     2105 km/s ( 13.06 V)  kT/mc2=4.9e-05
+    R=   1.6 kpc  D(sigma=V)= 1.51e+06  sqrt(kTc/m)=    15088 km/s  f_n=2.12e-03  sqrt(kT/m)_normal=     1939 km/s ( 10.70 V)  kT/mc2=4.2e-05
+    R=   4.3 kpc  D(sigma=V)= 2.63e+05  sqrt(kTc/m)=    10318 km/s  f_n=3.35e-03  sqrt(kT/m)_normal=     1544 km/s (  6.96 V)  kT/mc2=2.7e-05
+    R=   6.6 kpc  D(sigma=V)= 1.27e+05  sqrt(kTc/m)=     8404 km/s  f_n=4.29e-03  sqrt(kT/m)_normal=     1365 km/s (  5.92 V)  kT/mc2=2.1e-05
+    R=   8.1 kpc  D(sigma=V)= 8.98e+04  sqrt(kTc/m)=     7480 km/s  f_n=4.93e-03  sqrt(kT/m)_normal=     1273 km/s (  5.53 V)  kT/mc2=1.8e-05
+    R=  20.0 kpc  D(sigma=V)= 2.08e+04  sqrt(kTc/m)=     4121 km/s  f_n=1.01e-02  sqrt(kT/m)_normal=      890 km/s (  4.31 V)  kT/mc2=8.8e-06
+    R=  50.0 kpc  D(sigma=V)= 4.23e+03  sqrt(kTc/m)=     2225 km/s  f_n=2.11e-02  sqrt(kT/m)_normal=      615 km/s (  3.25 V)  kT/mc2=4.2e-06
+    R= 100.0 kpc  D(sigma=V)= 1.17e+03  sqrt(kTc/m)=     1402 km/s  f_n=3.68e-02  sqrt(kT/m)_normal=      466 km/s (  2.55 V)  kT/mc2=2.4e-06
+  energy content e = 0.3 sigma*^2 = 18451 (km/s)^2
+    R=   0.3 kpc  D(sigma=V)= 5.27e+07  sqrt(kTc/m)=    26931 km/s  f_n=2.05e-03  sqrt(kT/m)_normal=     3420 km/s ( 34.58 V)  kT/mc2=1.3e-04
+    R=   1.1 kpc  D(sigma=V)= 3.23e+06  sqrt(kTc/m)=    17295 km/s  f_n=3.49e-03  sqrt(kT/m)_normal=     2622 km/s ( 16.27 V)  kT/mc2=7.6e-05
+    R=   1.6 kpc  D(sigma=V)= 1.51e+06  sqrt(kTc/m)=    15088 km/s  f_n=4.11e-03  sqrt(kT/m)_normal=     2416 km/s ( 13.33 V)  kT/mc2=6.5e-05
+    R=   4.3 kpc  D(sigma=V)= 2.63e+05  sqrt(kTc/m)=    10318 km/s  f_n=6.48e-03  sqrt(kT/m)_normal=     1923 km/s (  8.67 V)  kT/mc2=4.1e-05
+    R=   6.6 kpc  D(sigma=V)= 1.27e+05  sqrt(kTc/m)=     8404 km/s  f_n=8.29e-03  sqrt(kT/m)_normal=     1701 km/s (  7.38 V)  kT/mc2=3.2e-05
+    R=   8.1 kpc  D(sigma=V)= 8.98e+04  sqrt(kTc/m)=     7480 km/s  f_n=9.53e-03  sqrt(kT/m)_normal=     1586 km/s (  6.89 V)  kT/mc2=2.8e-05
+    R=  20.0 kpc  D(sigma=V)= 2.08e+04  sqrt(kTc/m)=     4121 km/s  f_n=1.95e-02  sqrt(kT/m)_normal=     1109 km/s (  5.37 V)  kT/mc2=1.4e-05
+    R=  50.0 kpc  D(sigma=V)= 4.23e+03  sqrt(kTc/m)=     2225 km/s  f_n=4.08e-02  sqrt(kT/m)_normal=      766 km/s (  4.04 V)  kT/mc2=6.5e-06
+    R= 100.0 kpc  D(sigma=V)= 1.17e+03  sqrt(kTc/m)=     1402 km/s  f_n=7.11e-02  sqrt(kT/m)_normal=      581 km/s (  3.17 V)  kT/mc2=3.8e-06
+  energy content e = 1.0 sigma*^2 = 61504 (km/s)^2
+    R=   0.3 kpc  D(sigma=V)= 5.27e+07  sqrt(kTc/m)=    26931 km/s  f_n=4.22e-03  sqrt(kT/m)_normal=     4351 km/s ( 44.00 V)  kT/mc2=2.1e-04
+    R=   1.1 kpc  D(sigma=V)= 3.23e+06  sqrt(kTc/m)=    17295 km/s  f_n=7.18e-03  sqrt(kT/m)_normal=     3336 km/s ( 20.70 V)  kT/mc2=1.2e-04
+    R=   1.6 kpc  D(sigma=V)= 1.51e+06  sqrt(kTc/m)=    15088 km/s  f_n=8.45e-03  sqrt(kT/m)_normal=     3074 km/s ( 16.96 V)  kT/mc2=1.1e-04
+    R=   4.3 kpc  D(sigma=V)= 2.63e+05  sqrt(kTc/m)=    10318 km/s  f_n=1.33e-02  sqrt(kT/m)_normal=     2447 km/s ( 11.03 V)  kT/mc2=6.7e-05
+    R=   6.6 kpc  D(sigma=V)= 1.27e+05  sqrt(kTc/m)=     8404 km/s  f_n=1.71e-02  sqrt(kT/m)_normal=     2164 km/s (  9.39 V)  kT/mc2=5.2e-05
+    R=   8.1 kpc  D(sigma=V)= 8.98e+04  sqrt(kTc/m)=     7480 km/s  f_n=1.96e-02  sqrt(kT/m)_normal=     2018 km/s (  8.77 V)  kT/mc2=4.5e-05
+    R=  20.0 kpc  D(sigma=V)= 2.08e+04  sqrt(kTc/m)=     4121 km/s  f_n=4.01e-02  sqrt(kT/m)_normal=     1411 km/s (  6.83 V)  kT/mc2=2.2e-05
+    R=  50.0 kpc  D(sigma=V)= 4.23e+03  sqrt(kTc/m)=     2225 km/s  f_n=8.41e-02  sqrt(kT/m)_normal=      975 km/s (  5.14 V)  kT/mc2=1.1e-05
+    R= 100.0 kpc  D(sigma=V)= 1.17e+03  sqrt(kTc/m)=     1402 km/s  f_n=1.46e-01  sqrt(kT/m)_normal=      739 km/s (  4.03 V)  kT/mc2=6.1e-06
+
+== m = 1.46 eV
+  energy content e = 0.1 sigma*^2 = 6150 (km/s)^2
+    R=   0.3 kpc  D(sigma=V)= 1.16e+07  sqrt(kTc/m)=    16260 km/s  f_n=1.94e-03  sqrt(kT/m)_normal=     2028 km/s ( 20.51 V)  kT/mc2=4.6e-05
+    R=   1.1 kpc  D(sigma=V)= 7.10e+05  sqrt(kTc/m)=    10442 km/s  f_n=3.30e-03  sqrt(kT/m)_normal=     1555 km/s (  9.65 V)  kT/mc2=2.7e-05
+    R=   1.6 kpc  D(sigma=V)= 3.32e+05  sqrt(kTc/m)=     9109 km/s  f_n=3.89e-03  sqrt(kT/m)_normal=     1433 km/s (  7.91 V)  kT/mc2=2.3e-05
+    R=   4.3 kpc  D(sigma=V)= 5.78e+04  sqrt(kTc/m)=     6230 km/s  f_n=6.14e-03  sqrt(kT/m)_normal=     1141 km/s (  5.14 V)  kT/mc2=1.4e-05
+    R=   6.6 kpc  D(sigma=V)= 2.79e+04  sqrt(kTc/m)=     5074 km/s  f_n=7.85e-03  sqrt(kT/m)_normal=     1009 km/s (  4.38 V)  kT/mc2=1.1e-05
+    R=   8.1 kpc  D(sigma=V)= 1.98e+04  sqrt(kTc/m)=     4516 km/s  f_n=9.03e-03  sqrt(kT/m)_normal=      940 km/s (  4.09 V)  kT/mc2=9.8e-06
+    R=  20.0 kpc  D(sigma=V)= 4.57e+03  sqrt(kTc/m)=     2488 km/s  f_n=1.85e-02  sqrt(kT/m)_normal=      658 km/s (  3.18 V)  kT/mc2=4.8e-06
+    R=  50.0 kpc  D(sigma=V)= 9.31e+02  sqrt(kTc/m)=     1344 km/s  f_n=3.87e-02  sqrt(kT/m)_normal=      454 km/s (  2.40 V)  kT/mc2=2.3e-06
+    R= 100.0 kpc  D(sigma=V)= 2.58e+02  sqrt(kTc/m)=      846 km/s  f_n=6.73e-02  sqrt(kT/m)_normal=      344 km/s (  1.88 V)  kT/mc2=1.3e-06
+  energy content e = 0.3 sigma*^2 = 18451 (km/s)^2
+    R=   0.3 kpc  D(sigma=V)= 1.16e+07  sqrt(kTc/m)=    16260 km/s  f_n=3.75e-03  sqrt(kT/m)_normal=     2527 km/s ( 25.55 V)  kT/mc2=7.1e-05
+    R=   1.1 kpc  D(sigma=V)= 7.10e+05  sqrt(kTc/m)=    10442 km/s  f_n=6.39e-03  sqrt(kT/m)_normal=     1937 km/s ( 12.02 V)  kT/mc2=4.2e-05
+    R=   1.6 kpc  D(sigma=V)= 3.32e+05  sqrt(kTc/m)=     9109 km/s  f_n=7.52e-03  sqrt(kT/m)_normal=     1785 km/s (  9.85 V)  kT/mc2=3.5e-05
+    R=   4.3 kpc  D(sigma=V)= 5.78e+04  sqrt(kTc/m)=     6230 km/s  f_n=1.19e-02  sqrt(kT/m)_normal=     1421 km/s (  6.40 V)  kT/mc2=2.2e-05
+    R=   6.6 kpc  D(sigma=V)= 2.79e+04  sqrt(kTc/m)=     5074 km/s  f_n=1.52e-02  sqrt(kT/m)_normal=     1256 km/s (  5.45 V)  kT/mc2=1.8e-05
+    R=   8.1 kpc  D(sigma=V)= 1.98e+04  sqrt(kTc/m)=     4516 km/s  f_n=1.75e-02  sqrt(kT/m)_normal=     1172 km/s (  5.09 V)  kT/mc2=1.5e-05
+    R=  20.0 kpc  D(sigma=V)= 4.57e+03  sqrt(kTc/m)=     2488 km/s  f_n=3.57e-02  sqrt(kT/m)_normal=      819 km/s (  3.97 V)  kT/mc2=7.5e-06
+    R=  50.0 kpc  D(sigma=V)= 9.31e+02  sqrt(kTc/m)=     1344 km/s  f_n=7.48e-02  sqrt(kT/m)_normal=      566 km/s (  2.99 V)  kT/mc2=3.6e-06
+    R= 100.0 kpc  D(sigma=V)= 2.58e+02  sqrt(kTc/m)=      846 km/s  f_n=1.30e-01  sqrt(kT/m)_normal=      429 km/s (  2.34 V)  kT/mc2=2.0e-06
+  energy content e = 1.0 sigma*^2 = 61504 (km/s)^2
+    R=   0.3 kpc  D(sigma=V)= 1.16e+07  sqrt(kTc/m)=    16260 km/s  f_n=7.73e-03  sqrt(kT/m)_normal=     3215 km/s ( 32.51 V)  kT/mc2=1.1e-04
+    R=   1.1 kpc  D(sigma=V)= 7.10e+05  sqrt(kTc/m)=    10442 km/s  f_n=1.31e-02  sqrt(kT/m)_normal=     2465 km/s ( 15.29 V)  kT/mc2=6.8e-05
+    R=   1.6 kpc  D(sigma=V)= 3.32e+05  sqrt(kTc/m)=     9109 km/s  f_n=1.55e-02  sqrt(kT/m)_normal=     2271 km/s ( 12.53 V)  kT/mc2=5.7e-05
+    R=   4.3 kpc  D(sigma=V)= 5.78e+04  sqrt(kTc/m)=     6230 km/s  f_n=2.44e-02  sqrt(kT/m)_normal=     1808 km/s (  8.15 V)  kT/mc2=3.6e-05
+    R=   6.6 kpc  D(sigma=V)= 2.79e+04  sqrt(kTc/m)=     5074 km/s  f_n=3.13e-02  sqrt(kT/m)_normal=     1598 km/s (  6.93 V)  kT/mc2=2.8e-05
+    R=   8.1 kpc  D(sigma=V)= 1.98e+04  sqrt(kTc/m)=     4516 km/s  f_n=3.60e-02  sqrt(kT/m)_normal=     1491 km/s (  6.48 V)  kT/mc2=2.5e-05
+    R=  20.0 kpc  D(sigma=V)= 4.57e+03  sqrt(kTc/m)=     2488 km/s  f_n=7.35e-02  sqrt(kT/m)_normal=     1042 km/s (  5.05 V)  kT/mc2=1.2e-05
+    R=  50.0 kpc  D(sigma=V)= 9.31e+02  sqrt(kTc/m)=     1344 km/s  f_n=1.54e-01  sqrt(kT/m)_normal=      720 km/s (  3.80 V)  kT/mc2=5.8e-06
+    R= 100.0 kpc  D(sigma=V)= 2.58e+02  sqrt(kTc/m)=      846 km/s  f_n=2.68e-01  sqrt(kT/m)_normal=      546 km/s (  2.98 V)  kT/mc2=3.3e-06
+
+== m = 1.8 eV
+  energy content e = 0.1 sigma*^2 = 6150 (km/s)^2
+    R=   0.3 kpc  D(sigma=V)= 5.02e+06  sqrt(kTc/m)=    12300 km/s  f_n=2.71e-03  sqrt(kT/m)_normal=     1716 km/s ( 17.35 V)  kT/mc2=3.3e-05
+    R=   1.1 kpc  D(sigma=V)= 3.07e+05  sqrt(kTc/m)=     7899 km/s  f_n=4.62e-03  sqrt(kT/m)_normal=     1315 km/s (  8.16 V)  kT/mc2=1.9e-05
+    R=   1.6 kpc  D(sigma=V)= 1.44e+05  sqrt(kTc/m)=     6891 km/s  f_n=5.44e-03  sqrt(kT/m)_normal=     1212 km/s (  6.69 V)  kT/mc2=1.6e-05
+    R=   4.3 kpc  D(sigma=V)= 2.50e+04  sqrt(kTc/m)=     4712 km/s  f_n=8.58e-03  sqrt(kT/m)_normal=      965 km/s (  4.35 V)  kT/mc2=1.0e-05
+    R=   6.6 kpc  D(sigma=V)= 1.21e+04  sqrt(kTc/m)=     3838 km/s  f_n=1.10e-02  sqrt(kT/m)_normal=      853 km/s (  3.70 V)  kT/mc2=8.1e-06
+    R=   8.1 kpc  D(sigma=V)= 8.56e+03  sqrt(kTc/m)=     3416 km/s  f_n=1.26e-02  sqrt(kT/m)_normal=      795 km/s (  3.46 V)  kT/mc2=7.0e-06
+    R=  20.0 kpc  D(sigma=V)= 1.98e+03  sqrt(kTc/m)=     1882 km/s  f_n=2.58e-02  sqrt(kT/m)_normal=      556 km/s (  2.69 V)  kT/mc2=3.4e-06
+    R=  50.0 kpc  D(sigma=V)= 4.03e+02  sqrt(kTc/m)=     1016 km/s  f_n=5.41e-02  sqrt(kT/m)_normal=      384 km/s (  2.03 V)  kT/mc2=1.6e-06
+    R= 100.0 kpc  D(sigma=V)= 1.12e+02  sqrt(kTc/m)=      640 km/s  f_n=9.41e-02  sqrt(kT/m)_normal=      291 km/s (  1.59 V)  kT/mc2=9.4e-07
+  energy content e = 0.3 sigma*^2 = 18451 (km/s)^2
+    R=   0.3 kpc  D(sigma=V)= 5.02e+06  sqrt(kTc/m)=    12300 km/s  f_n=5.25e-03  sqrt(kT/m)_normal=     2137 km/s ( 21.61 V)  kT/mc2=5.1e-05
+    R=   1.1 kpc  D(sigma=V)= 3.07e+05  sqrt(kTc/m)=     7899 km/s  f_n=8.93e-03  sqrt(kT/m)_normal=     1638 km/s ( 10.16 V)  kT/mc2=3.0e-05
+    R=   1.6 kpc  D(sigma=V)= 1.44e+05  sqrt(kTc/m)=     6891 km/s  f_n=1.05e-02  sqrt(kT/m)_normal=     1510 km/s (  8.33 V)  kT/mc2=2.5e-05
+    R=   4.3 kpc  D(sigma=V)= 2.50e+04  sqrt(kTc/m)=     4712 km/s  f_n=1.66e-02  sqrt(kT/m)_normal=     1202 km/s (  5.42 V)  kT/mc2=1.6e-05
+    R=   6.6 kpc  D(sigma=V)= 1.21e+04  sqrt(kTc/m)=     3838 km/s  f_n=2.12e-02  sqrt(kT/m)_normal=     1063 km/s (  4.61 V)  kT/mc2=1.3e-05
+    R=   8.1 kpc  D(sigma=V)= 8.56e+03  sqrt(kTc/m)=     3416 km/s  f_n=2.44e-02  sqrt(kT/m)_normal=      991 km/s (  4.31 V)  kT/mc2=1.1e-05
+    R=  20.0 kpc  D(sigma=V)= 1.98e+03  sqrt(kTc/m)=     1882 km/s  f_n=4.99e-02  sqrt(kT/m)_normal=      693 km/s (  3.36 V)  kT/mc2=5.3e-06
+    R=  50.0 kpc  D(sigma=V)= 4.03e+02  sqrt(kTc/m)=     1016 km/s  f_n=1.05e-01  sqrt(kT/m)_normal=      479 km/s (  2.53 V)  kT/mc2=2.6e-06
+    R= 100.0 kpc  D(sigma=V)= 1.12e+02  sqrt(kTc/m)=      640 km/s  f_n=1.82e-01  sqrt(kT/m)_normal=      363 km/s (  1.98 V)  kT/mc2=1.5e-06
+  energy content e = 1.0 sigma*^2 = 61504 (km/s)^2
+    R=   0.3 kpc  D(sigma=V)= 5.02e+06  sqrt(kTc/m)=    12300 km/s  f_n=1.08e-02  sqrt(kT/m)_normal=     2719 km/s ( 27.49 V)  kT/mc2=8.2e-05
+    R=   1.1 kpc  D(sigma=V)= 3.07e+05  sqrt(kTc/m)=     7899 km/s  f_n=1.84e-02  sqrt(kT/m)_normal=     2085 km/s ( 12.93 V)  kT/mc2=4.8e-05
+    R=   1.6 kpc  D(sigma=V)= 1.44e+05  sqrt(kTc/m)=     6891 km/s  f_n=2.17e-02  sqrt(kT/m)_normal=     1921 km/s ( 10.60 V)  kT/mc2=4.1e-05
+    R=   4.3 kpc  D(sigma=V)= 2.50e+04  sqrt(kTc/m)=     4712 km/s  f_n=3.42e-02  sqrt(kT/m)_normal=     1529 km/s (  6.89 V)  kT/mc2=2.6e-05
+    R=   6.6 kpc  D(sigma=V)= 1.21e+04  sqrt(kTc/m)=     3838 km/s  f_n=4.37e-02  sqrt(kT/m)_normal=     1352 km/s (  5.87 V)  kT/mc2=2.0e-05
+    R=   8.1 kpc  D(sigma=V)= 8.56e+03  sqrt(kTc/m)=     3416 km/s  f_n=5.03e-02  sqrt(kT/m)_normal=     1261 km/s (  5.48 V)  kT/mc2=1.8e-05
+    R=  20.0 kpc  D(sigma=V)= 1.98e+03  sqrt(kTc/m)=     1882 km/s  f_n=1.03e-01  sqrt(kT/m)_normal=      882 km/s (  4.27 V)  kT/mc2=8.6e-06
+    R=  50.0 kpc  D(sigma=V)= 4.03e+02  sqrt(kTc/m)=     1016 km/s  f_n=2.15e-01  sqrt(kT/m)_normal=      609 km/s (  3.21 V)  kT/mc2=4.1e-06
+    R= 100.0 kpc  D(sigma=V)= 1.12e+02  sqrt(kTc/m)=      640 km/s  f_n=3.75e-01  sqrt(kT/m)_normal=      462 km/s (  2.52 V)  kT/mc2=2.4e-06
+
+Bar (R_CR = 6.6 kpc): Omega_dot ~ -2.4 x [8 f_c + F_n f_n], F_n = 1 if 0.3 V < sigma_n < 1.5 V, (V/sigma_n)^2 if hotter
+  m= 0.01 eV e=0.1 s*^2: f_n=0.00, sigma_n=54348 km/s, Omega_dot ~ -19.2
+  m= 0.01 eV e=0.3 s*^2: f_n=0.00, sigma_n=67703 km/s, Omega_dot ~ -19.2
+  m= 0.01 eV e=1.0 s*^2: f_n=0.00, sigma_n=86135 km/s, Omega_dot ~ -19.2
+  m=  0.3 eV e=0.1 s*^2: f_n=0.00, sigma_n=3577 km/s, Omega_dot ~ -19.2
+  m=  0.3 eV e=0.3 s*^2: f_n=0.00, sigma_n=4456 km/s, Omega_dot ~ -19.2
+  m=  0.3 eV e=1.0 s*^2: f_n=0.00, sigma_n=5669 km/s, Omega_dot ~ -19.2
+  m=  1.0 eV e=0.1 s*^2: f_n=0.00, sigma_n=1365 km/s, Omega_dot ~ -19.1
+  m=  1.0 eV e=0.3 s*^2: f_n=0.01, sigma_n=1701 km/s, Omega_dot ~ -19.0
+  m=  1.0 eV e=1.0 s*^2: f_n=0.02, sigma_n=2164 km/s, Omega_dot ~ -18.9
+  m= 1.46 eV e=0.1 s*^2: f_n=0.01, sigma_n=1009 km/s, Omega_dot ~ -19.1
+  m= 1.46 eV e=0.3 s*^2: f_n=0.02, sigma_n=1256 km/s, Omega_dot ~ -18.9
+  m= 1.46 eV e=1.0 s*^2: f_n=0.03, sigma_n=1598 km/s, Omega_dot ~ -18.6
+  m=  1.8 eV e=0.1 s*^2: f_n=0.01, sigma_n=853 km/s, Omega_dot ~ -19.0
+  m=  1.8 eV e=0.3 s*^2: f_n=0.02, sigma_n=1063 km/s, Omega_dot ~ -18.8
+  m=  1.8 eV e=1.0 s*^2: f_n=0.04, sigma_n=1352 km/s, Omega_dot ~ -18.4

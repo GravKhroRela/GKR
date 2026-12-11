@@ -1,0 +1,289 @@
+
+==============================================================================================================
+Q0  checks: law profile, inventory, sigma_c on the domain mean, 1078 scaling
+==============================================================================================================
+  r=   0.1 kpc  rho_law=1.266e+00 Msun/pc3
+  r=   0.5 kpc  rho_law=2.477e-01 Msun/pc3
+  r=   1.0 kpc  rho_law=1.204e-01 Msun/pc3
+  r=   3.0 kpc  rho_law=3.510e-02 Msun/pc3
+  r=   6.6 kpc  rho_law=1.230e-02 Msun/pc3
+  r=  11.0 kpc  rho_law=5.000e-03 Msun/pc3
+  r=  30.0 kpc  rho_law=7.000e-04 Msun/pc3
+  r= 100.0 kpc  rho_law=6.300e-05 Msun/pc3
+  r= 200.0 kpc  rho_law=1.575e-05 Msun/pc3
+  r= 360.0 kpc  rho_law=4.861e-06 Msun/pc3
+  M_law(<360 kpc) = 2.817e+12 Msun ; mean density 1.441e-05 Msun/pc3
+  m= 0.30 eV: sigma_c(1D, kT_c/m) at the domain mean =  4386.5 km/s  [protocol 1075: 344 (m/eV)^-4/3 = 1712.9]
+  m= 1.00 eV: sigma_c(1D, kT_c/m) at the domain mean =   880.9 km/s  [protocol 1075: 344 (m/eV)^-4/3 =  344.0]
+  m= 1.46 eV: sigma_c(1D, kT_c/m) at the domain mean =   531.9 km/s  [protocol 1075: 344 (m/eV)^-4/3 =  207.7]
+  m= 1.80 eV: sigma_c(1D, kT_c/m) at the domain mean =   402.3 km/s  [protocol 1075: 344 (m/eV)^-4/3 =  157.1]
+  sigma_c(1 eV) = 344 km/s requires rho = 8.58e-07 Msun/pc3
+  scaling at fixed e (domain mean): f_n = [rho_sat(e/(0.77 f_n))/rho] -> f_n ∝ m^(8/5) e^(3/5) rho^(-2/5)
+
+==============================================================================================================
+Q1  LOCAL degeneracy (each shell keeps its own e, no exchange): D(r), kT_c/m, f_n, sqrt(kT/m)
+==============================================================================================================
+  D_V = n lam^3 at kT/m = V_c^2 (reference agitation);  e in units of sigma*^2;  'sig_n' = sqrt(kT/m) of the normal part
+
+### m = 0.3 eV
+   r(kpc) rho(Msun/pc3)  D_V       sqrt(kTc/m)  | e=0.1: f_n    sig_n(km/s) kT/mc2  | e=0.3: f_n    sig_n(km/s) kT/mc2  | e=1.0: f_n    sig_n(km/s) kT/mc2 
+      0.1  1.266e+00  7.39e+10   194982.7  |    9.85e-05    9004.3  9.0e-04 |    1.90e-04   11216.9  1.4e-03 |    3.92e-04   14270.9  2.3e-03
+      0.5  2.477e-01  1.63e+09   113197.9  |    1.89e-04    6497.6  4.7e-04 |    3.66e-04    8094.3  7.3e-04 |    7.53e-04   10298.1  1.2e-03
+      1.0  1.204e-01  4.33e+08    89003.1  |    2.52e-04    5624.6  3.5e-04 |    4.88e-04    7006.8  5.5e-04 |    1.00e-03    8914.5  8.8e-04
+      3.0  3.510e-02  6.23e+07    59015.4  |    4.13e-04    4395.7  2.1e-04 |    7.99e-04    5475.9  3.3e-04 |    1.65e-03    6966.8  5.4e-04
+      6.6  1.230e-02  1.65e+07    41606.8  |    6.29e-04    3564.1  1.4e-04 |    1.22e-03    4439.9  2.2e-04 |    2.50e-03    5648.7  3.6e-04
+     11.0  5.000e-03  6.99e+06    30821.4  |    9.01e-04    2976.9  9.9e-05 |    1.74e-03    3708.4  1.5e-04 |    3.59e-03    4718.1  2.5e-04
+     30.0  7.000e-04  1.38e+06    16004.0  |    1.98e-03    2009.0  4.5e-05 |    3.82e-03    2502.7  7.0e-05 |    7.88e-03    3184.1  1.1e-04
+    100.0  6.300e-05  1.57e+05     7172.0  |    5.18e-03    1241.2  1.7e-05 |    1.00e-02    1546.2  2.7e-05 |    2.06e-02    1967.2  4.3e-05
+    200.0  1.575e-05  4.14e+04     4518.1  |    9.02e-03     940.6  9.8e-06 |    1.74e-02    1171.8  1.5e-05 |    3.59e-02    1490.8  2.5e-05
+    360.0  4.861e-06  1.32e+04     3053.3  |    1.44e-02     743.6  6.2e-06 |    2.79e-02     926.3  9.5e-06 |    5.75e-02    1178.5  1.5e-05
+
+### m = 1 eV
+   r(kpc) rho(Msun/pc3)  D_V       sqrt(kTc/m)  | e=0.1: f_n    sig_n(km/s) kT/mc2  | e=0.3: f_n    sig_n(km/s) kT/mc2  | e=1.0: f_n    sig_n(km/s) kT/mc2 
+      0.1  1.266e+00  5.98e+08    39158.4  |    6.76e-04    3436.7  1.3e-04 |    1.31e-03    4281.3  2.0e-04 |    2.69e-03    5446.9  3.3e-04
+      0.5  2.477e-01  1.32e+07    22733.5  |    1.30e-03    2480.0  6.8e-05 |    2.51e-03    3089.4  1.1e-04 |    5.17e-03    3930.5  1.7e-04
+      1.0  1.204e-01  3.51e+06    17874.5  |    1.73e-03    2146.8  5.1e-05 |    3.35e-03    2674.3  8.0e-05 |    6.90e-03    3402.5  1.3e-04
+      3.0  3.510e-02  5.05e+05    11852.1  |    2.84e-03    1677.8  3.1e-05 |    5.48e-03    2090.0  4.9e-05 |    1.13e-02    2659.1  7.9e-05
+      6.6  1.230e-02  1.34e+05     8355.9  |    4.31e-03    1360.3  2.1e-05 |    8.34e-03    1694.6  3.2e-05 |    1.72e-02    2156.0  5.2e-05
+     11.0  5.000e-03  5.66e+04     6189.9  |    6.18e-03    1136.2  1.4e-05 |    1.20e-02    1415.4  2.2e-05 |    2.46e-02    1800.8  3.6e-05
+     30.0  7.000e-04  1.12e+04     3214.1  |    1.36e-02     766.8  6.5e-06 |    2.63e-02     955.2  1.0e-05 |    5.41e-02    1215.3  1.6e-05
+    100.0  6.300e-05  1.27e+03     1440.4  |    3.56e-02     473.7  2.5e-06 |    6.88e-02     590.1  3.9e-06 |    1.42e-01     750.8  6.3e-06
+    200.0  1.575e-05  3.36e+02      907.4  |    6.19e-02     359.0  1.4e-06 |    1.20e-01     447.2  2.2e-06 |    2.47e-01     569.0  3.6e-06
+    360.0  4.861e-06  1.07e+02      613.2  |    9.91e-02     283.8  9.0e-07 |    1.92e-01     353.5  1.4e-06 |    3.95e-01     449.8  2.3e-06
+
+### m = 1.46 eV
+   r(kpc) rho(Msun/pc3)  D_V       sqrt(kTc/m)  | e=0.1: f_n    sig_n(km/s) kT/mc2  | e=0.3: f_n    sig_n(km/s) kT/mc2  | e=1.0: f_n    sig_n(km/s) kT/mc2 
+      0.1  1.266e+00  1.32e+08    23642.2  |    1.24e-03    2539.0  7.2e-05 |    2.39e-03    3162.9  1.1e-04 |    4.93e-03    4024.1  1.8e-04
+      0.5  2.477e-01  2.90e+06    13725.5  |    2.38e-03    1832.2  3.7e-05 |    4.60e-03    2282.4  5.8e-05 |    9.47e-03    2903.8  9.4e-05
+      1.0  1.204e-01  7.72e+05    10791.9  |    3.17e-03    1586.0  2.8e-05 |    6.14e-03    1975.8  4.3e-05 |    1.26e-02    2513.7  7.0e-05
+      3.0  3.510e-02  1.11e+05     7155.8  |    5.20e-03    1239.5  1.7e-05 |    1.00e-02    1544.1  2.7e-05 |    2.07e-02    1964.5  4.3e-05
+      6.6  1.230e-02  2.94e+04     5044.9  |    7.91e-03    1005.0  1.1e-05 |    1.53e-02    1252.0  1.7e-05 |    3.15e-02    1592.8  2.8e-05
+     11.0  5.000e-03  1.25e+04     3737.2  |    1.13e-02     839.4  7.8e-06 |    2.19e-02    1045.7  1.2e-05 |    4.51e-02    1330.4  2.0e-05
+     30.0  7.000e-04  2.46e+03     1940.5  |    2.49e-02     566.5  3.6e-06 |    4.81e-02     705.7  5.5e-06 |    9.90e-02     897.9  9.0e-06
+    100.0  6.300e-05  2.80e+02      869.6  |    6.52e-02     350.0  1.4e-06 |    1.26e-01     436.0  2.1e-06 |    2.60e-01     554.7  3.4e-06
+    200.0  1.575e-05  7.38e+01      547.8  |    1.13e-01     265.2  7.8e-07 |    2.19e-01     330.4  1.2e-06 |    4.52e-01     420.4  2.0e-06
+    360.0  4.861e-06  2.35e+01      370.2  |    1.82e-01     209.7  4.9e-07 |    3.51e-01     261.2  7.6e-07 |    7.23e-01     332.3  1.2e-06
+
+### m = 1.8 eV
+   r(kpc) rho(Msun/pc3)  D_V       sqrt(kTc/m)  | e=0.1: f_n    sig_n(km/s) kT/mc2  | e=0.3: f_n    sig_n(km/s) kT/mc2  | e=1.0: f_n    sig_n(km/s) kT/mc2 
+      0.1  1.266e+00  5.70e+07    17883.9  |    1.73e-03    2147.5  5.1e-05 |    3.35e-03    2675.2  8.0e-05 |    6.89e-03    3403.5  1.3e-04
+      0.5  2.477e-01  1.26e+06    10382.5  |    3.33e-03    1549.7  2.7e-05 |    6.43e-03    1930.4  4.1e-05 |    1.32e-02    2456.0  6.7e-05
+      1.0  1.204e-01  3.34e+05     8163.4  |    4.44e-03    1341.4  2.0e-05 |    8.58e-03    1671.1  3.1e-05 |    1.77e-02    2126.1  5.0e-05
+      3.0  3.510e-02  4.81e+04     5412.9  |    7.27e-03    1048.4  1.2e-05 |    1.40e-02    1306.0  1.9e-05 |    2.89e-02    1661.5  3.1e-05
+      6.6  1.230e-02  1.27e+04     3816.2  |    1.11e-02     850.0  8.0e-06 |    2.14e-02    1058.9  1.2e-05 |    4.40e-02    1347.2  2.0e-05
+     11.0  5.000e-03  5.39e+03     2826.9  |    1.58e-02     710.0  5.6e-06 |    3.06e-02     884.4  8.7e-06 |    6.31e-02    1125.2  1.4e-05
+     30.0  7.000e-04  1.06e+03     1467.9  |    3.48e-02     479.1  2.6e-06 |    6.72e-02     596.9  4.0e-06 |    1.38e-01     759.4  6.4e-06
+    100.0  6.300e-05  1.21e+02      657.8  |    9.11e-02     296.0  9.7e-07 |    1.76e-01     368.8  1.5e-06 |    3.63e-01     469.2  2.4e-06
+    200.0  1.575e-05  3.20e+01      414.4  |    1.59e-01     224.3  5.6e-07 |    3.07e-01     279.5  8.7e-07 |    6.32e-01     355.6  1.4e-06
+/home/claude/gkr/dossier_1123/V/v1123_bose.py:65: RuntimeWarning: overflow encountered in exp
+  f = lambda x: x**(s - 1) / (np.exp(x) / z - 1.0)
+    360.0  4.861e-06  1.02e+01      280.1  |    2.54e-01     177.3  3.5e-07 |    4.91e-01     220.9  5.4e-07 |    1.00e+00     281.1  8.8e-07
+
+### m = 0.01 eV
+   r(kpc) rho(Msun/pc3)  D_V       sqrt(kTc/m)  | e=0.1: f_n    sig_n(km/s) kT/mc2  | e=0.3: f_n    sig_n(km/s) kT/mc2  | e=1.0: f_n    sig_n(km/s) kT/mc2 
+      0.1  1.266e+00  5.98e+16 18175702.1  |    4.27e-07  136819.2  2.1e-01 |    8.25e-07  170439.9  3.2e-01 |    1.70e-06  216843.8  5.2e-01
+      0.5  2.477e-01  1.32e+15 10551966.4  |    8.19e-07   98730.7  1.1e-01 |    1.58e-06  122991.9  1.7e-01 |    3.26e-06  156477.6  2.7e-01
+      1.0  1.204e-01  3.51e+14  8296601.4  |    1.09e-06   85465.8  8.1e-02 |    2.11e-06  106467.4  1.3e-01 |    4.35e-06  135454.2  2.0e-01
+      3.0  3.510e-02  5.05e+13  5501238.0  |    1.79e-06   66792.6  5.0e-02 |    3.46e-06   83205.6  7.7e-02 |    7.13e-06  105859.2  1.2e-01
+      6.6  1.230e-02  1.34e+13  3878464.0  |    2.72e-06   54156.2  3.3e-02 |    5.26e-06   67464.0  5.1e-02 |    1.08e-05   85831.8  8.2e-02
+     11.0  5.000e-03  5.66e+12  2873082.3  |    3.90e-06   45233.6  2.3e-02 |    7.54e-06   56348.9  3.5e-02 |    1.55e-05   71690.4  5.7e-02
+     30.0  7.000e-04  1.12e+12  1491846.3  |    8.57e-06   30527.2  1.0e-02 |    1.66e-05   38028.7  1.6e-02 |    3.41e-05   48382.3  2.6e-02
+    100.0  6.300e-05  1.27e+11   668556.7  |    2.24e-05   18859.7  4.0e-03 |    4.34e-05   23494.1  6.1e-03 |    8.94e-05   29890.6  9.9e-03
+    200.0  1.575e-05  3.36e+10   421164.3  |    3.91e-05   14293.0  2.3e-03 |    7.56e-05   17805.2  3.5e-03 |    1.56e-04   22652.9  5.7e-03
+    360.0  4.861e-06  1.07e+10   284622.9  |    6.26e-05   11298.3  1.4e-03 |    1.21e-04   14074.7  2.2e-03 |    2.49e-04   17906.6  3.6e-03
+
+==============================================================================================================
+Q1b  GLOBAL equilibrium (uniform T: H-theorem of 1111 + two-fluid hydrostatics) in the MW domain
+==============================================================================================================
+  Normal part uniform at rho_n = rho_sat(T) inside the law zone (force-free, P = P_sat(T)).
+  Total energy E = e * M_law(<360). Wall radius kept at 360 kpc (mass of the normal part taken
+  from the inventory). Law zone ends at r_L where rho_law(r_L) = rho_n.
+
+### m = 0.3 eV
+    e/s*^2  sqrt(kT/m)  kT/mc2   rho_n(Msun/pc3)  <f_n>   r_L(kpc)  f_n(1.1) f_n(6.6) f_n(11)  P_n [Msun(km/s)^2/kpc^3]  wall_ratio
+     0.1      924.1   9.5e-06     1.348e-07    0.009    2162.1  1.24e-06 1.10e-05 2.70e-05    5.910e+07      2.28
+     0.3     1151.2   1.5e-05     2.605e-07    0.018    1555.1  2.39e-06 2.12e-05 5.21e-05    1.773e+08      6.85
+     1.0     1464.6   2.4e-05     5.365e-07    0.037    1083.6  4.93e-06 4.36e-05 1.07e-04    5.910e+08     22.82
+
+### m = 1 eV
+    e/s*^2  sqrt(kT/m)  kT/mc2   rho_n(Msun/pc3)  <f_n>   r_L(kpc)  f_n(1.1) f_n(6.6) f_n(11)  P_n [Msun(km/s)^2/kpc^3]  wall_ratio
+     0.1      352.7   1.4e-06     9.251e-07    0.064     825.2  8.49e-06 7.52e-05 1.85e-04    5.910e+07      2.28
+     0.3      439.4   2.1e-06     1.788e-06    0.124     593.5  1.64e-05 1.45e-04 3.58e-04    1.773e+08      6.85
+     1.0      559.0   3.5e-06     3.683e-06    0.256     413.6  3.38e-05 2.99e-04 7.37e-04    5.910e+08     22.82
+
+### m = 1.46 eV
+    e/s*^2  sqrt(kT/m)  kT/mc2   rho_n(Msun/pc3)  <f_n>   r_L(kpc)  f_n(1.1) f_n(6.6) f_n(11)  P_n [Msun(km/s)^2/kpc^3]  wall_ratio
+     0.1      260.6   7.6e-07     1.695e-06    0.118     609.7  1.56e-05 1.38e-04 3.39e-04    5.910e+07      2.28
+     0.3      324.6   1.2e-06     3.277e-06    0.227     438.5  3.01e-05 2.66e-04 6.55e-04    1.773e+08      6.85
+     1.0      413.0   1.9e-06     6.748e-06    0.468     305.6  6.20e-05 5.49e-04 1.35e-03    5.910e+08     22.82
+
+### m = 1.8 eV
+    e/s*^2  sqrt(kT/m)  kT/mc2   rho_n(Msun/pc3)  <f_n>   r_L(kpc)  f_n(1.1) f_n(6.6) f_n(11)  P_n [Msun(km/s)^2/kpc^3]  wall_ratio
+     0.1      220.4   5.4e-07     2.369e-06    0.164     515.7  2.18e-05 1.93e-04 4.74e-04    5.910e+07      2.28
+     0.3      274.6   8.4e-07     4.580e-06    0.318     370.9  4.21e-05 3.72e-04 9.16e-04    1.773e+08      6.85
+     1.0      349.3   1.4e-06     9.432e-06    0.654     258.4  8.66e-05 7.67e-04 1.89e-03    5.910e+08     22.82
+
+### m = 0.01 eV
+    e/s*^2  sqrt(kT/m)  kT/mc2   rho_n(Msun/pc3)  <f_n>   r_L(kpc)  f_n(1.1) f_n(6.6) f_n(11)  P_n [Msun(km/s)^2/kpc^3]  wall_ratio
+     0.1    14041.7   2.2e-03     5.837e-10    0.000       inf  5.36e-09 4.75e-08 1.17e-07    5.910e+07      2.28
+     0.3    17492.1   3.4e-03     1.128e-09    0.000       inf  1.04e-08 9.17e-08 2.26e-07    1.773e+08      6.85
+     1.0    22254.5   5.5e-03     2.324e-09    0.000       inf  2.13e-08 1.89e-07 4.65e-07    5.910e+08     22.82
+
+  wall_ratio = P_n / 2.59e7 (max wall resistance of 1122/V). <f_n> = normal mass / M_law(<360).
+  If <f_n> > 1 the energy cannot be stored at that T inside the volume: the charge is fully normal
+
+==============================================================================================================
+Q1c  Maximum uniform normal density compatible with the law out to R_law, and f_n at the bar
+==============================================================================================================
+  law to    30 kpc: rho_n <= 7.00e-04 Msun/pc3 -> f_n(1.1 kpc) <= 6.4e-03, f_n(6.6) <= 5.7e-02, f_n(11) <= 1.4e-01
+      m= 0.30 eV: then sqrt(kT/m) = 16004.02 km/s (sigma/V(6.6) = 71.129)
+      m= 1.00 eV: then sqrt(kT/m) =  3214.09 km/s (sigma/V(6.6) = 14.285)
+      m= 1.46 eV: then sqrt(kT/m) =  1940.53 km/s (sigma/V(6.6) = 8.625)
+      m= 1.80 eV: then sqrt(kT/m) =  1467.89 km/s (sigma/V(6.6) = 6.524)
+  law to    50 kpc: rho_n <= 2.52e-04 Msun/pc3 -> f_n(1.1 kpc) <= 2.3e-03, f_n(6.6) <= 2.0e-02, f_n(11) <= 5.0e-02
+      m= 0.30 eV: then sqrt(kT/m) = 11384.92 km/s (sigma/V(6.6) = 50.600)
+      m= 1.00 eV: then sqrt(kT/m) =  2286.43 km/s (sigma/V(6.6) = 10.162)
+      m= 1.46 eV: then sqrt(kT/m) =  1380.45 km/s (sigma/V(6.6) = 6.135)
+      m= 1.80 eV: then sqrt(kT/m) =  1044.23 km/s (sigma/V(6.6) = 4.641)
+  law to   150 kpc: rho_n <= 2.80e-05 Msun/pc3 -> f_n(1.1 kpc) <= 2.6e-04, f_n(6.6) <= 2.3e-03, f_n(11) <= 5.6e-03
+      m= 0.30 eV: then sqrt(kT/m) =  5473.30 km/s (sigma/V(6.6) = 24.326)
+      m= 1.00 eV: then sqrt(kT/m) =  1099.20 km/s (sigma/V(6.6) = 4.885)
+      m= 1.46 eV: then sqrt(kT/m) =   663.65 km/s (sigma/V(6.6) = 2.950)
+      m= 1.80 eV: then sqrt(kT/m) =   502.01 km/s (sigma/V(6.6) = 2.231)
+  law to   280 kpc: rho_n <= 8.04e-06 Msun/pc3 -> f_n(1.1 kpc) <= 7.4e-05, f_n(6.6) <= 6.5e-04, f_n(11) <= 1.6e-03
+      m= 0.30 eV: then sqrt(kT/m) =  3610.26 km/s (sigma/V(6.6) = 16.046)
+      m= 1.00 eV: then sqrt(kT/m) =   725.05 km/s (sigma/V(6.6) = 3.222)
+      m= 1.46 eV: then sqrt(kT/m) =   437.75 km/s (sigma/V(6.6) = 1.946)
+      m= 1.80 eV: then sqrt(kT/m) =   331.13 km/s (sigma/V(6.6) = 1.472)
+
+==============================================================================================================
+Q2b  Can a non-degenerate warm CENTRE coexist with a degenerate law zone outside? (pressure match)
+==============================================================================================================
+  P_in(r_n) = P_out = P_sat(T_out);  normal-phase P <= P_sat(T) at any z  =>  T_out <= T_in.
+  Law outside needs rho_sat(T_out) <= rho_law(R_law).  => rho_in(r_n) = P_out/(phi s_in^2),
+  phi = g52/g32 in [0.513,1]  =>  rho_in(r_n) <= rho_law(R_law) (s_out/s_in)^2 <= rho_law(R_law).
+  Inside r_n the warm gas is held at most by g_b (full support): rho_in(r) <= rho_in(r_n) exp[(Phi_b(r_n)-Phi_b(r))/s^2]
+  Upper bound: r_n -> infinity, |Phi_b(6.6)| from the spherical McMillan baryons.
+  Phi_b(6.6 kpc) = -3.720e+04 (km/s)^2 ;  Phi_b(1.1) = -9.453e+04
+
+  law outside to R_law = 50 kpc (rho_law = 2.52e-04 Msun/pc3):
+    s_in =   60 km/s (s/V(6.6) = 0.27): rho_in(6.6) <= 7.74e+00 Msun/pc3 = 6.29e+02 x rho_law(6.6) [data need 0.007-0.012]
+    s_in =   84 km/s (s/V(6.6) = 0.37): rho_in(6.6) <= 4.91e-02 Msun/pc3 = 3.99e+00 x rho_law(6.6) [data need 0.007-0.012]
+    s_in =  100 km/s (s/V(6.6) = 0.44): rho_in(6.6) <= 1.04e-02 Msun/pc3 = 8.45e-01 x rho_law(6.6) [data need 0.007-0.012]
+    s_in =  120 km/s (s/V(6.6) = 0.53): rho_in(6.6) <= 3.34e-03 Msun/pc3 = 2.71e-01 x rho_law(6.6) [data need 0.007-0.012]
+    s_in =  155 km/s (s/V(6.6) = 0.69): rho_in(6.6) <= 1.19e-03 Msun/pc3 = 9.64e-02 x rho_law(6.6) [data need 0.007-0.012]
+    -> rho_in(6.6) >= 0.007 needs s_in <= 105.8 km/s (s/V = 0.47)
+       m= 0.30: D = n lam^3 at rho=0.010, s=106: 129240831.51 (DEGENERATE)
+       m= 1.00: D = n lam^3 at rho=0.010, s=106: 1046850.74 (DEGENERATE)
+       m= 1.46: D = n lam^3 at rho=0.010, s=106: 230395.15 (DEGENERATE)
+       m= 1.80: D = n lam^3 at rho=0.010, s=106: 99722.86 (DEGENERATE)
+
+  law outside to R_law = 150 kpc (rho_law = 2.80e-05 Msun/pc3):
+    s_in =   60 km/s (s/V(6.6) = 0.27): rho_in(6.6) <= 8.60e-01 Msun/pc3 = 6.99e+01 x rho_law(6.6) [data need 0.007-0.012]
+    s_in =   84 km/s (s/V(6.6) = 0.37): rho_in(6.6) <= 5.45e-03 Msun/pc3 = 4.43e-01 x rho_law(6.6) [data need 0.007-0.012]
+    s_in =  100 km/s (s/V(6.6) = 0.44): rho_in(6.6) <= 1.16e-03 Msun/pc3 = 9.39e-02 x rho_law(6.6) [data need 0.007-0.012]
+    s_in =  120 km/s (s/V(6.6) = 0.53): rho_in(6.6) <= 3.71e-04 Msun/pc3 = 3.01e-02 x rho_law(6.6) [data need 0.007-0.012]
+    s_in =  155 km/s (s/V(6.6) = 0.69): rho_in(6.6) <= 1.32e-04 Msun/pc3 = 1.07e-02 x rho_law(6.6) [data need 0.007-0.012]
+    -> rho_in(6.6) >= 0.007 needs s_in <= 82.1 km/s (s/V = 0.36)
+       m= 0.30: D = n lam^3 at rho=0.010, s=82: 276657792.89 (DEGENERATE)
+       m= 1.00: D = n lam^3 at rho=0.010, s=82: 2240928.12 (DEGENERATE)
+       m= 1.46: D = n lam^3 at rho=0.010, s=82: 493192.55 (DEGENERATE)
+       m= 1.80: D = n lam^3 at rho=0.010, s=82: 213470.52 (DEGENERATE)
+
+  Equal temperatures (T_in = T_out) are excluded anyway: mu + m Phi = const, deeper Phi => z > 1
+  inside => the centre condenses first (BEC in a trap). The centre is the MOST degenerate point.
+
+==============================================================================================================
+Q2c  collisions, sound crossing, evaporation over the step (MW), heat transport
+==============================================================================================================
+
+### m = 0.3 eV   sigma/m = 3.60e+12 cm^2/g (1096 law extrapolated, no Bose gain)
+   r=   1.1: mean free path = 1.22e-11 kpc ; t_coll = 1.89e+03 s
+   r=   6.6: mean free path = 1.08e-10 kpc ; t_coll = 1.67e+04 s
+   r=  50.0: mean free path = 5.28e-09 kpc ; t_coll = 8.15e+05 s
+   r= 300.0: mean free path = 1.90e-07 kpc ; t_coll = 2.93e+07 s
+
+### m = 1.0 eV   sigma/m = 1.48e+15 cm^2/g (1096 law extrapolated, no Bose gain)
+   r=   1.1: mean free path = 2.97e-14 kpc ; t_coll = 4.58e+00 s
+   r=   6.6: mean free path = 2.63e-13 kpc ; t_coll = 4.06e+01 s
+   r=  50.0: mean free path = 1.28e-11 kpc ; t_coll = 1.98e+03 s
+   r= 300.0: mean free path = 4.62e-10 kpc ; t_coll = 7.13e+04 s
+
+### m = 1.46 eV   sigma/m = 9.82e+15 cm^2/g (1096 law extrapolated, no Bose gain)
+   r=   1.1: mean free path = 4.48e-15 kpc ; t_coll = 6.91e-01 s
+   r=   6.6: mean free path = 3.96e-14 kpc ; t_coll = 6.12e+00 s
+   r=  50.0: mean free path = 1.93e-12 kpc ; t_coll = 2.99e+02 s
+   r= 300.0: mean free path = 6.97e-11 kpc ; t_coll = 1.07e+04 s
+
+### m = 1.8 eV   sigma/m = 2.80e+16 cm^2/g (1096 law extrapolated, no Bose gain)
+   r=   1.1: mean free path = 1.57e-15 kpc ; t_coll = 2.43e-01 s
+   r=   6.6: mean free path = 1.39e-14 kpc ; t_coll = 2.15e+00 s
+   r=  50.0: mean free path = 6.79e-13 kpc ; t_coll = 1.05e+02 s
+   r= 300.0: mean free path = 2.45e-11 kpc ; t_coll = 3.77e+03 s
+
+  sound/second-sound crossing of 10 kpc at ~150 km/s: 0.065 Gyr ;  of 360 kpc: 2.35 Gyr
+
+  Surface evaporation over the step eps_b = s*^2 + V^2 (Maxwell tail, collisional skin):
+  t_ev = (4/3) R rho_mean / (rho_n vbar (1+x) e^-x),  x = eps_b/(kT/m)
+    sqrt(kT/m)=100 km/s  x= 9.32  rho_n/rho_mean=0.3  t_ev =  1.06e+04 Gyr
+    sqrt(kT/m)=100 km/s  x= 9.32  rho_n/rho_mean=1.0  t_ev =  3.18e+03 Gyr
+    sqrt(kT/m)=130 km/s  x= 5.51  rho_n/rho_mean=0.3  t_ev =  2.87e+02 Gyr
+    sqrt(kT/m)=130 km/s  x= 5.51  rho_n/rho_mean=1.0  t_ev =  8.62e+01 Gyr
+    sqrt(kT/m)=160 km/s  x= 3.64  rho_n/rho_mean=0.3  t_ev =  5.03e+01 Gyr
+    sqrt(kT/m)=160 km/s  x= 3.64  rho_n/rho_mean=1.0  t_ev =  1.51e+01 Gyr
+    sqrt(kT/m)=200 km/s  x= 2.33  rho_n/rho_mean=0.3  t_ev =  1.51e+01 Gyr
+    sqrt(kT/m)=200 km/s  x= 2.33  rho_n/rho_mean=1.0  t_ev =  4.54e+00 Gyr
+    sqrt(kT/m)=250 km/s  x= 1.49  rho_n/rho_mean=0.3  t_ev =  6.99e+00 Gyr
+    sqrt(kT/m)=250 km/s  x= 1.49  rho_n/rho_mean=1.0  t_ev =  2.10e+00 Gyr
+
+  Bar heat flux (1117: L_obs = 1.47e13 Msun(km/s)^2/Gyr) at r = 5 kpc:
+    m=1.0: f_n from law to 150 kpc  rho_n=2.8e-05, sqrt(kT/m)= 1099.2 km/s, counterflow v_n = q/(5/2 P_n) = 1.05e+00 km/s
+    m=1.0: f_n ~ 1 (warm centre)    rho_n=1.8e-02, sqrt(kT/m)= 9486.7 km/s, counterflow v_n = q/(5/2 P_n) = 2.20e-05 km/s
+    m=1.0: 1117 opacity-push formula extrapolated: a_P/g = 1.5e+10 (diffusive Eddington limit)
+    m=1.8: f_n from law to 150 kpc  rho_n=2.8e-05, sqrt(kT/m)=  502.0 km/s, counterflow v_n = q/(5/2 P_n) = 5.05e+00 km/s
+    m=1.8: f_n ~ 1 (warm centre)    rho_n=1.8e-02, sqrt(kT/m)= 4332.6 km/s, counterflow v_n = q/(5/2 P_n) = 1.05e-04 km/s
+    m=1.8: 1117 opacity-push formula extrapolated: a_P/g = 2.8e+11 (diffusive Eddington limit)
+
+==============================================================================================================
+Q3  bar: mixed charge  Omega_dot = Omega_ref [F_c (1 - f_n) + F_n f_n],  Omega_ref = -2.4 +- 0.3
+==============================================================================================================
+  F_c = 8 (cold condensate, 1115 corrected by 1119), F_n = 1 if the normal part is a warm
+  collisionless halo of sigma/V >~ 0.5 (1119 test particles). Linear superposition (Ca).
+   F_c=8.0: ref=-2.1: inside 2 sigma (>= -7.3) needs f_n >= 0.65; at 1 sigma (>= -5.9) needs f_n >= 0.74
+   F_c=8.0: ref=-2.4: inside 2 sigma (>= -7.3) needs f_n >= 0.71; at 1 sigma (>= -5.9) needs f_n >= 0.79
+   F_c=8.0: ref=-2.7: inside 2 sigma (>= -7.3) needs f_n >= 0.76; at 1 sigma (>= -5.9) needs f_n >= 0.83
+   F_c=5.0: ref=-2.1: inside 2 sigma (>= -7.3) needs f_n >= 0.38; at 1 sigma (>= -5.9) needs f_n >= 0.55
+   F_c=5.0: ref=-2.4: inside 2 sigma (>= -7.3) needs f_n >= 0.49; at 1 sigma (>= -5.9) needs f_n >= 0.64
+   F_c=5.0: ref=-2.7: inside 2 sigma (>= -7.3) needs f_n >= 0.57; at 1 sigma (>= -5.9) needs f_n >= 0.70
+
+  Omega_dot for representative f_n at the resonances (1-11 kpc):
+    f_n= 0.001: Omega_dot =  -19.2  (F_c=5:  -12.0)
+    f_n= 0.010: Omega_dot =  -19.0  (F_c=5:  -11.9)
+    f_n= 0.100: Omega_dot =  -17.5  (F_c=5:  -11.0)
+    f_n= 0.300: Omega_dot =  -14.2  (F_c=5:   -9.1)
+    f_n= 0.500: Omega_dot =  -10.8  (F_c=5:   -7.2)
+    f_n= 0.700: Omega_dot =   -7.4  (F_c=5:   -5.3)
+    f_n= 0.900: Omega_dot =   -4.1  (F_c=5:   -3.4)
+    f_n= 1.000: Omega_dot =   -2.4  (F_c=5:   -2.4)
+
+==============================================================================================================
+Q4  dwarf (V=50, r_ex=100 kpc) and group (V=400 / 600 km/s) : local degeneracy at kT/m = V^2 and at e = sigma*^2 (heat of the wall, 1122)
+==============================================================================================================
+
+### dwarf V=50.0: mean density 1.39e-05 Msun/pc3
+   m= 0.1: sigma_c(mean)=18740.8 km/s | r=    1: D_V=4.59e+11 f_n(e=s*^2)=2.5e-04 | r=   10: D_V=4.59e+09 f_n(e=s*^2)=1.6e-03 | r=  100: D_V=4.59e+07 f_n(e=s*^2)=1.0e-02
+   m= 0.3: sigma_c(mean)= 4331.4 km/s | r=    1: D_V=5.66e+09 f_n(e=s*^2)=1.5e-03 | r=   10: D_V=5.66e+07 f_n(e=s*^2)=9.3e-03 | r=  100: D_V=5.66e+05 f_n(e=s*^2)=5.9e-02
+   m= 1.0: sigma_c(mean)=  869.9 km/s | r=    1: D_V=4.59e+07 f_n(e=s*^2)=1.0e-02 | r=   10: D_V=4.59e+05 f_n(e=s*^2)=6.4e-02 | r=  100: D_V=4.59e+03 f_n(e=s*^2)=4.0e-01
+   m= 1.8: sigma_c(mean)=  397.3 km/s | r=    1: D_V=4.37e+06 f_n(e=s*^2)=2.6e-02 | r=   10: D_V=4.37e+04 f_n(e=s*^2)=1.6e-01 | r=  100: D_V=4.37e+02 f_n(e=s*^2)=1.0e+00
+
+### group V=400.0: mean density 2.47e-05 Msun/pc3
+   m= 0.1: sigma_c(mean)=22702.9 km/s | r=    1: D_V=5.73e+10 f_n(e=s*^2)=4.8e-05 | r=   10: D_V=5.73e+08 f_n(e=s*^2)=3.0e-04 | r=  600: D_V=1.59e+05 f_n(e=s*^2)=8.0e-03
+   m= 0.3: sigma_c(mean)= 5247.1 km/s | r=    1: D_V=7.08e+08 f_n(e=s*^2)=2.8e-04 | r=   10: D_V=7.08e+06 f_n(e=s*^2)=1.8e-03 | r=  600: D_V=1.97e+03 f_n(e=s*^2)=4.7e-02
+   m= 1.0: sigma_c(mean)= 1053.8 km/s | r=    1: D_V=5.73e+06 f_n(e=s*^2)=1.9e-03 | r=   10: D_V=5.73e+04 f_n(e=s*^2)=1.2e-02 | r=  600: D_V=1.59e+01 f_n(e=s*^2)=3.2e-01
+   m= 1.8: sigma_c(mean)=  481.3 km/s | r=    1: D_V=5.46e+05 f_n(e=s*^2)=4.9e-03 | r=   10: D_V=5.46e+03 f_n(e=s*^2)=3.1e-02 | r=  600: D_V=1.52e+00 f_n(e=s*^2)=8.2e-01
+
+### group V=600.0: mean density 2.00e-05 Msun/pc3
+   m= 0.1: sigma_c(mean)=21162.9 km/s | r=    1: D_V=3.82e+10 f_n(e=s*^2)=3.5e-05 | r=   10: D_V=3.82e+08 f_n(e=s*^2)=2.2e-04 | r= 1000: D_V=3.82e+04 f_n(e=s*^2)=8.7e-03
+   m= 0.3: sigma_c(mean)= 4891.2 km/s | r=    1: D_V=4.72e+08 f_n(e=s*^2)=2.0e-04 | r=   10: D_V=4.72e+06 f_n(e=s*^2)=1.3e-03 | r= 1000: D_V=4.72e+02 f_n(e=s*^2)=5.1e-02
+   m= 1.0: sigma_c(mean)=  982.3 km/s | r=    1: D_V=3.82e+06 f_n(e=s*^2)=1.4e-03 | r=   10: D_V=3.82e+04 f_n(e=s*^2)=8.7e-03 | r= 1000: D_V=3.82e+00 f_n(e=s*^2)=3.5e-01
+   m= 1.8: sigma_c(mean)=  448.6 km/s | r=    1: D_V=3.64e+05 f_n(e=s*^2)=3.5e-03 | r=   10: D_V=3.64e+03 f_n(e=s*^2)=2.2e-02 | r= 1000: D_V=3.64e-01 f_n(e=s*^2)=8.9e-01
