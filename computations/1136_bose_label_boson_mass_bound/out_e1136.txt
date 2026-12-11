@@ -1,0 +1,21 @@
+SPARC points used: 3168 from 153 galaxies
+sigma=V/sqrt2 m=   1.8 eV: fraction of points where law cannot be carried (D<2.612) = 0.000; median D = 9.85e+04
+sigma=V/sqrt2 m=  10.0 eV: fraction of points where law cannot be carried (D<2.612) = 0.076; median D = 1.03e+02
+sigma=V/sqrt2 m=  30.0 eV: fraction of points where law cannot be carried (D<2.612) = 0.588; median D = 1.28e+00
+sigma=V/sqrt2 m= 100.0 eV: fraction of points where law cannot be carried (D<2.612) = 0.914; median D = 1.03e-02
+sigma=V/sqrt2 m= 300.0 eV: fraction of points where law cannot be carried (D<2.612) = 0.987; median D = 1.28e-04
+sigma=V/2 m=   1.8 eV: fraction of points where law cannot be carried (D<2.612) = 0.000; median D = 2.79e+05
+sigma=V/2 m=  10.0 eV: fraction of points where law cannot be carried (D<2.612) = 0.023; median D = 2.93e+02
+sigma=V/2 m=  30.0 eV: fraction of points where law cannot be carried (D<2.612) = 0.455; median D = 3.61e+00
+sigma=V/2 m= 100.0 eV: fraction of points where law cannot be carried (D<2.612) = 0.877; median D = 2.93e-02
+sigma=V/2 m= 300.0 eV: fraction of points where law cannot be carried (D<2.612) = 0.976; median D = 3.61e-04
+sigma=V/sqrt2: m_max(95% of SPARC points) = 8.8 eV
+sigma=V/2: m_max(95% of SPARC points) = 11.6 eV
+
+=== large radii (deep law, isothermal phantom) ===
+M_b=1e+09 (Vf=62) r=100 kpc: rho_ph=7.17e+03 Msun/kpc^3 -> law carried only for m < 7.94 eV
+M_b=1e+09 (Vf=62) r=300 kpc: rho_ph=7.97e+02 Msun/kpc^3 -> law carried only for m < 4.59 eV
+M_b=1e+10 (Vf=111) r=100 kpc: rho_ph=2.27e+04 Msun/kpc^3 -> law carried only for m < 6.88 eV
+M_b=1e+10 (Vf=111) r=300 kpc: rho_ph=2.52e+03 Msun/kpc^3 -> law carried only for m < 3.97 eV
+M_b=1e+11 (Vf=197) r=100 kpc: rho_ph=7.17e+04 Msun/kpc^3 -> law carried only for m < 5.96 eV
+M_b=1e+11 (Vf=197) r=300 kpc: rho_ph=7.97e+03 Msun/kpc^3 -> law carried only for m < 3.44 eV
