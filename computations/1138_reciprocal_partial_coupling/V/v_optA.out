@@ -1,0 +1,62 @@
+/home/claude/gkr/dossier_1138/V/v_optA.py:83: RuntimeWarning: divide by zero encountered in scalar divide
+  s = np.log(integrand[-1] / integrand[-2]) / (lr[-1] - lr[-2])
+/home/claude/gkr/dossier_1138/V/v_optA.py:83: RuntimeWarning: invalid value encountered in log
+  s = np.log(integrand[-1] / integrand[-2]) / (lr[-1] - lr[-2])
+/home/claude/gkr/dossier_1138/V/v_optA.py:83: RuntimeWarning: divide by zero encountered in log
+  s = np.log(integrand[-1] / integrand[-2]) / (lr[-1] - lr[-2])
+== (0) constitutive checks
+U1(1) = 2.1666666666666665  expected 13/6 = 2.1666666666666665
+U1'(0.8) = 2.777708763999664  U1'(0.9) = 4.792099788303084
+  dU1/dp numeric vs U1' at 0.1: 0.11081851 0.11081851
+  dU1/dp numeric vs U1' at 0.5: 0.91421356 0.91421356
+  dU1/dp numeric vs U1' at 0.9: 4.79209979 4.79209979
+max rel. diff. law(V'(q)=g_b) vs parametric eq. loi: 1.925688239966558e-13
+max |law/simple - 1| = 0.03533837350405444
+
+== (1) option A: n_vac=0, X = k P_c ; required sigma^2/V_f^2 on the exact-law profile
+-- k^2 = 1.0  (deep-regime prediction sigma^2/V_f^2 = (1-k^2)/2 = 0.000)
+   Hernquist a=0.2      min w = -5.87e-12  sigma^2/V_f^2 at r/r_M -> 0.01:nan 0.1:nan 0.3:nan 1:nan 3:nan 10:nan 30:nan 300:nan
+                        sigma^2/Vc^2 at 1, 10 r_M: nan, nan
+   point mass           min w = -1.40e+02  sigma^2/V_f^2 at r/r_M -> 0.01:0.000 0.1:-0.000 0.3:0.000 1:0.000 3:0.000 10:0.000 30:0.000 300:0.000
+                        sigma^2/Vc^2 at 1, 10 r_M: 0.000, 0.000
+   expo-sphere Rd=0.3   min w = -3.55e-15  sigma^2/V_f^2 at r/r_M -> 0.01:0.000 0.1:0.000 0.3:0.000 1:-0.000 3:0.000 10:0.000 30:0.000 300:0.000
+                        sigma^2/Vc^2 at 1, 10 r_M: -0.000, 0.000
+-- k^2 = 0.95  (deep-regime prediction sigma^2/V_f^2 = (1-k^2)/2 = 0.025)
+   Hernquist a=0.2      min w = 1.58e-05  sigma^2/V_f^2 at r/r_M -> 0.01:0.255 0.1:0.273 0.3:0.107 1:0.043 3:0.030 10:0.027 30:0.026 300:0.025
+                        sigma^2/Vc^2 at 1, 10 r_M: 0.033, 0.025
+   point mass           min w = 1.58e-05  sigma^2/V_f^2 at r/r_M -> 0.01:49.722 0.1:3.553 0.3:0.368 1:0.052 3:0.032 10:0.027 30:0.026 300:0.025
+                        sigma^2/Vc^2 at 1, 10 r_M: 0.031, 0.025
+   expo-sphere Rd=0.3   min w = 1.58e-05  sigma^2/V_f^2 at r/r_M -> 0.01:0.008 0.1:0.030 0.3:0.050 1:0.045 3:0.032 10:0.027 30:0.026 300:0.025
+                        sigma^2/Vc^2 at 1, 10 r_M: 0.036, 0.025
+-- k^2 = 0.8  (deep-regime prediction sigma^2/V_f^2 = (1-k^2)/2 = 0.100)
+   Hernquist a=0.2      min w = 6.33e-05  sigma^2/V_f^2 at r/r_M -> 0.01:0.408 0.1:0.635 0.3:0.348 1:0.165 3:0.120 10:0.106 30:0.102 300:0.100
+                        sigma^2/Vc^2 at 1, 10 r_M: 0.127, 0.102
+   point mass           min w = 6.33e-05  sigma^2/V_f^2 at r/r_M -> 0.01:49.960 0.1:4.362 0.3:0.890 1:0.198 3:0.126 10:0.107 30:0.102 300:0.100
+                        sigma^2/Vc^2 at 1, 10 r_M: 0.118, 0.101
+   expo-sphere Rd=0.3   min w = 6.33e-05  sigma^2/V_f^2 at r/r_M -> 0.01:0.031 0.1:0.114 0.3:0.185 1:0.170 3:0.125 10:0.107 30:0.102 300:0.100
+                        sigma^2/Vc^2 at 1, 10 r_M: 0.138, 0.101
+-- k^2 = 0.5  (deep-regime prediction sigma^2/V_f^2 = (1-k^2)/2 = 0.250)
+   Hernquist a=0.2      min w = 1.58e-04  sigma^2/V_f^2 at r/r_M -> 0.01:0.496 0.1:0.934 0.3:0.654 1:0.378 3:0.291 10:0.262 30:0.254 300:0.250
+                        sigma^2/Vc^2 at 1, 10 r_M: 0.292, 0.252
+   point mass           min w = 1.58e-04  sigma^2/V_f^2 at r/r_M -> 0.01:50.068 0.1:4.796 0.3:1.353 1:0.444 3:0.305 10:0.266 30:0.255 300:0.250
+                        sigma^2/Vc^2 at 1, 10 r_M: 0.266, 0.250
+   expo-sphere Rd=0.3   min w = 1.58e-04  sigma^2/V_f^2 at r/r_M -> 0.01:0.068 0.1:0.248 0.3:0.402 1:0.390 3:0.303 10:0.266 30:0.255 300:0.250
+                        sigma^2/Vc^2 at 1, 10 r_M: 0.316, 0.250
+
+weight expansion check (k^2=0.8): q, w_exact, (1-k^2)q + (1-k^3)q^2
+  0.001 2.002847e-04 2.002845e-04
+  0.01 2.028719e-03 2.028446e-03
+  0.1 2.314427e-02 2.284458e-02
+
+(2) rho = 1.5 Msun/pc^3 : sigma_kappa = sqrt(2 pi G kappa rho) = 63.7 km/s (times k)
+
+(2) rho = 0.17 Msun/pc^3 : sigma_kappa = sqrt(2 pi G kappa rho) = 21.4 km/s (times k)
+
+(2) rho = 0.07 Msun/pc^3 : sigma_kappa = sqrt(2 pi G kappa rho) = 13.8 km/s (times k)
+
+(2) rho = 0.0065 Msun/pc^3 : sigma_kappa = sqrt(2 pi G kappa rho) = 4.2 km/s (times k)
+
+== (3) isothermal charge (constant sigma) with k^2 = 0.8, point-mass baryons: g vs law at several radii
+  sigma^2/V_f^2=0.08: g/g_law - 1 at r/r_M -> 1:-0.000 3:-0.469 10:-0.816 30:-0.932 100:-0.949 300:-0.785
+  sigma^2/V_f^2=0.1: g/g_law - 1 at r/r_M -> 1:-0.000 3:-0.428 10:-0.787 30:-0.884 100:-0.703 300:-0.046
+  sigma^2/V_f^2=0.12: g/g_law - 1 at r/r_M -> 1:-0.000 3:-0.374 10:-0.721 30:-0.730 100:-0.161 300:+0.439
