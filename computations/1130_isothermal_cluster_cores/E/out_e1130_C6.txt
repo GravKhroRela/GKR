@@ -1,0 +1,8 @@
+M200=4.0e+14 M*=7.0e+11 Re=20 sigma=500: rho0=3.12e+07 r1=60 kpc  max q/a0 in core=1.87 (q/a0 at r1=1.82); core surface density rho0*r1/3-ish: rho0*rc with rc=10^logrc not stored; rho0*15kpc=467 Msun/pc2
+M200=4.0e+14 M*=7.0e+11 Re=40 sigma=450: rho0=2.52e+07 r1=46 kpc  max q/a0 in core=1.94 (q/a0 at r1=1.91); core surface density rho0*r1/3-ish: rho0*rc with rc=10^logrc not stored; rho0*15kpc=378 Msun/pc2
+M200=4.0e+14 M*=1.5e+12 Re=40 sigma=500: rho0=2.90e+07 r1=53 kpc  max q/a0 in core=1.91 (q/a0 at r1=1.87); core surface density rho0*r1/3-ish: rho0*rc with rc=10^logrc not stored; rho0*15kpc=436 Msun/pc2
+M200=1.0e+15 M*=7.0e+11 Re=20 sigma=500: rho0=5.41e+07 r1=37 kpc  max q/a0 in core=2.54 (q/a0 at r1=2.53); core surface density rho0*r1/3-ish: rho0*rc with rc=10^logrc not stored; rho0*15kpc=811 Msun/pc2
+M200=1.0e+15 M*=7.0e+11 Re=40 sigma=475: rho0=3.61e+07 r1=37 kpc  max q/a0 in core=2.54 (q/a0 at r1=2.53); core surface density rho0*r1/3-ish: rho0*rc with rc=10^logrc not stored; rho0*15kpc=541 Msun/pc2
+M200=1.0e+15 M*=1.5e+12 Re=40 sigma=500: rho0=4.76e+07 r1=35 kpc  max q/a0 in core=2.56 (q/a0 at r1=2.55); core surface density rho0*r1/3-ish: rho0*rc with rc=10^logrc not stored; rho0*15kpc=714 Msun/pc2
+M200=2.0e+15 M*=7.0e+11 Re=40 sigma=475: rho0=5.11e+07 r1=30 kpc  max q/a0 in core=3.07 (q/a0 at r1=3.07); core surface density rho0*r1/3-ish: rho0*rc with rc=10^logrc not stored; rho0*15kpc=766 Msun/pc2
+M200=1.0e+15 M*=7.0e+11 Re=40 sigma=327: rho0=9.73e+07 r1=14 kpc  max q/a0 in core=2.69 (q/a0 at r1=2.69); core surface density rho0*r1/3-ish: rho0*rc with rc=10^logrc not stored; rho0*15kpc=1459 Msun/pc2

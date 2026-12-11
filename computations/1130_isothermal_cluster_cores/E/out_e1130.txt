@@ -1,0 +1,51 @@
+=== Part A ===
+M200=4.0e+14 M*=7.0e+11 Re=20: RULE b sigma_BCG=253 -> r1=4 kpc rho0=3.28e+08 beta=1.01 logrc=-2.00 gamma=1.43 ('NON', 'NON', 'NON')
+M200=4.0e+14 M*=7.0e+11 Re=20: RULE a best sigma=500 r1=60 beta=0.56 logrc=1.07 gamma=1.20 ('OUI', 'OUI', 'OUI')
+M200=4.0e+14 M*=7.0e+11 Re=40: RULE b sigma_BCG=293 -> r1=13 kpc rho0=8.80e+07 beta=0.96 logrc=-0.14 gamma=1.25 ('NON', 'NON', 'OUI')
+M200=4.0e+14 M*=7.0e+11 Re=40: RULE a best sigma=450 r1=46 beta=0.56 logrc=1.06 gamma=0.90 ('OUI', 'OUI', 'NON')
+M200=4.0e+14 M*=1.5e+12 Re=20: RULE b sigma_BCG=303 -> r1=3 kpc rho0=4.63e+08 beta=1.00 logrc=-2.00 gamma=1.65 ('NON', 'NON', 'NON')
+M200=4.0e+14 M*=1.5e+12 Re=20: RULE a best sigma=200 r1=1 beta=1.00 logrc=-2.00 gamma=1.65 ('NON', 'NON', 'NON')
+M200=4.0e+14 M*=1.5e+12 Re=40: RULE b sigma_BCG=316 -> r1=10 kpc rho0=1.24e+08 beta=0.99 logrc=-0.74 gamma=1.39 ('NON', 'NON', 'NON')
+M200=4.0e+14 M*=1.5e+12 Re=40: RULE a best sigma=500 r1=53 beta=0.59 logrc=1.02 gamma=1.13 ('OUI', 'OUI', 'OUI')
+M200=4.0e+14 M*=3.0e+12 Re=20: RULE b sigma_BCG=380 -> r1=2 kpc rho0=5.77e+08 beta=1.00 logrc=-2.00 gamma=1.88 ('NON', 'NON', 'NON')
+M200=4.0e+14 M*=3.0e+12 Re=20: RULE a best sigma=200 r1=1 beta=1.00 logrc=-2.00 gamma=1.88 ('NON', 'NON', 'NON')
+M200=4.0e+14 M*=3.0e+12 Re=40: RULE a best sigma=500 r1=29 beta=0.83 logrc=0.47 gamma=1.46 ('PARTIEL', 'NON', 'NON')
+M200=1.0e+15 M*=7.0e+11 Re=20: RULE b sigma_BCG=272 -> r1=5 kpc rho0=3.57e+08 beta=1.01 logrc=-2.00 gamma=1.32 ('NON', 'NON', 'PARTIEL')
+M200=1.0e+15 M*=7.0e+11 Re=20: RULE a best sigma=500 r1=37 beta=0.72 logrc=0.78 gamma=1.18 ('PARTIEL', 'PARTIEL', 'OUI')
+M200=1.0e+15 M*=7.0e+11 Re=40: RULE b sigma_BCG=327 -> r1=14 kpc rho0=9.73e+07 beta=0.95 logrc=-0.02 gamma=1.23 ('NON', 'NON', 'OUI')
+M200=1.0e+15 M*=7.0e+11 Re=40: RULE a best sigma=475 r1=37 beta=0.64 logrc=0.93 gamma=0.99 ('OUI', 'OUI', 'PARTIEL')
+M200=1.0e+15 M*=1.5e+12 Re=20: RULE b sigma_BCG=320 -> r1=3 kpc rho0=5.12e+08 beta=1.00 logrc=-2.00 gamma=1.50 ('NON', 'NON', 'NON')
+M200=1.0e+15 M*=1.5e+12 Re=20: RULE a best sigma=200 r1=1 beta=1.00 logrc=-2.00 gamma=1.50 ('NON', 'NON', 'NON')
+M200=1.0e+15 M*=1.5e+12 Re=40: RULE b sigma_BCG=347 -> r1=11 kpc rho0=1.34e+08 beta=0.98 logrc=-0.45 gamma=1.33 ('NON', 'NON', 'PARTIEL')
+M200=1.0e+15 M*=1.5e+12 Re=40: RULE a best sigma=500 r1=35 beta=0.72 logrc=0.78 gamma=1.19 ('PARTIEL', 'PARTIEL', 'OUI')
+M200=1.0e+15 M*=3.0e+12 Re=20: RULE b sigma_BCG=393 -> r1=3 kpc rho0=6.63e+08 beta=1.00 logrc=-2.00 gamma=1.71 ('NON', 'NON', 'NON')
+M200=1.0e+15 M*=3.0e+12 Re=20: RULE a best sigma=200 r1=1 beta=1.00 logrc=-2.00 gamma=1.71 ('NON', 'NON', 'NON')
+M200=1.0e+15 M*=3.0e+12 Re=40: RULE b sigma_BCG=383 -> r1=9 kpc rho0=1.90e+08 beta=1.01 logrc=-2.00 gamma=1.46 ('NON', 'NON', 'NON')
+M200=1.0e+15 M*=3.0e+12 Re=40: RULE a best sigma=200 r1=2 beta=1.00 logrc=-2.00 gamma=1.45 ('NON', 'NON', 'NON')
+M200=2.0e+15 M*=7.0e+11 Re=20: RULE b sigma_BCG=288 -> r1=5 kpc rho0=3.82e+08 beta=1.01 logrc=-2.00 gamma=1.24 ('NON', 'NON', 'OUI')
+M200=2.0e+15 M*=7.0e+11 Re=20: RULE a best sigma=500 r1=29 beta=0.79 logrc=0.61 gamma=1.20 ('PARTIEL', 'NON', 'OUI')
+M200=2.0e+15 M*=7.0e+11 Re=40: RULE b sigma_BCG=354 -> r1=14 kpc rho0=1.07e+08 beta=0.94 logrc=0.04 gamma=1.20 ('NON', 'NON', 'OUI')
+M200=2.0e+15 M*=7.0e+11 Re=40: RULE a best sigma=475 r1=30 beta=0.73 logrc=0.77 gamma=1.10 ('PARTIEL', 'PARTIEL', 'OUI')
+M200=2.0e+15 M*=1.5e+12 Re=20: RULE a best sigma=225 r1=1 beta=1.00 logrc=-2.00 gamma=1.38 ('NON', 'NON', 'NON')
+M200=2.0e+15 M*=1.5e+12 Re=40: RULE b sigma_BCG=373 -> r1=12 kpc rho0=1.43e+08 beta=0.97 logrc=-0.30 gamma=1.27 ('NON', 'NON', 'PARTIEL')
+M200=2.0e+15 M*=1.5e+12 Re=40: RULE a best sigma=475 r1=24 beta=0.83 logrc=0.51 gamma=1.25 ('PARTIEL', 'NON', 'OUI')
+M200=2.0e+15 M*=3.0e+12 Re=20: RULE b sigma_BCG=404 -> r1=3 kpc rho0=7.35e+08 beta=1.00 logrc=-2.00 gamma=1.57 ('NON', 'NON', 'NON')
+M200=2.0e+15 M*=3.0e+12 Re=20: RULE a best sigma=200 r1=1 beta=1.00 logrc=-2.00 gamma=1.57 ('NON', 'NON', 'NON')
+M200=2.0e+15 M*=3.0e+12 Re=40: RULE b sigma_BCG=407 -> r1=9 kpc rho0=2.01e+08 beta=1.00 logrc=-1.29 gamma=1.39 ('NON', 'NON', 'NON')
+M200=2.0e+15 M*=3.0e+12 Re=40: RULE a best sigma=225 r1=2 beta=1.00 logrc=-2.00 gamma=1.38 ('NON', 'NON', 'NON')
+Rule b means: beta=0.99 (0.94-1.01), log rc=-1.31 (-2.00-0.04), gamma=1.43 (1.20-1.88) -> ('NON', 'NON', 'NON')
+Rule a: grid points with all three OUI: 2/18; best sigmas [200, 225, 450, 475, 500]
+
+=== Part B1: Bose degeneracy D = rho h^3 / ((2 pi)^1.5 m^4 sigma^3) ===
+cluster core rho=1e+08 sigma=400: no condensation for m > 16.5 eV; D(6e-3)=1.5e+14 D(1e-2)=1.9e+13 D(1.8)=1.8e+04
+cluster core rho=1e+07 sigma=400: no condensation for m > 9.3 eV; D(6e-3)=1.5e+13 D(1e-2)=1.9e+12 D(1.8)=1.8e+03
+MW corotation rho=1e+07 sigma=150: no condensation for m > 19.4 eV; D(6e-3)=2.8e+14 D(1e-2)=3.7e+13 D(1.8)=3.5e+04
+dwarf centre rho=1e+07 sigma=30: no condensation for m > 64.7 eV; D(6e-3)=3.5e+16 D(1e-2)=4.6e+15 D(1.8)=4.4e+06
+
+=== Part B2: collision rate (contact, lambda=1; zero at lambda=0) ===
+m=0.006 eV sigma/m=1.15e+04 cm2/g, rho=1e+08, sigma=400: t_coll=1.02e-05 Gyr, collisions per 10 Gyr=9.8e+05
+m=0.006 eV sigma/m=1.15e+04 cm2/g, rho=1e+07, sigma=400: t_coll=1.02e-04 Gyr, collisions per 10 Gyr=9.8e+04
+m=0.01 eV sigma/m=1.48e+05 cm2/g, rho=1e+08, sigma=400: t_coll=7.91e-07 Gyr, collisions per 10 Gyr=1.3e+07
+m=0.01 eV sigma/m=1.48e+05 cm2/g, rho=1e+07, sigma=400: t_coll=7.91e-06 Gyr, collisions per 10 Gyr=1.3e+06
+m=1.8 eV sigma/m=2.80e+16 cm2/g, rho=1e+08, sigma=400: t_coll=4.18e-18 Gyr, collisions per 10 Gyr=2.4e+18
+m=1.8 eV sigma/m=2.80e+16 cm2/g, rho=1e+07, sigma=400: t_coll=4.18e-17 Gyr, collisions per 10 Gyr=2.4e+17
