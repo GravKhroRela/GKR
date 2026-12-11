@@ -1,0 +1,11 @@
+Q5bis -- baryons as the energy sink (latent sigma*^2 + infall 0.7 V^2 per unit charge mass)
+  Milky Way (r=150 kpc): M_c=1.54e+12, M_b=6.0e+10, M_c/M_b=26
+    energy to dump E=1.42e+17 Msun(km/s)^2 = 2.83e+60 erg ; per unit baryon mass 2.37e+06 (km/s)^2 -> v~1539 km/s vs v_esc~550
+    if radiated over    1 Gyr: L = 9.0e+43 erg/s
+    if radiated over    5 Gyr: L = 1.8e+43 erg/s
+    if radiated over   10 Gyr: L = 9.0e+42 erg/s
+  dwarf (r=100 kpc): M_c=5.81e+10, M_b=5.0e+08, M_c/M_b=116
+    energy to dump E=3.68e+15 Msun(km/s)^2 = 7.31e+58 erg ; per unit baryon mass 7.35e+06 (km/s)^2 -> v~2712 km/s vs v_esc~150
+    if radiated over    1 Gyr: L = 2.3e+42 erg/s
+    if radiated over    5 Gyr: L = 4.6e+41 erg/s
+    if radiated over   10 Gyr: L = 2.3e+41 erg/s

@@ -1,0 +1,89 @@
+=== Q1: specific energies (km/s)^2 and tau-equivalent if thermalised in the mass that carries them ===
+
+MW V=200: M_b(law) = 1.07e+11 Msun; tau<0.03 <=> sigma<24.5 km/s, e<900
+  (a) inherited at V_pol=23: e=397  tau=0.013
+  (a) inherited at V_pol=27: e=547  tau=0.018
+  (b) infall only, entry speed 0.5 V: e=5000  tau=0.17
+  (b) infall only, entry speed 1.0 V: e=20000  tau=0.67
+  (c) latent step sigma*^2: e=61504  tau=2.1
+  (b)+(c) static slow wall, entry at V: e=81504  tau=2.7  sigma_1D=233
+  virial confinement radius (hot charge, baryons only) r < G M_b/(2e) = 2.81 kpc
+
+MW V=230: M_b(law) = 1.86e+11 Msun; tau<0.03 <=> sigma<28.2 km/s, e<1190
+  (a) inherited at V_pol=23: e=397  tau=0.010
+  (a) inherited at V_pol=27: e=547  tau=0.014
+  (b) infall only, entry speed 0.5 V: e=6612  tau=0.17
+  (b) infall only, entry speed 1.0 V: e=26450  tau=0.67
+  (c) latent step sigma*^2: e=61504  tau=1.6
+  (b)+(c) static slow wall, entry at V: e=87954  tau=2.2  sigma_1D=242
+  virial confinement radius (hot charge, baryons only) r < G M_b/(2e) = 4.55 kpc
+
+dwarf V=50: M_b(law) = 4.16e+08 Msun; tau<0.03 <=> sigma<6.1 km/s, e<56
+  (a) inherited at V_pol=23: e=397  tau=0.212
+  (a) inherited at V_pol=27: e=547  tau=0.292
+  (b) infall only, entry speed 0.5 V: e=312  tau=0.17
+  (b) infall only, entry speed 1.0 V: e=1250  tau=0.67
+  (c) latent step sigma*^2: e=61504  tau=32.8
+  (b)+(c) static slow wall, entry at V: e=62754  tau=33.5  sigma_1D=205
+  virial confinement radius (hot charge, baryons only) r < G M_b/(2e) = 0.01 kpc
+
+=== Moving wall: kinetic gain of a particle crossing an expanding wall (Galilean, wall frame static) ===
+dK/sigma*^2 = 1 - v_w (u1-u0)/sigma*^2, u0 = v+v_w, u1 = sqrt(u0^2+2 sigma*^2); exit after crossing if u0^2 > 4 v_w (u1-v_w)
+  v=   50 v_w=     0: dK/s*^2= 1.000  speed inside=   354  trapped=False
+  v=   50 v_w=    25: dK/s*^2= 0.885  speed inside=   334  trapped=True
+  v=   50 v_w=    50: dK/s*^2= 0.785  speed inside=   315  trapped=True
+  v=   50 v_w=   100: dK/s*^2= 0.624  speed inside=   281  trapped=True
+  v=   50 v_w=   300: dK/s*^2= 0.290  speed inside=   195  trapped=True
+  v=   50 v_w=  1000: dK/s*^2= 0.073  speed inside=   107  trapped=False
+  v=   50 v_w=  3000: dK/s*^2= 0.020  speed inside=    70  trapped=False
+  v=  100 v_w=     0: dK/s*^2= 1.000  speed inside=   365  trapped=False
+  v=  100 v_w=    25: dK/s*^2= 0.899  speed inside=   347  trapped=True
+  v=  100 v_w=    50: dK/s*^2= 0.812  speed inside=   331  trapped=True
+  v=  100 v_w=   100: dK/s*^2= 0.669  speed inside=   304  trapped=True
+  v=  100 v_w=   300: dK/s*^2= 0.356  speed inside=   232  trapped=True
+  v=  100 v_w=  1000: dK/s*^2= 0.113  speed inside=   155  trapped=False
+  v=  100 v_w=  3000: dK/s*^2= 0.035  speed inside=   120  trapped=False
+  v=  200 v_w=     0: dK/s*^2= 1.000  speed inside=   404  trapped=False
+  v=  200 v_w=    25: dK/s*^2= 0.922  speed inside=   392  trapped=False
+  v=  200 v_w=    50: dK/s*^2= 0.853  speed inside=   381  trapped=True
+  v=  200 v_w=   100: dK/s*^2= 0.737  speed inside=   362  trapped=True
+  v=  200 v_w=   300: dK/s*^2= 0.460  speed inside=   311  trapped=True
+  v=  200 v_w=  1000: dK/s*^2= 0.184  speed inside=   250  trapped=False
+  v=  200 v_w=  3000: dK/s*^2= 0.065  speed inside=   219  trapped=False
+  mean wall speed R_w/t (R_w=500 kpc, t=13.8 Gyr): 35 km/s;  R_w*H0 = 34 km/s
+  mean wall speed R_w/t (R_w=750 kpc, t=13.8 Gyr): 53 km/s;  R_w*H0 = 51 km/s
+
+=== Inventory: law needs M_c(<r) ~ V_f^2 r / G ===
+  usable cold fraction f=0.02 of inventory to r_ex=360 kpc -> law holds to ~7 kpc
+  usable cold fraction f=0.04 of inventory to r_ex=360 kpc -> law holds to ~14 kpc
+  usable cold fraction f=0.25 of inventory to r_ex=360 kpc -> law holds to ~90 kpc
+  usable cold fraction f=1.00 of inventory to r_ex=360 kpc -> law holds to ~360 kpc
+  MW inventory M_c(<360) = 2.62e+12 Msun (M_c/M_b = 40)
+
+=== Q4 aux: bar energy budget vs heat needed at corotation ===
+  bar: I=1.25e+11 Msun kpc^2, KE=1.00e+14; energy fed by slowdown over 8 Gyr at Om_dot=-2.0: 8.00e+13 Msun (km/s)^2
+  bar: I=1.25e+11 Msun kpc^2, KE=1.00e+14; energy fed by slowdown over 8 Gyr at Om_dot=-4.0: 1.60e+14 Msun (km/s)^2
+  heat to bring charge inside 8 kpc (M_c=3.39e+10) to sigma=155: 1.22e+15;  sigma=0.3V=68: 2.35e+14
+  heat to bring charge inside 12 kpc (M_c=5.08e+10) to sigma=155: 1.83e+15;  sigma=0.3V=68: 3.53e+14
+  disc rotational KE ~ 1.11e+15
+
+=== Q5: u-field radiation bound (MW) ===
+  R_w=500: E_u ~ 1.2e+53 J ; monopole-radiation bound over t_H ~ 4.4e+50 J ; heat to remove ~ 2.4e+53 J ; ratio 1.8e-03
+  R_w=750: E_u ~ 1.7e+53 J ; monopole-radiation bound over t_H ~ 4.4e+50 J ; heat to remove ~ 2.4e+53 J ; ratio 1.8e-03
+
+=== Q5: wall pdV work (hot uniform charge pushing the wall) ===
+  P0=8.27e+07, w<=2.59e+07 Msun(km/s)^2/kpc^3 ; equilibrium R=757 kpc ; sigma^2 factor 0.63 ; tau after = 1.53
+
+=== Q5bis: baryons as sink ===
+  MW: M_c/M_b=40; energy per unit baryon mass 3.79e+06 (km/s)^2 -> v=2753 km/s ; vs v_esc^2/2=151250: x25
+     E=5.0e+60 erg ; mean luminosity over 1 Gyr = 1.6e+44 erg/s
+     E=5.0e+60 erg ; mean luminosity over 10 Gyr = 1.6e+43 erg/s
+  MW cosmic ratio: M_c/M_b=5; energy per unit baryon mass 5.15e+05 (km/s)^2 -> v=1015 km/s ; vs v_esc^2/2=151250: x3
+     E=6.8e+59 erg ; mean luminosity over 1 Gyr = 2.1e+43 erg/s
+     E=6.8e+59 erg ; mean luminosity over 10 Gyr = 2.1e+42 erg/s
+  dwarf V=50: M_c/M_b=50; energy per unit baryon mass 3.16e+06 (km/s)^2 -> v=2515 km/s ; vs v_esc^2/2=11250: x281
+     E=2.6e+58 erg ; mean luminosity over 1 Gyr = 8.3e+41 erg/s
+     E=2.6e+58 erg ; mean luminosity over 10 Gyr = 8.3e+40 erg/s
+  MW disc: raising sigma from 20 to 40 km/s costs 8.28e+13; fraction of the charge heat 3.3e-04
+  equipartition: m=0.006 eV, quanta 'temperature' m sigma^2 at 250 km/s = 4.8e-05 K-equivalent per quantum; stars m*sigma^2 ~ 1.3e+62 K
+  equipartition: m=0.012 eV, quanta 'temperature' m sigma^2 at 250 km/s = 9.7e-05 K-equivalent per quantum; stars m*sigma^2 ~ 1.3e+62 K

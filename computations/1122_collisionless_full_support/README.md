@@ -1,0 +1,3 @@
+# 1122 — Collisionless charge with full support, centre stirred by the baryonic well
+
+Verdict: NO. Charge accreted after polarisation (75–99.8% of the inventory) gains 0.8–1 sigma*^2 at the wall (latent heat + infall), giving tau ~2 (Milky Way) to ~30 (dwarfs) outside, against tau < 0.03. A slowly deepening baryonic well heats nothing (adiabatic invariance). No admissible sink: static rotors absorb nothing; baryons would be unbound and radiate 1e2–1e4 x the observed hot-halo X-ray luminosities. The only internal sink of the action remains collisional evaporation. Positive: under full support the law tolerates a moderately warm centre (sigma/V <~ 0.4, <= 5%).

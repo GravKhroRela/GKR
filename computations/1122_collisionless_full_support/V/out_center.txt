@@ -1,0 +1,25 @@
+r[kpc]  Vbar  Vlaw   q/a0   gb/g  dlnrho  | s1119 s/V  dlogg(1119) | 0.3V: dlogg | s_5%  s_5%/V | s_max(q->0)/V
+  0.10    61    64  0.976  0.92   -1.00  |  112 1.75  +nan | +0.0000 |    60 0.95 | 0.96
+  0.30   103   108  0.974  0.91   -1.02  |  148 1.38  +nan | -0.0000 |   100 0.93 | 0.95
+  0.50   124   130  0.967  0.90   -1.03  |  165 1.27  +nan | -0.0001 |   119 0.92 | 0.94
+  1.00   151   162  0.949  0.87   -1.06  |  176 1.09  +nan | -0.0002 |   140 0.87 | 0.91
+  1.60   168   183  0.928  0.84   -1.11  |  179 0.98  +nan | -0.0005 |   146 0.80 | 0.87
+  3.00   182   205  0.872  0.78   -1.20  |  171 0.84  +nan | -0.0017 |   137 0.67 | 0.81
+  4.28   185   216  0.825  0.74   -1.28  |  167 0.77  +nan | -0.0031 |   123 0.57 | 0.76
+  5.12   186   221  0.796  0.71   -1.36  |  162 0.73  +nan | -0.0045 |   114 0.52 | 0.72
+  6.64   183   225  0.743  0.66   -1.56  |  155 0.69  +nan | -0.0086 |    96 0.43 | 0.65
+  8.21   177   226  0.688  0.61   -1.75  |  150 0.67  +nan | -0.0150 |    80 0.36 | 0.59
+ 11.04   162   222  0.595  0.53   -1.96  |  144 0.65  +nan | -0.0308 |    61 0.28 | 0.52
+ 19.96   124   206  0.391  0.36   -2.01  |  139 0.67  +nan | -0.0909 |    37 0.18 | 0.42
+ 40.12    87   193  0.212  0.20   -2.32  |  133 0.69  +nan | +nan |    21 0.11 | 0.29
+dlogg = nan : the pressure gradient exceeds g_b -> V'(q) would have to be < 0: no equilibrium with full support.
+5 % in g <-> dlogg = -0.022.
+
+Corotation 6.6 kpc: g_b=5050, q_law=2596, g_law=7646 (km/s)^2/kpc; |grad P|/rho for 1119 sigma = 6712
+  sigma/V allowed for <=5% deformation: 0.43;  sigma/V at which baryons alone hold the law density (q->0): 0.65
+  Vpp(q) at corotation = 7.65; at 0.1 kpc = 274.8
+
+Adiabatic upper bounds for the birth charge at corotation (sigma r = const):
+  sigma0=18 km/s at r0=10 kpc -> sigma(6.6)=27, sigma/V=0.12
+  sigma0=25 km/s at r0=13 kpc -> sigma(6.6)=49, sigma/V=0.22
+  sigma0=25 km/s at r0=20 kpc -> sigma(6.6)=76, sigma/V=0.34

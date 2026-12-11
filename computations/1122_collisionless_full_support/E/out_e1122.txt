@@ -1,0 +1,24 @@
+Q1 -- energy per unit charge mass and implied tau = 2 sigma^2/V^2 (sigma^2 = 2e/3), if nothing is removed
+  Milky Way: V=210.0, fraction of charge accreted after polarisation ~ 0.9983
+    (a) inherited at polarisation (1/2 Vpol^2)                 e=      312 (km/s)^2  tau=  0.009
+    (b) infall through the wall (~0.7 V^2)                     e=    30870 (km/s)^2  tau=  0.933
+    (c) latent heat sigma*^2                                   e=    61504 (km/s)^2  tau=  1.860
+    (d1) bar heating 534 (km/s)^2/Gyr x 10 Gyr (inner MW)      e=     5340 (km/s)^2  tau=  0.161
+    (d2) accretion heating 430 (km/s)^2/Gyr x 10 Gyr (outer)   e=     4300 (km/s)^2  tau=  0.130
+    allowed outside: tau < 0.03  ->  e < 992 (km/s)^2 ; sigma < 26 km/s
+  dwarf: V=50.0, fraction of charge accreted after polarisation ~ 0.8750
+    (a) inherited at polarisation (1/2 Vpol^2)                 e=      312 (km/s)^2  tau=  0.167
+    (b) infall through the wall (~0.7 V^2)                     e=     1750 (km/s)^2  tau=  0.933
+    (c) latent heat sigma*^2                                   e=    61504 (km/s)^2  tau= 32.802
+    (d1) bar heating 534 (km/s)^2/Gyr x 10 Gyr (inner MW)      e=        0 (km/s)^2  tau=  0.000
+    (d2) accretion heating 430 (km/s)^2/Gyr x 10 Gyr (outer)   e=      750 (km/s)^2  tau=  0.400
+    allowed outside: tau < 0.03  ->  e < 56 (km/s)^2 ; sigma < 6 km/s
+
+Q3 -- law distortion at the Milky Way bar corotation (6.6 kpc) with full support
+  g_b/a0=1.55, q/a0=0.755 (law check: V'(q)/g_b=1.00), stiffness V''(q)=8.27
+  sigma=   60 (sigma/V=0.26), dln rho/dln r=-2.0: dq/a0=0.038, dlog g = -0.007  (dlog V = -0.004)
+  sigma=   60 (sigma/V=0.26), dln rho/dln r=-2.5: dq/a0=0.047, dlog g = -0.009  (dlog V = -0.004)
+  sigma=  100 (sigma/V=0.43), dln rho/dln r=-2.0: dq/a0=0.105, dlog g = -0.020  (dlog V = -0.010)
+  sigma=  100 (sigma/V=0.43), dln rho/dln r=-2.5: dq/a0=0.131, dlog g = -0.025  (dlog V = -0.013)
+  sigma=  161 (sigma/V=0.70), dln rho/dln r=-2.0: dq/a0=0.272, dlog g = -0.054  (dlog V = -0.027)
+  sigma=  161 (sigma/V=0.70), dln rho/dln r=-2.5: dq/a0=0.340, dlog g = -0.069  (dlog V = -0.035)
