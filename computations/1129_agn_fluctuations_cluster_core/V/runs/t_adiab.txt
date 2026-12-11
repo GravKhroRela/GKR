@@ -1,0 +1,5 @@
+M200=1e+15 Mg=1e+11 t_away=0 t_ret=0.3: mean dE per cycle [(km/s)^2] by r_E bin (fit of mean dE vs cycle)
+  r_E 1-3 kpc (n=38): per-cycle 9.594e+02 ; after cycle 1 4.288e+02 ; rms spread at end 1.152e+04
+  r_E 3-7 kpc (n=228): per-cycle 4.614e+02 ; after cycle 1 1.391e+01 ; rms spread at end 1.434e+04
+  r_E 7-14 kpc (n=833): per-cycle 2.733e+02 ; after cycle 1 4.513e+02 ; rms spread at end 1.383e+04
+  r_E 14-30 kpc (n=3997): per-cycle 4.600e+02 ; after cycle 1 2.699e+02 ; rms spread at end 1.380e+04

@@ -1,0 +1,93 @@
+# V1129 analytic budget
+Units: kpc, Msun, km/s; 1 Msun (km/s)^2 = 1.989e+43 erg; 1 Gyr = 3.156e16 s
+
+## M200 = 1.0e+15 : c200 = 3.928, r200 = 1897 kpc, rs = 483 kpc, 0.003-0.03 r200 = 5.7-56.9 kpc
+   r=  3 kpc: M_charge=2.025e+10  M_BCG=2.361e+10  M_gas(1e11,a=5)=1.406e+10  ratio gas/(charge+BCG)=0.321
+   r=  5 kpc: M_charge=5.593e+10  M_BCG=5.395e+10  M_gas(1e11,a=5)=2.500e+10  ratio gas/(charge+BCG)=0.228
+   r= 10 kpc: M_charge=2.207e+11  M_BCG=1.421e+11  M_gas(1e11,a=5)=4.444e+10  ratio gas/(charge+BCG)=0.122
+   r= 14 kpc: M_charge=4.279e+11  M_BCG=2.103e+11  M_gas(1e11,a=5)=5.429e+10  ratio gas/(charge+BCG)=0.085
+   r= 20 kpc: M_charge=8.594e+11  M_BCG=2.998e+11  M_gas(1e11,a=5)=6.400e+10  ratio gas/(charge+BCG)=0.055
+   r= 30 kpc: M_charge=1.883e+12  M_BCG=4.158e+11  M_gas(1e11,a=5)=7.347e+10  ratio gas/(charge+BCG)=0.032
+   r= 50 kpc: M_charge=4.970e+12  M_BCG=5.649e+11  M_gas(1e11,a=5)=8.264e+10  ratio gas/(charge+BCG)=0.015
+### Energy needed (cored charge, Read+16 form M_core = M_NFW tanh(r/r_c), same mass outside; BCG static)
+| r_c [kpc] | dE [Msun (km/s)^2] | dE [erg] | dK | dW_self | dW_BCG | M_charge(<r_c) cusp |
+|---|---|---|---|---|---|---|
+| 10 | 9.639e+15 | 1.917e+59 | -3.62e+15 | 8.33e+15 | 4.92e+15 | 2.21e+11 |
+| 14 | 2.162e+16 | 4.299e+59 | -1.06e+16 | 2.21e+16 | 1.01e+16 | 4.28e+11 |
+| 20 | 5.079e+16 | 1.010e+60 | -3.10e+16 | 6.14e+16 | 2.04e+16 | 8.59e+11 |
+   (no BCG, r_c = 14: dE = 2.199e+59 erg)
+
+### AGN mechanical energy (cavity power x duration) and C1 ratio for r_c = 14 (20) kpc
+| P_cav [erg/s] | t [Gyr] | E_AGN [erg] | E_AGN/dE(14) | E_AGN/dE(20) |
+|---|---|---|---|---|
+| 1e+44 | 1 | 3.16e+60 | 7.3e+00 | 3.1e+00 |
+| 1e+44 | 3 | 9.47e+60 | 2.2e+01 | 9.4e+00 |
+| 1e+44 | 6 | 1.89e+61 | 4.4e+01 | 1.9e+01 |
+| 1e+45 | 1 | 3.16e+61 | 7.3e+01 | 3.1e+01 |
+| 1e+45 | 3 | 9.47e+61 | 2.2e+02 | 9.4e+01 |
+| 1e+45 | 6 | 1.89e+62 | 4.4e+02 | 1.9e+02 |
+| 1e+46 | 1 | 3.16e+62 | 7.3e+02 | 3.1e+02 |
+| 1e+46 | 3 | 9.47e+62 | 2.2e+03 | 9.4e+02 |
+| 1e+46 | 6 | 1.89e+63 | 4.4e+03 | 1.9e+03 |
+
+### Per-cycle energy gain of the charge (orbit-averaged, frozen charge potential, Hernquist gas a_g = 5 kpc)
+Impulsive removal: E -> E + dPhi(r).  (a) impulsive return after phase mixing (Pontzen & Governato 2012 two-step argument, from memory): E -> E + dPhi(r) - <dPhi>_orbit2 ; (b) adiabatic return: J_r(orbit2 in Phi2) conserved while Phi2 -> Phi1.
+| M_g | dE_cycle (a) [erg] | dE_cycle (b) [erg] | (b) gain/<dPhi> (apo<20 kpc) | N_cyc (a) r_c=14 | N_cyc (b) r_c=14 | N_cyc (b) r_c=10 |
+|---|---|---|---|---|---|---|
+| 1e+10 | 1.89e+56 | 9.48e+55 | 0.0014 | 2272 | 4537 | 2023 |
+| 5e+10 | 4.21e+57 | 2.11e+57 | 0.0067 | 102 | 204 | 91 |
+| 1e+11 | 1.71e+58 | 8.58e+57 | 0.0134 | 25 | 50 | 22 |
+(column 4: mean over orbits with apocentre < 20 kpc of gain/<dPhi>_orbit, i.e. fraction of the potential jump kept)
+   M_g=1e+10, (b) mean gain / |E| by apocentre: [0-5 kpc, n=2]: 1.16e-06  [5-10 kpc, n=3]: 7.21e-07  [10-20 kpc, n=9]: 3.74e-07  [20-50 kpc, n=77]: 9.69e-08  [50-150 kpc, n=669]: 1.32e-08  
+   M_g=1e+11, (b) mean gain / |E| by apocentre: [0-5 kpc, n=0]: nan  [5-10 kpc, n=1]: 6.17e-05  [10-20 kpc, n=12]: 4.17e-05  [20-50 kpc, n=81]: 9.25e-06  [50-150 kpc, n=646]: 1.31e-06  
+
+### Energy to move the central gas (per expulsion)
+   M_g=1e+10: lift to 100 kpc 1.19e+59 erg, unbind 1.83e+60 erg; per 30 cycles lift 3.57e+60 erg; mean speed for 1 Myr removal over ~95 kpc = 97158 km/s
+   M_g=5e+10: lift to 100 kpc 5.95e+59 erg, unbind 9.15e+60 erg; per 30 cycles lift 1.78e+61 erg; mean speed for 1 Myr removal over ~95 kpc = 97158 km/s
+   M_g=1e+11: lift to 100 kpc 1.19e+60 erg, unbind 1.83e+61 erg; per 30 cycles lift 3.57e+61 erg; mean speed for 1 Myr removal over ~95 kpc = 97158 km/s
+
+## M200 = 4.0e+14 : c200 = 4.284, r200 = 1398 kpc, rs = 326 kpc, 0.003-0.03 r200 = 4.2-41.9 kpc
+   r=  3 kpc: M_charge=1.651e+10  M_BCG=2.361e+10  M_gas(1e11,a=5)=1.406e+10  ratio gas/(charge+BCG)=0.351
+   r=  5 kpc: M_charge=4.549e+10  M_BCG=5.395e+10  M_gas(1e11,a=5)=2.500e+10  ratio gas/(charge+BCG)=0.251
+   r= 10 kpc: M_charge=1.784e+11  M_BCG=1.421e+11  M_gas(1e11,a=5)=4.444e+10  ratio gas/(charge+BCG)=0.139
+   r= 14 kpc: M_charge=3.441e+11  M_BCG=2.103e+11  M_gas(1e11,a=5)=5.429e+10  ratio gas/(charge+BCG)=0.098
+   r= 20 kpc: M_charge=6.860e+11  M_BCG=2.998e+11  M_gas(1e11,a=5)=6.400e+10  ratio gas/(charge+BCG)=0.065
+   r= 30 kpc: M_charge=1.486e+12  M_BCG=4.158e+11  M_gas(1e11,a=5)=7.347e+10  ratio gas/(charge+BCG)=0.039
+   r= 50 kpc: M_charge=3.834e+12  M_BCG=5.649e+11  M_gas(1e11,a=5)=8.264e+10  ratio gas/(charge+BCG)=0.019
+### Energy needed (cored charge, Read+16 form M_core = M_NFW tanh(r/r_c), same mass outside; BCG static)
+| r_c [kpc] | dE [Msun (km/s)^2] | dE [erg] | dK | dW_self | dW_BCG | M_charge(<r_c) cusp |
+|---|---|---|---|---|---|---|
+| 10 | 7.099e+15 | 1.412e+59 | -2.23e+15 | 5.36e+15 | 3.97e+15 | 1.78e+11 |
+| 14 | 1.550e+16 | 3.083e+59 | -6.60e+15 | 1.40e+16 | 8.07e+15 | 3.44e+11 |
+| 20 | 3.514e+16 | 6.989e+59 | -1.93e+16 | 3.81e+16 | 1.63e+16 | 6.86e+11 |
+   (no BCG, r_c = 14: dE = 1.395e+59 erg)
+
+### AGN mechanical energy (cavity power x duration) and C1 ratio for r_c = 14 (20) kpc
+| P_cav [erg/s] | t [Gyr] | E_AGN [erg] | E_AGN/dE(14) | E_AGN/dE(20) |
+|---|---|---|---|---|
+| 1e+44 | 1 | 3.16e+60 | 1.0e+01 | 4.5e+00 |
+| 1e+44 | 3 | 9.47e+60 | 3.1e+01 | 1.4e+01 |
+| 1e+44 | 6 | 1.89e+61 | 6.1e+01 | 2.7e+01 |
+| 1e+45 | 1 | 3.16e+61 | 1.0e+02 | 4.5e+01 |
+| 1e+45 | 3 | 9.47e+61 | 3.1e+02 | 1.4e+02 |
+| 1e+45 | 6 | 1.89e+62 | 6.1e+02 | 2.7e+02 |
+| 1e+46 | 1 | 3.16e+62 | 1.0e+03 | 4.5e+02 |
+| 1e+46 | 3 | 9.47e+62 | 3.1e+03 | 1.4e+03 |
+| 1e+46 | 6 | 1.89e+63 | 6.1e+03 | 2.7e+03 |
+
+### Per-cycle energy gain of the charge (orbit-averaged, frozen charge potential, Hernquist gas a_g = 5 kpc)
+Impulsive removal: E -> E + dPhi(r).  (a) impulsive return after phase mixing (Pontzen & Governato 2012 two-step argument, from memory): E -> E + dPhi(r) - <dPhi>_orbit2 ; (b) adiabatic return: J_r(orbit2 in Phi2) conserved while Phi2 -> Phi1.
+| M_g | dE_cycle (a) [erg] | dE_cycle (b) [erg] | (b) gain/<dPhi> (apo<20 kpc) | N_cyc (a) r_c=14 | N_cyc (b) r_c=14 | N_cyc (b) r_c=10 |
+|---|---|---|---|---|---|---|
+| 1e+10 | 1.86e+56 | 9.31e+55 | 0.0017 | 1658 | 3311 | 1516 |
+| 5e+10 | 4.22e+57 | 2.12e+57 | 0.0079 | 73 | 145 | 67 |
+| 1e+11 | 1.72e+58 | 8.65e+57 | 0.0158 | 18 | 36 | 16 |
+(column 4: mean over orbits with apocentre < 20 kpc of gain/<dPhi>_orbit, i.e. fraction of the potential jump kept)
+   M_g=1e+10, (b) mean gain / |E| by apocentre: [0-5 kpc, n=2]: 2.20e-06  [5-10 kpc, n=3]: 1.57e-06  [10-20 kpc, n=11]: 8.36e-07  [20-50 kpc, n=92]: 2.25e-07  [50-150 kpc, n=765]: 3.29e-08  
+   M_g=1e+11, (b) mean gain / |E| by apocentre: [0-5 kpc, n=0]: nan  [5-10 kpc, n=2]: 1.31e-04  [10-20 kpc, n=13]: 8.77e-05  [20-50 kpc, n=102]: 2.09e-05  [50-150 kpc, n=753]: 3.18e-06  
+
+### Energy to move the central gas (per expulsion)
+   M_g=1e+10: lift to 100 kpc 1.03e+59 erg, unbind 1.02e+60 erg; per 30 cycles lift 3.08e+60 erg; mean speed for 1 Myr removal over ~95 kpc = 97158 km/s
+   M_g=5e+10: lift to 100 kpc 5.14e+59 erg, unbind 5.08e+60 erg; per 30 cycles lift 1.54e+61 erg; mean speed for 1 Myr removal over ~95 kpc = 97158 km/s
+   M_g=1e+11: lift to 100 kpc 1.03e+60 erg, unbind 1.02e+61 erg; per 30 cycles lift 3.08e+61 erg; mean speed for 1 Myr removal over ~95 kpc = 97158 km/s
+

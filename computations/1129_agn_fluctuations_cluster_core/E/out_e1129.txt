@@ -1,0 +1,10 @@
+M200=1e+15: energy needed cusp->15 kpc core = 3.70e+60 erg (1.06e+04 (km/s)^2 per Msun of charge <100 kpc)
+M200=4e+14: energy needed cusp->15 kpc core = 2.19e+60 erg (8.52e+03 (km/s)^2 per Msun of charge <100 kpc)
+AGN mechanical energy 1e44-1e46 erg/s over 3 Gyr: 9.5e60-9.5e62 erg -> C1 ratio see above
+CONTROL (no cycles, Mg=5e10 static): beta=0.93 log rcore=-0.03 gamma_tot=1.43  [25s]
+Mg=1e+10 tret=0.1: beta=0.91 log rcore=0.11 gamma_tot=1.40  [25s]
+Mg=1e+10 tret=0.3: beta=0.91 log rcore=0.12 gamma_tot=1.40  [25s]
+Mg=5e+10 tret=0.1: beta=0.92 log rcore=0.02 gamma_tot=1.42  [25s]
+Mg=5e+10 tret=0.3: beta=0.90 log rcore=0.18 gamma_tot=1.42  [26s]
+Mg=1e+11 tret=0.1: beta=0.91 log rcore=0.07 gamma_tot=1.44  [26s]
+Mg=1e+11 tret=0.3: beta=0.91 log rcore=0.08 gamma_tot=1.43  [26s]
