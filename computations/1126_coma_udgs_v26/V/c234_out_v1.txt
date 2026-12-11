@@ -1,0 +1,169 @@
+Reference: M200 = 1.3e15, c = 4, d_mean. sigma_pred +- ML-propagated error (km/s)
+
+ beta = 0.0
+name                     ap      obs state          pol    pol_trunc            a            b         newt      efe_avg      efe_par
+DF44                    1.0   33+-3     POL   25.4+- 0.0   25.4+- 0.0   25.4+- 0.0   42.1+- 0.0    6.9+- 0.0   10.2+- 0.0    8.6+- 0.0
+DFX1                    0.5   30+-7     POL   22.8+- 0.0   22.8+- 0.0   22.8+- 0.0   39.1+- 0.0    6.4+- 0.0    9.2+- 0.0    7.9+- 0.0
+J125848.94+281037.1     1.0   18+-13    POL   15.1+- 0.5   15.1+- 0.5   15.1+- 0.5   24.9+- 0.8    4.4+- 0.3    5.7+- 0.3    5.0+- 0.3
+J125904.06+281422.4     1.0   25+-7     POL   16.4+- 1.2   16.4+- 1.2   16.4+- 1.2   27.1+- 1.9    5.1+- 0.7    6.7+- 0.9    5.8+- 0.8
+J125904.20+281507.7     1.0   17+-10    POL   15.7+- 0.3   15.7+- 0.3   15.7+- 0.3   25.4+- 0.5    4.8+- 0.2    6.3+- 0.2    5.5+- 0.2
+J125929.89+274303.0     1.0   21+-7     POL   19.0+- 1.1   19.0+- 1.1   19.0+- 1.1   31.0+- 1.7    5.2+- 0.6    6.7+- 0.7    5.9+- 0.6
+J125937.23+274815.2     1.0   22+-8     POL   15.0+- 0.3   15.0+- 0.3   15.0+- 0.3   23.9+- 0.5    4.3+- 0.2    5.5+- 0.2    4.9+- 0.2
+J130005.40+275333.0     1.0   37+-6     POL   15.7+- 0.6   15.7+- 0.6   15.7+- 0.6   25.9+- 1.0    4.3+- 0.3    5.5+- 0.4    4.8+- 0.4
+J130026.26+272735.2     0.5   19+-5     POL   19.1+- 0.3   19.1+- 0.3   19.1+- 0.3   32.7+- 0.4    4.6+- 0.1    6.3+- 0.2    5.5+- 0.1
+J130028.34+274820.5     1.0   23+-7     POL   15.0+- 0.6   15.0+- 0.6   15.0+- 0.6   24.4+- 0.9    3.9+- 0.3    5.0+- 0.4    4.4+- 0.3
+J130038.63+272835.3     0.5   27+-5     POL   15.8+- 0.3   15.8+- 0.3   15.8+- 0.3   27.0+- 0.5    4.4+- 0.2    6.0+- 0.2    5.2+- 0.2
+
+ beta = 0.5
+name                     ap      obs state          pol    pol_trunc            a            b         newt      efe_avg      efe_par
+DF44                    1.0   33+-3     POL   27.6+- 0.0   27.6+- 0.0   27.6+- 0.0   45.2+- 0.0    7.4+- 0.0   10.9+- 0.0    9.3+- 0.0
+DFX1                    0.5   30+-7     POL   27.8+- 0.0   27.8+- 0.0   27.8+- 0.0   46.6+- 0.0    7.7+- 0.0   11.1+- 0.0    9.5+- 0.0
+J125848.94+281037.1     1.0   18+-13    POL   16.5+- 0.5   16.5+- 0.5   16.5+- 0.5   26.7+- 0.8    4.7+- 0.3    6.1+- 0.4    5.3+- 0.3
+J125904.06+281422.4     1.0   25+-7     POL   17.8+- 1.3   17.8+- 1.3   17.8+- 1.3   29.1+- 2.0    5.5+- 0.8    7.2+- 1.0    6.3+- 0.9
+J125904.20+281507.7     1.0   17+-10    POL   17.1+- 0.4   17.1+- 0.4   17.1+- 0.4   27.3+- 0.5    5.1+- 0.2    6.7+- 0.3    5.8+- 0.2
+J125929.89+274303.0     1.0   21+-7     POL   20.7+- 1.2   20.7+- 1.2   20.7+- 1.2   33.3+- 1.9    5.5+- 0.6    7.1+- 0.8    6.3+- 0.7
+J125937.23+274815.2     1.0   22+-8     POL   16.2+- 0.4   16.2+- 0.4   16.2+- 0.4   25.6+- 0.5    4.6+- 0.2    5.8+- 0.2    5.1+- 0.2
+J130005.40+275333.0     1.0   37+-6     POL   17.1+- 0.7   17.1+- 0.7   17.1+- 0.7   27.8+- 1.1    4.7+- 0.4    5.9+- 0.4    5.2+- 0.4
+J130026.26+272735.2     0.5   19+-5     POL   23.1+- 0.3   23.1+- 0.3   23.1+- 0.3   38.9+- 0.5    5.5+- 0.1    7.5+- 0.2    6.5+- 0.2
+J130028.34+274820.5     1.0   23+-7     POL   16.4+- 0.6   16.4+- 0.7   16.4+- 0.7   26.2+- 1.0    4.2+- 0.3    5.3+- 0.4    4.7+- 0.4
+J130038.63+272835.3     0.5   27+-5     POL   19.2+- 0.4   19.2+- 0.4   19.2+- 0.4   32.1+- 0.6    5.3+- 0.2    7.1+- 0.3    6.2+- 0.2
+
+g_ext (total Coma field at R) / a0 per galaxy (1.3e15, d_mean): 0.30, 0.36, 0.67, 0.67, 0.66, 0.70, 0.78, 0.86, 0.50, 0.74, 0.50
+
+chi^2 over 11 UDGs [chi2 obs+ML errors | chi2 obs errors only | n(1sigma) n(2sigma) (obs+ML)]
+thresholds: OUI <= 20.4, PARTIEL <= 40, NON > 40
+
+ M200=1.3e+15 dmean: polarised 11/11
+   beta=0.0  predicted state, NP->(a)     chi2=  28.67 |   28.88 | 1s: 5 2s: 8
+   beta=0.0  predicted state, NP->(b)     chi2=  28.67 |   28.88 | 1s: 5 2s: 8
+   beta=0.0  all polarised law            chi2=  28.67 |   28.88 | 1s: 5 2s: 8
+   beta=0.0  all law truncated at rJ      chi2=  28.67 |   28.88 | 1s: 5 2s: 8
+   beta=0.0  all (a) frozen trunc.        chi2=  28.67 |   28.88 | 1s: 5 2s: 8
+   beta=0.0  all (b) collapsed            chi2=  24.78 |   25.06 | 1s: 6 2s: 9
+   beta=0.0  all Newtonian baryons        chi2= 173.18 |  173.43 | 1s: 0 2s: 2
+   beta=0.0  all law + EFE (angle avg)    chi2= 142.23 |  142.58 | 1s: 1 2s: 2
+   beta=0.0  all law + EFE (parallel)     chi2= 157.05 |  157.34 | 1s: 0 2s: 2
+   beta=0.5  predicted state, NP->(a)     chi2=  19.71 |   19.91 | 1s: 7 2s:10
+   beta=0.5  predicted state, NP->(b)     chi2=  19.71 |   19.91 | 1s: 7 2s:10
+   beta=0.5  all polarised law            chi2=  19.71 |   19.91 | 1s: 7 2s:10
+   beta=0.5  all law truncated at rJ      chi2=  19.71 |   19.91 | 1s: 7 2s:10
+   beta=0.5  all (a) frozen trunc.        chi2=  19.71 |   19.91 | 1s: 7 2s:10
+   beta=0.5  all (b) collapsed            chi2=  46.21 |   46.72 | 1s: 4 2s: 8
+   beta=0.5  all Newtonian baryons        chi2= 164.87 |  165.15 | 1s: 0 2s: 2
+   beta=0.5  all law + EFE (angle avg)    chi2= 131.92 |  132.32 | 1s: 1 2s: 3
+   beta=0.5  all law + EFE (parallel)     chi2= 147.64 |  147.97 | 1s: 1 2s: 2
+
+ M200=1.0e+15 dmean: polarised 11/11
+   beta=0.0  predicted state, NP->(a)     chi2=  28.67 |   28.88 | 1s: 5 2s: 8
+   beta=0.0  predicted state, NP->(b)     chi2=  28.67 |   28.88 | 1s: 5 2s: 8
+   beta=0.0  all polarised law            chi2=  28.67 |   28.88 | 1s: 5 2s: 8
+   beta=0.0  all law truncated at rJ      chi2=  28.67 |   28.88 | 1s: 5 2s: 8
+   beta=0.0  all (a) frozen trunc.        chi2=  28.67 |   28.88 | 1s: 5 2s: 8
+   beta=0.0  all (b) collapsed            chi2=  24.79 |   25.07 | 1s: 6 2s: 9
+   beta=0.0  all Newtonian baryons        chi2= 173.18 |  173.43 | 1s: 0 2s: 2
+   beta=0.0  all law + EFE (angle avg)    chi2= 139.06 |  139.42 | 1s: 1 2s: 2
+   beta=0.0  all law + EFE (parallel)     chi2= 154.81 |  155.11 | 1s: 1 2s: 2
+   beta=0.5  predicted state, NP->(a)     chi2=  19.71 |   19.91 | 1s: 7 2s:10
+   beta=0.5  predicted state, NP->(b)     chi2=  19.71 |   19.91 | 1s: 7 2s:10
+   beta=0.5  all polarised law            chi2=  19.71 |   19.91 | 1s: 7 2s:10
+   beta=0.5  all law truncated at rJ      chi2=  19.71 |   19.91 | 1s: 7 2s:10
+   beta=0.5  all (a) frozen trunc.        chi2=  19.71 |   19.91 | 1s: 7 2s:10
+   beta=0.5  all (b) collapsed            chi2=  46.25 |   46.75 | 1s: 4 2s: 8
+   beta=0.5  all Newtonian baryons        chi2= 164.87 |  165.15 | 1s: 0 2s: 2
+   beta=0.5  all law + EFE (angle avg)    chi2= 128.58 |  128.99 | 1s: 1 2s: 3
+   beta=0.5  all law + EFE (parallel)     chi2= 145.25 |  145.59 | 1s: 1 2s: 2
+
+ M200=2.0e+15 dmean: polarised 11/11
+   beta=0.0  predicted state, NP->(a)     chi2=  28.67 |   28.88 | 1s: 5 2s: 8
+   beta=0.0  predicted state, NP->(b)     chi2=  28.67 |   28.88 | 1s: 5 2s: 8
+   beta=0.0  all polarised law            chi2=  28.67 |   28.88 | 1s: 5 2s: 8
+   beta=0.0  all law truncated at rJ      chi2=  28.67 |   28.88 | 1s: 5 2s: 8
+   beta=0.0  all (a) frozen trunc.        chi2=  28.67 |   28.88 | 1s: 5 2s: 8
+   beta=0.0  all (b) collapsed            chi2=  24.75 |   25.03 | 1s: 6 2s: 9
+   beta=0.0  all Newtonian baryons        chi2= 173.18 |  173.43 | 1s: 0 2s: 2
+   beta=0.0  all law + EFE (angle avg)    chi2= 146.97 |  147.31 | 1s: 1 2s: 2
+   beta=0.0  all law + EFE (parallel)     chi2= 160.33 |  160.61 | 1s: 0 2s: 2
+   beta=0.5  predicted state, NP->(a)     chi2=  19.71 |   19.91 | 1s: 7 2s:10
+   beta=0.5  predicted state, NP->(b)     chi2=  19.71 |   19.91 | 1s: 7 2s:10
+   beta=0.5  all polarised law            chi2=  19.71 |   19.91 | 1s: 7 2s:10
+   beta=0.5  all law truncated at rJ      chi2=  19.71 |   19.91 | 1s: 7 2s:10
+   beta=0.5  all (a) frozen trunc.        chi2=  19.71 |   19.91 | 1s: 7 2s:10
+   beta=0.5  all (b) collapsed            chi2=  46.11 |   46.62 | 1s: 4 2s: 8
+   beta=0.5  all Newtonian baryons        chi2= 164.87 |  165.15 | 1s: 0 2s: 2
+   beta=0.5  all law + EFE (angle avg)    chi2= 136.94 |  137.32 | 1s: 1 2s: 2
+   beta=0.5  all law + EFE (parallel)     chi2= 151.13 |  151.45 | 1s: 1 2s: 2
+
+ M200=1.0e+15 dproj: polarised 7/11
+   beta=0.0  predicted state, NP->(a)     chi2=  28.79 |   29.01 | 1s: 5 2s: 8
+   beta=0.0  predicted state, NP->(b)     chi2=  18.80 |   19.03 | 1s: 6 2s: 8
+   beta=0.0  all polarised law            chi2=  28.67 |   28.88 | 1s: 5 2s: 8
+   beta=0.0  all law truncated at rJ      chi2=  28.80 |   29.01 | 1s: 5 2s: 8
+   beta=0.0  all (a) frozen trunc.        chi2=  28.80 |   29.01 | 1s: 5 2s: 8
+   beta=0.0  all (b) collapsed            chi2=  25.40 |   25.75 | 1s: 6 2s: 8
+   beta=0.0  all Newtonian baryons        chi2= 173.18 |  173.43 | 1s: 0 2s: 2
+   beta=0.0  all law + EFE (angle avg)    chi2= 146.22 |  146.54 | 1s: 1 2s: 2
+   beta=0.0  all law + EFE (parallel)     chi2= 159.67 |  159.95 | 1s: 0 2s: 2
+   beta=0.5  predicted state, NP->(a)     chi2=  19.91 |   20.13 | 1s: 7 2s:10
+   beta=0.5  predicted state, NP->(b)     chi2=  11.61 |   11.82 | 1s: 7 2s:11
+   beta=0.5  all polarised law            chi2=  19.71 |   19.91 | 1s: 7 2s:10
+   beta=0.5  all law truncated at rJ      chi2=  19.91 |   20.13 | 1s: 7 2s:10
+   beta=0.5  all (a) frozen trunc.        chi2=  19.91 |   20.13 | 1s: 7 2s:10
+   beta=0.5  all (b) collapsed            chi2=  46.47 |   47.05 | 1s: 4 2s: 8
+   beta=0.5  all Newtonian baryons        chi2= 164.87 |  165.15 | 1s: 0 2s: 2
+   beta=0.5  all law + EFE (angle avg)    chi2= 136.16 |  136.52 | 1s: 1 2s: 2
+   beta=0.5  all law + EFE (parallel)     chi2= 150.44 |  150.75 | 1s: 1 2s: 2
+
+ M200=1.3e+15 dproj: polarised 7/11
+   beta=0.0  predicted state, NP->(a)     chi2=  28.84 |   29.06 | 1s: 5 2s: 8
+   beta=0.0  predicted state, NP->(b)     chi2=  19.00 |   19.24 | 1s: 6 2s: 8
+   beta=0.0  all polarised law            chi2=  28.67 |   28.88 | 1s: 5 2s: 8
+   beta=0.0  all law truncated at rJ      chi2=  28.84 |   29.06 | 1s: 5 2s: 8
+   beta=0.0  all (a) frozen trunc.        chi2=  28.84 |   29.06 | 1s: 5 2s: 8
+   beta=0.0  all (b) collapsed            chi2=  25.48 |   25.84 | 1s: 6 2s: 8
+   beta=0.0  all Newtonian baryons        chi2= 173.18 |  173.43 | 1s: 0 2s: 2
+   beta=0.0  all law + EFE (angle avg)    chi2= 148.76 |  149.08 | 1s: 1 2s: 2
+   beta=0.0  all law + EFE (parallel)     chi2= 161.40 |  161.67 | 1s: 0 2s: 2
+   beta=0.5  predicted state, NP->(a)     chi2=  19.98 |   20.20 | 1s: 7 2s:10
+   beta=0.5  predicted state, NP->(b)     chi2=  11.81 |   12.03 | 1s: 7 2s:11
+   beta=0.5  all polarised law            chi2=  19.71 |   19.91 | 1s: 7 2s:10
+   beta=0.5  all law truncated at rJ      chi2=  19.98 |   20.19 | 1s: 7 2s:10
+   beta=0.5  all (a) frozen trunc.        chi2=  19.98 |   20.19 | 1s: 7 2s:10
+   beta=0.5  all (b) collapsed            chi2=  46.40 |   46.99 | 1s: 4 2s: 8
+   beta=0.5  all Newtonian baryons        chi2= 164.87 |  165.15 | 1s: 0 2s: 2
+   beta=0.5  all law + EFE (angle avg)    chi2= 138.85 |  139.20 | 1s: 1 2s: 2
+   beta=0.5  all law + EFE (parallel)     chi2= 152.29 |  152.59 | 1s: 1 2s: 2
+
+ M200=2.0e+15 dproj: polarised 7/11
+   beta=0.0  predicted state, NP->(a)     chi2=  28.93 |   29.16 | 1s: 5 2s: 8
+   beta=0.0  predicted state, NP->(b)     chi2=  19.40 |   19.67 | 1s: 6 2s: 8
+   beta=0.0  all polarised law            chi2=  28.67 |   28.88 | 1s: 5 2s: 8
+   beta=0.0  all law truncated at rJ      chi2=  28.94 |   29.17 | 1s: 5 2s: 8
+   beta=0.0  all (a) frozen trunc.        chi2=  28.94 |   29.17 | 1s: 5 2s: 8
+   beta=0.0  all (b) collapsed            chi2=  25.62 |   26.00 | 1s: 6 2s: 8
+   beta=0.0  all Newtonian baryons        chi2= 173.18 |  173.43 | 1s: 0 2s: 2
+   beta=0.0  all law + EFE (angle avg)    chi2= 152.54 |  152.84 | 1s: 1 2s: 2
+   beta=0.0  all law + EFE (parallel)     chi2= 163.91 |  164.17 | 1s: 0 2s: 2
+   beta=0.5  predicted state, NP->(a)     chi2=  20.12 |   20.35 | 1s: 7 2s:10
+   beta=0.5  predicted state, NP->(b)     chi2=  12.20 |   12.45 | 1s: 7 2s:10
+   beta=0.5  all polarised law            chi2=  19.71 |   19.91 | 1s: 7 2s:10
+   beta=0.5  all law truncated at rJ      chi2=  20.12 |   20.35 | 1s: 7 2s:10
+   beta=0.5  all (a) frozen trunc.        chi2=  20.12 |   20.35 | 1s: 7 2s:10
+   beta=0.5  all (b) collapsed            chi2=  46.21 |   46.82 | 1s: 5 2s: 7
+   beta=0.5  all Newtonian baryons        chi2= 164.87 |  165.15 | 1s: 0 2s: 2
+   beta=0.5  all law + EFE (angle avg)    chi2= 142.85 |  143.19 | 1s: 1 2s: 2
+   beta=0.5  all law + EFE (parallel)     chi2= 154.96 |  155.25 | 1s: 0 2s: 2
+
+Per-galaxy pulls (pred-obs)/err, reference, beta=0: law | (a) | (b) | EFE avg
+DF44                    -2.55  -2.55  +3.03  -7.62
+DFX1                    -1.04  -1.04  +1.29  -2.97
+J125848.94+281037.1     -0.22  -0.22  +0.53  -0.95
+J125904.06+281422.4     -1.21  -1.21  +0.29  -2.60
+J125904.20+281507.7     -0.13  -0.13  +0.84  -1.07
+J125929.89+274303.0     -0.28  -0.28  +1.39  -2.03
+J125937.23+274815.2     -0.88  -0.88  +0.23  -2.06
+J130005.40+275333.0     -3.53  -3.53  -1.83  -5.24
+J130026.26+272735.2     +0.01  +0.01  +2.74  -2.54
+J130028.34+274820.5     -1.13  -1.13  +0.20  -2.57
+J130038.63+272835.3     -2.23  -2.23  -0.00  -4.20
+
+Law (beta=0) chi2 terms: 6.48, 1.07, 0.05, 1.47, 0.02, 0.08, 0.77, 12.46, 0.00, 1.28, 4.99

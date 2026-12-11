@@ -1,0 +1,43 @@
+State at reference (1.3e15, d_mean) for M/L-1s, M/L, M/L+1s ; pen 12.6
+ distance: dmean
+  DF44                    POL  POL  POL
+  DFX1                    POL  POL  POL
+  J125848.94+281037.1     POL  POL  POL
+  J125904.06+281422.4     POL  POL  POL
+  J125904.20+281507.7     POL  POL  POL
+  J125929.89+274303.0     POL  POL  POL
+  J125937.23+274815.2     POL  POL  POL
+  J130005.40+275333.0     POL  POL  POL
+  J130026.26+272735.2     POL  POL  POL
+  J130028.34+274820.5      NP  POL  POL
+  J130038.63+272835.3     POL  POL  POL
+ distance: dproj
+  DF44                    POL  POL  POL
+  DFX1                    POL  POL  POL
+  J125848.94+281037.1      NP   NP  POL
+  J125904.06+281422.4      NP  POL  POL
+  J125904.20+281507.7     POL  POL  POL
+  J125929.89+274303.0     POL  POL  POL
+  J125937.23+274815.2      NP   NP   NP
+  J130005.40+275333.0      NP   NP   NP
+  J130026.26+272735.2     POL  POL  POL
+  J130028.34+274820.5      NP   NP   NP
+  J130038.63+272835.3     POL  POL  POL
+
+Polarised count vs penalty (birth 25.1 / coex 12.6 / return 6.3), 1.3e15
+  pen= 25.1 dmean: 11/11 polarised; NP: []
+  pen= 25.1 dproj: 7/11 polarised; NP: ['J125848.94+', 'J125937.23+', 'J130005.40+', 'J130028.34+']
+  pen= 12.6 dmean: 11/11 polarised; NP: []
+  pen= 12.6 dproj: 7/11 polarised; NP: ['J125848.94+', 'J125937.23+', 'J130005.40+', 'J130028.34+']
+  pen=  6.3 dmean: 11/11 polarised; NP: []
+  pen=  6.3 dproj: 7/11 polarised; NP: ['J125848.94+', 'J125937.23+', 'J130005.40+', 'J130028.34+']
+
+Polarised count vs charge fraction f_c (Omega_m = 0.30 / 0.31 / 0.32) and without cluster charge in the gain
+  f_c=0.833 dmean: 11/11 polarised; NP: []
+  f_c=0.833 dproj: 7/11 polarised; NP: ['J125848.94+', 'J125937.23+', 'J130005.40+', 'J130028.34+']
+  f_c=0.839 dmean: 11/11 polarised; NP: []
+  f_c=0.839 dproj: 7/11 polarised; NP: ['J125848.94+', 'J125937.23+', 'J130005.40+', 'J130028.34+']
+  f_c=0.844 dmean: 11/11 polarised; NP: []
+  f_c=0.844 dproj: 7/11 polarised; NP: ['J125848.94+', 'J125937.23+', 'J130005.40+', 'J130028.34+']
+  f_c=0.000 dmean: 11/11 polarised; NP: []
+  f_c=0.000 dproj: 7/11 polarised; NP: ['J125848.94+', 'J125937.23+', 'J130005.40+', 'J130028.34+']

@@ -1,0 +1,12 @@
+V_inf = 16.479099481414657
+Vp inverse table max rel err: 9.559769746925184e-07
+deep limit q/sqrt(a0 g) at g=1e-4 a0: 0.996253914064769
+U1(small)/(q^2/2): 1.0000666704169165
+n=0.76: total M=9.9997e+07 (1e8), R_half,proj=2.0047 (2.0), max |dlog Sigma| 0.05-4Re: 0.019
+n=1.0: total M=9.9996e+07 (1e8), R_half,proj=2.0053 (2.0), max |dlog Sigma| 0.05-4Re: 0.024
+n=1.81: total M=9.9983e+07 (1e8), R_half,proj=2.0043 (2.0), max |dlog Sigma| 0.05-4Re: 0.019
+pol beta=0: sigma_ap(Re)=25.576 (N=3000: 25.576)  virial ratio=1.00007  sigma_ap(inf)=24.138 vs W/3M=24.136
+pol beta=0.5: sigma_ap(Re)=27.845 (N=3000: 27.845)  virial ratio=1.00003  sigma_ap(inf)=24.117 vs W/3M=24.136
+newt beta=0: sigma_ap(Re)=8.705 (N=3000: 8.705)  virial ratio=1.00007  sigma_ap(inf)=7.748 vs W/3M=7.748
+newt beta=0.5: sigma_ap(Re)=9.334 (N=3000: 9.334)  virial ratio=1.00003  sigma_ap(inf)=7.740 vs W/3M=7.748
+deep-MOND estimator (4/81 G M a0)^1/4 = 23.33987232556082

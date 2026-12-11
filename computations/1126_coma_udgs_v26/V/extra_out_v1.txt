@@ -1,0 +1,6 @@
+pol      beta=0.0: chi2(obs err)= 28.88, without J130005:  16.29, weighted mean obs/pred=1.418, best uniform scale s (sigma_pred*s) chi2-min: 1.357
+pol      beta=0.5: chi2(obs err)= 19.91, without J130005:   8.92, weighted mean obs/pred=1.263, best uniform scale s (sigma_pred*s) chi2-min: 1.206
+b        beta=0.0: chi2(obs err)= 25.06, without J130005:  21.61, weighted mean obs/pred=0.852, best uniform scale s (sigma_pred*s) chi2-min: 0.813
+b        beta=0.5: chi2(obs err)= 46.72, without J130005:  44.36, weighted mean obs/pred=0.772, best uniform scale s (sigma_pred*s) chi2-min: 0.733
+efe_avg  beta=0.0: chi2(obs err)=142.58, without J130005: 114.95, weighted mean obs/pred=3.796, best uniform scale s (sigma_pred*s) chi2-min: 3.523
+efe_avg  beta=0.5: chi2(obs err)=132.32, without J130005: 105.37, weighted mean obs/pred=3.436, best uniform scale s (sigma_pred*s) chi2-min: 3.189

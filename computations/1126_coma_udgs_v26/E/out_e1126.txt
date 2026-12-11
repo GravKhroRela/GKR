@@ -1,0 +1,64 @@
+=== Coma M200=1.3e+15, c=4, distance column dmean_kpc ===
+DF44                 Vflat= 49.2 rJ= 49.4 kpc pol=True  obs=  33+-3   law(b0)= 25.4 law(b.5)= 27.6 collapse(b0)= 42.1 collapse(b.5)= 45.2 efe(b0)= 10.8
+DFX1                 Vflat= 43.9 rJ= 37.4 kpc pol=True  obs=  30+-7   law(b0)= 22.7 law(b.5)= 27.8 collapse(b0)= 39.1 collapse(b.5)= 46.6 efe(b0)=  9.8
+J125848.94+281037.1  Vflat= 29.5 rJ= 14.6 kpc pol=True  obs=  18+-13  law(b0)= 15.1 law(b.5)= 16.5 collapse(b0)= 24.9 collapse(b.5)= 26.7 efe(b0)=  6.0
+J125904.06+281422.4  Vflat= 31.3 rJ= 15.6 kpc pol=True  obs=  25+-7   law(b0)= 16.4 law(b.5)= 17.8 collapse(b0)= 27.1 collapse(b.5)= 29.1 efe(b0)=  7.0
+J125904.20+281507.7  Vflat= 31.4 rJ= 15.9 kpc pol=True  obs=  17+-10  law(b0)= 15.7 law(b.5)= 17.1 collapse(b0)= 25.4 collapse(b.5)= 27.3 efe(b0)=  6.6
+J125929.89+274303.0  Vflat= 37.9 rJ= 18.2 kpc pol=True  obs=  21+-7   law(b0)= 19.0 law(b.5)= 20.7 collapse(b0)= 31.0 collapse(b.5)= 33.3 efe(b0)=  7.1
+J125937.23+274815.2  Vflat= 30.6 rJ= 13.1 kpc pol=True  obs=  22+-8   law(b0)= 15.0 law(b.5)= 16.2 collapse(b0)= 23.9 collapse(b.5)= 25.6 efe(b0)=  5.8
+J130005.40+275333.0  Vflat= 30.8 rJ= 12.2 kpc pol=True  obs=  37+-6   law(b0)= 15.7 law(b.5)= 17.1 collapse(b0)= 25.9 collapse(b.5)= 27.8 efe(b0)=  5.7
+J130026.26+272735.2  Vflat= 37.6 rJ= 24.3 kpc pol=True  obs=  19+-5   law(b0)= 19.0 law(b.5)= 20.8 collapse(b0)= 31.5 collapse(b.5)= 33.9 efe(b0)=  6.5
+J130028.34+274820.5  Vflat= 30.3 rJ= 13.8 kpc pol=True  obs=  23+-7   law(b0)= 15.0 law(b.5)= 16.4 collapse(b0)= 24.4 collapse(b.5)= 26.2 efe(b0)=  5.3
+J130038.63+272835.3  Vflat= 31.0 rJ= 20.0 kpc pol=True  obs=  27+-5   law(b0)= 15.8 law(b.5)= 17.2 collapse(b0)= 26.0 collapse(b.5)= 28.0 efe(b0)=  6.2
+  law0: chi2=28.7 within1sig=5 within2sig=8 chi2 without J130005=16.2
+  law5: chi2=20.6 within1sig=7 within2sig=10 chi2 without J130005=9.7
+  col0: chi2=23.6 within1sig=6 within2sig=9 chi2 without J130005=14.4
+  col5: chi2=38.5 within1sig=5 within2sig=8 chi2 without J130005=21.9
+  efe0: chi2=136.8 within1sig=1 within2sig=3 chi2 without J130005=82.1
+  polarisable (birth criterion): 11/11
+=== Coma M200=1.3e+15, c=4, distance column d_kpc ===
+DF44                 Vflat= 49.2 rJ= 38.1 kpc pol=True  obs=  33+-3   law(b0)= 25.4 law(b.5)= 27.6 collapse(b0)= 42.1 collapse(b.5)= 45.2 efe(b0)= 10.3
+DFX1                 Vflat= 43.9 rJ= 27.6 kpc pol=True  obs=  30+-7   law(b0)= 22.7 law(b.5)= 27.8 collapse(b0)= 39.1 collapse(b.5)= 46.6 efe(b0)=  9.2
+J125848.94+281037.1  Vflat= 29.5 rJ=  7.9 kpc pol=False obs=  18+-13  law(b0)= 15.1 law(b.5)= 16.5 collapse(b0)= 24.8 collapse(b.5)= 26.6 efe(b0)=  5.5
+J125904.06+281422.4  Vflat= 31.3 rJ=  8.5 kpc pol=True  obs=  25+-7   law(b0)= 16.4 law(b.5)= 17.8 collapse(b0)= 27.1 collapse(b.5)= 29.1 efe(b0)=  6.4
+J125904.20+281507.7  Vflat= 31.4 rJ=  8.7 kpc pol=True  obs=  17+-10  law(b0)= 15.7 law(b.5)= 17.1 collapse(b0)= 25.3 collapse(b.5)= 27.2 efe(b0)=  6.0
+J125929.89+274303.0  Vflat= 37.9 rJ=  9.3 kpc pol=True  obs=  21+-7   law(b0)= 19.0 law(b.5)= 20.6 collapse(b0)= 30.2 collapse(b.5)= 32.1 efe(b0)=  6.4
+J125937.23+274815.2  Vflat= 30.6 rJ=  5.6 kpc pol=False obs=  22+-8   law(b0)= 14.9 law(b.5)= 16.1 collapse(b0)= 23.1 collapse(b.5)= 24.4 efe(b0)=  5.2
+J130005.40+275333.0  Vflat= 30.8 rJ=  4.1 kpc pol=False obs=  37+-6   law(b0)= 15.6 law(b.5)= 16.9 collapse(b0)= 23.9 collapse(b.5)= 25.1 efe(b0)=  5.1
+J130026.26+272735.2  Vflat= 37.6 rJ= 15.9 kpc pol=True  obs=  19+-5   law(b0)= 19.0 law(b.5)= 20.7 collapse(b0)= 31.3 collapse(b.5)= 33.5 efe(b0)=  6.0
+J130028.34+274820.5  Vflat= 30.3 rJ=  6.5 kpc pol=False obs=  23+-7   law(b0)= 15.0 law(b.5)= 16.3 collapse(b0)= 23.7 collapse(b.5)= 25.1 efe(b0)=  4.8
+J130038.63+272835.3  Vflat= 31.0 rJ= 13.1 kpc pol=True  obs=  27+-5   law(b0)= 15.8 law(b.5)= 17.2 collapse(b0)= 26.0 collapse(b.5)= 27.9 efe(b0)=  5.7
+  law0: chi2=28.9 within1sig=5 within2sig=8 chi2 without J130005=16.3
+  law5: chi2=20.8 within1sig=7 within2sig=10 chi2 without J130005=9.7
+  col0: chi2=24.2 within1sig=6 within2sig=8 chi2 without J130005=15.1
+  col5: chi2=38.7 within1sig=5 within2sig=8 chi2 without J130005=22.1
+  efe0: chi2=144.1 within1sig=1 within2sig=2 chi2 without J130005=86.6
+  polarisable (birth criterion): 7/11
+=== Coma M200=1.0e+15, c=4, distance column dmean_kpc ===
+  law0: chi2=28.7 within1sig=5 within2sig=8 chi2 without J130005=16.2
+  law5: chi2=20.6 within1sig=7 within2sig=10 chi2 without J130005=9.7
+  col0: chi2=23.6 within1sig=6 within2sig=9 chi2 without J130005=14.4
+  col5: chi2=38.5 within1sig=5 within2sig=8 chi2 without J130005=21.9
+  efe0: chi2=133.3 within1sig=1 within2sig=3 chi2 without J130005=80.5
+  polarisable (birth criterion): 11/11
+=== Coma M200=1.0e+15, c=4, distance column d_kpc ===
+  law0: chi2=28.8 within1sig=5 within2sig=8 chi2 without J130005=16.3
+  law5: chi2=20.8 within1sig=7 within2sig=10 chi2 without J130005=9.7
+  col0: chi2=24.2 within1sig=6 within2sig=8 chi2 without J130005=15.0
+  col5: chi2=38.8 within1sig=5 within2sig=8 chi2 without J130005=22.2
+  efe0: chi2=141.2 within1sig=1 within2sig=2 chi2 without J130005=85.5
+  polarisable (birth criterion): 7/11
+=== Coma M200=2.0e+15, c=4, distance column dmean_kpc ===
+  law0: chi2=28.7 within1sig=5 within2sig=8 chi2 without J130005=16.2
+  law5: chi2=20.6 within1sig=7 within2sig=10 chi2 without J130005=9.7
+  col0: chi2=23.6 within1sig=6 within2sig=9 chi2 without J130005=14.4
+  col5: chi2=38.4 within1sig=5 within2sig=8 chi2 without J130005=21.8
+  efe0: chi2=142.0 within1sig=1 within2sig=2 chi2 without J130005=84.4
+  polarisable (birth criterion): 11/11
+=== Coma M200=2.0e+15, c=4, distance column d_kpc ===
+  law0: chi2=29.0 within1sig=5 within2sig=8 chi2 without J130005=16.3
+  law5: chi2=21.0 within1sig=7 within2sig=10 chi2 without J130005=9.8
+  col0: chi2=24.3 within1sig=6 within2sig=8 chi2 without J130005=15.2
+  col5: chi2=38.5 within1sig=5 within2sig=7 chi2 without J130005=22.0
+  efe0: chi2=148.3 within1sig=1 within2sig=2 chi2 without J130005=88.2
+  polarisable (birth criterion): 7/11
