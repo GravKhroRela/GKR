@@ -1,0 +1,35 @@
+environment                                          rho[Msun/kpc3]    sig  m(D=2.6)  m(D=0.1)  D at 10/30/100/300 eV
+cluster core 10-20 kpc (1130 range)                       3.000e+07  700.0       8.0      18.1   1.1e+00  1.3e-02  1.1e-04  1.3e-06
+cluster core dense                                        3.000e+08  600.0      16.0      36.2   1.7e+01  2.1e-01  1.7e-03  2.1e-05
+cluster core light                                        1.000e+07  900.0       5.0      11.4   1.7e-01  2.1e-03  1.7e-05  2.1e-07
+MW corotation 6.6 kpc (0.013 Msun/pc3, V=230)             1.300e+07  162.6      19.5      44.0   3.7e+01  4.6e-01  3.7e-03  4.6e-05
+MW solar 8 kpc (0.01, V=230)                              1.000e+07  162.6      18.2      41.2   2.9e+01  3.6e-01  2.9e-03  3.6e-05
+MW 30 kpc iso V=200                                       8.223e+05  141.4      10.8      24.5   3.6e+00  4.4e-02  3.6e-04  4.4e-06
+MW 100 kpc iso V=200                                      7.401e+04  141.4       5.9      13.4   3.2e-01  4.0e-03  3.2e-05  4.0e-07
+dwarf centre DDO154-like 0.03 Msun/pc3, sigma=15          3.000e+07   15.0     143.2     323.8   1.1e+05  1.4e+03  1.1e+01  1.4e-01
+dwarf centre 0.1 Msun/pc3, sigma=15                       1.000e+08   15.0     193.5     437.5   3.7e+05  4.5e+03  3.7e+01  4.5e-01
+dwarf centre 0.3 Msun/pc3, sigma=10                       3.000e+08   10.0     345.2     780.5   3.7e+06  4.6e+04  3.7e+02  4.6e+00
+dSph-like 1 Msun/pc3, sigma=8                             1.000e+09    8.0     551.5    1246.7   2.4e+07  3.0e+05  2.4e+03  3.0e+01
+dwarf 1 kpc, V=50 iso                                     4.626e+07   35.4      83.9     189.7   1.3e+04  1.6e+02  1.3e+00  1.6e-02
+
+gas parameter n a^3 :
+  rho=0.01 Msun/pc3   1.29e-12  8.47e-09  1.29e-04  8.47e-01
+  rho=0.1             1.29e-11  8.47e-08  1.29e-03  8.47e+00
+  rho=1               1.29e-10  8.47e-07  1.29e-02  8.47e+01
+cohesion-to-thermal pressure ratio 2piG kappa rho/sigma^2 (m-independent):
+  cluster core 10-20 kpc (1130 range)                     0.000
+  cluster core dense                                      0.002
+  cluster core light                                      0.000
+  MW corotation 6.6 kpc (0.013 Msun/pc3, V=230)           0.001
+  MW solar 8 kpc (0.01, V=230)                            0.001
+  MW 30 kpc iso V=200                                     0.000
+  MW 100 kpc iso V=200                                    0.000
+  dwarf centre DDO154-like 0.03 Msun/pc3, sigma=15        0.360
+  dwarf centre 0.1 Msun/pc3, sigma=15                     1.201
+  dwarf centre 0.3 Msun/pc3, sigma=10                     8.107
+  dSph-like 1 Msun/pc3, sigma=8                          42.225
+  dwarf 1 kpc, V=50 iso                                   0.100
+cosmic mean DM density: 33.300000000000004 Msun/kpc^3
+  m=2e-20 eV: quantum Jeans length today = 6.677e+00 kpc
+  m=10 eV: quantum Jeans length today = 2.986e-10 kpc
+  m=300 eV: quantum Jeans length today = 5.452e-11 kpc

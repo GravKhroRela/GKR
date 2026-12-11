@@ -1,0 +1,5 @@
+m=   1.8 eV: required n/s=2.44e-01; thermal relic gives it if g*s_dec=   2.3  -> DeltaN_eff=1.143 (if g*s>=10.75)
+m=  10.0 eV: required n/s=4.40e-02; thermal relic gives it if g*s_dec=  12.6  -> DeltaN_eff=0.923 (if g*s>=10.75)
+m=  30.0 eV: required n/s=1.47e-02; thermal relic gives it if g*s_dec=  37.9  -> DeltaN_eff=0.213 (if g*s>=10.75)
+m= 100.0 eV: required n/s=4.40e-03; thermal relic gives it if g*s_dec= 126.2  -> DeltaN_eff=0.043 (if g*s>=10.75)
+m= 300.0 eV: required n/s=1.47e-03; thermal relic gives it if g*s_dec= 378.6  -> DeltaN_eff=0.010 (if g*s>=10.75)
