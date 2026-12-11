@@ -1,0 +1,7 @@
+B/T=0 Reb=0.6: fitted n=1.00, Re_fit=2.61 kpc
+B/T=0.2 Reb=0.6: fitted n=2.32, Re_fit=3.01 kpc
+B/T=0.2 Reb=1.0: fitted n=1.82, Re_fit=2.70 kpc
+B/T=0.35 Reb=0.6: fitted n=8.31, Re_fit=10.31 kpc
+B/T=0.35 Reb=1.0: fitted n=3.31, Re_fit=3.32 kpc
+B/T=0.5 Reb=0.6: fitted n=10.00, Re_fit=5.26 kpc
+B/T=0.5 Reb=1.0: fitted n=9.14, Re_fit=7.88 kpc

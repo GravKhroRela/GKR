@@ -1,0 +1,7 @@
+fgas=0.0 fbul=0.0: Mb=2.82e+10 Md=2.82e+10 Rd=1.56 gb(2.2Rd)/a0=2.52 Vmax=202 eps_ELN=0.72 disc fraction(2.2Rd)=0.75 T_rot=105 Myr omega0/Omega=0.78 charge share q/g=0.25
+fgas=0.0 fbul=0.3: Mb=2.82e+10 Md=1.97e+10 Rd=1.56 gb(2.2Rd)/a0=2.53 Vmax=201 eps_ELN=0.86 disc fraction(2.2Rd)=0.52 T_rot=105 Myr omega0/Omega=0.77 charge share q/g=0.25
+fgas=0.3 fbul=0.0: Mb=4.03e+10 Md=4.03e+10 Rd=1.56 gb(2.2Rd)/a0=3.60 Vmax=233 eps_ELN=0.70 disc fraction(2.2Rd)=0.80 T_rot=91 Myr omega0/Omega=0.68 charge share q/g=0.20
+fgas=0.3 fbul=0.3: Mb=4.03e+10 Md=3.18e+10 Rd=1.56 gb(2.2Rd)/a0=3.61 Vmax=232 eps_ELN=0.78 disc fraction(2.2Rd)=0.63 T_rot=91 Myr omega0/Omega=0.67 charge share q/g=0.20
+fgas=0.6 fbul=0.0: Mb=7.05e+10 Md=7.05e+10 Rd=1.56 gb(2.2Rd)/a0=6.31 Vmax=295 eps_ELN=0.67 disc fraction(2.2Rd)=0.87 T_rot=71 Myr omega0/Omega=0.54 charge share q/g=0.13
+fgas=0.6 fbul=0.3: Mb=7.05e+10 Md=6.20e+10 Rd=1.56 gb(2.2Rd)/a0=6.31 Vmax=295 eps_ELN=0.71 disc fraction(2.2Rd)=0.76 T_rot=71 Myr omega0/Omega=0.54 charge share q/g=0.13
+Age of Universe at z=5.1 ~ 1.1-1.2 Gyr; bar growth in a cold self-gravitating disc ~ a few T_rot.

@@ -1,0 +1,8 @@
+Mh=3e+11 c=4 B/T=0 fg=0: eps=0.851 fd(2.2Rd)=0.56 f_halo(2.2Rd)=0.44
+Mh=3e+11 c=4 B/T=0.35 fg=0: eps=1.217 fd(2.2Rd)=0.27 f_halo(2.2Rd)=0.58
+Mh=3e+11 c=4 B/T=0.35 fg=0.4: eps=0.957 fd(2.2Rd)=0.43 f_halo(2.2Rd)=0.46
+Mh=3e+11 c=4 B/T=0 fg=0.6: eps=0.717 fd(2.2Rd)=0.76 f_halo(2.2Rd)=0.24
+Mh=1e+12 c=4 B/T=0 fg=0: eps=1.104 fd(2.2Rd)=0.42 f_halo(2.2Rd)=0.58
+Mh=1e+12 c=4 B/T=0.35 fg=0: eps=1.648 fd(2.2Rd)=0.18 f_halo(2.2Rd)=0.71
+Mh=1e+12 c=4 B/T=0.35 fg=0.4: eps=1.185 fd(2.2Rd)=0.31 f_halo(2.2Rd)=0.60
+Mh=1e+12 c=4 B/T=0 fg=0.6: eps=0.786 fd(2.2Rd)=0.65 f_halo(2.2Rd)=0.35
