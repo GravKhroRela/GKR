@@ -1,0 +1,72 @@
+Analytic area-law estimate r_d = (12/13) sigma*^2/a0 = 16.3 kpc
+=== reading R2 ===
+M200=4.0e+14 M*=7.0e+11 Re=20: r_d=140.0 kpc (q_max/a0 in domain 0.951; M_phantom/M_frozen at r_d 0.25) gamma_tot=1.865 beta_gNFW=1.221 log r_core=-2.00
+M200=4.0e+14 M*=7.0e+11 Re=40: r_d=144.8 kpc (q_max/a0 in domain 0.776; M_phantom/M_frozen at r_d 0.25) gamma_tot=1.539 beta_gNFW=1.131 log r_core=-2.00
+M200=4.0e+14 M*=1.5e+12 Re=20: r_d=95.9 kpc (q_max/a0 in domain 0.986; M_phantom/M_frozen at r_d 0.27) gamma_tot=2.023 beta_gNFW=1.177 log r_core=-2.00
+M200=4.0e+14 M*=1.5e+12 Re=40: r_d=113.6 kpc (q_max/a0 in domain 0.894; M_phantom/M_frozen at r_d 0.26) gamma_tot=1.668 beta_gNFW=1.158 log r_core=-2.00
+M200=4.0e+14 M*=3.0e+12 Re=20: r_d=38.2 kpc (q_max/a0 in domain 0.996; M_phantom/M_frozen at r_d 0.39) gamma_tot=2.083 beta_gNFW=0.722 log r_core=0.56
+M200=4.0e+14 M*=3.0e+12 Re=40: r_d=60.9 kpc (q_max/a0 in domain 0.958; M_phantom/M_frozen at r_d 0.32) gamma_tot=1.774 beta_gNFW=0.869 log r_core=-0.11
+M200=1.0e+15 M*=7.0e+11 Re=20: r_d=132.4 kpc (q_max/a0 in domain 0.951; M_phantom/M_frozen at r_d 0.19) gamma_tot=1.793 beta_gNFW=1.238 log r_core=-2.00
+M200=1.0e+15 M*=7.0e+11 Re=40: r_d=136.6 kpc (q_max/a0 in domain 0.776; M_phantom/M_frozen at r_d 0.19) gamma_tot=1.507 beta_gNFW=1.149 log r_core=-2.00
+M200=1.0e+15 M*=1.5e+12 Re=20: r_d=96.8 kpc (q_max/a0 in domain 0.986; M_phantom/M_frozen at r_d 0.20) gamma_tot=1.989 beta_gNFW=1.202 log r_core=-2.00
+M200=1.0e+15 M*=1.5e+12 Re=40: r_d=111.5 kpc (q_max/a0 in domain 0.894; M_phantom/M_frozen at r_d 0.20) gamma_tot=1.680 beta_gNFW=1.181 log r_core=-2.00
+M200=1.0e+15 M*=3.0e+12 Re=20: r_d=38.3 kpc (q_max/a0 in domain 0.996; M_phantom/M_frozen at r_d 0.30) gamma_tot=1.758 beta_gNFW=0.656 log r_core=0.75
+M200=1.0e+15 M*=3.0e+12 Re=40: r_d=61.3 kpc (q_max/a0 in domain 0.958; M_phantom/M_frozen at r_d 0.25) gamma_tot=1.818 beta_gNFW=0.841 log r_core=-0.01
+M200=2.0e+15 M*=7.0e+11 Re=20: r_d=129.6 kpc (q_max/a0 in domain 0.951; M_phantom/M_frozen at r_d 0.16) gamma_tot=1.683 beta_gNFW=1.248 log r_core=-2.00
+M200=2.0e+15 M*=7.0e+11 Re=40: r_d=132.8 kpc (q_max/a0 in domain 0.776; M_phantom/M_frozen at r_d 0.16) gamma_tot=1.438 beta_gNFW=1.159 log r_core=-2.00
+M200=2.0e+15 M*=1.5e+12 Re=20: r_d=97.7 kpc (q_max/a0 in domain 0.986; M_phantom/M_frozen at r_d 0.17) gamma_tot=1.909 beta_gNFW=1.219 log r_core=-2.00
+M200=2.0e+15 M*=1.5e+12 Re=40: r_d=110.8 kpc (q_max/a0 in domain 0.894; M_phantom/M_frozen at r_d 0.16) gamma_tot=1.644 beta_gNFW=1.194 log r_core=-2.00
+M200=2.0e+15 M*=3.0e+12 Re=20: r_d=38.3 kpc (q_max/a0 in domain 0.996; M_phantom/M_frozen at r_d 0.25) gamma_tot=1.430 beta_gNFW=0.606 log r_core=0.89
+M200=2.0e+15 M*=3.0e+12 Re=40: r_d=61.6 kpc (q_max/a0 in domain 0.958; M_phantom/M_frozen at r_d 0.20) gamma_tot=1.593 beta_gNFW=0.820 log r_core=0.07
+  r_d 38.2-144.8 kpc; <gamma>=1.733 (1.43-2.08) -> C4 NON; <beta>=1.044 (0.61-1.25) -> C2 NON; <log rc>=-1.21 (-2.00-0.89) -> C3 NON
+=== reading R2 (orbit depletion outside) ===
+M200=4.0e+14 M*=7.0e+11 Re=20: r_d=140.0 kpc (q_max/a0 in domain 0.951; M_phantom/M_frozen at r_d 0.25) gamma_tot=1.865 beta_gNFW=1.221 log r_core=-2.00
+M200=4.0e+14 M*=7.0e+11 Re=40: r_d=144.8 kpc (q_max/a0 in domain 0.776; M_phantom/M_frozen at r_d 0.25) gamma_tot=1.539 beta_gNFW=1.131 log r_core=-2.00
+M200=4.0e+14 M*=1.5e+12 Re=20: r_d=95.9 kpc (q_max/a0 in domain 0.986; M_phantom/M_frozen at r_d 0.27) gamma_tot=2.023 beta_gNFW=1.220 log r_core=-2.00
+M200=4.0e+14 M*=1.5e+12 Re=40: r_d=113.6 kpc (q_max/a0 in domain 0.894; M_phantom/M_frozen at r_d 0.26) gamma_tot=1.668 beta_gNFW=1.158 log r_core=-2.00
+M200=4.0e+14 M*=3.0e+12 Re=20: r_d=38.2 kpc (q_max/a0 in domain 0.996; M_phantom/M_frozen at r_d 0.39) gamma_tot=2.177 beta_gNFW=0.842 log r_core=0.11
+M200=4.0e+14 M*=3.0e+12 Re=40: r_d=60.9 kpc (q_max/a0 in domain 0.958; M_phantom/M_frozen at r_d 0.32) gamma_tot=1.774 beta_gNFW=1.002 log r_core=-2.00
+M200=1.0e+15 M*=7.0e+11 Re=20: r_d=132.4 kpc (q_max/a0 in domain 0.951; M_phantom/M_frozen at r_d 0.19) gamma_tot=1.793 beta_gNFW=1.238 log r_core=-2.00
+M200=1.0e+15 M*=7.0e+11 Re=40: r_d=136.6 kpc (q_max/a0 in domain 0.776; M_phantom/M_frozen at r_d 0.19) gamma_tot=1.507 beta_gNFW=1.149 log r_core=-2.00
+M200=1.0e+15 M*=1.5e+12 Re=20: r_d=96.8 kpc (q_max/a0 in domain 0.986; M_phantom/M_frozen at r_d 0.20) gamma_tot=1.989 beta_gNFW=1.239 log r_core=-2.00
+M200=1.0e+15 M*=1.5e+12 Re=40: r_d=111.5 kpc (q_max/a0 in domain 0.894; M_phantom/M_frozen at r_d 0.20) gamma_tot=1.680 beta_gNFW=1.181 log r_core=-2.00
+M200=1.0e+15 M*=3.0e+12 Re=20: r_d=38.3 kpc (q_max/a0 in domain 0.996; M_phantom/M_frozen at r_d 0.30) gamma_tot=1.955 beta_gNFW=0.774 log r_core=0.36
+M200=1.0e+15 M*=3.0e+12 Re=40: r_d=61.3 kpc (q_max/a0 in domain 0.958; M_phantom/M_frozen at r_d 0.25) gamma_tot=1.818 beta_gNFW=0.972 log r_core=-2.00
+M200=2.0e+15 M*=7.0e+11 Re=20: r_d=129.6 kpc (q_max/a0 in domain 0.951; M_phantom/M_frozen at r_d 0.16) gamma_tot=1.683 beta_gNFW=1.248 log r_core=-2.00
+M200=2.0e+15 M*=7.0e+11 Re=40: r_d=132.8 kpc (q_max/a0 in domain 0.776; M_phantom/M_frozen at r_d 0.16) gamma_tot=1.438 beta_gNFW=1.159 log r_core=-2.00
+M200=2.0e+15 M*=1.5e+12 Re=20: r_d=97.7 kpc (q_max/a0 in domain 0.986; M_phantom/M_frozen at r_d 0.17) gamma_tot=1.909 beta_gNFW=1.250 log r_core=-2.00
+M200=2.0e+15 M*=1.5e+12 Re=40: r_d=110.8 kpc (q_max/a0 in domain 0.894; M_phantom/M_frozen at r_d 0.16) gamma_tot=1.644 beta_gNFW=1.194 log r_core=-2.00
+M200=2.0e+15 M*=3.0e+12 Re=20: r_d=38.3 kpc (q_max/a0 in domain 0.996; M_phantom/M_frozen at r_d 0.25) gamma_tot=1.629 beta_gNFW=0.722 log r_core=0.53
+M200=2.0e+15 M*=3.0e+12 Re=40: r_d=61.6 kpc (q_max/a0 in domain 0.958; M_phantom/M_frozen at r_d 0.20) gamma_tot=1.743 beta_gNFW=0.950 log r_core=-2.00
+  r_d 38.2-144.8 kpc; <gamma>=1.769 (1.44-2.18) -> C4 NON; <beta>=1.092 (0.72-1.25) -> C2 NON; <log rc>=-1.61 (-2.00-0.53) -> C3 NON
+=== reading R1 ===
+M200=4.0e+14 M*=7.0e+11 Re=20: r_d=140.0 kpc (q_max/a0 in domain 0.951; M_phantom/M_frozen at r_d 0.25) gamma_tot=1.403 beta_gNFW=1.050 log r_core=-2.00
+M200=4.0e+14 M*=7.0e+11 Re=40: r_d=144.8 kpc (q_max/a0 in domain 0.776; M_phantom/M_frozen at r_d 0.25) gamma_tot=1.236 beta_gNFW=1.027 log r_core=-2.00
+M200=4.0e+14 M*=1.5e+12 Re=20: r_d=95.9 kpc (q_max/a0 in domain 0.986; M_phantom/M_frozen at r_d 0.27) gamma_tot=1.574 beta_gNFW=1.056 log r_core=-2.00
+M200=4.0e+14 M*=1.5e+12 Re=40: r_d=113.6 kpc (q_max/a0 in domain 0.894; M_phantom/M_frozen at r_d 0.26) gamma_tot=1.338 beta_gNFW=1.037 log r_core=-2.00
+M200=4.0e+14 M*=3.0e+12 Re=20: r_d=38.2 kpc (q_max/a0 in domain 0.996; M_phantom/M_frozen at r_d 0.39) gamma_tot=1.790 beta_gNFW=1.135 log r_core=-2.00
+M200=4.0e+14 M*=3.0e+12 Re=40: r_d=60.9 kpc (q_max/a0 in domain 0.958; M_phantom/M_frozen at r_d 0.32) gamma_tot=1.460 beta_gNFW=1.090 log r_core=-2.00
+M200=1.0e+15 M*=7.0e+11 Re=20: r_d=132.4 kpc (q_max/a0 in domain 0.951; M_phantom/M_frozen at r_d 0.19) gamma_tot=1.307 beta_gNFW=1.045 log r_core=-2.00
+M200=1.0e+15 M*=7.0e+11 Re=40: r_d=136.6 kpc (q_max/a0 in domain 0.776; M_phantom/M_frozen at r_d 0.19) gamma_tot=1.193 beta_gNFW=1.025 log r_core=-2.00
+M200=1.0e+15 M*=1.5e+12 Re=20: r_d=96.8 kpc (q_max/a0 in domain 0.986; M_phantom/M_frozen at r_d 0.20) gamma_tot=1.455 beta_gNFW=1.050 log r_core=-2.00
+M200=1.0e+15 M*=1.5e+12 Re=40: r_d=111.5 kpc (q_max/a0 in domain 0.894; M_phantom/M_frozen at r_d 0.20) gamma_tot=1.287 beta_gNFW=1.035 log r_core=-2.00
+M200=1.0e+15 M*=3.0e+12 Re=20: r_d=38.3 kpc (q_max/a0 in domain 0.996; M_phantom/M_frozen at r_d 0.30) gamma_tot=1.706 beta_gNFW=1.112 log r_core=-2.00
+M200=1.0e+15 M*=3.0e+12 Re=40: r_d=61.3 kpc (q_max/a0 in domain 0.958; M_phantom/M_frozen at r_d 0.25) gamma_tot=1.407 beta_gNFW=1.077 log r_core=-2.00
+M200=2.0e+15 M*=7.0e+11 Re=20: r_d=129.6 kpc (q_max/a0 in domain 0.951; M_phantom/M_frozen at r_d 0.16) gamma_tot=1.235 beta_gNFW=1.041 log r_core=-2.00
+M200=2.0e+15 M*=7.0e+11 Re=40: r_d=132.8 kpc (q_max/a0 in domain 0.776; M_phantom/M_frozen at r_d 0.16) gamma_tot=1.156 beta_gNFW=1.023 log r_core=-2.00
+M200=2.0e+15 M*=1.5e+12 Re=20: r_d=97.7 kpc (q_max/a0 in domain 0.986; M_phantom/M_frozen at r_d 0.17) gamma_tot=1.358 beta_gNFW=1.045 log r_core=-2.00
+M200=2.0e+15 M*=1.5e+12 Re=40: r_d=110.8 kpc (q_max/a0 in domain 0.894; M_phantom/M_frozen at r_d 0.16) gamma_tot=1.240 beta_gNFW=1.033 log r_core=-2.00
+M200=2.0e+15 M*=3.0e+12 Re=20: r_d=38.3 kpc (q_max/a0 in domain 0.996; M_phantom/M_frozen at r_d 0.25) gamma_tot=1.598 beta_gNFW=1.097 log r_core=-2.00
+M200=2.0e+15 M*=3.0e+12 Re=40: r_d=61.6 kpc (q_max/a0 in domain 0.958; M_phantom/M_frozen at r_d 0.20) gamma_tot=1.373 beta_gNFW=1.067 log r_core=-2.00
+  r_d 38.2-144.8 kpc; <gamma>=1.395 (1.16-1.79) -> C4 NON; <beta>=1.058 (1.02-1.14) -> C2 NON; <log rc>=-2.00 (-2.00--2.00) -> C3 NON
+
+=== C1: contact thermalisation time in the domain ===
+m=0.006 eV, rho=1e+06 Msun/kpc^3: t_coll = 4.07e-04 Gyr (no Bose enhancement)
+m=0.006 eV, rho=1e+07 Msun/kpc^3: t_coll = 4.07e-05 Gyr (no Bose enhancement)
+m=0.006 eV, rho=1e+08 Msun/kpc^3: t_coll = 4.07e-06 Gyr (no Bose enhancement)
+m=0.01 eV, rho=1e+06 Msun/kpc^3: t_coll = 3.16e-05 Gyr (no Bose enhancement)
+m=0.01 eV, rho=1e+07 Msun/kpc^3: t_coll = 3.16e-06 Gyr (no Bose enhancement)
+m=0.01 eV, rho=1e+08 Msun/kpc^3: t_coll = 3.16e-07 Gyr (no Bose enhancement)
+m=1.8 eV, rho=1e+06 Msun/kpc^3: t_coll = 1.67e-16 Gyr (no Bose enhancement)
+m=1.8 eV, rho=1e+07 Msun/kpc^3: t_coll = 1.67e-17 Gyr (no Bose enhancement)
+m=1.8 eV, rho=1e+08 Msun/kpc^3: t_coll = 1.67e-18 Gyr (no Bose enhancement)
