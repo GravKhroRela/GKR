@@ -1,0 +1,64 @@
+=== Q2-alt: V_min if the member's cost read the TOTAL charge field ===
+M200=1e+14 R=0.2 rc=1.0: q_ext/a0=0.582  V_min(total field)=41.1 km/s
+M200=1e+14 R=0.2 rc=3.0: q_ext/a0=0.582  V_min(total field)=60.8 km/s
+M200=1e+14 R=0.5 rc=1.0: q_ext/a0=0.256  V_min(total field)=33.4 km/s
+M200=1e+14 R=0.5 rc=3.0: q_ext/a0=0.256  V_min(total field)=44.4 km/s
+M200=1e+14 R=1.0 rc=1.0: q_ext/a0=0.113  V_min(total field)=29.2 km/s
+M200=1e+14 R=1.0 rc=3.0: q_ext/a0=0.113  V_min(total field)=36.2 km/s
+M200=1e+15 R=0.2 rc=1.0: q_ext/a0=1.10 >= 1 -> never polarisable
+M200=1e+15 R=0.2 rc=3.0: q_ext/a0=1.10 >= 1 -> never polarisable
+M200=1e+15 R=0.5 rc=1.0: q_ext/a0=0.522  V_min(total field)=38.3 km/s
+M200=1e+15 R=0.5 rc=3.0: q_ext/a0=0.522  V_min(total field)=55.8 km/s
+M200=1e+15 R=1.0 rc=1.0: q_ext/a0=0.243  V_min(total field)=31.4 km/s
+M200=1e+15 R=1.0 rc=3.0: q_ext/a0=0.243  V_min(total field)=40.9 km/s
+
+=== Q3: tidal field ===
+R=1031 kpc  g_ext(total)=2176 = 0.623 a0 ; charge part 0.522 a0 ; Omega^2=2.110 (km/s/kpc)^2 ; gamma=1.02
+tidal accel at Re=3 kpc: radial 6.23, transverse -6.33 (km/s)^2/kpc = 1.78e-03 a0 ; ratio to g_ext 2.86e-03
+  sigma=20: internal field V^2/Re=267 -> tidal/internal = 2.336%
+  sigma=30: internal field V^2/Re=600 -> tidal/internal = 1.038%
+  sigma=40: internal field V^2/Re=1067 -> tidal/internal = 0.584%
+  Mb=1e+08: g_N(Re)=47.8, law g~456 -> tidal/g = 1.365%
+  Mb=1e+09: g_N(Re)=477.9, law g~1770 -> tidal/g = 0.352%
+
+=== Q4: radius where cluster CHARGE field = central galaxy baryonic field (Hernquist, a=Re/1.815) ===
+M200      M*(Moster13)  Re    q_cl(0)/a0  r_x[kpc]  r_x/Re  r_x(total host field incl. gas)  r(q_cl=a0)
+1e+13  9.736e+10    4.1   0.982       9.8   2.40       8.7      0.0
+3e+13  1.500e+11    5.2   1.222      10.2   1.94       9.0     17.5
+1e+14  2.405e+11    6.8   1.557      10.6   1.55       9.3     70.9
+1e+15  5.930e+11   11.3   2.506      11.1   0.98       9.6    474.7
+variant SMHM: M* = 1e11 (M/1e13)^0.3 ; Re from Shen
+1e+13  1.000e+11  Re=  4.2  r_x=  10.0 kpc  r_x/Re=2.40
+3e+13  1.390e+11  Re=  5.0  r_x=   9.8 kpc  r_x/Re=1.95
+1e+14  1.995e+11  Re=  6.1  r_x=   9.6 kpc  r_x/Re=1.57
+1e+15  3.981e+11  Re=  9.0  r_x=   9.2 kpc  r_x/Re=1.02
+variant: fixed Re = 5 kpc (Moster M*)
+1e+13  r_x=   9.3 kpc
+3e+13  r_x=  10.3 kpc
+1e+14  r_x=  11.6 kpc
+1e+15  r_x=  14.7 kpc
+
+=== Q5: Coma UDGs ===
+  Mb=1e+08: isolated-law V_f=35.0, sigma_iso=V_f/sqrt2=24.8 km/s; Newtonian baryons only at Re=3: sigma~sqrt(G Mb/(3 Re))=6.9
+  Mb=3e+08: isolated-law V_f=46.1, sigma_iso=V_f/sqrt2=32.6 km/s; Newtonian baryons only at Re=3: sigma~sqrt(G Mb/(3 Re))=12.0
+  Mb=1e+09: isolated-law V_f=62.3, sigma_iso=V_f/sqrt2=44.0 km/s; Newtonian baryons only at Re=3: sigma~sqrt(G Mb/(3 Re))=21.9
+  Coma M200=1e+15 R200=2063: r=300 kpc (0.15 R200) g_ext=1.573 a0, charge part 1.319 a0, rho_cl=4.20e+05
+  Coma M200=1e+15 R200=2063: r=700 kpc (0.34 R200) g_ext=0.887 a0, charge part 0.744 a0, rho_cl=7.99e+04
+  Coma M200=1e+15 R200=2063: r=1500 kpc (0.73 R200) g_ext=0.420 a0, charge part 0.352 a0, rho_cl=1.34e+04
+  Coma M200=1e+15 R200=2063: r=2500 kpc (1.21 R200) g_ext=0.228 a0, charge part 0.191 a0, rho_cl=3.57e+03
+    V_min(M200=1e+15, r=300 kpc, rc=1.0) = 38.8 km/s (sigma=V/sqrt2=27.5), r_J=6.5 kpc
+    V_min(M200=1e+15, r=300 kpc, rc=3.0) = 56.3 km/s (sigma=V/sqrt2=39.8), r_J=7.8 kpc
+    V_min(M200=1e+15, r=700 kpc, rc=1.0) = 33.9 km/s (sigma=V/sqrt2=24.0), r_J=11.1 kpc
+    V_min(M200=1e+15, r=700 kpc, rc=3.0) = 45.2 km/s (sigma=V/sqrt2=32.0), r_J=13.2 kpc
+    V_min(M200=1e+15, r=1500 kpc, rc=1.0) = 30.0 km/s (sigma=V/sqrt2=21.2), r_J=20.0 kpc
+    V_min(M200=1e+15, r=1500 kpc, rc=3.0) = 37.5 km/s (sigma=V/sqrt2=26.5), r_J=23.5 kpc
+  Coma M200=2e+15 R200=2599: r=300 kpc (0.12 R200) g_ext=2.098 a0, charge part 1.760 a0, rho_cl=5.97e+05
+  Coma M200=2e+15 R200=2599: r=700 kpc (0.27 R200) g_ext=1.298 a0, charge part 1.089 a0, rho_cl=1.29e+05
+  Coma M200=2e+15 R200=2599: r=1500 kpc (0.58 R200) g_ext=0.670 a0, charge part 0.562 a0, rho_cl=2.39e+04
+  Coma M200=2e+15 R200=2599: r=2500 kpc (0.96 R200) g_ext=0.382 a0, charge part 0.320 a0, rho_cl=6.74e+03
+    V_min(M200=2e+15, r=300 kpc, rc=1.0) = 39.9 km/s (sigma=V/sqrt2=28.2), r_J=5.9 kpc
+    V_min(M200=2e+15, r=300 kpc, rc=3.0) = 58.8 km/s (sigma=V/sqrt2=41.6), r_J=7.1 kpc
+    V_min(M200=2e+15, r=700 kpc, rc=1.0) = 35.0 km/s (sigma=V/sqrt2=24.7), r_J=9.6 kpc
+    V_min(M200=2e+15, r=700 kpc, rc=3.0) = 47.5 km/s (sigma=V/sqrt2=33.6), r_J=11.6 kpc
+    V_min(M200=2e+15, r=1500 kpc, rc=1.0) = 31.0 km/s (sigma=V/sqrt2=21.9), r_J=16.7 kpc
+    V_min(M200=2e+15, r=1500 kpc, rc=3.0) = 39.4 km/s (sigma=V/sqrt2=27.9), r_J=19.7 kpc

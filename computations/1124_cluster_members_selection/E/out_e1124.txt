@@ -1,0 +1,73 @@
+=== Q1: inherited NFW halo of charge (charge fraction 1 - f_b and 1) ===
+-- charge fraction = 0.844
+M500=5.00e+12 (M200=6.58e+12, R500=260 kpc): k=6.3: pol 0.010-2.632 R500; k=12.6: pol 0.010-1.977 R500; k=25.1: pol 0.010-1.513 R500
+M500=1.20e+13 (M200=1.60e+13, R500=348 kpc): k=6.3: pol 0.015-0.210 R500; k=12.6: pol 0.015-0.210 R500; k=25.1: pol 0.015-0.209 R500
+M500=2.50e+13 (M200=3.37e+13, R500=444 kpc): k=6.3: nowhere; k=12.6: nowhere; k=25.1: nowhere
+  M200=1e+14: q >= a0 for r < 72 kpc (q_max/a0=1.57)
+  M500=1e+14: q >= a0 for r < 97 kpc (q_max/a0=1.67)
+  M200=1e+15: q >= a0 for r < 479 kpc (q_max/a0=2.52)
+  M500=1e+15: q >= a0 for r < 627 kpc (q_max/a0=2.72)
+-- charge fraction = 1.000
+M500=5.00e+12 (M200=6.58e+12, R500=260 kpc): k=6.3: pol 0.013-1.422 R500; k=12.6: pol 0.013-1.126 R500; k=25.1: pol 0.013-0.944 R500
+M500=1.20e+13 (M200=1.60e+13, R500=348 kpc): k=6.3: pol 0.052-0.083 R500; k=12.6: pol 0.052-0.083 R500; k=25.1: pol 0.052-0.083 R500
+M500=2.50e+13 (M200=3.37e+13, R500=444 kpc): k=6.3: nowhere; k=12.6: nowhere; k=25.1: nowhere
+  M200=1e+14: q >= a0 for r < 105 kpc (q_max/a0=1.85)
+  M500=1e+14: q >= a0 for r < 138 kpc (q_max/a0=1.98)
+  M200=1e+15: q >= a0 for r < 603 kpc (q_max/a0=2.99)
+  M500=1e+15: q >= a0 for r < 780 kpc (q_max/a0=3.23)
+
+=== Q2: member threshold V_min (cored isothermal charge, Jacobi truncation, gain incl. cluster charge) ===
+V_inf (Hardy, analytic) = 16.48 km/s
+isolated: rc=1.0 kpc, R=100.0 kpc: V_min=24.3 km/s ; article factor x V_inf = 23.9
+isolated: rc=1.0 kpc, R=300.0 kpc: V_min=22.6 km/s ; article factor x V_inf = 22.0
+isolated: rc=3.0 kpc, R=100.0 kpc: V_min=27.8 km/s ; article factor x V_inf = 26.8
+isolated: rc=3.0 kpc, R=300.0 kpc: V_min=25.0 km/s ; article factor x V_inf = 23.9
+M200=1.0e+14 R=0.1R200 (96 kpc) rc=1.0: V_min=42.8 km/s (without cluster-charge gain 44.3); r_J(V_min)=4.8 kpc; rho_cl/rho_s(r_J)=0.65
+M200=1.0e+14 R=0.1R200 (96 kpc) rc=3.0: V_min=66.1 km/s (without cluster-charge gain 68.8); r_J(V_min)=5.8 kpc; rho_cl/rho_s(r_J)=0.48
+M200=1.0e+14 R=0.2R200 (192 kpc) rc=1.0: V_min=37.9 km/s (without cluster-charge gain 38.7); r_J(V_min)=7.3 kpc; rho_cl/rho_s(r_J)=0.51
+M200=1.0e+14 R=0.2R200 (192 kpc) rc=3.0: V_min=53.9 km/s (without cluster-charge gain 55.5); r_J(V_min)=8.8 kpc; rho_cl/rho_s(r_J)=0.40
+M200=1.0e+14 R=0.5R200 (479 kpc) rc=1.0: V_min=32.1 km/s (without cluster-charge gain 32.4); r_J(V_min)=14.2 kpc; rho_cl/rho_s(r_J)=0.34
+M200=1.0e+14 R=0.5R200 (479 kpc) rc=3.0: V_min=41.7 km/s (without cluster-charge gain 42.3); r_J(V_min)=16.8 kpc; rho_cl/rho_s(r_J)=0.29
+M200=1.0e+14 R=1.0R200 (958 kpc) rc=1.0: V_min=28.6 km/s (without cluster-charge gain 28.8); r_J(V_min)=26.2 kpc; rho_cl/rho_s(r_J)=0.25
+M200=1.0e+14 R=1.0R200 (958 kpc) rc=3.0: V_min=35.0 km/s (without cluster-charge gain 35.2); r_J(V_min)=30.5 kpc; rho_cl/rho_s(r_J)=0.23
+M200=1.0e+15 R=0.1R200 (206 kpc) rc=1.0: V_min=41.2 km/s (without cluster-charge gain 42.7); r_J(V_min)=5.3 kpc; rho_cl/rho_s(r_J)=0.74
+M200=1.0e+15 R=0.1R200 (206 kpc) rc=3.0: V_min=62.1 km/s (without cluster-charge gain 64.9); r_J(V_min)=6.4 kpc; rho_cl/rho_s(r_J)=0.55
+M200=1.0e+15 R=0.2R200 (413 kpc) rc=1.0: V_min=36.9 km/s (without cluster-charge gain 37.7); r_J(V_min)=7.8 kpc; rho_cl/rho_s(r_J)=0.58
+M200=1.0e+15 R=0.2R200 (413 kpc) rc=3.0: V_min=51.8 km/s (without cluster-charge gain 53.4); r_J(V_min)=9.4 kpc; rho_cl/rho_s(r_J)=0.46
+M200=1.0e+15 R=0.5R200 (1031 kpc) rc=1.0: V_min=31.8 km/s (without cluster-charge gain 32.1); r_J(V_min)=14.7 kpc; rho_cl/rho_s(r_J)=0.39
+M200=1.0e+15 R=0.5R200 (1031 kpc) rc=3.0: V_min=41.0 km/s (without cluster-charge gain 41.7); r_J(V_min)=17.5 kpc; rho_cl/rho_s(r_J)=0.34
+M200=1.0e+15 R=1.0R200 (2063 kpc) rc=1.0: V_min=28.6 km/s (without cluster-charge gain 28.7); r_J(V_min)=26.6 kpc; rho_cl/rho_s(r_J)=0.28
+M200=1.0e+15 R=1.0R200 (2063 kpc) rc=3.0: V_min=34.8 km/s (without cluster-charge gain 35.1); r_J(V_min)=30.9 kpc; rho_cl/rho_s(r_J)=0.26
+M200=1.5e+15 R=0.1R200 (236 kpc) rc=1.0: V_min=40.9 km/s (without cluster-charge gain 42.4); r_J(V_min)=5.4 kpc; rho_cl/rho_s(r_J)=0.75
+M200=1.5e+15 R=0.1R200 (236 kpc) rc=3.0: V_min=61.4 km/s (without cluster-charge gain 64.2); r_J(V_min)=6.5 kpc; rho_cl/rho_s(r_J)=0.56
+M200=1.5e+15 R=0.2R200 (472 kpc) rc=1.0: V_min=36.7 km/s (without cluster-charge gain 37.6); r_J(V_min)=7.9 kpc; rho_cl/rho_s(r_J)=0.60
+M200=1.5e+15 R=0.2R200 (472 kpc) rc=3.0: V_min=51.4 km/s (without cluster-charge gain 53.1); r_J(V_min)=9.5 kpc; rho_cl/rho_s(r_J)=0.48
+M200=1.5e+15 R=0.5R200 (1181 kpc) rc=1.0: V_min=31.7 km/s (without cluster-charge gain 32.1); r_J(V_min)=14.8 kpc; rho_cl/rho_s(r_J)=0.40
+M200=1.5e+15 R=0.5R200 (1181 kpc) rc=3.0: V_min=40.9 km/s (without cluster-charge gain 41.6); r_J(V_min)=17.6 kpc; rho_cl/rho_s(r_J)=0.35
+M200=1.5e+15 R=1.0R200 (2361 kpc) rc=1.0: V_min=28.5 km/s (without cluster-charge gain 28.7); r_J(V_min)=26.6 kpc; rho_cl/rho_s(r_J)=0.29
+M200=1.5e+15 R=1.0R200 (2361 kpc) rc=3.0: V_min=34.8 km/s (without cluster-charge gain 35.1); r_J(V_min)=31.0 kpc; rho_cl/rho_s(r_J)=0.26
+
+isolated-law V_f for M_b=1e+08: 35.0 km/s
+isolated-law V_f for M_b=3e+08: 46.1 km/s
+isolated-law V_f for M_b=1e+09: 62.3 km/s
+isolated-law V_f for M_b=3e+09: 81.9 km/s
+isolated-law V_f for M_b=1e+10: 110.7 km/s
+
+=== Q3: tidal residual for a polarised member (law source g_b + T r) ===
+M200=1.0e+15 R=0.5R200: g_ext/a0=0.62; M_b=1e+08, R_e=2.0: T*R_e/g_b=0.077, T*R_e/g_total=0.0068, g_ext/g_b=40.5
+M200=1.0e+15 R=0.5R200: g_ext/a0=0.62; M_b=3e+08, R_e=3.0: T*R_e/g_b=0.087, T*R_e/g_total=0.0088, g_ext/g_b=30.4
+M200=1.0e+15 R=0.5R200: g_ext/a0=0.62; M_b=1e+10, R_e=3.0: T*R_e/g_b=0.003, T*R_e/g_total=0.0015, g_ext/g_b=0.9
+M200=1.5e+15 R=0.3R200: g_ext/a0=1.10; M_b=1e+08, R_e=2.0: T*R_e/g_b=0.156, T*R_e/g_total=0.0137, g_ext/g_b=71.6
+M200=1.5e+15 R=0.3R200: g_ext/a0=1.10; M_b=3e+08, R_e=3.0: T*R_e/g_b=0.176, T*R_e/g_total=0.0178, g_ext/g_b=53.7
+M200=1.5e+15 R=0.3R200: g_ext/a0=1.10; M_b=1e+10, R_e=3.0: T*R_e/g_b=0.005, T*R_e/g_total=0.0031, g_ext/g_b=1.6
+M200=1.0e+14 R=0.5R200: g_ext/a0=0.30; M_b=1e+08, R_e=2.0: T*R_e/g_b=0.088, T*R_e/g_total=0.0078, g_ext/g_b=19.8
+M200=1.0e+14 R=0.5R200: g_ext/a0=0.30; M_b=3e+08, R_e=3.0: T*R_e/g_b=0.099, T*R_e/g_total=0.0101, g_ext/g_b=14.9
+M200=1.0e+14 R=0.5R200: g_ext/a0=0.30; M_b=1e+10, R_e=3.0: T*R_e/g_b=0.003, T*R_e/g_total=0.0017, g_ext/g_b=0.4
+
+=== Q4: central galaxy: radius where cluster charge field = central baryonic field ===
+M200=3e+12: M*=2.00e+11, R_e=7.0 kpc, r_x=19.4 kpc = 2.78 R_e = 0.065 R200; g_b(r_x)/a0=0.46
+M200=1e+13: M*=3.04e+11, R_e=9.7 kpc, r_x=17.3 kpc = 1.78 R_e = 0.039 R200; g_b(r_x)/a0=0.73
+M200=3e+13: M*=4.47e+11, R_e=13.2 kpc, r_x=15.9 kpc = 1.20 R_e = 0.025 R200; g_b(r_x)/a0=1.02
+M200=1e+14: M*=6.81e+11, R_e=18.6 kpc, r_x=14.1 kpc = 0.76 R_e = 0.015 R200; g_b(r_x)/a0=1.42
+M200=3e+14: M*=1.00e+12, R_e=25.2 kpc, r_x=11.8 kpc = 0.47 R_e = 0.009 R200; g_b(r_x)/a0=1.86
+M200=1e+15: M*=1.52e+12, R_e=35.4 kpc, r_x=8.1 kpc = 0.23 R_e = 0.004 R200; g_b(r_x)/a0=2.47

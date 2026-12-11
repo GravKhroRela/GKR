@@ -1,0 +1,7 @@
+
+
+
+Om_m=0.3: FC=0.867 | ['M500=5.0e+12: outer edge 1.907 R500', 'M500=1.2e+13: outer edge 0.188 R500'] | M500 max=1.99e+13 | r(q=a0) M200=1e14,1e15: 77, 498 kpc
+Om_m=0.31: FC=0.839 | ['M500=5.0e+12: outer edge 1.993 R500', 'M500=1.2e+13: outer edge 0.215 R500'] | M500 max=2.22e+13 | r(q=a0) M200=1e14,1e15: 71, 475 kpc
+Om_m=0.315: FC=0.825 | ['M500=5.0e+12: outer edge 2.028 R500', 'M500=1.2e+13: outer edge 0.230 R500'] | M500 max=2.35e+13 | r(q=a0) M200=1e14,1e15: 68, 464 kpc
+Om_m=0.32: FC=0.812 | ['M500=5.0e+12: outer edge 2.061 R500', 'M500=1.2e+13: outer edge 0.244 R500'] | M500 max=2.48e+13 | r(q=a0) M200=1e14,1e15: 65, 453 kpc

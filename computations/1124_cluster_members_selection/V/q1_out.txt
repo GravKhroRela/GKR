@@ -1,0 +1,47 @@
+FC=0.839 rho_crit=135.99 rhobar_c=35.36 Msun/kpc^3
+
+=== masses interpreted as M500 ===
+M500=5.00e+12: M200=6.580e+12 c200=6.89 R200=387 R500=260 kpc M500=5.000e+12 q(0)/a0=0.905
+   pen=birth  (25.1): Delta<0 at [0.001, 396.4] kpc = [3.85e-06, 1.53] R500
+   pen=coex   (12.6): Delta<0 at [0.001, 518.1] kpc = [3.85e-06, 1.99] R500
+   pen=return (6.3): Delta<0 at [0.001, 689.1] kpc = [3.85e-06, 2.65] R500
+M500=1.20e+13: M200=1.600e+13 c200=6.30 R200=520 R500=348 kpc M500=1.200e+13 q(0)/a0=1.078
+   pen=birth  (25.1): Delta<0 at [4.77, 74.74] kpc = [0.0137, 0.215] R500
+   pen=coex   (12.6): Delta<0 at [4.77, 74.91] kpc = [0.0137, 0.215] R500
+   pen=return (6.3): Delta<0 at [4.77, 75.02] kpc = [0.0137, 0.216] R500
+M500=2.50e+13: M200=3.373e+13 c200=5.84 R200=666 R500=444 kpc M500=2.500e+13 q(0)/a0=1.251
+   pen=birth  (25.1): Delta<0 at nowhere
+   pen=coex   (12.6): Delta<0 at nowhere
+   pen=return (6.3): Delta<0 at nowhere
+   largest M500 with some Delta<0 (pen birth): 2.221e+13
+   largest M500 with some Delta<0 (pen coex): 2.221e+13
+   largest M500 with some Delta<0 (pen return): 2.221e+13
+
+=== masses interpreted as M200 ===
+M200=5.00e+12: M200=5.000e+12 c200=7.08 R200=353 R500=237 kpc M500=3.814e+12 q(0)/a0=0.857
+   pen=birth  (25.1): Delta<0 at [0.001, 435.1] kpc = [4.21e-06, 1.83] R500
+   pen=coex   (12.6): Delta<0 at [0.001, 565.7] kpc = [4.21e-06, 2.38] R500
+   pen=return (6.3): Delta<0 at [0.001, 739.3] kpc = [4.21e-06, 3.11] R500
+M200=1.20e+13: M200=1.200e+13 c200=6.48 R200=472 R500=317 kpc M500=9.039e+12 q(0)/a0=1.018
+   pen=birth  (25.1): Delta<0 at [0.995, 124.4] kpc = [0.00314, 0.393] R500
+   pen=coex   (12.6): Delta<0 at [0.995, 125.9] kpc = [0.00314, 0.398] R500
+   pen=return (6.3): Delta<0 at [0.995, 126.6] kpc = [0.00314, 0.4] R500
+M200=2.50e+13: M200=2.500e+13 c200=6.02 R200=603 R500=403 kpc M500=1.862e+13 q(0)/a0=1.178
+   pen=birth  (25.1): Delta<0 at [13, 36.62] kpc = [0.0323, 0.0909] R500
+   pen=coex   (12.6): Delta<0 at [13, 36.62] kpc = [0.0323, 0.0909] R500
+   pen=return (6.3): Delta<0 at [13, 36.64] kpc = [0.0323, 0.091] R500
+   largest M200 with some Delta<0 (pen birth): 2.990e+13
+   largest M200 with some Delta<0 (pen coex): 2.991e+13
+   largest M200 with some Delta<0 (pen return): 2.991e+13
+
+=== radius where charge field q = FC*G M(<r)/r^2 reaches a0 ===
+M200=1e+14: M200=1.000e+14 c=5.23 R200=957 q(0)/a0=1.557 r(q=a0)=71 kpc ; with total NFW field (FC=1): 106 kpc
+M500=1e+14: M200=1.382e+14 c=5.06 R200=1066 q(0)/a0=1.663 r(q=a0)=96 kpc ; with total NFW field (FC=1): 138 kpc
+M200=1e+15: M200=1.000e+15 c=4.15 R200=2063 q(0)/a0=2.506 r(q=a0)=475 kpc ; with total NFW field (FC=1): 603 kpc
+M500=1e+15: M200=1.446e+15 c=3.99 R200=2332 q(0)/a0=2.708 r(q=a0)=622 kpc ; with total NFW field (FC=1): 780 kpc
+  FC=0.867 M200=1e+14: r(q=a0)=77 kpc
+  FC=0.867 M200=1e+15: r(q=a0)=498 kpc
+  FC=0.825 M200=1e+14: r(q=a0)=68 kpc
+  FC=0.825 M200=1e+15: r(q=a0)=464 kpc
+  FC=1.000 M200=1e+14: r(q=a0)=106 kpc
+  FC=1.000 M200=1e+15: r(q=a0)=603 kpc

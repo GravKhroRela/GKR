@@ -181,3 +181,5 @@ The results of the studies before entry 787, and those of entries 897 to 920, ha
 |---|---|---|---|
 | For a bounded domain the cohesion term equals a contact interaction, g = 4 pi G kappa lambda^3 m^2, a = G kappa lambda^3 m^3/hbar^2 (identity int|DP_c|^2 = int(rho-rho_bar)^2 checked numerically) | D | `computations/1096_cohesion_collisions/V/v1096.py` | reproduced (E and V) |
 | Thermalisation of the whole domain for m >~ 4e-3 eV; condensate carries the law beyond 1 Mpc for all m in the window | Ca | `V/v1096.py` | reproduced (E and V, orders of magnitude) |
+| Member galaxy of a non-polarisable cluster: selection cost reads only its own charge field; polarisable above V_min ~ 29-66 km/s (set by r_J/r_c, nearly independent of cluster mass) | D, C | `computations/1124_cluster_members_selection/E/e1124.py`, `V/q2.py` | reproduced (E and V) |
+| No external-field effect on a polarised member (m_i = m_g, per-domain support, n_vac = 0); tidal residual <~2% of internal field at R_e | D | `computations/1124_cluster_members_selection/E/ANALYTIC (ANALYTIQUE.md)`, `V/q345.py` | reproduced (E and V) |

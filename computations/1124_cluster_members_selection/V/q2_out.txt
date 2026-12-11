@@ -1,0 +1,42 @@
+V_inf = 16.479 km/s
+
+--- Isolated, hard Dirichlet edge at R, pen=0, rho_ext=0 (test of finite-domain factor) ---
+ rc=1.0 R/rc=   10: V_thr= 35.433  article factor*Vinf= 32.459  ratio=1.0916  implied const=0.998
+ rc=1.0 R/rc=   30: V_thr= 28.141  article factor*Vinf= 27.141  ratio=1.0368  implied const=1.138
+ rc=1.0 R/rc=  100: V_thr= 24.168  article factor*Vinf= 23.851  ratio=1.0133  implied const=1.252
+ rc=1.0 R/rc=  300: V_thr= 22.104  article factor*Vinf= 22.000  ratio=1.0047  implied const=1.324
+ rc=1.0 R/rc= 1000: V_thr= 20.680  article factor*Vinf= 20.661  ratio=1.0009  implied const=1.379
+ rc=3.0 R/rc=   10: V_thr= 35.431  article factor*Vinf= 32.459  ratio=1.0916  implied const=0.998
+ rc=3.0 R/rc=   30: V_thr= 28.140  article factor*Vinf= 27.141  ratio=1.0368  implied const=1.138
+ rc=3.0 R/rc=  100: V_thr= 24.168  article factor*Vinf= 23.851  ratio=1.0133  implied const=1.252
+ rc=3.0 R/rc=  300: V_thr= 22.104  article factor*Vinf= 22.000  ratio=1.0047  implied const=1.325
+ rc=3.0 R/rc= 1000: V_thr= 20.680  article factor*Vinf= 20.661  ratio=1.0009  implied const=1.379
+
+--- Isolated, pen soft edge (no truncation; Dirichlet at very large R) ---
+ rc=1.0 pen=birth  Delta: V_thr= 22.906  r_edge(rho=pen)= 104.6 kpc  factor formula*Vinf= 23.758
+ rc=1.0 pen=birth  A: V_thr= 22.937  r_edge(rho=pen)= 104.7 kpc  factor formula*Vinf= 23.756
+ rc=1.0 pen=coex   Delta: V_thr= 22.339  r_edge(rho=pen)= 144.0 kpc  factor formula*Vinf= 23.148
+ rc=1.0 pen=coex   A: V_thr= 22.369  r_edge(rho=pen)= 144.1 kpc  factor formula*Vinf= 23.145
+ rc=1.0 pen=return Delta: V_thr= 21.840  r_edge(rho=pen)= 199.0 kpc  factor formula*Vinf= 22.602
+ rc=1.0 pen=return A: V_thr= 21.869  r_edge(rho=pen)= 199.3 kpc  factor formula*Vinf= 22.600
+ rc=3.0 pen=birth  Delta: V_thr= 25.390  r_edge(rho=pen)= 115.9 kpc  factor formula*Vinf= 26.292
+ rc=3.0 pen=birth  A: V_thr= 25.425  r_edge(rho=pen)= 116.1 kpc  factor formula*Vinf= 26.288
+ rc=3.0 pen=coex   Delta: V_thr= 24.476  r_edge(rho=pen)= 157.7 kpc  factor formula*Vinf= 25.386
+ rc=3.0 pen=coex   A: V_thr= 24.509  r_edge(rho=pen)= 157.9 kpc  factor formula*Vinf= 25.382
+ rc=3.0 pen=return Delta: V_thr= 23.691  r_edge(rho=pen)= 215.9 kpc  factor formula*Vinf= 24.583
+ rc=3.0 pen=return A: V_thr= 23.723  r_edge(rho=pen)= 216.2 kpc  factor formula*Vinf= 24.580
+
+--- Members in a frozen cluster (pen coexistence) ---
+M200     R/R200  rc  | rho_cl(R)  r_crit_uniform | V_min(Delta, with rho_cl) r_J | V_min(A, with rho_cl) | V_min(Delta, own rho only) r_J
+1e+14   0.2  1.0 | 2.510e+05    28.1 |   37.86    7.3 |   37.90 |   38.65    7.4   (gamma=1.28)
+1e+14   0.2  3.0 | 2.510e+05    28.1 |   53.92    8.8 |   53.97 |   55.46    9.1   (gamma=1.28)
+1e+14   0.5  1.0 | 3.215e+04    79.1 |   32.15   14.2 |   32.18 |   32.43   14.3   (gamma=0.93)
+1e+14   0.5  3.0 | 3.215e+04    79.1 |   41.67   16.8 |   41.71 |   42.26   17.1   (gamma=0.93)
+1e+14   1.0  1.0 | 5.413e+03   199.8 |   28.64   26.2 |   28.67 |   28.76   26.4   (gamma=0.71)
+1e+14   1.0  3.0 | 5.413e+03   199.8 |   34.97   30.5 |   35.00 |   35.21   30.8   (gamma=0.71)
+1e+15   0.2  1.0 | 2.346e+05    29.1 |   36.91    7.8 |   36.95 |   37.74    8.0   (gamma=1.36)
+1e+15   0.2  3.0 | 2.346e+05    29.1 |   51.82    9.4 |   51.82 |   53.41    9.8   (gamma=1.36)
+1e+15   0.5  1.0 | 3.325e+04    77.8 |   31.81   14.7 |   31.84 |   32.15   14.9   (gamma=1.02)
+1e+15   0.5  3.0 | 3.325e+04    77.8 |   41.04   17.5 |   41.08 |   41.67   17.8   (gamma=1.02)
+1e+15   1.0  1.0 | 5.928e+03   190.2 |   28.56   26.6 |   28.59 |   28.70   26.7   (gamma=0.78)
+1e+15   1.0  3.0 | 5.928e+03   190.2 |   34.82   30.9 |   34.86 |   35.11   31.2   (gamma=0.78)
