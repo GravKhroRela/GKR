@@ -1,0 +1,5 @@
+closed form vs brute force: max rel err omega^2 = 1.07e-09, max transverse residual = 6.24e-14
+ell=1000: eps=1.0000 omega^2/rhat=3.6237
+ell=1: eps=0.0645 omega^2/rhat=0.2339
+ell=0.001: eps=0.0000 omega^2/rhat=0.0000
+static: s=-0.1250 dN=-0.00e+00  (v26: s=-0.1250)

@@ -1,0 +1,23 @@
+ g/a0    q/a0   g_b/a0  nu_par  nu_perp
+  0.03   0.029   0.001   0.060   0.030
+  0.10   0.091   0.009   0.203   0.098
+  0.23   0.188   0.042   0.478   0.220
+  0.31   0.240   0.070   0.655   0.294
+  0.54   0.360   0.180   1.203   0.500
+  0.83   0.473   0.357   1.991   0.755
+  1.32   0.605   0.715   3.618   1.182
+  2.18   0.742   1.438   7.602   1.938
+  2.27   0.752   1.518   8.116   2.018
+  3.35   0.839   2.511  16.035   2.991
+  5.22   0.912   4.308  39.402   4.726
+
+equivalent MW ell_v = ell_v * (6.6/R_CR) * sqrt(nu_MW/nu)  (perp branch; par branch in brackets)
+  g/a0=2.27 R_CR=6.6: factor perp 1.00 [par 1.00]
+  g/a0=3.35 R_CR=4.8: factor perp 1.13 [par 0.98]
+  g/a0=5.22 R_CR=4.8: factor perp 0.90 [par 0.62]
+  g/a0=3.35 R_CR=8.0: factor perp 0.68 [par 0.59]
+  g/a0=5.22 R_CR=8.0: factor perp 0.54 [par 0.37]
+  g/a0=1.32 R_CR=4.8: factor perp 1.80 [par 2.06]
+  g/a0=0.54 R_CR=4.8: factor perp 2.76 [par 3.57]
+  g/a0=0.31 R_CR=4.8: factor perp 3.60 [par 4.84]
+  g/a0=3.65 R_CR=3.0: factor perp 1.73 [par 1.44]
