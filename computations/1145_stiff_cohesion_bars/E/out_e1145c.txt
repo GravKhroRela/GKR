@@ -1,0 +1,52 @@
+Regularised torque (Gaussian width wid km/s/kpc). Omdot = -(12.5 R_round + 7.5 R_sheet), lin and sat (R^0.7)
+
+=== width 1.5 ===
+  A  0.100: E/round/A.02 R_round 0.784 R_sheet 0.455 lin -13.22 sat -14.87 | all lin [-14.92, -8.26] sat [-15.46,-10.76] | SPARC  -455.5
+  A  0.300: E/round/A.02 R_round 0.590 R_sheet 0.236 lin  -9.15 sat -11.37 | all lin [-13.69, -6.37] sat [-14.21, -8.57] | SPARC  -501.8
+  A  0.500: E/round/A.02 R_round 0.496 R_sheet 0.163 lin  -7.42 sat  -9.76 | all lin [-15.63, -4.90] sat [-15.83, -7.10] | SPARC  -354.2
+  A  1.000: E/round/A.02 R_round 0.362 R_sheet 0.093 lin  -5.22 sat  -7.55 | all lin [ -5.67, -2.95] sat [ -7.94, -5.19] | SPARC  -154.0
+  A  2.000: E/round/A.02 R_round 0.248 R_sheet 0.049 lin  -3.47 sat  -5.62 | all lin [ -7.97, -1.78] sat [ -9.71, -3.63] | SPARC   290.9
+  A  3.000: E/round/A.02 R_round 0.198 R_sheet 0.033 lin  -2.72 sat  -4.71 | all lin [ -3.13, -1.39] sat [ -5.00, -2.91] | SPARC   551.1
+  A  5.000: E/round/A.02 R_round 0.132 R_sheet 0.019 lin  -1.79 sat  -3.49 | all lin [ -3.38, -0.93] sat [ -5.31, -2.19] | SPARC   551.1
+  B  0.003: E/round/A.02 R_round 0.711 R_sheet 0.315 lin -11.25 sat -13.18 | all lin [-15.26, -6.84] sat [-15.67, -8.88] | SPARC   -61.3
+  B  0.005: E/round/A.02 R_round 0.601 R_sheet 0.214 lin  -9.12 sat -11.30 | all lin [-11.16, -4.86] sat [-12.53, -6.94] | SPARC  -102.1
+  B  0.010: E/round/A.02 R_round 0.457 R_sheet 0.115 lin  -6.58 sat  -8.88 | all lin [ -6.58, -2.59] sat [ -8.88, -4.46] | SPARC  -204.2
+  B  0.020: E/round/A.02 R_round 0.326 R_sheet 0.059 lin  -4.52 sat  -6.74 | all lin [ -4.52, -1.23] sat [ -6.74, -2.67] | SPARC  -408.5
+  B  0.030: E/round/A.02 R_round 0.242 R_sheet 0.040 lin  -3.33 sat  -5.42 | all lin [ -3.44, -0.84] sat [ -5.42, -2.04] | SPARC  -612.7
+  B  0.050: E/round/A.02 R_round 0.169 R_sheet 0.024 lin  -2.30 sat  -4.15 | all lin [ -2.30, -0.52] sat [ -4.15, -1.45] | SPARC  -679.8
+  B  0.100: E/round/A.02 R_round 0.094 R_sheet 0.012 lin  -1.27 sat  -2.73 | all lin [ -1.27, -0.28] sat [ -2.73, -0.95] | SPARC  -770.9
+  B  0.300: E/round/A.02 R_round 0.034 R_sheet 0.004 lin  -0.46 sat  -1.33 | all lin [ -0.48, -0.12] sat [ -1.35, -0.51] | SPARC  -546.8
+
+=== width 3.0 ===
+  A  0.100: E/round/A.02 R_round 0.802 R_sheet 0.518 lin -13.91 sat -15.45 | all lin [-13.91,-10.24] sat [-15.45,-12.12] | SPARC  -455.5
+  A  0.300: E/round/A.02 R_round 0.614 R_sheet 0.269 lin  -9.70 sat -11.88 | all lin [-10.30, -6.61] sat [-12.22, -8.82] | SPARC  -501.8
+  A  0.500: E/round/A.02 R_round 0.509 R_sheet 0.186 lin  -7.76 sat -10.10 | all lin [ -9.18, -5.08] sat [-11.15, -7.30] | SPARC  -354.2
+  A  1.000: E/round/A.02 R_round 0.375 R_sheet 0.106 lin  -5.49 sat  -7.85 | all lin [ -6.09, -3.31] sat [ -8.33, -5.38] | SPARC  -154.0
+  A  2.000: E/round/A.02 R_round 0.254 R_sheet 0.056 lin  -3.60 sat  -5.79 | all lin [ -4.61, -2.04] sat [ -6.75, -3.82] | SPARC   290.9
+  A  3.000: E/round/A.02 R_round 0.200 R_sheet 0.037 lin  -2.78 sat  -4.80 | all lin [ -2.93, -1.46] sat [ -4.94, -3.02] | SPARC   551.1
+  A  5.000: E/round/A.02 R_round 0.136 R_sheet 0.021 lin  -1.86 sat  -3.61 | all lin [ -2.38, -0.96] sat [ -4.21, -2.25] | SPARC   551.1
+  B  0.003: E/round/A.02 R_round 0.718 R_sheet 0.359 lin -11.67 sat -13.58 | all lin [-11.67, -7.12] sat [-13.58, -9.14] | SPARC   -61.3
+  B  0.005: E/round/A.02 R_round 0.617 R_sheet 0.243 lin  -9.54 sat -11.71 | all lin [ -9.54, -5.03] sat [-11.71, -7.13] | SPARC  -102.1
+  B  0.010: E/round/A.02 R_round 0.471 R_sheet 0.132 lin  -6.87 sat  -9.19 | all lin [ -6.87, -2.70] sat [ -9.19, -4.60] | SPARC  -204.2
+  B  0.020: E/round/A.02 R_round 0.331 R_sheet 0.068 lin  -4.64 sat  -6.90 | all lin [ -4.64, -1.31] sat [ -6.90, -2.78] | SPARC  -408.5
+  B  0.030: E/round/A.02 R_round 0.251 R_sheet 0.045 lin  -3.47 sat  -5.61 | all lin [ -3.47, -0.88] sat [ -5.61, -2.10] | SPARC  -612.7
+  B  0.050: E/round/A.02 R_round 0.174 R_sheet 0.027 lin  -2.37 sat  -4.27 | all lin [ -2.37, -0.54] sat [ -4.27, -1.49] | SPARC  -679.8
+  B  0.100: E/round/A.02 R_round 0.095 R_sheet 0.014 lin  -1.29 sat  -2.78 | all lin [ -1.29, -0.29] sat [ -2.78, -0.98] | SPARC  -770.9
+  B  0.300: E/round/A.02 R_round 0.035 R_sheet 0.005 lin  -0.47 sat  -1.37 | all lin [ -0.47, -0.12] sat [ -1.37, -0.53] | SPARC  -546.8
+
+=== width 6.0 ===
+  A  0.100: E/round/A.02 R_round 0.803 R_sheet 0.548 lin -14.15 sat -15.64 | all lin [-14.34,-10.82] sat [-15.79,-12.71] | SPARC  -455.5
+  A  0.300: E/round/A.02 R_round 0.617 R_sheet 0.287 lin  -9.86 sat -12.04 | all lin [-10.61, -7.15] sat [-12.51, -9.39] | SPARC  -501.8
+  A  0.500: E/round/A.02 R_round 0.514 R_sheet 0.199 lin  -7.92 sat -10.27 | all lin [ -8.80, -5.53] sat [-10.90, -7.81] | SPARC  -354.2
+  A  1.000: E/round/A.02 R_round 0.379 R_sheet 0.114 lin  -5.59 sat  -7.98 | all lin [ -6.38, -3.66] sat [ -8.62, -5.82] | SPARC  -154.0
+  A  2.000: E/round/A.02 R_round 0.259 R_sheet 0.061 lin  -3.70 sat  -5.91 | all lin [ -4.23, -2.26] sat [ -6.41, -4.13] | SPARC   290.9
+  A  3.000: E/round/A.02 R_round 0.201 R_sheet 0.040 lin  -2.82 sat  -4.86 | all lin [ -3.24, -1.65] sat [ -5.29, -3.31] | SPARC   551.1
+  A  5.000: E/round/A.02 R_round 0.140 R_sheet 0.023 lin  -1.92 sat  -3.69 | all lin [ -2.22, -1.08] sat [ -4.04, -2.45] | SPARC   551.1
+  B  0.003: E/round/A.02 R_round 0.713 R_sheet 0.382 lin -11.78 sat -13.69 | all lin [-11.78, -7.47] sat [-13.69, -9.55] | SPARC   -61.3
+  B  0.005: E/round/A.02 R_round 0.619 R_sheet 0.259 lin  -9.68 sat -11.85 | all lin [ -9.68, -5.57] sat [-11.85, -7.71] | SPARC  -102.1
+  B  0.010: E/round/A.02 R_round 0.475 R_sheet 0.141 lin  -7.00 sat  -9.33 | all lin [ -7.00, -3.11] sat [ -9.33, -5.11] | SPARC  -204.2
+  B  0.020: E/round/A.02 R_round 0.333 R_sheet 0.073 lin  -4.70 sat  -6.98 | all lin [ -4.70, -1.52] sat [ -6.98, -3.11] | SPARC  -408.5
+  B  0.030: E/round/A.02 R_round 0.256 R_sheet 0.049 lin  -3.57 sat  -5.73 | all lin [ -3.57, -1.00] sat [ -5.73, -2.32] | SPARC  -612.7
+  B  0.050: E/round/A.02 R_round 0.175 R_sheet 0.029 lin  -2.41 sat  -4.33 | all lin [ -2.41, -0.61] sat [ -4.33, -1.64] | SPARC  -679.8
+  B  0.100: E/round/A.02 R_round 0.096 R_sheet 0.015 lin  -1.31 sat  -2.82 | all lin [ -1.31, -0.33] sat [ -2.82, -1.07] | SPARC  -770.9
+  B  0.300: E/round/A.02 R_round 0.035 R_sheet 0.005 lin  -0.48 sat  -1.39 | all lin [ -0.48, -0.14] sat [ -1.39, -0.58] | SPARC  -546.8

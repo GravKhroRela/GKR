@@ -8,3 +8,4 @@
 | 1143 | computations/1143_dsph_as_dust | dSphs as dust reproduce rho150 (7/7); Fornax needs SF heating |
 | 1144 | computations/1144_consistency_checks | SPARC, weak field, alpha, mass window, Affleck-Dine order |
 | verif_finale | computations/verif_finale_v26_2 | final independent checks of article v26.2 (equations, text) |
+| 1145 | computations/1145_stiff_cohesion_bars | stiff cohesion: shifted bar resonance, but radiation removes saturation; needed stiffness excluded by SPARC (NO); plus article form update |

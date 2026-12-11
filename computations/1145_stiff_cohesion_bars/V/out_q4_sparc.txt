@@ -1,0 +1,36 @@
+
+== 1092 n=0 (form A); grid [np.float64(0.0), np.float64(0.03), np.float64(0.1), np.float64(0.3), np.float64(1.0), np.float64(3.0)]; best global dchi2 = -502 at kappa0 = 0.3
+  kappa | dchi2 total | vs best | dwarf  LSB  HSB | C3 acceptable (<=0) / 'sans cout' (<= best+100)
+    0.03 |     -273 |   +229 |   -246    -5   -22 | yes / no
+    0.05 |     -350 |   +151 |   -319    -8   -24 | yes / no
+    0.10 |     -455 |    +46 |   -417   -12   -26 | yes / yes
+    0.15 |     -473 |    +29 |   -442   -16   -14 | yes / yes
+    0.20 |     -485 |    +17 |   -460   -20    -5 | yes / yes
+    0.30 |     -502 |     +0 |   -485   -24     8 | yes / yes
+    0.50 |     -354 |   +148 |   -366   -35    47 | yes / no
+    1.00 |     -154 |   +348 |   -205   -49   100 | yes / no
+    1.50 |      106 |   +608 |     51   -60   115 | NO / no
+    2.00 |      291 |   +793 |    232   -67   126 | NO / no
+    3.00 |      551 |  +1053 |    487   -77   141 | NO / no
+    5.00 | > 551 (beyond grid; monotone rise above 1) | > 1053 | dwarf > 487, HSB > 141 | NO / NO
+   10.00 | > 551 (beyond grid; monotone rise above 1) | > 1053 | dwarf > 487, HSB > 141 | NO / NO
+   30.00 | > 551 (beyond grid; monotone rise above 1) | > 1053 | dwarf > 487, HSB > 141 | NO / NO
+  100.00 | > 551 (beyond grid; monotone rise above 1) | > 1053 | dwarf > 487, HSB > 141 | NO / NO
+
+== 1092 n=2 (form B); grid [np.float64(0.0), np.float64(0.03), np.float64(0.1), np.float64(0.3), np.float64(1.0), np.float64(3.0)]; best global dchi2 = -771 at kappa0 = 0.1
+  kappa | dchi2 total | vs best | dwarf  LSB  HSB | C3 acceptable (<=0) / 'sans cout' (<= best+100)
+    0.03 |     -613 |   +158 |   -341   -27  -245 | yes / no
+    0.05 |     -680 |    +91 |   -365   -37  -278 | yes / yes
+    0.10 |     -771 |     +0 |   -397   -51  -323 | yes / yes
+    0.15 |     -688 |    +83 |   -338   -58  -292 | yes / yes
+    0.20 |     -630 |   +141 |   -296   -64  -270 | yes / no
+    0.30 |     -547 |   +224 |   -236   -72  -239 | yes / no
+    0.50 |     -183 |   +587 |    -50   -74   -60 | yes / no
+    1.00 |      310 |  +1080 |    204   -77   183 | NO / no
+    1.50 |      859 |  +1630 |    451   -68   476 | NO / no
+    2.00 |     1249 |  +2020 |    627   -62   683 | NO / no
+    3.00 |     1799 |  +2570 |    875   -53   976 | NO / no
+    5.00 | > 1799 (beyond grid; monotone rise above 1) | > 2570 | dwarf > 875, HSB > 976 | NO / NO
+   10.00 | > 1799 (beyond grid; monotone rise above 1) | > 2570 | dwarf > 875, HSB > 976 | NO / NO
+   30.00 | > 1799 (beyond grid; monotone rise above 1) | > 2570 | dwarf > 875, HSB > 976 | NO / NO
+  100.00 | > 1799 (beyond grid; monotone rise above 1) | > 2570 | dwarf > 875, HSB > 976 | NO / NO

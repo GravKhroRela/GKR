@@ -1,0 +1,65 @@
+Model E: charge sound speed c_s (km/s) and kappa_eff (kpc^2)
+  r    rho_round(Msun/pc3) rho_mid   q/a0  U1''  | A k=0.1: c_s | B k0=0.1: kef  c_s  c_mid | B k0=0.3: kef c_s | need c_s k=2Om_p: c=71 r/sqrt6
+   1.0  0.0853            0.7913   0.730   8.07 |   21.5       |   6.5 173.3 527.9 |  19.5 300.1 |  29.0
+   2.0  0.0393            0.4354   0.733   8.17 |   14.6       |   6.7 119.0 396.3 |  20.0 206.1 |  58.0
+   3.0  0.0243            0.2850   0.745   8.76 |   11.5       |   7.7 100.4 343.7 |  23.0 173.8 |  87.0
+   4.0  0.0173            0.2038   0.747   8.84 |    9.7       |   7.8  85.5 293.4 |  23.4 148.1 | 115.9
+   5.0  0.0130            0.1562   0.737   8.38 |    8.4       |   7.0  70.3 243.5 |  21.1 121.7 | 144.9
+   6.0  0.0102            0.1260   0.720   7.62 |    7.4       |   5.8  56.5 199.0 |  17.4  97.9 | 173.9
+   7.0  0.0082            0.1055   0.696   6.79 |    6.6       |   4.6  45.1 162.2 |  13.8  78.1 | 202.9
+   8.0  0.0067            0.0909   0.670   6.01 |    6.0       |   3.6  36.0 133.2 |  10.8  62.4 | 231.9
+   9.0  0.0055            0.0799   0.641   5.33 |    5.5       |   2.8  29.1 110.7 |   8.5  50.5 | 260.9
+  10.0  0.0047            0.0714   0.613   4.76 |    5.0       |   2.3  23.9  93.4 |   6.8  41.4 | 289.9
+  11.0  0.0040            0.0645   0.585   4.29 |    4.6       |   1.8  19.8  80.0 |   5.5  34.4 | 318.8
+  12.0  0.0034            0.0588   0.557   3.90 |    4.3       |   1.5  16.8  69.5 |   4.6  29.1 | 347.8
+
+E (Rd 2.4, Sthin 33, bulge 1.5e10): cold torques T_round=1.43e+13 T_sheet=8.96e+12
+  form A kappa=  0.00: R_round=1.000 R_sheet=1.000 Omdot=-20.00 [-23.0,-17.0]  res round [('par', np.float64(5.08)), ('perp', np.float64(1.6))] sheet [('par', np.float64(4.25)), ('perp', np.float64(1.08))]
+  form A kappa=  0.10: R_round=0.662 R_sheet=0.396 Omdot=-11.25 [-13.1,-9.4]  res round [('par', np.float64(5.09)), ('perp', np.float64(1.75))] sheet [('par', np.float64(4.35)), ('perp', np.float64(2.12))]
+  form A kappa=  1.00: R_round=0.349 R_sheet=0.076 Omdot= -4.93 [-5.8,-4.0]  res round [('par', np.float64(5.16)), ('perp', np.float64(2.41))] sheet [('par', np.float64(4.97)), ('perp', np.float64(3.73))]
+  form A kappa=  3.00: R_round=0.209 R_sheet=0.027 Omdot= -2.82 [-3.4,-2.3]  res round [('par', np.float64(5.31)), ('perp', np.float64(3.05))] sheet [('par', np.float64(5.8)), ('perp', np.float64(4.98))]
+  form A kappa= 10.00: R_round=0.074 R_sheet=0.007 Omdot= -0.97 [-1.2,-0.8]  res round [('par', np.float64(5.74)), ('perp', np.float64(4.1))] sheet [('par', np.float64(7.44)), ('perp', np.float64(7.01))]
+  form A kappa= 30.00: R_round=0.027 R_sheet=0.001 Omdot= -0.35 [-0.4,-0.3]  res round [('par', np.float64(6.54)), ('perp', np.float64(5.42))] sheet [('par', np.float64(10.0)), ('perp', np.float64(9.82))]
+  form A kappa=100.00: R_round=0.008 R_sheet=0.000 Omdot= -0.10 [-0.1,-0.1]  res round [('par', np.float64(8.06)), ('perp', np.float64(7.41))] sheet []
+  form B kappa0=  0.00: R_round=1.000 R_sheet=1.000 Omdot=-20.00 [-23.0,-17.0]  res round [('par', np.float64(5.08)), ('perp', np.float64(1.6))] sheet [('par', np.float64(4.25)), ('perp', np.float64(1.08))]
+  form B kappa0=  0.03: R_round=0.240 R_sheet=0.034 Omdot= -3.25 [-3.9,-2.6]  res round [('par', np.float64(5.24)), ('perp', np.float64(2.87))] sheet [('par', np.float64(5.42)), ('perp', np.float64(4.6))]
+  form B kappa0=  0.10: R_round=0.094 R_sheet=0.010 Omdot= -1.25 [-1.5,-1.0]  res round [('par', np.float64(5.54)), ('perp', np.float64(3.85))] sheet [('par', np.float64(6.45)), ('perp', np.float64(5.99))]
+  form B kappa0=  0.20: R_round=0.049 R_sheet=0.005 Omdot= -0.65 [-0.8,-0.5]  res round [('par', np.float64(5.84)), ('perp', np.float64(4.53))] sheet [('par', np.float64(7.21)), ('perp', np.float64(6.9))]
+  form B kappa0=  0.30: R_round=0.033 R_sheet=0.003 Omdot= -0.44 [-0.5,-0.4]  res round [('par', np.float64(6.08)), ('perp', np.float64(4.96))] sheet [('par', np.float64(7.72)), ('perp', np.float64(7.47))]
+  form B kappa0=  0.50: R_round=0.022 R_sheet=0.002 Omdot= -0.29 [-0.3,-0.2]  res round [('par', np.float64(6.42)), ('perp', np.float64(5.51))] sheet [('par', np.float64(8.42)), ('perp', np.float64(8.23))]
+  form B kappa0=  1.00: R_round=0.012 R_sheet=0.001 Omdot= -0.16 [-0.2,-0.1]  res round [('par', np.float64(7.0)), ('perp', np.float64(6.31))] sheet [('par', np.float64(9.51)), ('perp', np.float64(9.38))]
+  form B kappa0=  3.00: R_round=0.004 R_sheet=0.000 Omdot= -0.06 [-0.1,-0.0]  res round [('par', np.float64(8.14)), ('perp', np.float64(7.71))] sheet [('par', np.float64(11.6)), ('perp', np.float64(11.53))]
+
+D (McKee, Rd 2.0, bulge 1.5e10): cold torques T_round=2.80e+13 T_sheet=1.79e+13
+  form A kappa=  0.00: R_round=1.000 R_sheet=1.000 Omdot=-20.00 [-23.0,-17.0]  res round [('par', np.float64(6.39)), ('perp', np.float64(1.75))] sheet [('par', np.float64(4.98)), ('perp', np.float64(1.38))]
+  form A kappa=  0.10: R_round=0.558 R_sheet=0.164 Omdot= -8.20 [-9.7,-6.7]  res round [('par', np.float64(6.39)), ('perp', np.float64(1.99))] sheet [('par', np.float64(5.03)), ('perp', np.float64(2.39))]
+  form A kappa=  1.00: R_round=0.209 R_sheet=0.035 Omdot= -2.87 [-3.4,-2.3]  res round [('par', np.float64(6.43)), ('perp', np.float64(2.78))] sheet [('par', np.float64(5.36)), ('perp', np.float64(3.76))]
+  form A kappa=  3.00: R_round=0.085 R_sheet=0.013 Omdot= -1.16 [-1.4,-0.9]  res round [('par', np.float64(6.51)), ('perp', np.float64(3.46))] sheet [('par', np.float64(5.91)), ('perp', np.float64(4.85))]
+  form A kappa= 10.00: R_round=0.032 R_sheet=0.003 Omdot= -0.42 [-0.5,-0.3]  res round [('par', np.float64(6.73)), ('perp', np.float64(4.48))] sheet [('par', np.float64(7.19)), ('perp', np.float64(6.65))]
+  form A kappa= 30.00: R_round=0.013 R_sheet=0.001 Omdot= -0.16 [-0.2,-0.1]  res round [('par', np.float64(7.27)), ('perp', np.float64(5.76))] sheet [('par', np.float64(9.47)), ('perp', np.float64(9.26))]
+  form A kappa=100.00: R_round=0.003 R_sheet=0.000 Omdot= -0.04 [-0.0,-0.0]  res round [('par', np.float64(8.56)), ('perp', np.float64(7.72))] sheet []
+  form B kappa0=  0.00: R_round=1.000 R_sheet=1.000 Omdot=-20.00 [-23.0,-17.0]  res round [('par', np.float64(6.39)), ('perp', np.float64(1.75))] sheet [('par', np.float64(4.98)), ('perp', np.float64(1.38))]
+  form B kappa0=  0.03: R_round=0.054 R_sheet=0.007 Omdot= -0.73 [-0.9,-0.6]  res round [('par', np.float64(6.5)), ('perp', np.float64(3.92))] sheet [('par', np.float64(5.99)), ('perp', np.float64(5.29))]
+  form B kappa0=  0.10: R_round=0.018 R_sheet=0.003 Omdot= -0.24 [-0.3,-0.2]  res round [('par', np.float64(6.69)), ('perp', np.float64(4.95))] sheet [('par', np.float64(6.91)), ('perp', np.float64(6.53))]
+  form B kappa0=  0.20: R_round=0.010 R_sheet=0.001 Omdot= -0.14 [-0.2,-0.1]  res round [('par', np.float64(6.93)), ('perp', np.float64(5.57))] sheet [('par', np.float64(7.59)), ('perp', np.float64(7.33))]
+  form B kappa0=  0.30: R_round=0.007 R_sheet=0.001 Omdot= -0.10 [-0.1,-0.1]  res round [('par', np.float64(7.11)), ('perp', np.float64(5.96))] sheet [('par', np.float64(8.05)), ('perp', np.float64(7.84))]
+  form B kappa0=  0.50: R_round=0.005 R_sheet=0.001 Omdot= -0.07 [-0.1,-0.1]  res round [('par', np.float64(7.39)), ('perp', np.float64(6.46))] sheet [('par', np.float64(8.69)), ('perp', np.float64(8.54))]
+  form B kappa0=  1.00: R_round=0.003 R_sheet=0.000 Omdot= -0.04 [-0.0,-0.0]  res round [('par', np.float64(7.88)), ('perp', np.float64(7.18))] sheet [('par', np.float64(9.7)), ('perp', np.float64(9.59))]
+  form B kappa0=  3.00: R_round=0.001 R_sheet=0.000 Omdot= -0.02 [-0.0,-0.0]  res round [('par', np.float64(8.89)), ('perp', np.float64(8.45))] sheet [('par', np.float64(11.68)), ('perp', np.float64(11.62))]
+
+F (Rd 2.2, bulge 2e10): cold torques T_round=1.13e+13 T_sheet=1.03e+13
+  form A kappa=  0.00: R_round=1.000 R_sheet=1.000 Omdot=-20.00 [-23.0,-17.0]  res round [('par', np.float64(5.9)), ('perp', np.float64(2.15))] sheet [('par', np.float64(4.57)), ('perp', np.float64(1.26))]
+  form A kappa=  0.10: R_round=0.781 R_sheet=0.301 Omdot=-12.02 [-14.1,-9.9]  res round [('par', np.float64(5.9)), ('perp', np.float64(2.25))] sheet [('par', np.float64(4.63)), ('perp', np.float64(2.15))]
+  form A kappa=  1.00: R_round=0.426 R_sheet=0.067 Omdot= -5.83 [-6.9,-4.7]  res round [('par', np.float64(5.95)), ('perp', np.float64(2.79))] sheet [('par', np.float64(5.07)), ('perp', np.float64(3.62))]
+  form A kappa=  3.00: R_round=0.207 R_sheet=0.025 Omdot= -2.78 [-3.3,-2.2]  res round [('par', np.float64(6.04)), ('perp', np.float64(3.38))] sheet [('par', np.float64(5.74)), ('perp', np.float64(4.79))]
+  form A kappa= 10.00: R_round=0.087 R_sheet=0.006 Omdot= -1.13 [-1.4,-0.9]  res round [('par', np.float64(6.33)), ('perp', np.float64(4.36))] sheet [('par', np.float64(7.21)), ('perp', np.float64(6.72))]
+  form A kappa= 30.00: R_round=0.031 R_sheet=0.001 Omdot= -0.39 [-0.5,-0.3]  res round [('par', np.float64(6.97)), ('perp', np.float64(5.64))] sheet [('par', np.float64(9.66)), ('perp', np.float64(9.46))]
+  form A kappa=100.00: R_round=0.009 R_sheet=0.000 Omdot= -0.11 [-0.1,-0.1]  res round [('par', np.float64(8.35)), ('perp', np.float64(7.61))] sheet []
+  form B kappa0=  0.00: R_round=1.000 R_sheet=1.000 Omdot=-20.00 [-23.0,-17.0]  res round [('par', np.float64(5.9)), ('perp', np.float64(2.15))] sheet [('par', np.float64(4.57)), ('perp', np.float64(1.26))]
+  form B kappa0=  0.03: R_round=0.155 R_sheet=0.017 Omdot= -2.06 [-2.5,-1.7]  res round [('par', np.float64(6.02)), ('perp', np.float64(3.62))] sheet [('par', np.float64(5.67)), ('perp', np.float64(4.93))]
+  form B kappa0=  0.10: R_round=0.059 R_sheet=0.006 Omdot= -0.78 [-0.9,-0.6]  res round [('par', np.float64(6.23)), ('perp', np.float64(4.56))] sheet [('par', np.float64(6.63)), ('perp', np.float64(6.23))]
+  form B kappa0=  0.20: R_round=0.033 R_sheet=0.003 Omdot= -0.44 [-0.5,-0.4]  res round [('par', np.float64(6.5)), ('perp', np.float64(5.18))] sheet [('par', np.float64(7.36)), ('perp', np.float64(7.08))]
+  form B kappa0=  0.30: R_round=0.025 R_sheet=0.002 Omdot= -0.33 [-0.4,-0.3]  res round [('par', np.float64(6.68)), ('perp', np.float64(5.56))] sheet [('par', np.float64(7.84)), ('perp', np.float64(7.62))]
+  form B kappa0=  0.50: R_round=0.017 R_sheet=0.001 Omdot= -0.22 [-0.3,-0.2]  res round [('par', np.float64(6.99)), ('perp', np.float64(6.07))] sheet [('par', np.float64(8.51)), ('perp', np.float64(8.35))]
+  form B kappa0=  1.00: R_round=0.011 R_sheet=0.001 Omdot= -0.14 [-0.2,-0.1]  res round [('par', np.float64(7.5)), ('perp', np.float64(6.81))] sheet [('par', np.float64(9.56)), ('perp', np.float64(9.45))]
+  form B kappa0=  3.00: R_round=0.004 R_sheet=0.000 Omdot= -0.06 [-0.1,-0.0]  res round [('par', np.float64(8.56)), ('perp', np.float64(8.12))] sheet [('par', np.float64(11.6)), ('perp', np.float64(11.54))]

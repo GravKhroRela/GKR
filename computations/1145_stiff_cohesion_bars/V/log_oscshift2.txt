@@ -1,0 +1,18 @@
+python3: can't open file '/home/claude/gkr/essai_forme/osc_shift.py': [Errno 2] No such file or directory
+python3: can't open file '/home/claude/gkr/essai_forme/osc_shift.py': [Errno 2] No such file or directory
+python3: can't open file '/home/claude/gkr/essai_forme/osc_shift.py': [Errno 2] No such file or directory
+python3: can't open file '/home/claude/gkr/essai_forme/osc_shift.py': [Errno 2] No such file or directory
+python3: can't open file '/home/claude/gkr/essai_forme/osc_shift.py': [Errno 2] No such file or directory
+python3: can't open file '/home/claude/gkr/essai_forme/osc_shift.py': [Errno 2] No such file or directory
+oscshift B kappa=3.0 D N=40000 A=0.02 GAM=0.0 seed=1: R_CR=6.60 V=247.9 Om_end=37.56 I_bar=6.79e+10 M=6.54e+10 (20s)
+  t 0.5-1.0 Gyr, Om 43.4->40.3: T = 3.85e+11 (round 2.79e+11, layer 1.07e+11)  eta = T/(I Om^2) = 0.0032  dOm/dt = -5.80 km/s/kpc/Gyr
+  t 1.0-1.5 Gyr, Om 40.3->37.6: T = 3.79e+11 (round 2.82e+11, layer 9.69e+10)  eta = T/(I Om^2) = 0.0037  dOm/dt = -5.71 km/s/kpc/Gyr
+  t 0.5-1.5 Gyr, Om 43.4->37.6: T = 3.88e+11 (round 2.89e+11, layer 9.88e+10)  eta = T/(I Om^2) = 0.0035  dOm/dt = -5.84 km/s/kpc/Gyr
+oscshift B kappa=5.0 D N=40000 A=0.02 GAM=0.0 seed=1: R_CR=6.60 V=247.9 Om_end=37.56 I_bar=6.79e+10 M=6.54e+10 (20s)
+  t 0.5-1.0 Gyr, Om 43.4->40.3: T = 2.66e+11 (round 2.07e+11, layer 5.91e+10)  eta = T/(I Om^2) = 0.0022  dOm/dt = -4.00 km/s/kpc/Gyr
+  t 1.0-1.5 Gyr, Om 40.3->37.6: T = 2.22e+11 (round 1.57e+11, layer 6.55e+10)  eta = T/(I Om^2) = 0.0022  dOm/dt = -3.35 km/s/kpc/Gyr
+  t 0.5-1.5 Gyr, Om 43.4->37.6: T = 2.48e+11 (round 1.88e+11, layer 6.05e+10)  eta = T/(I Om^2) = 0.0022  dOm/dt = -3.74 km/s/kpc/Gyr
+oscshift B kappa=3.0 F N=40000 A=0.02 GAM=0.0 seed=1: R_CR=6.60 V=237.9 Om_end=36.04 I_bar=6.25e+10 M=6.40e+10 (21s)
+  t 0.5-1.0 Gyr, Om 41.4->38.5: T = 3.71e+11 (round 2.62e+11, layer 1.09e+11)  eta = T/(I Om^2) = 0.0037  dOm/dt = -6.06 km/s/kpc/Gyr
+  t 1.0-1.5 Gyr, Om 38.5->36.0: T = 3.74e+11 (round 2.78e+11, layer 9.57e+10)  eta = T/(I Om^2) = 0.0043  dOm/dt = -6.11 km/s/kpc/Gyr
+  t 0.5-1.5 Gyr, Om 41.4->36.0: T = 3.72e+11 (round 2.71e+11, layer 1.01e+11)  eta = T/(I Om^2) = 0.0040  dOm/dt = -6.08 km/s/kpc/Gyr

@@ -1,0 +1,22 @@
+Omdot (km/s/kpc/Gyr) = -(12.5 R_round + 7.5 R_sheet); 'lin' R = T/T0, 'sat' R = (T/T0)^0.7 ; window [-7.3,-1.7]
+
+Form A  (kappa const)   SPARC dchi2 vs law alone (1092 grid, interp)
+   0.100: E/round/A.02 lin -11.25 sat -13.29 | all models lin [-13.55, -8.20] sat [-14.90,-10.42] | SPARC  -455.5
+   0.200: E/round/A.02 lin -10.27 sat -12.29 | all models lin [-11.71, -6.56] sat [-13.25, -8.81] | SPARC  -484.7
+   0.300: E/round/A.02 lin  -8.12 sat -10.41 | all models lin [-10.54, -6.00] sat [-12.24, -8.22] | SPARC  -501.8
+   0.500: E/round/A.02 lin  -7.15 sat  -9.46 | all models lin [-56.07, -4.00] sat [-37.02, -6.19] | SPARC  -354.2
+   1.000: E/round/A.02 lin  -4.93 sat  -7.21 | all models lin [ -6.71, -2.87] sat [ -8.79, -4.89] | SPARC  -154.0
+   1.500: E/round/A.02 lin  -4.11 sat  -6.31 | all models lin [-19.30, -1.91] sat [-17.68, -3.68] | SPARC   106.2
+   2.000: E/round/A.02 lin  -3.55 sat  -5.66 | all models lin [-18.83, -1.68] sat [-17.23, -3.34] | SPARC   290.9
+   3.000: E/round/A.02 lin  -2.82 sat  -4.79 | all models lin [ -3.61, -1.16] sat [ -5.61, -2.58] | SPARC   551.1
+   5.000: E/round/A.02 lin  -1.69 sat  -3.34 | all models lin [ -3.15, -0.82] sat [ -5.03, -2.02] | SPARC   551.1
+
+Form B  (kappa0 * U1pp^2)   SPARC dchi2 vs law alone (1092 grid, interp)
+   0.003: E/round/A.02 lin -10.94 sat -12.90 | all models lin [-10.96, -6.05] sat [-12.91, -8.19] | SPARC   -61.3
+   0.005: E/round/A.02 lin  -7.93 sat -10.24 | all models lin [ -8.66, -4.28] sat [-10.84, -6.37] | SPARC  -102.1
+   0.010: E/round/A.02 lin  -5.82 sat  -8.16 | all models lin [ -6.59, -2.32] sat [ -8.86, -4.15] | SPARC  -204.2
+   0.015: E/round/A.02 lin  -4.90 sat  -7.14 | all models lin [-15.70, -1.44] sat [-15.20, -2.98] | SPARC  -306.3
+   0.020: E/round/A.02 lin  -4.45 sat  -6.63 | all models lin [ -9.73, -1.07] sat [-10.73, -2.43] | SPARC  -408.5
+   0.030: E/round/A.02 lin  -3.25 sat  -5.31 | all models lin [ -3.25, -0.73] sat [ -5.31, -1.85] | SPARC  -612.7
+   0.050: E/round/A.02 lin  -2.16 sat  -3.96 | all models lin [ -2.44, -0.45] sat [ -4.21, -1.34] | SPARC  -679.8
+   0.100: E/round/A.02 lin  -1.25 sat  -2.69 | all models lin [ -1.25, -0.24] sat [ -2.69, -0.85] | SPARC  -770.9

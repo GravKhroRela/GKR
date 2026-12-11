@@ -1,0 +1,10 @@
+Sun: g = 1.83 a0, q = 0.696 a0, V'' = 5.79, V'/q = 1.63, U1'' = 6.79
+v26 (kappa=0.1): l_par 0.13 l_perp 0.25 kpc, frac in 1.1 kpc 1.000/0.986
+  A  0.30: kappa_eff   0.30 kpc^2, l_par 0.23 l_perp 0.43 kpc, frac 0.990/0.919, dK_z/2piG =  -0.2 /  -1.6 Msun/pc^2 (from median 92)
+  A  1.00: kappa_eff   1.00 kpc^2, l_par 0.42 l_perp 0.78 kpc, frac 0.925/0.751, dK_z/2piG =  -1.8 /  -5.7 Msun/pc^2 (from median 92)
+  A  2.00: kappa_eff   2.00 kpc^2, l_par 0.59 l_perp 1.11 kpc, frac 0.842/0.627, dK_z/2piG =  -3.8 /  -8.6 Msun/pc^2 (from median 92)
+  B  0.01: kappa_eff   0.46 kpc^2, l_par 0.28 l_perp 0.53 kpc, frac 0.977/0.869, dK_z/2piG =  -0.5 /  -2.8 Msun/pc^2 (from median 92)
+  B  0.03: kappa_eff   1.38 kpc^2, l_par 0.49 l_perp 0.92 kpc, frac 0.890/0.694, dK_z/2piG =  -2.6 /  -7.0 Msun/pc^2 (from median 92)
+  B  0.05: kappa_eff   2.31 kpc^2, l_par 0.63 l_perp 1.19 kpc, frac 0.821/0.601, dK_z/2piG =  -4.3 /  -9.3 Msun/pc^2 (from median 92)
+  B  0.10: kappa_eff   4.61 kpc^2, l_par 0.89 l_perp 1.68 kpc, frac 0.705/0.478, dK_z/2piG =  -7.1 / -12.2 Msun/pc^2 (from median 92)
+  B  0.30: kappa_eff  13.83 kpc^2, l_par 1.55 l_perp 2.91 kpc, frac 0.507/0.316, dK_z/2piG = -11.8 / -16.1 Msun/pc^2 (from median 92)

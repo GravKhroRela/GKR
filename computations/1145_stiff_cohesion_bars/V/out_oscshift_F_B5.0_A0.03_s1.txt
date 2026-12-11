@@ -1,0 +1,4 @@
+oscshift B kappa=5.0 F N=40000 A=0.03 GAM=0.0 seed=1: R_CR=6.60 V=237.9 Om_end=36.04 I_bar=9.38e+10 M=6.40e+10 (20s)
+  t 0.5-1.0 Gyr, Om 41.4->38.5: T = 5.59e+11 (round 4.21e+11, layer 1.38e+11)  eta = T/(I Om^2) = 0.0037  dOm/dt = -6.10 km/s/kpc/Gyr
+  t 1.0-1.5 Gyr, Om 38.5->36.0: T = 5.29e+11 (round 3.91e+11, layer 1.39e+11)  eta = T/(I Om^2) = 0.0041  dOm/dt = -5.77 km/s/kpc/Gyr
+  t 0.5-1.5 Gyr, Om 41.4->36.0: T = 5.59e+11 (round 4.21e+11, layer 1.38e+11)  eta = T/(I Om^2) = 0.0040  dOm/dt = -6.10 km/s/kpc/Gyr
