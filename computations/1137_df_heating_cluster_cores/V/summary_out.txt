@@ -1,0 +1,44 @@
+nosat        beta 0.991->0.974+-0.005 | loc5-20 1.041->1.052 | logrc -0.99->-0.44 | gtot 1.373->1.375 (sim* 1.285) | Mch(<10) 2.2e+11->2.09e+11 | M*acc tot 0 (fexM* 1.05e+12), <20kpc 0 = 0.00 fexM*
+    
+    snap1 t=2.00 beta=0.983 loc=1.017 logrc=-0.63 gtot=1.390
+    snap2 t=4.00 beta=0.983 loc=1.037 logrc=-0.64 gtot=1.375
+nosat_ic2    beta 0.997->0.970+-0.006 | loc5-20 1.027->0.998 | logrc -1.39->-0.39 | gtot 1.383->1.372 (sim* 1.275) | Mch(<10) 2.21e+11->1.98e+11 | M*acc tot 0 (fexM* 1.05e+12), <20kpc 0 = 0.00 fexM*
+    
+    snap1 t=2.00 beta=0.979 loc=1.021 logrc=-0.54 gtot=1.377
+    snap2 t=4.00 beta=0.978 loc=1.053 logrc=-0.49 gtot=1.378
+ref_law      beta 0.991->0.864+-0.022 | loc5-20 1.041->0.754 | logrc -0.99->0.54 | gtot 1.373->1.193 (sim* 1.115) | Mch(<10) 2.2e+11->1.59e+11 | M*acc tot 8.44e+11 (fexM* 1.05e+12), <20kpc 2.06e+11 = 0.20 fexM*
+    3.0e+11(t0=2.3): disrupted t=5.30 Gyr at R=1; 2.5e+11(t0=0.8): disrupted t=2.39 Gyr at R=37; 2.0e+11(t0=0.6): disrupted t=3.58 Gyr at R=1; 1.5e+11(t0=1.5): bound R=36 rt=12.5 M*=9.9e+10 Mch=7.9e+10; 1.0e+11(t0=0.5): disrupted t=1.08 Gyr at R=23; 5.0e+10(t0=1.5): disrupted t=3.72 Gyr at R=39
+    snap1 t=2.00 beta=0.951 loc=1.021 logrc=-0.19 gtot=1.314
+    snap2 t=4.00 beta=0.886 loc=0.838 logrc=0.43 gtot=1.230
+ref_law_s11  beta 0.991->0.846+-0.016 | loc5-20 1.041->0.854 | logrc -0.99->0.56 | gtot 1.373->1.221 (sim* 1.167) | Mch(<10) 2.2e+11->1.65e+11 | M*acc tot 8.49e+11 (fexM* 1.05e+12), <20kpc 1.59e+11 = 0.15 fexM*
+    3.0e+11(t0=1.8): disrupted t=3.36 Gyr at R=1; 2.5e+11(t0=1.5): disrupted t=5.46 Gyr at R=20; 2.0e+11(t0=2.9): bound R=44 rt=9.7 M*=1.1e+11 Mch=5.7e+10; 1.5e+11(t0=0.4): disrupted t=3.93 Gyr at R=48; 1.0e+11(t0=2.7): disrupted t=4.87 Gyr at R=32; 5.0e+10(t0=0.1): disrupted t=4.69 Gyr at R=36
+    snap1 t=2.00 beta=0.981 loc=1.019 logrc=-0.41 gtot=1.323
+    snap2 t=4.00 beta=0.912 loc=0.886 logrc=0.30 gtot=1.255
+ref_law_N1M  beta 0.993->0.886+-0.013 | loc5-20 1.016->0.921 | logrc -0.94->0.39 | gtot 1.372->1.241 (sim* 1.262) | Mch(<10) 2.22e+11->1.86e+11 | M*acc tot 8.46e+11 (fexM* 1.05e+12), <20kpc 3.15e+11 = 0.30 fexM*
+    3.0e+11(t0=2.3): disrupted t=4.97 Gyr at R=0; 2.5e+11(t0=0.8): disrupted t=4.18 Gyr at R=1; 2.0e+11(t0=0.6): disrupted t=3.48 Gyr at R=1; 1.5e+11(t0=1.5): bound R=73 rt=12.8 M*=1e+11 Mch=8.2e+10; 1.0e+11(t0=0.5): disrupted t=2.70 Gyr at R=1; 5.0e+10(t0=1.5): bound R=78 rt=7.5 M*=3.4e+10 Mch=2.8e+10
+    snap1 t=2.00 beta=0.943 loc=0.957 logrc=0.01 gtot=1.291
+    snap2 t=4.00 beta=0.908 loc=0.893 logrc=0.36 gtot=1.202
+a_none       beta 0.991->0.888+-0.011 | loc5-20 1.041->0.849 | logrc -0.99->0.41 | gtot 1.373->1.313 (sim* 1.259) | Mch(<10) 2.2e+11->1.58e+11 | M*acc tot 7.78e+11 (fexM* 1.05e+12), <20kpc 1.2e+11 = 0.11 fexM*
+    3.0e+11(t0=2.3): bound R=106 rt=12.9 M*=1.7e+11 Mch=0; 2.5e+11(t0=0.8): disrupted t=4.93 Gyr at R=0; 2.0e+11(t0=0.6): bound R=58 rt=9.7 M*=1.1e+11 Mch=0; 1.5e+11(t0=1.5): bound R=105 rt=12.0 M*=9.8e+10 Mch=0; 1.0e+11(t0=0.5): disrupted t=2.23 Gyr at R=20; 5.0e+10(t0=1.5): disrupted t=4.89 Gyr at R=34
+    snap1 t=2.00 beta=0.973 loc=1.043 logrc=-0.44 gtot=1.382
+    snap2 t=4.00 beta=0.924 loc=0.982 logrc=0.07 gtot=1.331
+a_none_s11   beta 0.991->0.859+-0.014 | loc5-20 1.041->0.841 | logrc -0.99->0.51 | gtot 1.373->1.250 (sim* 1.166) | Mch(<10) 2.2e+11->1.53e+11 | M*acc tot 7.77e+11 (fexM* 1.05e+12), <20kpc 1.1e+11 = 0.10 fexM*
+    3.0e+11(t0=1.8): disrupted t=3.91 Gyr at R=2; 2.5e+11(t0=1.5): bound R=34 rt=7.3 M*=1.1e+11 Mch=0; 2.0e+11(t0=2.9): bound R=116 rt=12.5 M*=1.2e+11 Mch=0; 1.5e+11(t0=0.4): bound R=65 rt=13.1 M*=1e+11 Mch=0; 1.0e+11(t0=2.7): bound R=77 rt=9.4 M*=6.5e+10 Mch=0; 5.0e+10(t0=0.1): bound R=139 rt=7.4 M*=3.4e+10 Mch=0
+    snap1 t=2.00 beta=0.979 loc=0.954 logrc=-0.44 gtot=1.376
+    snap2 t=4.00 beta=0.888 loc=0.845 logrc=0.38 gtot=1.315
+b_nfw        beta 0.991->0.973+-0.036 | loc5-20 1.041->0.793 | logrc -0.99->0.20 | gtot 1.373->1.163 (sim* 1.085) | Mch(<10) 2.2e+11->2.6e+11 | M*acc tot 9.1e+11 (fexM* 1.05e+12), <20kpc 4.44e+10 = 0.04 fexM*
+    3.0e+11(t0=2.3): disrupted t=3.68 Gyr at R=33; 2.5e+11(t0=0.8): disrupted t=1.56 Gyr at R=75; 2.0e+11(t0=0.6): disrupted t=1.19 Gyr at R=48; 1.5e+11(t0=1.5): bound R=30 rt=3.8 M*=4.8e+10 Mch=1.5e+10; 1.0e+11(t0=0.5): disrupted t=4.17 Gyr at R=30; 5.0e+10(t0=1.5): disrupted t=1.54 Gyr at R=73
+    snap1 t=2.00 beta=0.895 loc=0.945 logrc=0.39 gtot=1.118
+    snap2 t=4.00 beta=0.946 loc=0.778 logrc=0.29 gtot=1.124
+b_nfw_s11    beta 0.991->1.044+-0.020 | loc5-20 1.041->0.924 | logrc -0.99->-3.00 | gtot 1.373->1.245 (sim* 1.291) | Mch(<10) 2.2e+11->3.44e+11 | M*acc tot 9.11e+11 (fexM* 1.05e+12), <20kpc 3.71e+11 = 0.35 fexM*
+    3.0e+11(t0=1.8): disrupted t=2.74 Gyr at R=7; 2.5e+11(t0=1.5): disrupted t=4.34 Gyr at R=1; 2.0e+11(t0=2.9): bound R=14 rt=4.3 M*=6.3e+10 Mch=2.3e+10; 1.5e+11(t0=0.4): disrupted t=5.01 Gyr at R=1; 1.0e+11(t0=2.7): bound R=105 rt=8.5 M*=6.2e+10 Mch=5.3e+10; 5.0e+10(t0=0.1): bound R=64 rt=2.3 M*=1.8e+10 Mch=3e+09
+    snap1 t=2.00 beta=0.886 loc=0.851 logrc=0.43 gtot=1.097
+    snap2 t=4.00 beta=1.064 loc=0.951 logrc=-3.00 gtot=1.276
+fex09_law    beta 0.992->0.867+-0.020 | loc5-20 1.043->0.784 | logrc -1.02->0.52 | gtot 1.373->1.229 (sim* 0.956) | Mch(<10) 2.2e+11->1.63e+11 | M*acc tot 1.08e+12 (fexM* 1.35e+12), <20kpc 9.27e+10 = 0.07 fexM*
+    3.0e+11(t0=2.3): disrupted t=4.22 Gyr at R=27; 3.0e+11(t0=0.8): disrupted t=2.86 Gyr at R=21; 2.5e+11(t0=0.6): disrupted t=2.70 Gyr at R=22; 2.0e+11(t0=1.5): disrupted t=4.69 Gyr at R=37; 1.5e+11(t0=0.5): disrupted t=1.08 Gyr at R=20; 1.0e+11(t0=1.5): disrupted t=4.32 Gyr at R=34; 5.0e+10(t0=1.1): disrupted t=3.05 Gyr at R=8
+    snap1 t=2.00 beta=0.947 loc=0.967 logrc=0.01 gtot=1.263
+    snap2 t=4.00 beta=0.871 loc=0.936 logrc=0.43 gtot=1.248
+m04_law      beta 0.992->0.878+-0.018 | loc5-20 1.066->0.990 | logrc -0.87->0.41 | gtot 1.475->1.360 (sim* 1.430) | Mch(<10) 1.76e+11->1.58e+11 | M*acc tot 8.64e+11 (fexM* 1.05e+12), <20kpc 2.74e+11 = 0.26 fexM*
+    3.0e+11(t0=2.3): disrupted t=4.93 Gyr at R=1; 2.5e+11(t0=0.8): disrupted t=1.49 Gyr at R=35; 2.0e+11(t0=0.6): disrupted t=2.97 Gyr at R=0; 1.5e+11(t0=1.5): bound R=67 rt=12.1 M*=9.8e+10 Mch=7.5e+10; 1.0e+11(t0=0.5): disrupted t=3.17 Gyr at R=1; 5.0e+10(t0=1.5): bound R=11 rt=2.9 M*=2.1e+10 Mch=5.8e+09
+    snap1 t=2.00 beta=0.933 loc=1.037 logrc=0.10 gtot=1.346
+    snap2 t=4.00 beta=0.891 loc=0.951 logrc=0.39 gtot=1.320
