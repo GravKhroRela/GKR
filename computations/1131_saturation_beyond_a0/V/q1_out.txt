@@ -1,0 +1,23 @@
+a0 = 3493.0 (km/s)^2/kpc ; U1(a0)/a0^2 = 2.166667 (13/6 = 2.166667)
+rho_sat = 13 a0^2/(24 pi G sig*^2) = 7.9528e+06 Msun/kpc^3 = 7.9528e-03 Msun/pc^3
+  y =        1: rotor polarisation p/a0 = 6 D = 0.97366596 ; field g/a0 = 1.103e+01
+  y =       10: rotor polarisation p/a0 = 6 D = 0.99972238 ; field g/a0 = 1.190e+02
+  y =      100: rotor polarisation p/a0 = 6 D = 0.99999722 ; field g/a0 = 1.199e+03
+  y =     1000: rotor polarisation p/a0 = 6 D = 0.99999997 ; field g/a0 = 1.200e+04
+  y =    10000: rotor polarisation p/a0 = 6 D = 0.99999990 ; field g/a0 = 1.200e+05
+  p/a0 = 0.9: U1'(p)/a0 = 4.7921e+00 ; asymptote 2/s = 6.3246e+00
+  p/a0 = 0.99: U1'(p)/a0 = 1.8810e+01 ; asymptote 2/s = 2.0000e+01
+  p/a0 = 0.999: U1'(p)/a0 = 6.2183e+01 ; asymptote 2/s = 6.3246e+01
+  p/a0 = 0.99999: U1'(p)/a0 = 6.3145e+02 ; asymptote 2/s = 6.3246e+02
+  gN/a0 =    0.1: g/a0 = 0.3800, q/a0 = 0.28004, U1'(q)/g = 1.000000
+  gN/a0 =    1.0: g/a0 = 1.6715, q/a0 = 0.67146, U1'(q)/g = 1.000000
+  gN/a0 =   10.0: g/a0 = 10.9734, q/a0 = 0.97344, U1'(q)/g = 1.000000
+  gN/a0 =  100.0: g/a0 = 100.9996, q/a0 = 0.99962, U1'(q)/g = 1.000000
+  q/a0 = 1.0: min over p_s in [0, min(q,a0)] of U1(p_s) -> p_s/a0 = 1.66e-09 (all free)
+  q/a0 = 1.5: min over p_s in [0, min(q,a0)] of U1(p_s) -> p_s/a0 = 1.66e-09 (all free)
+  q/a0 = 3.0: min over p_s in [0, min(q,a0)] of U1(p_s) -> p_s/a0 = 1.66e-09 (all free)
+  generator -g p + U1(p), g/a0 = 2.0: p_s/a0 = 0.71982 (< 1: finite support = g)
+  generator -g p + U1(p), g/a0 = 5.0: p_s/a0 = 0.90589 (< 1: finite support = g)
+  generator -g p + U1(p), g/a0 = 20.0: p_s/a0 = 0.99108 (< 1: finite support = g)
+  counter-polarisation (1e15): n_vac/rho_c ranges -0.607 .. 0.505 -> negative everywhere: False (forbidden by mu_vac, n_vac >= 0)
+  1e15: n_vac < 0 for r < 290.0 kpc (q = a0 at 475 kpc); enclosed vacuum mass at 50 kpc = -2.445e+12 Msun (charge there 4.475e+12)

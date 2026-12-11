@@ -1,0 +1,18 @@
+SPARC: 175 galaxies, 3391 points (Upsilon_d = 0.5, Upsilon_b = 0.7)
+  law (model) phantom field: max q_law/a0 = 0.9991 -> points with q_law >= a0: 0 (strictly < a0)
+  observed q = gobs - gbar >= 1.0 a0: 324 points = 9.55 %
+  observed q = gobs - gbar >= 0.9 a0: 382 points = 11.27 %
+  observed q = gobs - gbar >= 0.8 a0: 451 points = 13.30 %
+  q - 1 sigma >= a0: 237 (6.99 %);  q - 2 sigma >= a0: 173 (5.10 %)
+  galaxies with at least one point q >= a0: 36: ['ESO563-G021', 'F579-V1', 'IC4202', 'NGC0024', 'NGC0289', 'NGC0801', 'NGC1705', 'NGC2841', 'NGC2903', 'NGC2955', 'NGC2998', 'NGC3521', 'NGC3992', 'NGC4100', 'NGC4214', 'NGC5371', 'NGC5907', 'NGC5985', 'NGC6015', 'NGC6503', 'NGC6674', 'NGC6789', 'UGC02487', 'UGC02885', 'UGC02916', 'UGC02953', 'UGC03205', 'UGC03580', 'UGC05253', 'UGC05721', 'UGC06786', 'UGC06787', 'UGC08699', 'UGC09133', 'UGC11914', 'UGC12506']
+  max observed q/a0 = 155.08
+Coma M200=1.3e15 c=4.04: r_p = 37.7 kpc ; projected d = 188-1809 kpc (min/r_p = 5.0), 3D mean = 868-2336 (min/r_p = 23.0); outside: 11/11 (proj), 11/11 (3D)
+   reference r(q=a0) = 576 kpc ; projected inside it: 7/11, 3D: 0/11
+Coma M200=1.3e15 c=4.00: r_p = 37.4 kpc ; projected d = 188-1809 kpc (min/r_p = 5.0), 3D mean = 868-2336 (min/r_p = 23.2); outside: 11/11 (proj), 11/11 (3D)
+   reference r(q=a0) = 572 kpc ; projected inside it: 7/11, 3D: 0/11
+  gbar/a0 in [0,0.3): 2024 pts, q_obs>=a0:   0.3 %, median q_law/a0 = 0.237, median q_obs/a0 = 0.214, median sigma(gobs)/a0 = 0.029
+  gbar/a0 in [0.3,1):  639 pts, q_obs>=a0:  12.4 %, median q_law/a0 = 0.551, median q_obs/a0 = 0.516, median sigma(gobs)/a0 = 0.067
+  gbar/a0 in [1,3):  388 pts, q_obs>=a0:  33.2 %, median q_law/a0 = 0.762, median q_obs/a0 = 0.700, median sigma(gobs)/a0 = 0.130
+  gbar/a0 in [3,10):  242 pts, q_obs>=a0:  30.6 %, median q_law/a0 = 0.928, median q_obs/a0 = 0.556, median sigma(gobs)/a0 = 0.341
+  gbar/a0 in [10,1000000000.0):   96 pts, q_obs>=a0:  37.5 %, median q_law/a0 = 0.989, median q_obs/a0 = 0.238, median sigma(gobs)/a0 = 1.756
+  hit points with gbar < a0: 85 (2.51 %); with gbar < a0 and q - 2 sigma >= a0: 33 (0.97 %)

@@ -1,0 +1,17 @@
+rho_sat = 13 a0^2/(24 pi G sigma*^2) = 7.95e+06 Msun/kpc^3 (pen at coexistence = 4.5e+02 Msun/kpc^3 equivalent)
+=== Q2: polarisable regions, saturated cost vs v26 barrier ===
+M200=1e+13 (R200=444): q>=a0 out to 0 kpc; polarisable v26: 0.1-191 kpc; with saturation: 0.1-191 kpc
+M200=3e+13 (R200=641): q>=a0 out to 18 kpc; polarisable v26: none; with saturation: 0.1-15 kpc
+M200=1e+14 (R200=958): q>=a0 out to 72 kpc; polarisable v26: none; with saturation: 0.1-21 kpc
+M200=4e+14 (R200=1520): q>=a0 out to 238 kpc; polarisable v26: none; with saturation: 0.1-29 kpc
+M200=1e+15 (R200=2063): q>=a0 out to 479 kpc; polarisable v26: none; with saturation: 0.1-36 kpc
+M200=2e+15 (R200=2599): q>=a0 out to 790 kpc; polarisable v26: none; with saturation: 0.1-42 kpc
+M500=5.0e+12: v26 0.000-1.979 R500 ; saturation 0.000-1.979 R500
+M500=1.2e+13: v26 0.015-0.210 R500 ; saturation 0.000-0.210 R500
+M500=2.5e+13: v26 none ; saturation 0.000-0.035 R500
+
+=== Q3c: Coma (M200 = 1.3e15) central domain vs UDG distances ===
+Coma central polarised domain radius (saturation) r_p = 38 kpc; UDG projected distances 188-1809 kpc, mean 3D 868-2336 kpc
+  UDGs with projected d < r_p: 0/11; with d_mean < r_p: 0/11
+
+=== Q3a: SPARC -- the law's phantom field q solves V'(q) = g_b, hence q < a0 always (V' diverges at a0): 0 points affected ===

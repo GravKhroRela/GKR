@@ -1,0 +1,101 @@
+rho_sat = 7.9528e+06 Msun/kpc^3 ; pen(coex) = 445.5 Msun/kpc^3 equiv. (ratio 5.60e-05)
+spontaneous-birth density for q >= a0 (Delta_S < -a0^2/8piG): 9.7880e+06 = 1.231 rho_sat
+
+=== Q2: M200 list (DM14, z=0) ===
+M200=1.0e+13 c=6.60 R200=444 R500=298 rs=67 q0/a0=0.982 r(q=a0)=0.0
+   pen birth : S: [0.001, 188.9] kpc ([3.35e-06, 0.633] R500)
+              v26.2: [0.001, 188.9] kpc ([3.35e-06, 0.633] R500)
+   pen coex  : S: [0.001, 198.7] kpc ([3.35e-06, 0.666] R500)
+              v26.2: [0.001, 198.7] kpc ([3.35e-06, 0.666] R500)
+   pen return: S: [0.001, 205.1] kpc ([3.35e-06, 0.688] R500)
+              v26.2: [0.001, 205.1] kpc ([3.35e-06, 0.688] R500)
+   r_p (coex, rho_c = rho_sat + pen) = 11.61 kpc ; r_p (spontaneous birth) = 9.87 kpc ; charge in r_p = 8.689e+10 ; supported capacity a0 r_p^2/G = 1.095e+11 ; q(r_p)/a0 = 0.79
+M200=3.0e+13 c=5.91 R200=641 R500=428 rs=108 q0/a0=1.222 r(q=a0)=17.5
+   pen birth : S: [0.001, 15.26] kpc ([2.34e-06, 0.0357] R500)
+              v26.2: nowhere
+   pen coex  : S: [0.001, 15.26] kpc ([2.34e-06, 0.0357] R500)
+              v26.2: nowhere
+   pen return: S: [0.001, 15.26] kpc ([2.34e-06, 0.0357] R500)
+              v26.2: nowhere
+   r_p (coex, rho_c = rho_sat + pen) = 15.26 kpc ; r_p (spontaneous birth) = 12.89 kpc ; charge in r_p = 1.936e+11 ; supported capacity a0 r_p^2/G = 1.891e+11 ; q(r_p)/a0 = 1.02
+M200=1.0e+14 c=5.23 R200=957 R500=635 rs=183 q0/a0=1.557 r(q=a0)=70.9
+   pen birth : S: [0.001, 20.46] kpc ([1.58e-06, 0.0322] R500)
+              v26.2: nowhere
+   pen coex  : S: [0.001, 20.47] kpc ([1.58e-06, 0.0323] R500)
+              v26.2: nowhere
+   pen return: S: [0.001, 20.47] kpc ([1.58e-06, 0.0323] R500)
+              v26.2: nowhere
+   r_p (coex, rho_c = rho_sat + pen) = 20.47 kpc ; r_p (spontaneous birth) = 17.18 kpc ; charge in r_p = 4.597e+11 ; supported capacity a0 r_p^2/G = 3.403e+11 ; q(r_p)/a0 = 1.35
+M200=4.0e+14 c=4.55 R200=1520 R500=999 rs=334 q0/a0=2.069 r(q=a0)=235.6
+   pen birth : S: [0.001, 28.54] kpc ([1e-06, 0.0286] R500)
+              v26.2: nowhere
+   pen coex  : S: [0.001, 28.54] kpc ([1e-06, 0.0286] R500)
+              v26.2: nowhere
+   pen return: S: [0.001, 28.55] kpc ([1e-06, 0.0286] R500)
+              v26.2: nowhere
+   r_p (coex, rho_c = rho_sat + pen) = 28.55 kpc ; r_p (spontaneous birth) = 23.81 kpc ; charge in r_p = 1.228e+12 ; supported capacity a0 r_p^2/G = 6.619e+11 ; q(r_p)/a0 = 1.85
+M200=1.0e+15 c=4.15 R200=2063 R500=1348 rs=498 q0/a0=2.506 r(q=a0)=474.7
+   pen birth : S: [0.001, 35.47] kpc ([7.42e-07, 0.0263] R500)
+              v26.2: nowhere
+   pen coex  : S: [0.001, 35.47] kpc ([7.42e-07, 0.0263] R500)
+              v26.2: nowhere
+   pen return: S: [0.001, 35.47] kpc ([7.42e-07, 0.0263] R500)
+              v26.2: nowhere
+   r_p (coex, rho_c = rho_sat + pen) = 35.48 kpc ; r_p (spontaneous birth) = 29.49 kpc ; charge in r_p = 2.336e+12 ; supported capacity a0 r_p^2/G = 1.022e+12 ; q(r_p)/a0 = 2.29
+M200=1.3e+15 c=4.04 R200=2251 R500=1468 rs=558 q0/a0=2.648 r(q=a0)=575.5
+   pen birth : S: [0.001, 37.74] kpc ([6.81e-07, 0.0257] R500)
+              v26.2: nowhere
+   pen coex  : S: [0.001, 37.74] kpc ([6.81e-07, 0.0257] R500)
+              v26.2: nowhere
+   pen return: S: [0.001, 37.74] kpc ([6.81e-07, 0.0257] R500)
+              v26.2: nowhere
+   r_p (coex, rho_c = rho_sat + pen) = 37.75 kpc ; r_p (spontaneous birth) = 31.34 kpc ; charge in r_p = 2.807e+12 ; supported capacity a0 r_p^2/G = 1.157e+12 ; q(r_p)/a0 = 2.43
+M200=2.0e+15 c=3.87 R200=2599 R500=1690 rs=672 q0/a0=2.900 r(q=a0)=784.7
+   pen birth : S: [0.001, 41.77] kpc ([5.92e-07, 0.0247] R500)
+              v26.2: nowhere
+   pen coex  : S: [0.001, 41.77] kpc ([5.92e-07, 0.0247] R500)
+              v26.2: nowhere
+   pen return: S: [0.001, 41.77] kpc ([5.92e-07, 0.0247] R500)
+              v26.2: nowhere
+   r_p (coex, rho_c = rho_sat + pen) = 41.78 kpc ; r_p (spontaneous birth) = 34.64 kpc ; charge in r_p = 3.794e+12 ; supported capacity a0 r_p^2/G = 1.418e+12 ; q(r_p)/a0 = 2.68
+
+=== Q2: Coma with c = 4 (as in 1126) ===
+   M200=1.0e+15 c=4: r_p = 34.28 kpc, r(q=a0) = 461 kpc
+   M200=1.3e+15 c=4: r_p = 37.41 kpc, r(q=a0) = 572 kpc
+   M200=2.0e+15 c=4: r_p = 43.19 kpc, r(q=a0) = 800 kpc
+
+=== Q2 / Q3(b): group masses given as M500 (1124) ===
+M500=5.00e+12: M200=6.580e+12 c=6.89 R500=260 q0/a0=0.905 r(q=a0)=0.00 kpc
+   pen birth : S    : [0.0001, 396.4] kpc ([3.85e-07, 1.53] R500)
+              v26.2: [0.0001, 396.4] kpc ([3.85e-07, 1.53] R500)
+   pen coex  : S    : [0.0001, 518] kpc ([3.85e-07, 1.99] R500)
+              v26.2: [0.0001, 518] kpc ([3.85e-07, 1.99] R500)
+   pen return: S    : [0.0001, 689] kpc ([3.85e-07, 2.65] R500)
+              v26.2: [0.0001, 689] kpc ([3.85e-07, 2.65] R500)
+M500=1.20e+13: M200=1.600e+13 c=6.30 R500=348 q0/a0=1.078 r(q=a0)=4.77 kpc
+   pen birth : S    : [0.0001, 74.75] kpc ([2.87e-07, 0.215] R500)
+              v26.2: [4.77, 74.75] kpc ([0.0137, 0.215] R500)
+   pen coex  : S    : [0.0001, 74.94] kpc ([2.87e-07, 0.215] R500)
+              v26.2: [4.77, 74.94] kpc ([0.0137, 0.215] R500)
+   pen return: S    : [0.0001, 75.04] kpc ([2.87e-07, 0.216] R500)
+              v26.2: [4.77, 75.04] kpc ([0.0137, 0.216] R500)
+M500=2.50e+13: M200=3.373e+13 c=5.84 R500=444 q0/a0=1.251 r(q=a0)=20.68 kpc
+   pen birth : S    : [0.0001, 15.7] kpc ([2.25e-07, 0.0353] R500)
+              v26.2: nowhere
+   pen coex  : S    : [0.0001, 15.7] kpc ([2.25e-07, 0.0353] R500)
+              v26.2: nowhere
+   pen return: S    : [0.0001, 15.7] kpc ([2.25e-07, 0.0353] R500)
+              v26.2: nowhere
+
+=== threshold M500 for a polarisable zone with q < a0 ===
+   pen birth: v26.2 2.221e+13  S 2.221e+13  shift +0.00 %
+   pen coex: v26.2 2.221e+13  S 2.221e+13  shift +0.00 %
+   pen return: v26.2 2.221e+13  S 2.221e+13  shift +0.00 %
+
+=== central domain with K_u (lambda = 1/2 radius) vs local r_p ===
+   M200=1e+13: lambda(0)=1.000, r(lambda=1/2) = 127.44 kpc, E_min = -3.536e+16
+   M200=3e+13: lambda(0)=1.000, r(lambda=1/2) = 13.89 kpc, E_min = -3.354e+15
+   M200=1e+14: lambda(0)=1.000, r(lambda=1/2) = 19.00 kpc, E_min = -8.437e+15
+   M200=4e+14: lambda(0)=1.000, r(lambda=1/2) = 27.18 kpc, E_min = -2.355e+16
+   M200=1e+15: lambda(0)=1.000, r(lambda=1/2) = 34.16 kpc, E_min = -4.568e+16
+   M200=2e+15: lambda(0)=1.000, r(lambda=1/2) = 40.28 kpc, E_min = -7.499e+16
