@@ -7,3 +7,4 @@
 | 1142 | computations/1142_lensing_exhaustion_v26 | r_ex with Kravtsov 100-250 kpc; lensing parity needs 2x inventory; wall note analytically consistent |
 | 1143 | computations/1143_dsph_as_dust | dSphs as dust reproduce rho150 (7/7); Fornax needs SF heating |
 | 1144 | computations/1144_consistency_checks | SPARC, weak field, alpha, mass window, Affleck-Dine order |
+| verif_finale | computations/verif_finale_v26_2 | final independent checks of article v26.2 (equations, text) |
