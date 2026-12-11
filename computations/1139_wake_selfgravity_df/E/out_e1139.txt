@@ -1,0 +1,8 @@
+F=1.0: f_dep mean=0.550 median=0.552 16-84%=[0.519,0.605] merged/13 mean=4.6
+F=1.5: f_dep mean=0.652 median=0.655 16-84%=[0.627,0.665] merged/13 mean=8.3
+F=2.0: f_dep mean=0.687 median=0.685 16-84%=[0.665,0.705] merged/13 mean=10.2
+F=3.0: f_dep mean=0.723 median=0.723 16-84%=[0.722,0.724] merged/13 mean=13.0
+core stalling: f_dep=0.15: Mdep=1.58e+11 -> r_core ~ 8.4 kpc
+core stalling: f_dep=0.3: Mdep=3.15e+11 -> r_core ~ 12.0 kpc
+core stalling: f_dep=0.5: Mdep=5.25e+11 -> r_core ~ 15.5 kpc
+core stalling: f_dep=0.8: Mdep=8.40e+11 -> r_core ~ 19.8 kpc

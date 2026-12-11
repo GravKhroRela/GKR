@@ -1,0 +1,85 @@
+beta pure NFW charge (3-100): 1.0
+rc=  1.0  M_NFWch(<rc)=2.26e+09  beta=1.001
+rc=  2.0  M_NFWch(<rc)=9.02e+09  beta=1.009
+rc=  3.5  M_NFWch(<rc)=2.75e+10  beta=1.002
+rc=  5.0  M_NFWch(<rc)=5.59e+10  beta=0.968
+rc=  7.0  M_NFWch(<rc)=1.09e+11  beta=0.907
+rc= 10.0  M_NFWch(<rc)=2.21e+11  beta=0.811
+rc= 15.0  M_NFWch(<rc)=4.90e+11  beta=0.671
+rc= 20.0  M_NFWch(<rc)=8.59e+11  beta=0.558
+rc= 30.0  M_NFWch(<rc)=1.88e+12  beta=0.393
+rc for beta=0.50: 23.1 kpc, needs M_dep = 1.13e+12
+rc for beta=0.67: 15.0 kpc, M = 4.93e+11
+rc for beta=0.865: 8.3 kpc, M = 1.53e+11
+res_F4_5.npz     F= 4.0 fA f=0.530 Mdep=5.57e+11  beta_lin=0.734 [0.617,0.793]  rc= 16.0  beta_core=0.646
+res_F4_5.npz     F= 4.0 fB f=0.491 Mdep=5.16e+11  beta_lin=0.752 [0.643,0.806]  rc= 15.4  beta_core=0.661
+res_F4_5.npz     F= 5.0 fA f=0.552 Mdep=5.80e+11  beta_lin=0.725 [0.602,0.786]  rc= 16.3  beta_core=0.638
+res_F4_5.npz     F= 5.0 fB f=0.512 Mdep=5.38e+11  beta_lin=0.742 [0.629,0.799]  rc= 15.7  beta_core=0.653
+res_F4_5.npz     F= 7.0 fA f=0.582 Mdep=6.11e+11  beta_lin=0.711 [0.582,0.776]  rc= 16.8  beta_core=0.628
+res_F4_5.npz     F= 7.0 fB f=0.548 Mdep=5.76e+11  beta_lin=0.726 [0.604,0.787]  rc= 16.3  beta_core=0.640
+res_dt2.npz      F= 1.0 fA f=0.167 Mdep=1.75e+11  beta_lin=0.896 [0.859,0.914]  rc=  8.9  beta_core=0.846
+res_dt2.npz      F= 1.0 fB f=0.142 Mdep=1.49e+11  beta_lin=0.907 [0.875,0.923]  rc=  8.2  beta_core=0.868
+res_dt2.npz      F= 1.5 fA f=0.321 Mdep=3.37e+11  beta_lin=0.827 [0.756,0.863]  rc= 12.4  beta_core=0.741
+res_dt2.npz      F= 1.5 fB f=0.288 Mdep=3.02e+11  beta_lin=0.842 [0.778,0.874]  rc= 11.7  beta_core=0.760
+res_dt2.npz      F= 2.0 fA f=0.407 Mdep=4.27e+11  beta_lin=0.789 [0.699,0.834]  rc= 14.0  beta_core=0.697
+res_dt2.npz      F= 2.0 fB f=0.365 Mdep=3.84e+11  beta_lin=0.808 [0.726,0.848]  rc= 13.2  beta_core=0.717
+res_dt2.npz      F= 3.0 fA f=0.492 Mdep=5.16e+11  beta_lin=0.752 [0.642,0.806]  rc= 15.4  beta_core=0.661
+res_dt2.npz      F= 3.0 fB f=0.451 Mdep=4.74e+11  beta_lin=0.770 [0.669,0.820]  rc= 14.7  beta_core=0.678
+res_lnL2.npz     F= 1.0 fA f=0.158 Mdep=1.66e+11  beta_lin=0.900 [0.864,0.917]  rc=  8.7  beta_core=0.853
+res_lnL2.npz     F= 1.0 fB f=0.145 Mdep=1.53e+11  beta_lin=0.905 [0.873,0.922]  rc=  8.3  beta_core=0.865
+res_lnL2.npz     F= 1.5 fA f=0.299 Mdep=3.13e+11  beta_lin=0.837 [0.771,0.870]  rc= 11.9  beta_core=0.753
+res_lnL2.npz     F= 1.5 fB f=0.277 Mdep=2.90e+11  beta_lin=0.847 [0.786,0.878]  rc= 11.5  beta_core=0.767
+res_lnL2.npz     F= 2.0 fA f=0.388 Mdep=4.07e+11  beta_lin=0.798 [0.711,0.841]  rc= 13.7  beta_core=0.706
+res_lnL2.npz     F= 2.0 fB f=0.361 Mdep=3.79e+11  beta_lin=0.809 [0.729,0.850]  rc= 13.2  beta_core=0.719
+res_lnL2.npz     F= 3.0 fA f=0.450 Mdep=4.72e+11  beta_lin=0.770 [0.670,0.820]  rc= 14.7  beta_core=0.678
+res_lnL2.npz     F= 3.0 fB f=0.428 Mdep=4.49e+11  beta_lin=0.780 [0.685,0.827]  rc= 14.3  beta_core=0.688
+res_lnL3.npz     F= 1.0 fA f=0.299 Mdep=3.13e+11  beta_lin=0.837 [0.771,0.870]  rc= 11.9  beta_core=0.753
+res_lnL3.npz     F= 1.0 fB f=0.277 Mdep=2.90e+11  beta_lin=0.847 [0.786,0.878]  rc= 11.5  beta_core=0.767
+res_lnL3.npz     F= 1.5 fA f=0.395 Mdep=4.15e+11  beta_lin=0.794 [0.706,0.838]  rc= 13.8  beta_core=0.703
+res_lnL3.npz     F= 1.5 fB f=0.376 Mdep=3.94e+11  beta_lin=0.803 [0.720,0.845]  rc= 13.4  beta_core=0.712
+res_lnL3.npz     F= 2.0 fA f=0.450 Mdep=4.72e+11  beta_lin=0.770 [0.670,0.820]  rc= 14.7  beta_core=0.678
+res_lnL3.npz     F= 2.0 fB f=0.428 Mdep=4.49e+11  beta_lin=0.780 [0.685,0.827]  rc= 14.3  beta_core=0.688
+res_lnL3.npz     F= 3.0 fA f=0.521 Mdep=5.47e+11  beta_lin=0.738 [0.623,0.796]  rc= 15.9  beta_core=0.650
+res_lnL3.npz     F= 3.0 fB f=0.500 Mdep=5.24e+11  beta_lin=0.748 [0.637,0.803]  rc= 15.5  beta_core=0.658
+res_nocharge.npz F= 1.0 fA f=0.044 Mdep=4.66e+10  beta_lin=0.950 [0.940,0.955]  rc=  4.6  beta_core=0.980
+res_nocharge.npz F= 1.0 fB f=0.043 Mdep=4.51e+10  beta_lin=0.951 [0.941,0.956]  rc=  4.5  beta_core=0.982
+res_nocharge.npz F= 1.5 fA f=0.127 Mdep=1.33e+11  beta_lin=0.914 [0.885,0.928]  rc=  7.8  beta_core=0.883
+res_nocharge.npz F= 1.5 fB f=0.116 Mdep=1.22e+11  beta_lin=0.918 [0.893,0.931]  rc=  7.4  beta_core=0.894
+res_nocharge.npz F= 2.0 fA f=0.205 Mdep=2.15e+11  beta_lin=0.879 [0.834,0.902]  rc=  9.9  beta_core=0.816
+res_nocharge.npz F= 2.0 fB f=0.188 Mdep=1.98e+11  beta_lin=0.886 [0.844,0.907]  rc=  9.5  beta_core=0.828
+res_nocharge.npz F= 3.0 fA f=0.347 Mdep=3.65e+11  beta_lin=0.816 [0.738,0.854]  rc= 12.9  beta_core=0.726
+res_nocharge.npz F= 3.0 fB f=0.320 Mdep=3.36e+11  beta_lin=0.828 [0.757,0.863]  rc= 12.4  beta_core=0.741
+res_ref.npz      F= 0.0 fA f=0.000 Mdep=0.00e+00  beta_lin=0.970 [0.970,0.970]  rc=  0.0  beta_core=1.000
+res_ref.npz      F= 0.0 fB f=0.000 Mdep=0.00e+00  beta_lin=0.970 [0.970,0.970]  rc=  0.0  beta_core=1.000
+res_ref.npz      F= 1.0 fA f=0.167 Mdep=1.75e+11  beta_lin=0.896 [0.859,0.914]  rc=  8.9  beta_core=0.846
+res_ref.npz      F= 1.0 fB f=0.142 Mdep=1.49e+11  beta_lin=0.907 [0.875,0.923]  rc=  8.2  beta_core=0.868
+res_ref.npz      F= 1.5 fA f=0.321 Mdep=3.37e+11  beta_lin=0.827 [0.756,0.863]  rc= 12.4  beta_core=0.741
+res_ref.npz      F= 1.5 fB f=0.288 Mdep=3.02e+11  beta_lin=0.842 [0.778,0.874]  rc= 11.7  beta_core=0.760
+res_ref.npz      F= 2.0 fA f=0.407 Mdep=4.27e+11  beta_lin=0.789 [0.699,0.834]  rc= 14.0  beta_core=0.697
+res_ref.npz      F= 2.0 fB f=0.365 Mdep=3.84e+11  beta_lin=0.808 [0.726,0.848]  rc= 13.2  beta_core=0.717
+res_ref.npz      F= 3.0 fA f=0.491 Mdep=5.16e+11  beta_lin=0.752 [0.642,0.806]  rc= 15.4  beta_core=0.661
+res_ref.npz      F= 3.0 fB f=0.451 Mdep=4.73e+11  beta_lin=0.770 [0.669,0.820]  rc= 14.7  beta_core=0.678
+res_seed2.npz    F= 1.0 fA f=0.172 Mdep=1.81e+11  beta_lin=0.894 [0.855,0.913]  rc=  9.0  beta_core=0.842
+res_seed2.npz    F= 1.0 fB f=0.140 Mdep=1.47e+11  beta_lin=0.908 [0.876,0.923]  rc=  8.2  beta_core=0.870
+res_seed2.npz    F= 1.5 fA f=0.313 Mdep=3.28e+11  beta_lin=0.831 [0.762,0.866]  rc= 12.2  beta_core=0.745
+res_seed2.npz    F= 1.5 fB f=0.277 Mdep=2.91e+11  beta_lin=0.847 [0.785,0.878]  rc= 11.5  beta_core=0.766
+res_seed2.npz    F= 2.0 fA f=0.401 Mdep=4.21e+11  beta_lin=0.792 [0.702,0.836]  rc= 13.9  beta_core=0.700
+res_seed2.npz    F= 2.0 fB f=0.364 Mdep=3.83e+11  beta_lin=0.808 [0.727,0.849]  rc= 13.2  beta_core=0.718
+res_seed2.npz    F= 3.0 fA f=0.497 Mdep=5.22e+11  beta_lin=0.749 [0.639,0.804]  rc= 15.5  beta_core=0.659
+res_seed2.npz    F= 3.0 fB f=0.454 Mdep=4.77e+11  beta_lin=0.768 [0.667,0.819]  rc= 14.8  beta_core=0.676
+res_tin3.npz     F= 1.0 fA f=0.088 Mdep=9.25e+10  beta_lin=0.931 [0.911,0.941]  rc=  6.4  beta_core=0.925
+res_tin3.npz     F= 1.0 fB f=0.080 Mdep=8.39e+10  beta_lin=0.934 [0.917,0.943]  rc=  6.1  beta_core=0.935
+res_tin3.npz     F= 1.5 fA f=0.202 Mdep=2.12e+11  beta_lin=0.880 [0.835,0.903]  rc=  9.8  beta_core=0.818
+res_tin3.npz     F= 1.5 fB f=0.178 Mdep=1.87e+11  beta_lin=0.891 [0.851,0.911]  rc=  9.2  beta_core=0.836
+res_tin3.npz     F= 2.0 fA f=0.313 Mdep=3.29e+11  beta_lin=0.831 [0.761,0.866]  rc= 12.2  beta_core=0.745
+res_tin3.npz     F= 2.0 fB f=0.283 Mdep=2.97e+11  beta_lin=0.844 [0.781,0.876]  rc= 11.6  beta_core=0.762
+res_tin3.npz     F= 3.0 fA f=0.439 Mdep=4.61e+11  beta_lin=0.775 [0.677,0.824]  rc= 14.5  beta_core=0.683
+res_tin3.npz     F= 3.0 fB f=0.399 Mdep=4.19e+11  beta_lin=0.793 [0.704,0.837]  rc= 13.8  beta_core=0.701
+res_vt03.npz     F= 1.0 fA f=0.235 Mdep=2.46e+11  beta_lin=0.866 [0.814,0.892]  rc= 10.6  beta_core=0.794
+res_vt03.npz     F= 1.0 fB f=0.178 Mdep=1.87e+11  beta_lin=0.891 [0.851,0.911]  rc=  9.2  beta_core=0.837
+res_vt03.npz     F= 1.5 fA f=0.392 Mdep=4.11e+11  beta_lin=0.796 [0.709,0.839]  rc= 13.7  beta_core=0.704
+res_vt03.npz     F= 1.5 fB f=0.303 Mdep=3.18e+11  beta_lin=0.835 [0.768,0.869]  rc= 12.0  beta_core=0.751
+res_vt03.npz     F= 2.0 fA f=0.448 Mdep=4.70e+11  beta_lin=0.771 [0.672,0.821]  rc= 14.7  beta_core=0.679
+res_vt03.npz     F= 2.0 fB f=0.352 Mdep=3.69e+11  beta_lin=0.814 [0.735,0.853]  rc= 13.0  beta_core=0.724
+res_vt03.npz     F= 3.0 fA f=0.525 Mdep=5.51e+11  beta_lin=0.737 [0.620,0.795]  rc= 15.9  beta_core=0.648
+res_vt03.npz     F= 3.0 fB f=0.423 Mdep=4.44e+11  beta_lin=0.782 [0.688,0.829]  rc= 14.3  beta_core=0.690
