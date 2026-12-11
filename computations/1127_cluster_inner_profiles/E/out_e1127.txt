@@ -1,0 +1,62 @@
+z=0.25, h=0.7, Dutton-Maccio c200 at z=0.25
+=== contraction: none ===
+M200=4.0e+14 (R200=1398, c=4.28) M*=7.0e+11 Re=20: gamma_tot=1.432 beta_charge(local mean 5-20 kpc)=1.064 (fit 1.062); M*/M(<10kpc)=0.47
+M200=4.0e+14 (R200=1398, c=4.28) M*=7.0e+11 Re=40: gamma_tot=1.248 beta_charge(local mean 5-20 kpc)=1.064 (fit 1.062); M*/M(<10kpc)=0.28
+M200=4.0e+14 (R200=1398, c=4.28) M*=1.5e+12 Re=20: gamma_tot=1.647 beta_charge(local mean 5-20 kpc)=1.064 (fit 1.062); M*/M(<10kpc)=0.66
+M200=4.0e+14 (R200=1398, c=4.28) M*=1.5e+12 Re=40: gamma_tot=1.374 beta_charge(local mean 5-20 kpc)=1.064 (fit 1.062); M*/M(<10kpc)=0.45
+M200=4.0e+14 (R200=1398, c=4.28) M*=3.0e+12 Re=20: gamma_tot=1.876 beta_charge(local mean 5-20 kpc)=1.064 (fit 1.062); M*/M(<10kpc)=0.79
+M200=4.0e+14 (R200=1398, c=4.28) M*=3.0e+12 Re=40: gamma_tot=1.528 beta_charge(local mean 5-20 kpc)=1.064 (fit 1.062); M*/M(<10kpc)=0.62
+M200=1.0e+15 (R200=1897, c=3.93) M*=7.0e+11 Re=20: gamma_tot=1.317 beta_charge(local mean 5-20 kpc)=1.043 (fit 1.042); M*/M(<10kpc)=0.42
+M200=1.0e+15 (R200=1897, c=3.93) M*=7.0e+11 Re=40: gamma_tot=1.202 beta_charge(local mean 5-20 kpc)=1.043 (fit 1.042); M*/M(<10kpc)=0.24
+M200=1.0e+15 (R200=1897, c=3.93) M*=1.5e+12 Re=20: gamma_tot=1.496 beta_charge(local mean 5-20 kpc)=1.043 (fit 1.042); M*/M(<10kpc)=0.61
+M200=1.0e+15 (R200=1897, c=3.93) M*=1.5e+12 Re=40: gamma_tot=1.308 beta_charge(local mean 5-20 kpc)=1.043 (fit 1.042); M*/M(<10kpc)=0.40
+M200=1.0e+15 (R200=1897, c=3.93) M*=3.0e+12 Re=20: gamma_tot=1.716 beta_charge(local mean 5-20 kpc)=1.043 (fit 1.042); M*/M(<10kpc)=0.75
+M200=1.0e+15 (R200=1897, c=3.93) M*=3.0e+12 Re=40: gamma_tot=1.455 beta_charge(local mean 5-20 kpc)=1.043 (fit 1.042); M*/M(<10kpc)=0.57
+M200=2.0e+15 (R200=2390, c=3.68) M*=7.0e+11 Re=20: gamma_tot=1.241 beta_charge(local mean 5-20 kpc)=1.033 (fit 1.032); M*/M(<10kpc)=0.38
+M200=2.0e+15 (R200=2390, c=3.68) M*=7.0e+11 Re=40: gamma_tot=1.167 beta_charge(local mean 5-20 kpc)=1.033 (fit 1.032); M*/M(<10kpc)=0.21
+M200=2.0e+15 (R200=2390, c=3.68) M*=1.5e+12 Re=20: gamma_tot=1.381 beta_charge(local mean 5-20 kpc)=1.033 (fit 1.032); M*/M(<10kpc)=0.57
+M200=2.0e+15 (R200=2390, c=3.68) M*=1.5e+12 Re=40: gamma_tot=1.254 beta_charge(local mean 5-20 kpc)=1.033 (fit 1.032); M*/M(<10kpc)=0.36
+M200=2.0e+15 (R200=2390, c=3.68) M*=3.0e+12 Re=20: gamma_tot=1.571 beta_charge(local mean 5-20 kpc)=1.033 (fit 1.032); M*/M(<10kpc)=0.72
+M200=2.0e+15 (R200=2390, c=3.68) M*=3.0e+12 Re=40: gamma_tot=1.383 beta_charge(local mean 5-20 kpc)=1.033 (fit 1.032); M*/M(<10kpc)=0.53
+  range gamma_tot 1.167-1.876 (mean 1.422); beta_charge 1.033-1.064 (mean 1.047)
+=== contraction: gnedin ===
+M200=4.0e+14 (R200=1398, c=4.28) M*=7.0e+11 Re=20: gamma_tot=1.618 beta_charge(local mean 5-20 kpc)=1.361 (fit 1.363); M*/M(<10kpc)=0.42
+M200=4.0e+14 (R200=1398, c=4.28) M*=7.0e+11 Re=40: gamma_tot=1.390 beta_charge(local mean 5-20 kpc)=1.246 (fit 1.248); M*/M(<10kpc)=0.27
+M200=4.0e+14 (R200=1398, c=4.28) M*=1.5e+12 Re=20: gamma_tot=1.832 beta_charge(local mean 5-20 kpc)=1.487 (fit 1.491); M*/M(<10kpc)=0.54
+M200=4.0e+14 (R200=1398, c=4.28) M*=1.5e+12 Re=40: gamma_tot=1.546 beta_charge(local mean 5-20 kpc)=1.343 (fit 1.346); M*/M(<10kpc)=0.39
+M200=4.0e+14 (R200=1398, c=4.28) M*=3.0e+12 Re=20: gamma_tot=2.013 beta_charge(local mean 5-20 kpc)=1.597 (fit 1.603); M*/M(<10kpc)=0.62
+M200=4.0e+14 (R200=1398, c=4.28) M*=3.0e+12 Re=40: gamma_tot=1.688 beta_charge(local mean 5-20 kpc)=1.435 (fit 1.439); M*/M(<10kpc)=0.49
+M200=1.0e+15 (R200=1897, c=3.93) M*=7.0e+11 Re=20: gamma_tot=1.473 beta_charge(local mean 5-20 kpc)=1.300 (fit 1.302); M*/M(<10kpc)=0.39
+M200=1.0e+15 (R200=1897, c=3.93) M*=7.0e+11 Re=40: gamma_tot=1.316 beta_charge(local mean 5-20 kpc)=1.201 (fit 1.203); M*/M(<10kpc)=0.24
+M200=1.0e+15 (R200=1897, c=3.93) M*=1.5e+12 Re=20: gamma_tot=1.690 beta_charge(local mean 5-20 kpc)=1.426 (fit 1.430); M*/M(<10kpc)=0.52
+M200=1.0e+15 (R200=1897, c=3.93) M*=1.5e+12 Re=40: gamma_tot=1.473 beta_charge(local mean 5-20 kpc)=1.296 (fit 1.299); M*/M(<10kpc)=0.36
+M200=1.0e+15 (R200=1897, c=3.93) M*=3.0e+12 Re=20: gamma_tot=1.904 beta_charge(local mean 5-20 kpc)=1.542 (fit 1.548); M*/M(<10kpc)=0.61
+M200=1.0e+15 (R200=1897, c=3.93) M*=3.0e+12 Re=40: gamma_tot=1.639 beta_charge(local mean 5-20 kpc)=1.391 (fit 1.395); M*/M(<10kpc)=0.46
+M200=2.0e+15 (R200=2390, c=3.68) M*=7.0e+11 Re=20: gamma_tot=1.361 beta_charge(local mean 5-20 kpc)=1.259 (fit 1.259); M*/M(<10kpc)=0.37
+M200=2.0e+15 (R200=2390, c=3.68) M*=7.0e+11 Re=40: gamma_tot=1.256 beta_charge(local mean 5-20 kpc)=1.172 (fit 1.173); M*/M(<10kpc)=0.22
+M200=2.0e+15 (R200=2390, c=3.68) M*=1.5e+12 Re=20: gamma_tot=1.556 beta_charge(local mean 5-20 kpc)=1.381 (fit 1.385); M*/M(<10kpc)=0.50
+M200=2.0e+15 (R200=2390, c=3.68) M*=1.5e+12 Re=40: gamma_tot=1.397 beta_charge(local mean 5-20 kpc)=1.263 (fit 1.266); M*/M(<10kpc)=0.34
+M200=2.0e+15 (R200=2390, c=3.68) M*=3.0e+12 Re=20: gamma_tot=1.771 beta_charge(local mean 5-20 kpc)=1.500 (fit 1.506); M*/M(<10kpc)=0.60
+M200=2.0e+15 (R200=2390, c=3.68) M*=3.0e+12 Re=40: gamma_tot=1.565 beta_charge(local mean 5-20 kpc)=1.359 (fit 1.363); M*/M(<10kpc)=0.45
+  range gamma_tot 1.256-2.013 (mean 1.583); beta_charge 1.172-1.597 (mean 1.364)
+=== contraction: blumenthal ===
+M200=4.0e+14 (R200=1398, c=4.28) M*=7.0e+11 Re=20: gamma_tot=1.693 beta_charge(local mean 5-20 kpc)=1.487 (fit 1.495); M*/M(<10kpc)=0.35
+M200=4.0e+14 (R200=1398, c=4.28) M*=7.0e+11 Re=40: gamma_tot=1.432 beta_charge(local mean 5-20 kpc)=1.291 (fit 1.294); M*/M(<10kpc)=0.24
+M200=4.0e+14 (R200=1398, c=4.28) M*=1.5e+12 Re=20: gamma_tot=1.871 beta_charge(local mean 5-20 kpc)=1.584 (fit 1.592); M*/M(<10kpc)=0.45
+M200=4.0e+14 (R200=1398, c=4.28) M*=1.5e+12 Re=40: gamma_tot=1.568 beta_charge(local mean 5-20 kpc)=1.367 (fit 1.369); M*/M(<10kpc)=0.34
+M200=4.0e+14 (R200=1398, c=4.28) M*=3.0e+12 Re=20: gamma_tot=2.018 beta_charge(local mean 5-20 kpc)=1.659 (fit 1.665); M*/M(<10kpc)=0.54
+M200=4.0e+14 (R200=1398, c=4.28) M*=3.0e+12 Re=40: gamma_tot=1.684 beta_charge(local mean 5-20 kpc)=1.428 (fit 1.430); M*/M(<10kpc)=0.43
+M200=1.0e+15 (R200=1897, c=3.93) M*=7.0e+11 Re=20: gamma_tot=1.584 beta_charge(local mean 5-20 kpc)=1.442 (fit 1.451); M*/M(<10kpc)=0.32
+M200=1.0e+15 (R200=1897, c=3.93) M*=7.0e+11 Re=40: gamma_tot=1.382 beta_charge(local mean 5-20 kpc)=1.254 (fit 1.257); M*/M(<10kpc)=0.21
+M200=1.0e+15 (R200=1897, c=3.93) M*=1.5e+12 Re=20: gamma_tot=1.780 beta_charge(local mean 5-20 kpc)=1.543 (fit 1.551); M*/M(<10kpc)=0.42
+M200=1.0e+15 (R200=1897, c=3.93) M*=1.5e+12 Re=40: gamma_tot=1.531 beta_charge(local mean 5-20 kpc)=1.331 (fit 1.333); M*/M(<10kpc)=0.31
+M200=1.0e+15 (R200=1897, c=3.93) M*=3.0e+12 Re=20: gamma_tot=1.957 beta_charge(local mean 5-20 kpc)=1.621 (fit 1.629); M*/M(<10kpc)=0.51
+M200=1.0e+15 (R200=1897, c=3.93) M*=3.0e+12 Re=40: gamma_tot=1.673 beta_charge(local mean 5-20 kpc)=1.394 (fit 1.396); M*/M(<10kpc)=0.40
+M200=2.0e+15 (R200=2390, c=3.68) M*=7.0e+11 Re=20: gamma_tot=1.482 beta_charge(local mean 5-20 kpc)=1.411 (fit 1.420); M*/M(<10kpc)=0.30
+M200=2.0e+15 (R200=2390, c=3.68) M*=7.0e+11 Re=40: gamma_tot=1.329 beta_charge(local mean 5-20 kpc)=1.229 (fit 1.232); M*/M(<10kpc)=0.19
+M200=2.0e+15 (R200=2390, c=3.68) M*=1.5e+12 Re=20: gamma_tot=1.676 beta_charge(local mean 5-20 kpc)=1.515 (fit 1.524); M*/M(<10kpc)=0.40
+M200=2.0e+15 (R200=2390, c=3.68) M*=1.5e+12 Re=40: gamma_tot=1.478 beta_charge(local mean 5-20 kpc)=1.307 (fit 1.310); M*/M(<10kpc)=0.29
+M200=2.0e+15 (R200=2390, c=3.68) M*=3.0e+12 Re=20: gamma_tot=1.866 beta_charge(local mean 5-20 kpc)=1.596 (fit 1.604); M*/M(<10kpc)=0.49
+M200=2.0e+15 (R200=2390, c=3.68) M*=3.0e+12 Re=40: gamma_tot=1.632 beta_charge(local mean 5-20 kpc)=1.372 (fit 1.375); M*/M(<10kpc)=0.38
+  range gamma_tot 1.329-2.018 (mean 1.646); beta_charge 1.229-1.659 (mean 1.435)
+Verdict on variant (ii): C1 |<gamma>-1.16| = 0.423 -> NON; C2 |<beta>-0.50| = 0.864 -> NON
