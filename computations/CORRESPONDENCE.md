@@ -4,3 +4,6 @@
 | 1139 | computations/1139_wake_selfgravity_df | stronger DF (F<=2) does not reach beta=0.5 |
 | 1140 | computations/1140_relaxed_vacuum_constraint | relaxing n_vac>=0 helps bars but restores EFE: closed |
 | 1141 | computations/1141_early_bars_jwst | early bars: no obstacle, no distinctive prediction |
+| 1142 | computations/1142_lensing_exhaustion_v26 | r_ex with Kravtsov 100-250 kpc; lensing parity needs 2x inventory; wall note analytically consistent |
+| 1143 | computations/1143_dsph_as_dust | dSphs as dust reproduce rho150 (7/7); Fornax needs SF heating |
+| 1144 | computations/1144_consistency_checks | SPARC, weak field, alpha, mass window, Affleck-Dine order |

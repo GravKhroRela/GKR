@@ -1,0 +1,18 @@
+x1 wall   12.55 rhobar: covered 175/175  []
+x1 wall   25.10 rhobar: covered 175/175  []
+x1 wall   50.00 rhobar: covered 175/175  []
+x1 wall  100.00 rhobar: covered 175/175  []
+x1 wall  200.00 rhobar: covered 175/175  []
+x1 wall  500.00 rhobar: covered 174/175  ['UGC00128']
+x1 wall 1000.00 rhobar: covered 173/175  ['UGC00128', 'UGC01230']
+x1 wall 2000.00 rhobar: covered 169/175  ['NGC0289', 'NGC3198', 'UGC00128', 'UGC01230', 'UGC05005', 'UGC05750']
+x1 charge inside R200: 175/175
+x2 wall   12.55 rhobar: covered 175/175  []
+x2 wall   25.10 rhobar: covered 175/175  []
+x2 wall   50.00 rhobar: covered 175/175  []
+x2 wall  100.00 rhobar: covered 175/175  []
+x2 wall  200.00 rhobar: covered 175/175  []
+x2 wall  500.00 rhobar: covered 175/175  []
+x2 wall 1000.00 rhobar: covered 175/175  []
+x2 wall 2000.00 rhobar: covered 175/175  []
+x2 charge inside R200: 175/175

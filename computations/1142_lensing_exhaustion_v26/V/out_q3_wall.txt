@@ -1,0 +1,26 @@
+== 0. calU_1 conventions
+p=5.0: U1'-p=0.00716486  V'(article)=0.00716486 | qV''-V'=0.00717254  note: 0.00717257  | U1(core)/U1(note)=1.000000
+p=50.0: U1'-p=0.723494  V'(article)=0.723494 | qV''-V'=0.731379  note: 0.731364  | U1(core)/U1(note)=1.000000
+p=500.0: U1'-p=80.3039  V'(article)=80.3039 | qV''-V'=90.2591  note: 90.2359  | U1(core)/U1(note)=1.000000
+p=3000.0: U1'-p=9970.82  V'(article)=9970.82 | qV''-V'=48607.5  note: 48592.7  | U1(core)/U1(note)=1.000005
+law_q(g) vs root of U1'(q)-q=g: [(1.0, 58.72718396923189, 58.727270451613535), (30.0, 312.57298151732346, 312.5734563263349), (300.0, 914.804433242681, 914.8059279741112)]
+
+== 1. cancellation: d(A eps)/dM at fixed N, R, and A eps - sM on the saturated branch
+q=19.115 d=q-g0 n=2.867 (= (1-zeta) q = 2.867) q_s=2.0: dAeps/dM = 61504, s = 61504, ratio 1.00000000
+A eps - sM = 4.05868058e+16 ; note's formula = 4.05868058e+16
+unsaturated example d=0.287<q_s: dAeps/dM=8817 = L_s d = 8817; net pull per unit mass -s+W' = -5.269e+04 (km/s)^2 (= -0.857 s)
+
+== 2. thin-wall balance and K_R: E(R) = int_r0^R 4 pi r^2 H dr + D N^2/(2A) - s q_s A/(2 g0) + T0 A, H=(B+U1(GM/r^2))/g0
+R=200.0: dE/dR*g0/(4 pi R) = -1.0428e+06 ; R H_d - s q_s - L q^2 = -1.04279e+06
+R=300.0: dE/dR*g0/(4 pi R) = 79524 ; R H_d - s q_s - L q^2 = 79524.3
+M=4.0e+11: R_eq=284.05  E''*g0/(4 pi R) = 5520.82  note K_R = 5520.27
+
+== 3. shape modes K_j: brute-force second variation of an axisymmetric P_j deformation
+j=1: numeric 2 g0 c/(R int Y^2) = 8320.89 ; note K_j = 8318.75
+j=2: numeric 2 g0 c/(R int Y^2) = 23521.3 ; note K_j = 23519
+j=3: numeric 2 g0 c/(R int Y^2) = 46317.6 ; note K_j = 46319.4
+j=6: numeric 2 g0 c/(R int Y^2) = 160255 ; note K_j = 160321
+
+== 4. width of the oriented-square profile: u=(1-t/sqrt(1+t^2))/2, t=(r-R)/w
+t(u=0.9)=-1.333333, t(u=0.1)=1.333333, width/w=2.666667 (8/3=2.666667)
+residual of the square on the profile (w = ell sqrt(1+qs^2/q^2)): 4.440892098500626e-16

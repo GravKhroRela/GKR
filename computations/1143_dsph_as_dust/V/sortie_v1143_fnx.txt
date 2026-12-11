@@ -1,0 +1,5 @@
+coreNFW n=1.0 beta=0.0: glob=16.95 <3Rh=16.32 @Rh=16.11 obs=12.1
+coreNFW n=1.0 beta=0.5: glob=16.96 <3Rh=16.71 @Rh=15.71 obs=12.1
+coreNFW n=0.5 beta=0.0: glob=17.99 <3Rh=17.51 @Rh=17.24 obs=12.1
+coreNFW n=0.5 beta=0.5: glob=17.99 <3Rh=17.87 @Rh=16.61 obs=12.1
+cusp NFW reproducing sigma_obs: M200=1.367e+09 (Read pre-infall 2.19e+10); rho150=1.57e8 slope=-1.19

@@ -1,0 +1,18 @@
+Q1: r_ex (kpc) and wall radius
+Mb=3e+09:  x1: M200=1.35e+11 R_wall=236 r_ex=107 Mc_dom=1.64e+11  x2: M200=2.69e+11 R_wall=300 r_ex=215 Mc_dom=3.33e+11
+Mb=1e+10:  x1: M200=2.27e+11 R_wall=283 r_ex=101 Mc_dom=2.79e+11  x2: M200=4.53e+11 R_wall=360 r_ex=202 Mc_dom=5.67e+11
+Mb=3e+10:  x1: M200=5.21e+11 R_wall=378 r_ex=137 Mc_dom=6.53e+11  x2: M200=1.04e+12 R_wall=482 r_ex=274 Mc_dom=1.33e+12
+Mb=6e+10:  x1: M200=9.52e+11 R_wall=467 r_ex=180 Mc_dom=1.21e+12  x2: M200=1.90e+12 R_wall=596 r_ex=359 Mc_dom=2.46e+12
+Mb=1e+11:  x1: M200=1.72e+12 R_wall=575 r_ex=254 Mc_dom=2.22e+12  x2: M200=3.44e+12 R_wall=733 r_ex=508 Mc_dom=4.51e+12
+
+Q2: lensing chi2 (Mistele+24 All). M_b per bin fitted on the law (R<=300), then models.
+  x1 bin Mb=2.11e+10 r_ex=128
+  x1 bin Mb=6.25e+10 r_ex=184
+  x1 bin Mb=1.04e+11 r_ex=262
+  x1 bin Mb=2.50e+11 r_ex=641
+x1: chi2(<=300, 32 pts) law=38.1 theory=54.6 | chi2(<=1Mpc, 48 pts) law=55.9 theory=269.1
+  x2 bin Mb=2.11e+10 r_ex=255
+  x2 bin Mb=6.25e+10 r_ex=367
+  x2 bin Mb=1.04e+11 r_ex=524
+  x2 bin Mb=2.50e+11 r_ex=1293
+x2: chi2(<=300, 32 pts) law=38.1 theory=38.2 | chi2(<=1Mpc, 48 pts) law=55.9 theory=94.0

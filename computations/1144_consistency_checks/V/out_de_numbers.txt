@@ -1,0 +1,25 @@
+alpha = 3e-06: alpha1 = -1.20e-05, inside [-3.5e-05, 3.3e-05]: True; margin |a1|/|lo| = 0.34
+alpha = 6e-06: alpha1 = -2.40e-05, inside [-3.5e-05, 3.3e-05]: True; margin |a1|/|lo| = 0.69
+alpha_1 bound alone -> alpha < 8.75e-06
+
+local charge density (layer + round part): 0.038-0.069 Msun/pc^3 = 2.6e-21-4.7e-21 kg/m^3 = 1.4-2.6 GeV/cm^3
+  extra radial acceleration at Earth  ((4pi/3) G rho r): 2.0e-19 m/s^2
+  extra radial acceleration at Mars   ((4pi/3) G rho r): 3.0e-19 m/s^2
+  extra radial acceleration at Saturn ((4pi/3) G rho r): 1.9e-18 m/s^2
+  Pitjev-Pitjeva 2013 (Saturn): bound 1.1e-17 kg/m^3 -> margin 2355
+  Pitjev-Pitjeva 2013 (Mars): bound 1.4e-17 kg/m^3 -> margin 2998
+  focusing factor at 1 AU: 1 + vesc^2/v^2 = 1.034
+wide binary s = 0.01 pc, M = 1.5 Msun: (4pi/3) rho s^3 / M = 1.9e-07  (tidal-like, absorbed in Galactic tide)
+wide binary s = 0.05 pc, M = 1.5 Msun: (4pi/3) rho s^3 / M = 2.4e-05  (tidal-like, absorbed in Galactic tide)
+wide binary s = 0.1 pc, M = 1.5 Msun: (4pi/3) rho s^3 / M = 1.9e-04  (tidal-like, absorbed in Galactic tide)
+
+E: l_K = sqrt(K_u/(rho sigma*^2)) at  5.00 rhobar = 0.77 Mpc
+E: l_K = sqrt(K_u/(rho sigma*^2)) at  8.00 rhobar = 0.61 Mpc
+E: l_K = sqrt(K_u/(rho sigma*^2)) at 12.55 rhobar = 0.49 Mpc
+E: l_K = sqrt(K_u/(rho sigma*^2)) at 25.10 rhobar = 0.34 Mpc
+  z=0: birth 25.06, coexistence 12.53 rhobar (alpha=3e-6); alpha for coexistence >= 5: 1.20e-06, >= 8: 1.92e-06
+  z=0.5: birth 12.98, coexistence  6.49 rhobar (alpha=3e-6); alpha for coexistence >= 5: 2.31e-06, >= 8: 3.70e-06
+  z=1: birth 10.04, coexistence  5.02 rhobar (alpha=3e-6); alpha for coexistence >= 5: 2.99e-06, >= 8: 4.78e-06
+  z=1.5: birth  8.99, coexistence  4.50 rhobar (alpha=3e-6); alpha for coexistence >= 5: 3.34e-06, >= 8: 5.34e-06
+  z=2: birth  8.53, coexistence  4.27 rhobar (alpha=3e-6); alpha for coexistence >= 5: 3.52e-06, >= 8: 5.63e-06
+  z=3: birth  8.16, coexistence  4.08 rhobar (alpha=3e-6); alpha for coexistence >= 5: 3.68e-06, >= 8: 5.88e-06

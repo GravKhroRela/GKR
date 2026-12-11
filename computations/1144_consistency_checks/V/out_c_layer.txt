@@ -1,0 +1,12 @@
+x1: last point inside the fully polarised zone (R_last <= r_b): 169/175
+    ('CamB', 20, np.float64(1.8), np.float64(0.7))
+    ('D564-8', 25, np.float64(3.1), np.float64(1.9))
+    ('F563-V1', 27, np.float64(7.9), np.float64(3.2))
+    ('F574-2', 40, np.float64(10.8), np.float64(10.5))
+    ('PGC51017', 18, np.float64(3.6), np.float64(0.5))
+    ('UGC07577', 18, np.float64(1.7), np.float64(0.4))
+x2: last point inside the fully polarised zone (R_last <= r_b): 171/175
+    ('CamB', 20, np.float64(1.8), np.float64(1.4))
+    ('F563-V1', 27, np.float64(7.9), np.float64(6.5))
+    ('PGC51017', 18, np.float64(3.6), np.float64(1.0))
+    ('UGC07577', 18, np.float64(1.7), np.float64(0.7))

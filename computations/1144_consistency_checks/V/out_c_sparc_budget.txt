@@ -1,0 +1,10 @@
+N galaxies = 175
+x1 total domain charge                : covered 175/175   (Q<=2: 163/163)
+x2 total domain charge                : covered 175/175   (Q<=2: 163/163)
+x1 total, Mb from rotmod(<R_last)     : covered 175/175   (Q<=2: 163/163)
+x1 inherited charge inside R_last     : covered  48/175   (Q<=2: 42/163)
+x2 inherited charge inside R_last     : covered 135/175   (Q<=2: 126/163)
+
+Galaxies not covered by x1 or x2 (name, R_last kpc, Mph/Mdom x1, Mph/Mdom x2, Mb, Q):
+
+Mph/Mdom(x1) quantiles 50/90/97/100%: [0.097 0.219 0.338 0.505]

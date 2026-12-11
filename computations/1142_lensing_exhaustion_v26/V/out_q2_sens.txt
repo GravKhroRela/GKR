@@ -1,0 +1,8 @@
+dlogMb=-0.1 CGM=0 scat=0.0 env=0 x1: law c3  147.8 cc3  101.5 z +7.66 | ex c3  211.8 cc3  145.3 z +21.70
+dlogMb=-0.1 CGM=0 scat=0.0 env=0 x2: law c3  147.8 cc3  101.5 z +7.66 | ex c3  150.8 cc3  103.6 z +13.55
+dlogMb=-0.1 CGM=1 scat=0.2 env=1 x1: law c3   49.8 cc3   50.6 z -3.84 | ex c3  113.1 cc3   90.5 z +16.29
+dlogMb=-0.1 CGM=1 scat=0.2 env=1 x2: law c3   49.8 cc3   50.6 z -3.84 | ex c3   52.5 cc3   51.3 z +7.73
+dlogMb=+0.1 CGM=0 scat=0.0 env=0 x1: law c3   42.6 cc3   46.9 z +2.61 | ex c3   61.6 cc3   59.6 z +13.30
+dlogMb=+0.1 CGM=0 scat=0.0 env=0 x2: law c3   42.6 cc3   46.9 z +2.61 | ex c3   42.9 cc3   47.3 z +6.66
+dlogMb=+0.1 CGM=1 scat=0.2 env=1 x1: law c3   85.4 cc3   67.3 z -11.18 | ex c3   68.0 cc3   60.6 z +7.24
+dlogMb=+0.1 CGM=1 scat=0.2 env=1 x2: law c3   85.4 cc3   67.3 z -11.18 | ex c3   75.4 cc3   61.3 z -2.00

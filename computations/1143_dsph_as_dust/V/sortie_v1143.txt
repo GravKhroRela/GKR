@@ -1,0 +1,159 @@
+rho_crit0 = 135.99 Msun/kpc^3; T0 = 13.47 Gyr
+
+=== Q1: rho(150 pc) [1e8 Msun/kpc^3] and slope, inherited NFW (DM14 c, z=0) ===
+name        M200     c    rs | rho_NFW lo-0.1dex hi+0.1dex  g_NFW | rJ_sh    x1 rho_t1     xN rho_tN  g_tN | rho_obs g_obs   dlog dlog_t1
+UMi         2.80  15.1  1.92 |    1.88      1.37      2.59  -1.14 |  5.40  0.33   2.12  0.058   1.49 -1.46 |    1.53 -0.71  +0.09   +0.14  (npass=5)
+Draco       1.80  15.8  1.58 |    1.69      1.23      2.30  -1.17 |  4.89  0.35   1.87  0.068   1.32 -1.50 |    2.36 -0.95  -0.15   -0.10  (npass=5)
+Sculptor    5.70  14.1  2.61 |    2.22      1.61      3.07  -1.11 |  5.38  0.25   2.54  0.043   1.75 -1.39 |    1.49 -0.83  +0.17   +0.23  (npass=4)
+Sextans     2.00  15.7  1.66 |    1.73      1.27      2.37  -1.17 |  7.15  0.46   1.93  0.221   1.84 -1.32 |    1.28 -0.95  +0.13   +0.18  (npass=3)
+LeoI        5.60  14.1  2.59 |    2.21      1.61      3.06  -1.11 |  5.69  0.27   2.54  0.266   2.54 -1.20 |    1.77 -1.15  +0.10   +0.16  (npass=1)
+LeoII       1.60  16.0  1.51 |    1.64      1.20      2.23  -1.18 |  4.99  0.37   1.81  0.367   1.81 -1.29 |    1.84 -1.50  -0.05   -0.01  (npass=1)
+Carina      0.80  17.2  1.11 |    1.36      1.00      1.83  -1.24 |  5.06  0.46   1.46  0.457   1.46 -1.34 |    1.16 -1.23  +0.07   +0.10  (npass=1)
+Fornax     21.90  12.3  4.69 |    2.98      2.16      4.15  -1.06 | 14.31  0.39   3.55  0.388   3.55 -1.10 |    0.79 -0.30  +0.58   +0.65  (npass=1)
+
+--- variant: M200 and c evaluated at z_inf = z(t_trunc lookback) ---
+UMi       z_inf=5.33 c= 2.64 rs=2.594 rho150=  3.48 slope=-1.11 dlog=+0.36
+Draco     z_inf=3.51 c= 3.73 rs=2.211 rho150=  2.24 slope=-1.13 dlog=-0.02
+Sculptor  z_inf=3.69 c= 3.56 rs=3.272 rho150=  3.51 slope=-1.09 dlog=+0.37
+Sextans   z_inf=2.25 c= 5.20 rs=2.246 rho150=  1.87 slope=-1.13 dlog=+0.17
+LeoI      z_inf=0.27 c=12.25 rs=2.734 rho150=  2.15 slope=-1.10 dlog=+0.09
+LeoII     z_inf=0.70 c=10.56 rs=1.763 rho150=  1.51 slope=-1.16 dlog=-0.09
+Carina    z_inf=0.24 c=15.00 rs=1.180 rho150=  1.31 slope=-1.23 dlog=+0.05
+Fornax    z_inf=0.14 c=11.55 rs=4.781 rho150=  2.97 slope=-1.06 dlog=+0.58
+
+--- M200 +-1 sigma (DM14 z=0) : dlog rho150 ---
+UMi       -1sig +0.04  +1sig +0.12
+Draco     -1sig -0.20  +1sig -0.11
+Sculptor  -1sig +0.12  +1sig +0.21
+Sextans   -1sig +0.07  +1sig +0.17
+LeoI      -1sig +0.05  +1sig +0.13
+LeoII     -1sig -0.12  +1sig -0.01
+Carina    -1sig +0.01  +1sig +0.11
+Fornax    -1sig +0.54  +1sig +0.60
+
+=== Q2: Jeans sigma_los [km/s], Plummer stars a=R12(Read), DM + stars ===
+name      model  beta   glob    <Rh   <3Rh    @Rh |   obs  err
+UMi       NFW     0.0   8.47   7.95   8.19   7.94 |  8.86 0.27
+UMi       NFW     0.5   8.47   8.82   8.36   7.63 |  8.86 0.27
+UMi       sharp   0.0   8.46   7.95   8.19   7.94 |  8.86 0.27
+UMi       sharp   0.5   8.47   8.82   8.36   7.63 |  8.86 0.27
+UMi       track1  0.0   8.64   8.44   8.51   8.27 |  8.86 0.27
+UMi       track1  0.5   8.64   9.30   8.66   7.88 |  8.86 0.27
+UMi       trackN  0.0   6.92   7.16   6.96   6.76 |  8.86 0.27
+UMi       trackN  0.5   6.92   7.81   7.05   6.35 |  8.86 0.27
+Draco     NFW     0.0   8.46   8.15   8.28   8.04 |  9.55 0.26
+Draco     NFW     0.5   8.46   9.00   8.44   7.69 |  9.55 0.26
+Draco     sharp   0.0   8.45   8.15   8.28   8.04 |  9.55 0.26
+Draco     sharp   0.5   8.45   9.00   8.44   7.69 |  9.55 0.26
+Draco     track1  0.0   8.48   8.51   8.44   8.20 |  9.55 0.26
+Draco     track1  0.5   8.48   9.33   8.57   7.77 |  9.55 0.26
+Draco     trackN  0.0   6.73   7.15   6.82   6.60 |  9.55 0.26
+Draco     trackN  0.5   6.73   7.75   6.90   6.16 |  9.55 0.26
+Sculptor  NFW     0.0  11.17  10.63  10.86  10.54 |  9.20 1.10
+Sculptor  NFW     0.5  11.17  11.76  11.08  10.11 |  9.20 1.10
+Sculptor  sharp   0.0  11.16  10.63  10.86  10.54 |  9.20 1.10
+Sculptor  sharp   0.5  11.16  11.76  11.08  10.11 |  9.20 1.10
+Sculptor  track1  0.0  11.08  11.07  11.01  10.71 |  9.20 1.10
+Sculptor  track1  0.5  11.08  12.16  11.19  10.15 |  9.20 1.10
+Sculptor  trackN  0.0   8.50   9.02   8.62   8.36 |  9.20 1.10
+Sculptor  trackN  0.5   8.50   9.78   8.71   7.80 |  9.20 1.10
+Sextans   NFW     0.0  11.69  12.24  11.79  11.43 |  7.90 1.30
+Sextans   NFW     0.5  11.69  13.31  11.93  10.71 |  7.90 1.30
+Sextans   sharp   0.0  11.67  12.24  11.79  11.43 |  7.90 1.30
+Sextans   sharp   0.5  11.67  13.31  11.93  10.70 |  7.90 1.30
+Sextans   track1  0.0  11.24  12.17  11.45  11.04 |  7.90 1.30
+Sextans   track1  0.5  11.24  13.14  11.57  10.25 |  7.90 1.30
+Sextans   trackN  0.0  10.11  11.23  10.36   9.90 |  7.90 1.30
+Sextans   trackN  0.5  10.11  12.05  10.45   9.12 |  7.90 1.30
+LeoI      NFW     0.0  10.96  10.47  10.66  10.35 |  9.29 0.26
+LeoI      NFW     0.5  10.96  11.58  10.87   9.91 |  9.29 0.26
+LeoI      sharp   0.0  10.95  10.47  10.66  10.35 |  9.29 0.26
+LeoI      sharp   0.5  10.95  11.58  10.87   9.91 |  9.29 0.26
+LeoI      track1  0.0  11.01  10.97  10.92  10.63 |  9.29 0.26
+LeoI      track1  0.5  11.01  12.05  11.09  10.07 |  9.29 0.26
+LeoI      trackN  0.0  11.01  10.97  10.92  10.63 |  9.29 0.26
+LeoI      trackN  0.5  11.01  12.05  11.09  10.07 |  9.29 0.26
+LeoII     NFW     0.0   7.77   7.44   7.58   7.36 |  7.53 0.39
+LeoII     NFW     0.5   7.78   8.22   7.73   7.05 |  7.53 0.39
+LeoII     sharp   0.0   7.77   7.44   7.58   7.36 |  7.53 0.39
+LeoII     sharp   0.5   7.77   8.22   7.73   7.05 |  7.53 0.39
+LeoII     track1  0.0   7.89   7.82   7.82   7.60 |  7.53 0.39
+LeoII     track1  0.5   7.89   8.60   7.94   7.22 |  7.53 0.39
+LeoII     trackN  0.0   7.89   7.82   7.82   7.60 |  7.53 0.39
+LeoII     trackN  0.5   7.89   8.60   7.94   7.22 |  7.53 0.39
+Carina    NFW     0.0   7.64   7.62   7.58   7.37 |  6.60 1.20
+Carina    NFW     0.5   7.64   8.37   7.70   6.99 |  6.60 1.20
+Carina    sharp   0.0   7.63   7.62   7.58   7.37 |  6.60 1.20
+Carina    sharp   0.5   7.63   8.37   7.70   6.99 |  6.60 1.20
+Carina    track1  0.0   7.60   7.83   7.63   7.41 |  6.60 1.20
+Carina    track1  0.5   7.60   8.54   7.73   6.97 |  6.60 1.20
+Carina    trackN  0.0   7.60   7.83   7.63   7.41 |  6.60 1.20
+Carina    trackN  0.5   7.60   8.54   7.73   6.97 |  6.60 1.20
+Fornax    NFW     0.0  19.34  18.96  19.04  18.52 | 12.10 0.20
+Fornax    NFW     0.5  19.34  20.87  19.38  17.63 | 12.10 0.20
+Fornax    sharp   0.0  19.33  18.96  19.04  18.52 | 12.10 0.20
+Fornax    sharp   0.5  19.33  20.87  19.38  17.63 | 12.10 0.20
+Fornax    track1  0.0  19.43  19.70  19.40  18.89 | 12.10 0.20
+Fornax    track1  0.5  19.43  21.57  19.68  17.82 | 12.10 0.20
+Fornax    trackN  0.0  19.43  19.70  19.40  18.89 | 12.10 0.20
+Fornax    trackN  0.5  19.43  21.57  19.68  17.82 | 12.10 0.20
+
+--- Q2 variant: a = rh_sph (LVDB), NFW untruncated and track1, beta=0 ---
+UMi       NFW    a=0.250 glob=  9.46 <3Rh=  9.24 | obs  8.86
+UMi       track1 a=0.250 glob=  9.48 <3Rh=  9.42 | obs  8.86
+Draco     NFW    a=0.193 glob=  8.10 <3Rh=  7.89 | obs  9.55
+Draco     track1 a=0.193 glob=  8.18 <3Rh=  8.11 | obs  9.55
+Sculptor  NFW    a=0.223 glob= 10.32 <3Rh=  9.98 | obs  9.20
+Sculptor  track1 a=0.223 glob= 10.41 <3Rh= 10.27 | obs  9.20
+Sextans   NFW    a=0.486 glob= 10.80 <3Rh= 10.80 | obs  7.90
+Sextans   track1 a=0.486 glob= 10.60 <3Rh= 10.71 | obs  7.90
+LeoI      NFW    a=0.229 glob= 10.67 <3Rh= 10.36 | obs  9.29
+LeoI      track1 a=0.229 glob= 10.78 <3Rh= 10.67 | obs  9.29
+LeoII     NFW    a=0.148 glob=  7.35 <3Rh=  7.13 | obs  7.53
+LeoII     track1 a=0.148 glob=  7.52 <3Rh=  7.41 | obs  7.53
+Carina    NFW    a=0.248 glob=  7.62 <3Rh=  7.56 | obs  6.60
+Carina    track1 a=0.248 glob=  7.59 <3Rh=  7.61 | obs  6.60
+Fornax    NFW    a=0.695 glob= 19.23 <3Rh= 18.93 | obs 12.10
+Fornax    track1 a=0.695 glob= 19.34 <3Rh= 19.30 | obs 12.10
+
+--- Q2 variant: c +-0.1 dex, NFW untruncated, beta=0, <3Rh aperture ---
+UMi       c-0.1dex   7.06  c+0.1dex   9.51 | obs  8.86
+Draco     c-0.1dex   7.18  c+0.1dex   9.54 | obs  9.55
+Sculptor  c-0.1dex   9.43  c+0.1dex  12.53 | obs  9.20
+Sextans   c-0.1dex  10.53  c+0.1dex  13.17 | obs  7.90
+LeoI      c-0.1dex   9.33  c+0.1dex  12.23 | obs  9.29
+LeoII     c-0.1dex   6.58  c+0.1dex   8.74 | obs  7.53
+Carina    c-0.1dex   6.64  c+0.1dex   8.64 | obs  6.60
+Fornax    c-0.1dex  16.81  c+0.1dex  21.62 | obs 12.10
+
+--- Q2 inverse: rho150 implied by sigma_obs (NFW shape of DM14, scale rho_s; beta=0, <3Rh) ---
+UMi       factor= 1.17 rho150_impl= 2.21 obs(Read)= 1.53
+Draco     factor= 1.33 rho150_impl= 2.25 obs(Read)= 2.36
+Sculptor  factor= 0.71 rho150_impl= 1.57 obs(Read)= 1.49
+Sextans   factor= 0.45 rho150_impl= 0.78 obs(Read)= 1.28
+LeoI      factor= 0.74 rho150_impl= 1.63 obs(Read)= 1.77
+LeoII     factor= 0.99 rho150_impl= 1.61 obs(Read)= 1.84
+Carina    factor= 0.76 rho150_impl= 1.03 obs(Read)= 1.16
+Fornax    factor= 0.35 rho150_impl= 1.06 obs(Read)= 0.79
+
+=== Q3: Fornax energy budget ===
+coreNFW (Read+2016, r_c=1.75 R12=1.242 kpc, n=1): rho150=0.54e8 slope=-0.07 vs obs 0.79e8, -0.3; cusp NFW: 2.98e8, -1.06
+truncation 14.31 kpc: W_cusp=-3.927e+56 erg, W_core=-3.902e+56 erg, Delta E (cusp->core, virial) = 1.268e+54 erg
+truncation 3.00 kpc: W_cusp=-3.934e+55 erg, W_core=-3.616e+55 erg, Delta E (cusp->core, virial) = 1.589e+54 erg
+cusp mass within 1 kpc = 2.308e+08 Msun; within 150 pc = 6.457e+06
+0.5*int rho|Phi| dV (<1 kpc, halo truncated at rJ) = 1.915e+55 erg
+mass displaced out of r_c by coring: 8.028e+07 Msun (0.24 of cusp mass in r_c)
+M*=4.30e+07, formed=7.17e+07, N_SN=7.17e+05, E_SN=7.17e+56 erg
+M*=4.30e+07, formed=7.17e+07, N_SN=5.51e+05, E_SN=5.51e+56 erg
+coupling efficiency needed eps = DeltaE/E_SN = 0.0018
+orbital time at r_c = 0.215 Gyr; t_SF(Fornax) ~ 12 Gyr (Read: n = tanh(0.04 t_SF/t_dyn) = 0.98 with t_dyn = orbital time)
+
+--- same budget for the other dSphs (cusp->core with r_c=1.75 R12) ---
+UMi       DeltaE=1.31e+52 erg  E_SN=4.83e+54 erg  ratio=0.003  t_trunc(ago)=12.4
+Draco     DeltaE=1.63e+52 erg  E_SN=4.83e+54 erg  ratio=0.003  t_trunc(ago)=11.7
+Sculptor  DeltaE=6.04e+52 erg  E_SN=3.83e+55 erg  ratio=0.002  t_trunc(ago)=11.8
+Sextans   DeltaE=1.96e+53 erg  E_SN=7.33e+54 erg  ratio=0.027  t_trunc(ago)=10.6
+LeoI      DeltaE=4.44e+52 erg  E_SN=9.17e+55 erg  ratio=0.000  t_trunc(ago)=3.1
+LeoII     DeltaE=8.82e+51 erg  E_SN=1.23e+55 erg  ratio=0.001  t_trunc(ago)=6.3
+Carina    DeltaE=1.24e+52 erg  E_SN=6.33e+54 erg  ratio=0.002  t_trunc(ago)=2.8
+Fornax    DeltaE=1.27e+54 erg  E_SN=7.17e+56 erg  ratio=0.002  t_trunc(ago)=1.75

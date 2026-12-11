@@ -1,0 +1,2 @@
+law         : N = 2696, bias = -0.0116 dex, scatter = 0.1325 dex
+MOND simple : N = 2696, bias = -0.0006 dex, scatter = 0.1327 dex
