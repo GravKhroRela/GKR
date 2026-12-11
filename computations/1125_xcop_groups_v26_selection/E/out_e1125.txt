@@ -1,0 +1,56 @@
+=== X-COP: C1 state classification ===
+A1644    all radii/variants above-law & frozen-stable: False; min M_obs/M_law=1.10 at r=1.69 R500 (q_d/a0=0.22)
+A1795    all radii/variants above-law & frozen-stable: False; min M_obs/M_law=1.08 at r=1.52 R500 (q_d/a0=0.22)
+A2029    all radii/variants above-law & frozen-stable: False; min M_obs/M_law=1.17 at r=1.53 R500 (q_d/a0=0.26)
+A2142    all radii/variants above-law & frozen-stable: False; min M_obs/M_law=1.13 at r=1.56 R500 (q_d/a0=0.27)
+A2255    all radii/variants above-law & frozen-stable: False; min M_obs/M_law=1.08 at r=1.70 R500 (q_d/a0=0.25)
+A2319    all radii/variants above-law & frozen-stable: False; min M_obs/M_law=0.97 at r=1.52 R500 (q_d/a0=0.23)
+A3158    all radii/variants above-law & frozen-stable: False; min M_obs/M_law=1.05 at r=1.57 R500 (q_d/a0=0.21)
+A3266    all radii/variants above-law & frozen-stable: False; min M_obs/M_law=1.24 at r=1.63 R500 (q_d/a0=0.29)
+A644     all radii/variants above-law & frozen-stable: False; min M_obs/M_law=1.14 at r=1.50 R500 (q_d/a0=0.23)
+A85      all radii/variants above-law & frozen-stable: False; min M_obs/M_law=1.07 at r=1.56 R500 (q_d/a0=0.23)
+RXC1825  all radii/variants above-law & frozen-stable: False; min M_obs/M_law=1.09 at r=1.56 R500 (q_d/a0=0.21)
+ZW1215   all radii/variants above-law & frozen-stable: True; min M_obs/M_law=1.37 at r=1.62 R500 (q_d/a0=0.29)
+C1: 1/12
+
+=== X-COP: C2 level (frozen, cosmic baryon fraction) ===
+R500: <M_dyn/M_HSE> = 1.051 +- 0.137 (sem 0.040); slope +0.16/dex
+  polarised (law) everywhere at R500: <M_law/M_HSE> = 0.673 +- 0.054
+R200: <M_dyn/M_HSE> = 1.058 +- 0.237 (sem 0.068); slope -0.23/dex
+
+=== Groups (Gastaldello 2007): C3 / C4 ===
+NGC5044     M500=2.51e+13 R500=445: ratio ranges 0.05:1.40-2.23 0.1:2.04-3.01 0.2:2.28-3.06 0.5:1.87-2.08 1.0:1.24-1.38 | pol-preferred(phantom) n/8 0.05:8 0.1:8 0.2:8 0.5:8 1.0:2 | robust contradictions at []; some-variant at []; above&frozen(>=0.1R500) all: False
+NGC1550     M500=2.24e+13 R500=429: ratio ranges 0.05:2.16-3.42 0.1:2.69-3.90 0.2:2.61-3.33 0.5:1.88-1.96 1.0:1.11-1.30 | pol-preferred(phantom) n/8 0.05:8 0.1:8 0.2:8 0.5:8 1.0:0 | robust contradictions at []; some-variant at []; above&frozen(>=0.1R500) all: False
+NGC2563     M500=1.73e+13 R500=393: ratio ranges 0.05:1.07-1.66 0.1:1.74-2.48 0.2:2.22-2.91 0.5:2.07-2.32 1.0:1.42-1.71 | pol-preferred(phantom) n/8 0.05:8 0.1:8 0.2:8 0.5:8 1.0:8 | robust contradictions at []; some-variant at [0.05]; above&frozen(>=0.1R500) all: True
+A262        M500=7.02e+13 R500=627: ratio ranges 0.05:1.78-2.79 0.1:2.48-3.56 0.2:2.67-3.35 0.5:2.12-2.21 1.0:1.33-1.58 | pol-preferred(phantom) n/8 0.05:8 0.1:8 0.2:8 0.5:0 1.0:0 | robust contradictions at []; some-variant at []; above&frozen(>=0.1R500) all: True
+NGC533      M500=1.66e+13 R500=388: ratio ranges 0.05:1.17-2.02 0.1:1.62-2.49 0.2:1.80-2.49 0.5:1.49-1.74 1.0:1.01-1.16 | pol-preferred(phantom) n/8 0.05:8 0.1:8 0.2:8 0.5:8 1.0:2 | robust contradictions at []; some-variant at []; above&frozen(>=0.1R500) all: False
+MKW4        M500=4.30e+13 R500=532: ratio ranges 0.05:1.42-2.41 0.1:1.96-3.00 0.2:2.13-2.90 0.5:1.72-1.92 1.0:1.14-1.27 | pol-preferred(phantom) n/8 0.05:8 0.1:8 0.2:8 0.5:0 1.0:0 | robust contradictions at []; some-variant at []; above&frozen(>=0.1R500) all: False
+IC1860      M500=3.31e+13 R500=488: ratio ranges 0.05:1.20-1.93 0.1:1.82-2.70 0.2:2.15-2.89 0.5:1.86-2.08 1.0:1.27-1.42 | pol-preferred(phantom) n/8 0.05:8 0.1:8 0.2:8 0.5:8 1.0:0 | robust contradictions at []; some-variant at []; above&frozen(>=0.1R500) all: False
+NGC5129     M500=1.09e+13 R500=338: ratio ranges 0.05:0.85-1.45 0.1:1.24-1.90 0.2:1.46-2.03 0.5:1.29-1.52 1.0:0.90-1.05 | pol-preferred(phantom) n/8 0.05:8 0.1:8 0.2:8 0.5:8 1.0:8 | robust contradictions at []; some-variant at []; above&frozen(>=0.1R500) all: False
+NGC4325     M500=2.37e+13 R500=437: ratio ranges 0.05:1.56-2.41 0.1:2.29-3.27 0.2:2.58-3.29 0.5:2.09-2.24 1.0:1.32-1.57 | pol-preferred(phantom) n/8 0.05:8 0.1:8 0.2:8 0.5:8 1.0:8 | robust contradictions at []; some-variant at []; above&frozen(>=0.1R500) all: True
+ESO5520200  M500=8.11e+13 R500=658: ratio ranges 0.05:1.32-2.16 0.1:2.03-3.03 0.2:2.46-3.31 0.5:2.21-2.45 1.0:1.54-1.72 | pol-preferred(phantom) n/8 0.05:8 0.1:8 0.2:8 0.5:0 1.0:0 | robust contradictions at []; some-variant at []; above&frozen(>=0.1R500) all: True
+AWM4        M500=1.05e+14 R500=717: ratio ranges 0.05:1.84-3.00 0.1:2.60-3.90 0.2:2.87-3.84 0.5:2.37-2.59 1.0:1.58-1.76 | pol-preferred(phantom) n/8 0.05:8 0.1:8 0.2:7 0.5:0 1.0:0 | robust contradictions at []; some-variant at []; above&frozen(>=0.1R500) all: True
+ESO3060170  M500=1.18e+14 R500=745: ratio ranges 0.05:2.03-3.23 0.1:2.87-4.13 0.2:3.15-3.97 0.5:2.54-2.67 1.0:1.60-1.91 | pol-preferred(phantom) n/8 0.05:8 0.1:8 0.2:8 0.5:0 1.0:0 | robust contradictions at []; some-variant at []; above&frozen(>=0.1R500) all: True
+RGH80       M500=1.87e+13 R500=404: ratio ranges 0.05:0.74-1.29 0.1:1.09-1.73 0.2:1.26-1.82 0.5:1.09-1.31 1.0:0.80-0.83 | pol-preferred(phantom) n/8 0.05:8 0.1:8 0.2:8 0.5:4 1.0:0 | robust contradictions at []; some-variant at [0.05]; above&frozen(>=0.1R500) all: False
+MS0116      M500=7.64e+13 R500=645: ratio ranges 0.05:1.28-2.01 0.1:2.11-3.07 0.2:2.74-3.65 0.5:2.63-2.92 1.0:1.88-2.12 | pol-preferred(phantom) n/8 0.05:8 0.1:8 0.2:8 0.5:6 1.0:0 | robust contradictions at []; some-variant at []; above&frozen(>=0.1R500) all: True
+A2717       M500=1.09e+14 R500=726: ratio ranges 0.05:1.40-2.31 0.1:1.97-3.11 0.2:2.16-3.09 0.5:1.82-2.14 1.0:1.36-1.38 | pol-preferred(phantom) n/8 0.05:8 0.1:8 0.2:8 0.5:0 1.0:0 | robust contradictions at []; some-variant at []; above&frozen(>=0.1R500) all: True
+RXJ1159     M500=6.27e+13 R500=604: ratio ranges 0.05:1.42-2.47 0.1:1.98-3.15 0.2:2.22-3.18 0.5:1.85-2.21 1.0:1.33-1.39 | pol-preferred(phantom) n/8 0.05:8 0.1:8 0.2:7 0.5:0 1.0:0 | robust contradictions at []; some-variant at []; above&frozen(>=0.1R500) all: True
+
+sorted by M500: name, robust contradiction radii, above&frozen for r>=0.1R500
+  1.09e+13 NGC5129     robust=[] any=[] above&frozen=False
+  1.66e+13 NGC533      robust=[] any=[] above&frozen=False
+  1.73e+13 NGC2563     robust=[] any=[0.05] above&frozen=True
+  1.87e+13 RGH80       robust=[] any=[0.05] above&frozen=False
+  2.24e+13 NGC1550     robust=[] any=[] above&frozen=False
+  2.37e+13 NGC4325     robust=[] any=[] above&frozen=True
+  2.51e+13 NGC5044     robust=[] any=[] above&frozen=False
+  3.31e+13 IC1860      robust=[] any=[] above&frozen=False
+  4.30e+13 MKW4        robust=[] any=[] above&frozen=False
+  6.27e+13 RXJ1159     robust=[] any=[] above&frozen=True
+  7.02e+13 A262        robust=[] any=[] above&frozen=True
+  7.64e+13 MS0116      robust=[] any=[] above&frozen=True
+  8.11e+13 ESO5520200  robust=[] any=[] above&frozen=True
+  1.05e+14 AWM4        robust=[] any=[] above&frozen=True
+  1.09e+14 A2717       robust=[] any=[] above&frozen=True
+  1.18e+14 ESO3060170  robust=[] any=[] above&frozen=True
+C3: groups with robust contradiction: 0/16

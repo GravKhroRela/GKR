@@ -1,0 +1,24 @@
+beta=0.0 A1644    R200    ratio=1.24 law   NP=True P=True E'(1)_phi=-1.56e+08 -> 
+beta=0.0 A1795    R200    ratio=1.16 law   NP=True P=True E'(1)_phi=-5.56e+07 -> 
+beta=0.0 A2029    R200    ratio=1.23 law   NP=True P=False E'(1)_phi=2.16e+08 -> L
+beta=0.0 A2142    R200    ratio=1.19 law   NP=True P=False E'(1)_phi=3.67e+08 -> L
+beta=0.0 A2255    R200    ratio=1.23 law   NP=True P=False E'(1)_phi=8.99e+07 -> L
+beta=0.0 A2319    R200    ratio=0.94 law   NP=True P=False E'(1)_phi=5.20e+08 -> L
+beta=0.0 A3158    R200    ratio=1.11 law   NP=True P=True E'(1)_phi=-5.60e+07 -> 
+beta=0.0 A3266    R200    ratio=1.52 above NP=True P=False E'(1)_phi=1.28e+08 -> 
+beta=0.0 A644     R200    ratio=1.21 law   NP=True P=True E'(1)_phi=-8.30e+06 -> 
+beta=0.0 A85      R200    ratio=1.14 law   NP=True P=False E'(1)_phi=7.53e+07 -> L
+beta=0.0 RXC1825  R200    ratio=1.10 law   NP=True P=True E'(1)_phi=-1.13e+08 -> 
+beta=0.0 ZW1215   R200    ratio=1.61 above NP=True P=False E'(1)_phi=5.35e+05 -> 
+beta=0.4 A1644    R200    ratio=1.24 law   NP=True P=True E'(1)_phi=-1.56e+08 -> 
+beta=0.4 A1795    R200    ratio=1.16 law   NP=True P=True E'(1)_phi=-5.56e+07 -> 
+beta=0.4 A2029    R200    ratio=1.23 law   NP=True P=False E'(1)_phi=2.16e+08 -> L
+beta=0.4 A2142    R200    ratio=1.19 law   NP=True P=False E'(1)_phi=3.67e+08 -> L
+beta=0.4 A2255    R200    ratio=1.23 law   NP=True P=False E'(1)_phi=8.99e+07 -> L
+beta=0.4 A2319    R200    ratio=0.94 law   NP=True P=False E'(1)_phi=5.20e+08 -> L
+beta=0.4 A3158    R200    ratio=1.11 law   NP=True P=True E'(1)_phi=-5.60e+07 -> 
+beta=0.4 A3266    R200    ratio=1.52 above NP=True P=False E'(1)_phi=1.28e+08 -> 
+beta=0.4 A644     R200    ratio=1.21 law   NP=True P=True E'(1)_phi=-8.30e+06 -> 
+beta=0.4 A85      R200    ratio=1.14 law   NP=True P=False E'(1)_phi=7.53e+07 -> L
+beta=0.4 RXC1825  R200    ratio=1.10 law   NP=True P=True E'(1)_phi=-1.13e+08 -> 
+beta=0.4 ZW1215   R200    ratio=1.61 above NP=True P=False E'(1)_phi=5.35e+05 -> 
