@@ -1,0 +1,3 @@
+(a) points 3166: A_req median 0.688, 10th pct 0.000, min 0.000, frac A_req=0 11.5 %, frac A_req<0.9 96.5 %; median within-galaxy range of A_req 0.226
+(b) points 3166: A_req median 0.759, 10th pct 0.568, min 0.000, frac A_req=0 0.6 %, frac A_req<0.9 76.0 %; median within-galaxy range of A_req 0.186
+(c) points 3166: A_req median 0.617, 10th pct 0.336, min 0.000, frac A_req=0 6.5 %, frac A_req<0.9 99.1 %; median within-galaxy range of A_req 0.253

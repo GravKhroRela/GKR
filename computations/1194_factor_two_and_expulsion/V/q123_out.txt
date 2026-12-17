@@ -1,0 +1,41 @@
+Q1. A=0, c=0: brute-force g vs n
+  max |g/n - 1| over 30 random (b,q) in [1e-3,1e2]: 8.46e-07
+  split at A=0: direct 6*(n/12) = n/2, relay 6y = 2a = n/2 (closed form)
+Q1. G_A(n): A=0 -> n ; A=1 -> g*(n) = n + p*(n)
+  max |G_1(n)/(n+p*(n)) - 1| on n in [1e-4,1e4]: 1.73e-11
+  weak field n=1e-06: G_1/sqrt(n) = 1.000625
+  weak field n=0.0001: G_1/sqrt(n) = 1.006254
+  weak field n=0.01: G_1/sqrt(n) = 1.062898
+  strong field n=100: G_1 - n = 0.999616  (-> 1, i.e. +a0)
+  strong field n=10000: G_1 - n = 1.000000  (-> 1, i.e. +a0)
+  strong field n=1e+06: G_1 - n = 0.999995  (-> 1, i.e. +a0)
+  A=0.25: G_A(n)/n at n=1e-6: 1.16667 vs (2-A)/(2(1-A)) = 1.16667; G_A(n)-n at n=1e4: 0.25000 (-> A)
+  A=0.5: G_A(n)/n at n=1e-6: 1.50000 vs (2-A)/(2(1-A)) = 1.50000; G_A(n)-n at n=1e4: 0.50000 (-> A)
+  A=0.75: G_A(n)/n at n=1e-6: 2.49999 vs (2-A)/(2(1-A)) = 2.50000; G_A(n)-n at n=1e4: 0.75000 (-> A)
+  A=0.9: G_A(n)/n at n=1e-6: 5.49989 vs (2-A)/(2(1-A)) = 5.50000; G_A(n)-n at n=1e4: 0.90000 (-> A)
+
+Q2. coupling c: brute-force vs closed form g = G_A(b+(1-c)q) - (b+(1-c)q)/2 + n/2
+  max rel. deviation over 40 random (A,c,b,q): 2.26e-07
+  c=1: max |g - [G_A(b) - b/2 + n/2]| = 2.02e-07
+  c=1, A=0: g = b + q/2 ; general c, A=0: g = b + (1 - c/2) q
+    c=0: brute g=2.300000  b+(1-c/2)q=2.300000
+    c=0.5: brute g=1.800000  b+(1-c/2)q=1.800000
+    c=1: brute g=1.300000  b+(1-c/2)q=1.300000
+  Conjugates at the minimum (finite differences), c=1:
+    A=0.0: g=1.30000  -dE/db=1.30000  -dE/dq=1.15000  n/2=1.15000
+    A=0.6: g=1.45892  -dE/db=1.45892  -dE/dq=1.15000  n/2=1.15000
+    A=1.0: g=1.74234  -dE/db=1.74234  -dE/dq=1.15000  n/2=1.15000
+
+Q3. c=1: g(A) = G_A(b) + q/2 is increasing in A, from b+q/2 (A=0) to g*(b)+q/2 (A=1)
+  b=0.001: G_0=0.001 (b=0.001), G_1=0.032249 (g*=0.032249); strictly increasing: True
+  b=0.1: G_0=0.1 (b=0.1), G_1=0.380041 (g*=0.380041); strictly increasing: True
+  b=1: G_0=1 (b=1), G_1=1.67146 (g*=1.67146); strictly increasing: True
+  b=10: G_0=10 (b=10), G_1=10.9734 (g*=10.9734); strictly increasing: True
+  A_req(b,q) = [1 - b/(4a)]/(sqrt(1+a^2)-a), a = (b + 2p* - q)/4 ; clip to 0 when q >= 2p*
+  max |g(A_req)/g_rule - 1| over 200 draws: 2.47e-11 ; A_req always in [0,1]
+  Energy at fixed (b,q) as a function of A (c=1): E_min(A) and dE/dA
+    b=0.3, q=0.1: E_min(A=0..1) = -0.062500, -0.069387, -0.081442, -0.105225, -0.156010
+    b=0.3, q=2.0: E_min(A=0..1) = -1.345000, -1.351887, -1.363942, -1.387725, -1.438510
+  dE/dA (envelope) = -8[I(y_A(b)) - I(0)] < 0, independent of q:
+    b=0.3, q=0.1: FD dE/dA=-0.065157  -8[I(y)-I(0)]=-0.065157
+    b=0.3, q=2.0: FD dE/dA=-0.065157  -8[I(y)-I(0)]=-0.065157

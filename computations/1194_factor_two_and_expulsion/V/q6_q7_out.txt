@@ -1,0 +1,51 @@
+## Q6 (no coupling, n = b + q')
+  g(A=0) = b+q' (max dev 2.2e-16); g(A=1) = g*(b+q') (max dev 3.6e-12); strictly increasing in A: True
+  law g*(b) attainable  <=>  q' <= p*(b): mismatches over 400 draws = 0
+  closed form A'(b,q') = [1 - n/(4a)]/(sqrt(1+a^2)-a), a = (g*(b) - n/2)/2 : max dev 8.4e-12
+
+## Q7(a) SPARC, halos (b) [and (a) for context]: charge to expel so that g_c <= p* at every observed point
+  (a) uniform rescaling: expelled fraction median 0.353, mean 0.374, p90 0.713; galaxies needing none 7.2 %, >= 50 % 32.7 %
+      minimal inner removal: median 8.94 % of Mc(<R_last), 1.023 % of M200; max 82.3 % of Mc(<R_last)
+  (b) uniform rescaling: expelled fraction median 0.115, mean 0.175, p90 0.471; galaxies needing none 31.4 %, >= 50 % 9.2 %
+      minimal inner removal: median 0.65 % of Mc(<R_last), 0.157 % of M200; max 35.0 % of Mc(<R_last)
+
+## Q7(b) Milky-Way-like galaxy: energy to expel half of the charge to a wall at 1 and 2 Mpc
+  baryons: M* = 6.00e+10, Mb = 7.00e+10 Msun (Hernquist bulge + spherically-averaged exponential disc and gas) [P]
+  halo (b): Moster M200 = 3.025e+12, capped M200 = 1.709e+12, R200 = 247 kpc, c200 = 7.89
+  V_f = (G Mb a0)^(1/4) = 180.1 km/s
+  a0^2/(4 pi G) = 1.528e-11 J/m^3 ; B^2/(4 pi G) with B = 6 a0: 5.500e-10 J/m^3 (rho_Lambda c^2 from rho_crit=136, Omega_L=0.685: 5.668e-10 J/m^3)
+  half kept: max q'/p*(b) over 0.1 kpc..R200 = 0.640 at r = 57.7 kpc (law reachable iff <= 1)
+  contrast required with half kept, A'(r): 1 kpc: 0.589, 3 kpc: 0.592, 10 kpc: 0.581, 30 kpc: 0.511, 100 kpc: 0.543, 247 kpc: 0.690 (A' = 1 only if q' = 0)
+  wall 1 Mpc: W(law field) = 1.454e+53 J = 2.64 x (M200/2) V_f^2 ; W(Newton, full mass) = 1.149e+53 J
+      vacuum energy B^2/4piG x volume = 6.769e+58 J -> W/E_vac = 2.15e-06 ; spectral offset 72[F_0(0)-F_1(0)] = 8/3 a0^2/4piG x volume = 5.014e+57 J -> W/E = 2.90e-05
+      full expulsion (q' = 0, A = 1 everywhere): W = 2.909e+53 J -> W/E_vac = 4.30e-06
+      rest-mass energy of expelled charge (M200/2) c^2 = 1.528e+59 J ; W/(M c^2) = 9.52e-07
+  wall 2 Mpc: W(law field) = 1.838e+53 J = 3.33 x (M200/2) V_f^2 ; W(Newton, full mass) = 1.214e+53 J
+      vacuum energy B^2/4piG x volume = 5.416e+59 J -> W/E_vac = 3.39e-07 ; spectral offset 72[F_0(0)-F_1(0)] = 8/3 a0^2/4piG x volume = 4.011e+58 J -> W/E = 4.58e-06
+      full expulsion (q' = 0, A = 1 everywhere): W = 3.676e+53 J -> W/E_vac = 6.79e-07
+      rest-mass energy of expelled charge (M200/2) c^2 = 1.528e+59 J ; W/(M c^2) = 1.20e-06
+  field-dependent polarisation gain inside 1 Mpc (baryons only, offsets removed): -1.417e+52 J
+  field-dependent polarisation gain inside 2 Mpc (baryons only, offsets removed): -1.625e+52 J
+
+## Q7(c) circular velocity with the expelled half in a shell at the wall
+| r (Mpc) | wall 1 Mpc: region | V (km/s) | wall 2 Mpc: region | V (km/s) | Newton, all charge in place | law (baryons) |
+|---|---|---|---|---|---|---|
+| 0.3 | inside (law) | 181.8 | inside (law) | 181.8 | 159.7 | 181.8 |
+| 0.5 | inside (law) | 181.1 | inside (law) | 181.1 | 123.7 | 181.1 |
+| 0.8 | inside (law) | 180.7 | inside (law) | 180.7 | 97.8 | 180.7 |
+| 0.99 | inside (law) | 180.6 | inside (law) | 180.6 | 87.9 | 180.6 |
+| 1.01 | outside (Newton) | 87.0 | inside (law) | 180.6 | 87.0 | 180.6 |
+| 1.5 | outside (Newton) | 71.4 | inside (law) | 180.4 | 71.4 | 180.4 |
+| 1.99 | outside (Newton) | 62.0 | inside (law) | 180.3 | 62.0 | 180.3 |
+| 2.01 | outside (Newton) | 61.7 | outside (Newton) | 61.7 | 61.7 | 180.3 |
+| 2.5 | outside (Newton) | 55.3 | outside (Newton) | 55.3 | 55.3 | 180.3 |
+| 3.0 | outside (Newton) | 50.5 | outside (Newton) | 50.5 | 50.5 | 180.3 |
+  wall 1 Mpc: fall-back time of the shell from rest to R200 without barrier: law field 6.13 Gyr; Newton (Mb+M200) 11.70 Gyr
+      inward field on the shell: law side 9.35e-03 a0, Newton side 2.19e-03 a0; shell Sigma = 6.80e+04 Msun/kpc^2; barrier pressure Sigma g = 1.50e-16 Pa = 9.84e-06 a0^2/4piG
+  wall 2 Mpc: fall-back time of the shell from rest to R200 without barrier: law field 13.02 Gyr; Newton (Mb+M200) 34.40 Gyr
+      inward field on the shell: law side 4.66e-03 a0, Newton side 5.48e-04 a0; shell Sigma = 1.70e+04 Msun/kpc^2; barrier pressure Sigma g = 1.87e-17 Pa = 1.23e-06 a0^2/4piG
+
+## Q7(d) unpolarised clusters: A = 0, no coupling -> g = n, M(<R500) = M500 by construction
+  log M200 = 13.0: M_tot(R500)/M500 = 1.0000 ; law alone would give 0.910
+  log M200 = 14.0: M_tot(R500)/M500 = 1.0000 ; law alone would give 0.697
+  log M200 = 15.0: M_tot(R500)/M500 = 1.0000 ; law alone would give 0.580

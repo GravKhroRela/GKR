@@ -1,0 +1,17 @@
+(a) failing: 45; median max dev 38 %; median R(max dev)/Rlast 0.09; rule better than law vs Vobs (mean chi2) in 11/45
+(b) failing: 14; median max dev 25 %; median R(max dev)/Rlast 0.04; rule better than law vs Vobs (mean chi2) in 3/14
+   DDO064     logM*=7.89 logM200=9.35 maxdev=159% at R/Rlast=0.03  chi2 law 0.4 rule 0.4
+   UGC05750   logM*=9.22 logM200=10.68 maxdev=112% at R/Rlast=0.01  chi2 law 3.1 rule 3.5
+   UGC06667   logM*=8.84 logM200=10.30 maxdev=60% at R/Rlast=0.11  chi2 law 27.3 rule 25.6
+   NGC3109    logM*=7.99 logM200=9.44 maxdev=46% at R/Rlast=0.04  chi2 law 5.5 rule 5.7
+   F583-1     logM*=8.69 logM200=10.15 maxdev=34% at R/Rlast=0.02  chi2 law 3.7 rule 3.7
+   UGC04278   logM*=8.82 logM200=10.27 maxdev=32% at R/Rlast=0.02  chi2 law 3.3 rule 3.3
+   F583-4     logM*=8.93 logM200=10.39 maxdev=26% at R/Rlast=0.03  chi2 law 1.3 rule 1.3
+   UGC07577   logM*=7.35 logM200=8.81 maxdev=24% at R/Rlast=0.11  chi2 law 16.8 rule 16.9
+   UGC01281   logM*=8.25 logM200=9.70 maxdev=19% at R/Rlast=0.08  chi2 law 0.3 rule 0.3
+   UGC05829   logM*=8.45 logM200=9.90 maxdev=19% at R/Rlast=0.09  chi2 law 2.8 rule 2.8
+   F568-3     logM*=9.62 logM200=11.08 maxdev=18% at R/Rlast=0.04  chi2 law 2.8 rule 2.8
+   IC2574     logM*=8.71 logM200=10.16 maxdev=9% at R/Rlast=0.08  chi2 law 230.4 rule 243.1
+   F574-1     logM*=9.51 logM200=10.97 maxdev=6% at R/Rlast=0.04  chi2 law 3.5 rule 3.6
+   UGC12506   logM*=10.84 logM200=12.30 maxdev=5% at R/Rlast=0.02  chi2 law 7.3 rule 7.3
+(c) failing: 37; median max dev 37 %; median R(max dev)/Rlast 0.07; rule better than law vs Vobs (mean chi2) in 15/37

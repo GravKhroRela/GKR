@@ -1,0 +1,27 @@
+SPARC rows read: 175 ; selected (Q<=2, Inc>=30): 153
+points with g_b <= 0 excluded: 2; galaxies without Vflat (Vobs_last used in (c)): 30
+(b): cap M*/0.0351 active for 145/153 galaxies
+TF law (last point): slope 0.2586 (1/slope 3.866), rms 0.0243 dex
+TF observed Vobs (last point), for context: slope 0.2690, rms 0.0738 dex
+
+| halo | median log M200 | frac. max dev(g) <= 5% | frac. max dev(V) <= 5% | median max dev g | p90 | frac. points charge-dominated | TF slope | TF rms | added (quad.) | mean/std dlogV vs law |
+|---|---|---|---|---|---|---|---|---|---|---|
+| (a) Moster 2013 | 11.17 | 70.6 % | 71.9 % | 0.0 % | 61 % | 10.2 % | 0.2718 | 0.0318 | 0.0205 | +0.0082 / 0.0278 |
+| (b) Moster capped M*/0.0351 | 10.83 | 90.8 % | 92.8 % | 0.0 % | 0 % | 0.8 % | 0.2586 | 0.0243 | 0.0000 | +0.0000 / 0.0000 |
+| (c) V200 = Vflat | 11.60 | 75.8 % | 77.8 % | 0.0 % | 55 % | 7.6 % | 0.2585 | 0.0241 | 0.0000 | +0.0004 / 0.0024 |
+| law alone | - | 100 % | 100 % | 0 | 0 | 0 | 0.2586 | 0.0243 | 0 | 0 |
+
+(b) log M* in [6,8): N= 19, frac <=5% (g)  84.2 %, median max dev    0.0 %
+(b) log M* in [8,9): N= 37, frac <=5% (g)  81.1 %, median max dev    0.0 %
+(b) log M* in [9,10): N= 40, frac <=5% (g)  92.5 %, median max dev    0.0 %
+(b) log M* in [10,10.5): N= 10, frac <=5% (g) 100.0 %, median max dev    0.0 %
+(b) log M* in [10.5,12): N= 47, frac <=5% (g)  97.9 %, median max dev    0.0 %
+(a) log M* in [6,8): N= 19, frac <=5% (g)  52.6 %, median max dev    0.0 %
+(a) log M* in [8,9): N= 37, frac <=5% (g)  62.2 %, median max dev    0.0 %
+(a) log M* in [9,10): N= 40, frac <=5% (g)  85.0 %, median max dev    0.0 %
+(a) log M* in [10,10.5): N= 10, frac <=5% (g) 100.0 %, median max dev    0.0 %
+(a) log M* in [10.5,12): N= 47, frac <=5% (g)  66.0 %, median max dev    0.0 %
+
+check: M200=1e12 -> R200=206.3 kpc, c200=8.33, V200=144.4 km/s, Moster M*/M=0.0343
+Moster peak efficiency: 0.0379 at log M = 11.769 (N = 0.0351 is the value at M = M1)
+pstar check: b=1 -> p*=0.671462; 2p[(1-p)^-1/2-1] = 1.000000
