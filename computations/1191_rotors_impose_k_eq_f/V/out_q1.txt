@@ -1,0 +1,31 @@
+unit a0^2/(4 pi G) = 1.5278e-11 J/m^3 ; rho_Lambda c^2 (v26) = 5.5002e-10 J/m^3
+sigma*^2 / V_f^2 = 2.0486
+
+=== uniforme A=18/19: C = 0.05263158, f = 0.100000, 8C/3 = 0.140351
+  charge edge (m* = 7.2604): r = 73.839 -> R = 634.7 kpc
+  R=300 kpc r=34.903: m'=0.09990 KE dens=4.1737e-05 cost0/KE=3362.8  costmin/KE=3342.4  approx 16Cr^2/(3f)=3419.6
+      Phi(inf)-Phi(R) = 1.837 V_f^2 ; cost0/binding = 931.5 ; cost0/latent(charge) = 835.5 ; cost0/latent(rho_ph) = 83.47
+  R=400 kpc r=46.537: m'=0.09994 KE dens=2.3384e-05 cost0/KE=6002.1  costmin/KE=5981.8  approx 16Cr^2/(3f)=6079.2
+      Phi(inf)-Phi(R) = 1.545 V_f^2 ; cost0/binding = 1968.1 ; cost0/latent(charge) = 1484.7 ; cost0/latent(rho_ph) = 148.38
+  R=500 kpc r=58.172: m'=0.09996 KE dens=1.4929e-05 cost0/KE=9401.3  costmin/KE=9381.1  approx 16Cr^2/(3f)=9498.8
+      Phi(inf)-Phi(R) = 1.319 V_f^2 ; cost0/binding = 3600.8 ; cost0/latent(charge) = 2319.3 ; cost0/latent(rho_ph) = 231.84
+  crown 300-500: cost0 = 7220.2 M_b V_f^2, costmin = 7196.2, KE = 1.179, ratio = 6126 ; charge mass in crown = 2.3254 M_b
+  KE pays locally only for r < 0.597 (R < 5.1 kpc), plateau approximation
+  cost density = 2.144e-12 J/m^3 = 3.899e-03 rho_Lambda c^2
+  crown cost = 2.586e+55 J
+
+=== fenetre R226: C = 0.00183976, f = 0.099517, 8C/3 = 0.004906
+  charge edge (m* = 7.2604): r = 73.878 -> R = 635.0 kpc
+  R=300 kpc r=34.903: m'=0.10021 KE dens=4.1866e-05 cost0/KE=117.2  costmin/KE=96.9  approx 16Cr^2/(3f)=120.1
+      Phi(inf)-Phi(R) = 1.841 V_f^2 ; cost0/binding = 32.4 ; cost0/latent(charge) = 29.1 ; cost0/latent(rho_ph) = 2.92
+  R=400 kpc r=46.537: m'=0.09991 KE dens=2.3377e-05 cost0/KE=209.9  costmin/KE=189.6  approx 16Cr^2/(3f)=213.5
+      Phi(inf)-Phi(R) = 1.549 V_f^2 ; cost0/binding = 68.7 ; cost0/latent(charge) = 51.9 ; cost0/latent(rho_ph) = 5.19
+  R=500 kpc r=58.172: m'=0.09977 KE dens=1.4901e-05 cost0/KE=329.2  costmin/KE=309.0  approx 16Cr^2/(3f)=333.6
+      Phi(inf)-Phi(R) = 1.323 V_f^2 ; cost0/binding = 125.8 ; cost0/latent(charge) = 81.2 ; cost0/latent(rho_ph) = 8.10
+  crown 300-500: cost0 = 252.4 M_b V_f^2, costmin = 228.5, KE = 1.179, ratio = 214 ; charge mass in crown = 2.3254 M_b
+  KE pays locally only for r < 3.185 (R < 27.4 kpc), plateau approximation
+  cost density = 7.496e-14 J/m^3 = 1.363e-04 rho_Lambda c^2
+  crown cost = 9.040e+53 J
+
+Phi(inf)-Phi(0), Plummer 3 kpc + law + R231 tail: 8.63 V_f^2 ; whole stock x depth = 71.3 M_b V_f^2
+clock penalty scale D ~ 3.62e-15 J/m^3 = 2.37e-04 a0^2/(4piG) (a COST of polarisation in v26)

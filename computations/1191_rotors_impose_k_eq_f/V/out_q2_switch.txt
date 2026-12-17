@@ -1,0 +1,54 @@
+R=300: u*=1.008930, G_A(b+p*)/g* = 4.956
+  k=0.05: pol u/u*=0.7620
+  k=0.08: pol u/u*=0.9196
+  k=0.10: pol u/u*=1.0219
+  k=0.20: pol u/u*=1.4697
+  k=0.30: pol u/u*=1.8246
+  k=0.40: pol u/u*=2.1192
+  k=0.42: pol u/u*=2.1729
+  k=0.44: pol u/u*=2.2252
+  k=0.46: slide u/u*=2.1316 duty=0.896
+  k=0.50: slide u/u*=1.9611 duty=0.719
+  k=0.70: slide u/u*=1.4008 duty=0.243
+  k=0.90: slide u/u*=1.0895 duty=0.047
+  k=0.95: slide u/u*=1.0321 duty=0.017
+  k=1.00: nonpol u/u*=1.0188
+  k=1.10: nonpol u/u*=1.1155
+  k=1.30: nonpol u/u*=1.3100
+  law: polarized branch k = 0.09566; switch surface k = 0.98053; +6% k (pol) -> u/u* = 1.0289; -6% k (slide) -> u/u* = 1.0638
+R=400: u*=1.006702, G_A(b+p*)/g* = 5.407
+  k=0.05: pol u/u*=0.7235
+  k=0.08: pol u/u*=0.9022
+  k=0.10: pol u/u*=1.0189
+  k=0.20: pol u/u*=1.5277
+  k=0.30: pol u/u*=1.9265
+  k=0.40: pol u/u*=2.2547
+  k=0.42: pol u/u*=2.3143
+  k=0.44: slide u/u*=2.2394 duty=0.911
+  k=0.46: slide u/u*=2.1421 duty=0.814
+  k=0.50: slide u/u*=1.9707 duty=0.654
+  k=0.70: slide u/u*=1.4077 duty=0.223
+  k=0.90: slide u/u*=1.0948 duty=0.045
+  k=0.95: slide u/u*=1.0372 duty=0.017
+  k=1.00: nonpol u/u*=1.0142
+  k=1.10: nonpol u/u*=1.1117
+  k=1.30: nonpol u/u*=1.3076
+  law: polarized branch k = 0.09672; switch surface k = 0.98536; +6% k (pol) -> u/u* = 1.0333; -6% k (slide) -> u/u* = 1.0638
+R=500: u*=1.005363, G_A(b+p*)/g* = 5.765
+  k=0.05: pol u/u*=0.6951
+  k=0.08: pol u/u*=0.8892
+  k=0.10: pol u/u*=1.0166
+  k=0.20: pol u/u*=1.5728
+  k=0.30: pol u/u*=2.0073
+  k=0.40: pol u/u*=2.3633
+  k=0.42: slide u/u*=2.3530 duty=0.952
+  k=0.44: slide u/u*=2.2461 duty=0.849
+  k=0.46: slide u/u*=2.1484 duty=0.759
+  k=0.50: slide u/u*=1.9765 duty=0.610
+  k=0.70: slide u/u*=1.4118 duty=0.208
+  k=0.90: slide u/u*=1.0981 duty=0.043
+  k=0.95: slide u/u*=1.0403 duty=0.017
+  k=1.00: nonpol u/u*=1.0115
+  k=1.10: nonpol u/u*=1.1095
+  k=1.30: nonpol u/u*=1.3061
+  law: polarized branch k = 0.09736; switch surface k = 0.98826; +6% k (pol) -> u/u* = 1.0366; -6% k (slide) -> u/u* = 1.0638

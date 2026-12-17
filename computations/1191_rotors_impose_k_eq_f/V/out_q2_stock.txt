@@ -1,0 +1,5 @@
+R=100: phantom mass r^2 p* = 11.263 M_b ; A=18/19 charge m* = 1.049 M_b
+R=300: phantom mass r^2 p* = 34.529 M_b ; A=18/19 charge m* = 3.369 M_b
+R=400: phantom mass r^2 p* = 46.163 M_b ; A=18/19 charge m* = 4.531 M_b
+R=500: phantom mass r^2 p* = 57.797 M_b ; A=18/19 charge m* = 5.694 M_b
+h = p branch exhausts the stock 7.2604 M_b of charge at r = 7.630 -> R = 65.6 kpc

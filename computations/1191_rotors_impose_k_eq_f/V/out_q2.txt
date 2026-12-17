@@ -1,0 +1,33 @@
+(a) loop gain of the notes' rotors to added charge at fixed baryons
+  R=300: dg/dh|_b = G_A'(n) = 6.886  (1/(2g*) = 17.144); dx/dh|_b = 5.886; lock requires dg/dh|_b = 0, dx/dh|_b = -1
+  R=400: dg/dh|_b = G_A'(n) = 7.454  (1/(2g*) = 22.960); dx/dh|_b = 6.454; lock requires dg/dh|_b = 0, dx/dh|_b = -1
+  R=500: dg/dh|_b = G_A'(n) = 7.846  (1/(2g*) = 28.776); dx/dh|_b = 6.846; lock requires dg/dh|_b = 0, dx/dh|_b = -1
+
+(b) contrast required for g = g*(b) as a function of the charge share h/p*
+  R=300: h/p=0.000: A=1.000000 f=0.0000 | h/p=0.050: A=0.973658 f=0.0513 | h/p=0.098: A=0.947369 f=0.1000 | h/p=0.200: A=0.886225 f=0.2043 | h/p=0.500: A=0.661163 f=0.5062 | h/p=0.900: A=0.178577 f=0.9020 | h/p=1.000: A=0.000000 f=1.0000
+  R=400: h/p=0.000: A=1.000000 f=0.0000 | h/p=0.050: A=0.973832 f=0.0510 | h/p=0.098: A=0.947705 f=0.0994 | h/p=0.200: A=0.886886 f=0.2032 | h/p=0.500: A=0.662526 f=0.5046 | h/p=0.900: A=0.179376 f=0.9015 | h/p=1.000: A=0.000000 f=1.0000
+  R=500: h/p=0.000: A=1.000000 f=0.0000 | h/p=0.050: A=0.973937 f=0.0508 | h/p=0.098: A=0.947906 f=0.0990 | h/p=0.200: A=0.887285 f=0.2026 | h/p=0.500: A=0.663348 f=0.5037 | h/p=0.900: A=0.179859 f=0.9012 | h/p=1.000: A=0.000000 f=1.0000
+
+(c) phase criterion as a switch (polarized iff h < p*), plateau family m = k j, R = 400 kpc
+  u* = 1.006702; at switch: g*=0.021777, G_A(b+p*) = 0.117746 (ratio 5.407)
+  k=0.050: pol u/u*=0.7235
+  k=0.080: pol u/u*=0.9022
+  k=0.100: pol u/u*=1.0189
+  k=0.200: pol u/u*=1.5277
+  k=0.300: pol u/u*=1.9265
+  k=0.316: pol u/u*=1.9829
+  k=0.350: pol u/u*=2.0975
+  k=0.500: slide u/u*=1.9707 duty=0.654
+  k=0.700: slide u/u*=1.4077 duty=0.223
+  k=0.900: slide u/u*=1.0948 duty=0.045
+  k=1.000: nonpol u/u*=1.0142
+  k=1.100: nonpol u/u*=1.1117
+  k=1.300: nonpol u/u*=1.3076
+  law in polarized branch at k = 0.09672 (f = 0.10000); in sliding/non-pol at k = r p*/u* = 0.98536
+  sensitivity: k = 0.1025 (+6%) gives u/u* = 1.0333; k = 0.94*0.985 on slide gives u/u* = 1.0638
+
+(d) complementary model E(x;h) = V(x+h) - b(x+h), x >= 0 (v26 common argument X = P_v + P_c)
+  R=300: h/p*=0.0: g/g*=1.000000015 | h/p*=0.1: g/g*=1.000000015 | h/p*=0.5: g/g*=1.000000020 | h/p*=0.99: g/g*=1.000000035 | h/p*=1.2: g/g*=1.194370826
+  R=500: h/p*=0.0: g/g*=1.000000001 | h/p*=0.1: g/g*=1.000000031 | h/p*=0.5: g/g*=0.999999993 | h/p*=0.99: g/g*=0.999999973 | h/p*=1.2: g/g*=1.196598492
+  wall at 450 kpc: rotor/vacuum phantom mass r^2 x = 46.87 M_b vs charge m* = 5.11 M_b
+  wall at 600 kpc: rotor/vacuum phantom mass r^2 x = 62.57 M_b vs charge m* = 6.86 M_b

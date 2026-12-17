@@ -1,0 +1,19 @@
+Lane-Emden n=1 first zero xi1 = 3.1415926536 (pi = 3.1415926536)
+  kappa = 0.01 kpc^2, lambda = 1: R = pi sqrt(kappa) = 0.3142 kpc
+  kappa = 0.1 kpc^2, lambda = 1: R = pi sqrt(kappa) = 0.9935 kpc
+  kappa = 1.0 kpc^2, lambda = 1: R = pi sqrt(kappa) = 3.1416 kpc
+baryons Plummer a = 0.0 kpc (a=0: no baryons):
+  rho_c = 1e+06 Msun/kpc^3: core radius = 0.9935 kpc, charge mass = 1.248e+06 Msun
+  rho_c = 1e+07 Msun/kpc^3: core radius = 0.9935 kpc, charge mass = 1.248e+07 Msun
+  rho_c = 1e+08 Msun/kpc^3: core radius = 0.9935 kpc, charge mass = 1.248e+08 Msun
+  rho_c = 1e+09 Msun/kpc^3: core radius = 0.9935 kpc, charge mass = 1.248e+09 Msun
+baryons Plummer a = 3.0 kpc (a=0: no baryons):
+  rho_c = 1e+06 Msun/kpc^3: core radius = 0.0336 kpc, charge mass = 6.359e+01 Msun
+  rho_c = 1e+07 Msun/kpc^3: core radius = 0.1057 kpc, charge mass = 1.973e+04 Msun
+  rho_c = 1e+08 Msun/kpc^3: core radius = 0.3175 kpc, charge mass = 5.228e+06 Msun
+  rho_c = 1e+09 Msun/kpc^3: core radius = 0.7188 kpc, charge mass = 5.435e+08 Msun
+pressure-gradient / gravity on the plateau: 2 kappa m' (V_f/V)^2 / R^2
+  R=30 kpc: 1.76e-05
+  R=100 kpc: 1.88e-06
+  R=300 kpc: 2.18e-07
+  R=500 kpc: 7.91e-08

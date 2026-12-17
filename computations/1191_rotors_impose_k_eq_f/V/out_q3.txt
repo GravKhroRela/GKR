@@ -1,0 +1,23 @@
+tangential force per unit mass F_phi = c_g * eps * x0, c_g = 2/|alpha| in [2/3, 2] (alpha: radial power of the m=2 potential)
+  R=300 cg=0.67: x0/g = 0.8770, R/V = 1.678 Gyr, t_J = 2.870/eps Gyr ; eps needed (coherent, t_J < 13.8 Gyr) = 0.208
+  R=300 cg=1.00: x0/g = 0.8770, R/V = 1.678 Gyr, t_J = 1.913/eps Gyr ; eps needed (coherent, t_J < 13.8 Gyr) = 0.139
+  R=300 cg=2.00: x0/g = 0.8770, R/V = 1.678 Gyr, t_J = 0.957/eps Gyr ; eps needed (coherent, t_J < 13.8 Gyr) = 0.069
+    static non-resonant pattern: |dJ|/J ~ cg*eps*(x0/g)/2 = 0.439*cg*eps (no secular change)
+  R=400 cg=0.67: x0/g = 0.8827, R/V = 2.242 Gyr, t_J = 3.810/eps Gyr ; eps needed (coherent, t_J < 13.8 Gyr) = 0.276
+  R=400 cg=1.00: x0/g = 0.8827, R/V = 2.242 Gyr, t_J = 2.540/eps Gyr ; eps needed (coherent, t_J < 13.8 Gyr) = 0.184
+  R=400 cg=2.00: x0/g = 0.8827, R/V = 2.242 Gyr, t_J = 1.270/eps Gyr ; eps needed (coherent, t_J < 13.8 Gyr) = 0.092
+    static non-resonant pattern: |dJ|/J ~ cg*eps*(x0/g)/2 = 0.441*cg*eps (no secular change)
+  R=500 cg=0.67: x0/g = 0.8861, R/V = 2.806 Gyr, t_J = 4.750/eps Gyr ; eps needed (coherent, t_J < 13.8 Gyr) = 0.344
+  R=500 cg=1.00: x0/g = 0.8861, R/V = 2.806 Gyr, t_J = 3.167/eps Gyr ; eps needed (coherent, t_J < 13.8 Gyr) = 0.229
+  R=500 cg=2.00: x0/g = 0.8861, R/V = 2.806 Gyr, t_J = 1.583/eps Gyr ; eps needed (coherent, t_J < 13.8 Gyr) = 0.115
+    static non-resonant pattern: |dJ|/J ~ cg*eps*(x0/g)/2 = 0.443*cg*eps (no secular change)
+
+sources of eps (order of magnitude):
+  baryonic disk Rd=3.0 kpc at R=300: eps ~ 5.0e-05
+  baryonic disk Rd=5.0 kpc at R=300: eps ~ 1.4e-04
+  baryonic disk Rd=3.0 kpc at R=500: eps ~ 1.8e-05
+  baryonic disk Rd=5.0 kpc at R=500: eps ~ 5.0e-05
+  external tide M'=1e12 Msun at D=0.8 Mpc, R=300 kpc: eps ~ 0.025
+  external tide M'=1e12 Msun at D=0.8 Mpc, R=500 kpc: eps ~ 0.070
+  external tide M'=1e12 Msun at D=1.5 Mpc, R=300 kpc: eps ~ 0.004
+  external tide M'=1e12 Msun at D=1.5 Mpc, R=500 kpc: eps ~ 0.011
