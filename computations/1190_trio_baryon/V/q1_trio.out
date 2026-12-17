@@ -1,0 +1,26 @@
+two-site Casimir spectrum (norm /4): [np.float64(0.0), np.float64(4.0), np.float64(6.0)]
+
+=== decomposition of the 64 states ===
+triv: dim 20
+   S=0.5, I=0.5, C2[Sp4]=10.5 : 4 states
+   S=1.5, I=1.5, C2[Sp4]=10.5 : 16 states
+mixed: dim 40
+   S=0.5, I=0.789, C2[Sp4]=7.497 : 8 states
+   S=0.5, I=1.327, C2[Sp4]=2.503 : 8 states
+   S=0.5, I=1.5, C2[Sp4]=7.5 : 8 states
+   S=1.5, I=0.5, C2[Sp4]=7.5 : 16 states
+sign: dim 4
+   S=0.5, I=0.5, C2[Sp4]=2.5 : 4 states
+
+K = sum of transpositions eigenvalues per sector: {'triv': np.float64(3.0), 'mixed': np.float64(0.0), 'sign': np.float64(-3.0)}
+C (3-cycle) eigenvalues on mixed: [-0.5+0.866j -0.5-0.866j -0.5+0.866j -0.5-0.866j]
+Sp4 Casimir spectrum on full trio: {np.float64(2.5): 12, np.float64(7.5): 32, np.float64(10.5): 20}
+two-site Casimir spectrum (norm /4): [np.float64(0.0), np.float64(4.0), np.float64(6.0)]
+
+=== separate joint decompositions (S2,T2) and (S2,C2sp) ===
+triv (S2,T2): {(np.float64(0.75), np.float64(0.75)): 4, (np.float64(3.75), np.float64(3.75)): 16}
+triv (S2,C2sp): {(np.float64(0.75), np.float64(10.5)): 4, (np.float64(3.75), np.float64(10.5)): 16}
+mixed (S2,T2): {(np.float64(0.75), np.float64(0.75)): 8, (np.float64(3.75), np.float64(0.75)): 16, (np.float64(0.75), np.float64(3.75)): 16}
+mixed (S2,C2sp): {(np.float64(0.75), np.float64(2.5)): 8, (np.float64(0.75), np.float64(7.5)): 16, (np.float64(3.75), np.float64(7.5)): 16}
+sign (S2,T2): {(np.float64(0.75), np.float64(0.75)): 4}
+sign (S2,C2sp): {(np.float64(0.75), np.float64(2.5)): 4}

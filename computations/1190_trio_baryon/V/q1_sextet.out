@@ -1,0 +1,36 @@
+two-site singlets (zero modes): 1
+Omega annihilated: True
+number of matchings: 15
+rank of matching states = dim Sp(4) singlets in 4^6: 14
+
+--- n0 (unsigned)
+  max |X_coll psi| over so(5): 2.5287669986074913e-15
+  C123 psi = psi: True   C456 psi = psi: True
+  P12 eigen: 1.0
+  <K6> (content sum; (3,3) -> 3, (2,2,1,1) -> -5): 3.0   eigen: True
+  trace rho: 1.0
+  weight in triv(20): 1.000000
+  weight in mixed: 0.000000
+  weight in sign(4bar): 0.000000
+  rank of rho: 20  distinct eigenvalues: [np.float64(0.05)]
+  weight (S,I)=(1/2,1/2) N: 0.200000
+  weight (S,I)=(3/2,3/2) Delta: 0.800000
+  <S_tot^2> = 0.0   <I_tot^2> = 8.4
+
+--- n0 signed
+  max |X_coll psi| over so(5): 1.2313078136317875e-15
+  C123 psi = psi: True   C456 psi = psi: True
+  P12 eigen: -1.0
+  <K6> (content sum; (3,3) -> 3, (2,2,1,1) -> -5): -5.0   eigen: True
+  trace rho: 1.0
+  weight in triv(20): 0.000000
+  weight in mixed: 0.000000
+  weight in sign(4bar): 1.000000
+  rank of rho: 4  distinct eigenvalues: [np.float64(0.25)]
+  weight (S,I)=(1/2,1/2) N: 1.000000
+  weight (S,I)=(3/2,3/2) Delta: 0.000000
+  <S_tot^2> = 0.0   <I_tot^2> = 2.0
+
+K6 spectrum on the 14 singlets: {np.float64(-5.0): np.int64(9), np.float64(3.0): np.int64(5)}
+dim{Q123=Q456=0} among singlets: 2
+dim (3,3) singlets: 5 ; dim (3,3) & Q123=Q456=0: 1

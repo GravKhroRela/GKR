@@ -1,0 +1,117 @@
+pair channels: tr P0 = 1  tr P2 = 5  Casimir on P2 range = 4.0
+
+cycle energy 3JQ^2 = J(2 - C - C^dag), J=1
+   E = -0.000000  deg 24   [20: 20, mixed: -0, 4bar: 4]
+   E = +3.000000  deg 40   [20: -0, mixed: 40, 4bar: -0]
+
+-J K, J=+1
+   E = -3.000000  deg 20   [20: 20, mixed: -0, 4bar: 0]
+   E = -0.000000  deg 40   [20: 0, mixed: 40, 4bar: 0]
+   E = +3.000000  deg  4   [20: 0, mixed: -0, 4bar: 4]
+
+-J K, J=-1
+   E = -3.000000  deg  4   [20: -0, mixed: -0, 4bar: 4]
+   E = -0.000000  deg 40   [20: -0, mixed: 40, 4bar: 0]
+   E = +3.000000  deg 20   [20: 20, mixed: -0, 4bar: -0]
+
++Casimir Sp(4) (collective)
+   E = +2.500000  deg 12   [20: 0, mixed: 8, 4bar: 4]
+   E = +7.500000  deg 32   [20: 0, mixed: 32, 4bar: -0]
+   E = +10.500000  deg 20   [20: 20, mixed: 0, 4bar: -0]
+
+-Casimir Sp(4)
+   E = -10.500000  deg 20   [20: 20, mixed: 0, 4bar: 0]
+   E = -7.500000  deg 32   [20: -0, mixed: 32, 4bar: 0]
+   E = -2.500000  deg 12   [20: -0, mixed: 8, 4bar: 4]
+
+U0 P0 + U2 P2, U0=1, U2=1
+   E = -0.000000  deg 20   [20: 20, mixed: -0, 4bar: 0]
+   E = +1.500000  deg 40   [20: -0, mixed: 40, 4bar: 0]
+   E = +3.000000  deg  4   [20: 0, mixed: -0, 4bar: 4]
+
+U0 P0 + U2 P2, U0=1, U2=0.3
+   E = -0.000000  deg 20   [20: 20, mixed: -0, 4bar: 0]
+   E = +0.450000  deg 32   [20: -0, mixed: 32, 4bar: 0]
+   E = +1.250000  deg  4   [20: -0, mixed: -0, 4bar: 4]
+   E = +1.325000  deg  8   [20: -0, mixed: 8, 4bar: 0]
+
+U0 P0 + U2 P2, U0=0.3, U2=1
+   E = -0.000000  deg 20   [20: 20, mixed: 0, 4bar: -0]
+   E = +0.625000  deg  8   [20: 0, mixed: 8, 4bar: 0]
+   E = +1.500000  deg 32   [20: 0, mixed: 32, 4bar: 0]
+   E = +2.650000  deg  4   [20: -0, mixed: 0, 4bar: 4]
+
+U0 P0 + U2 P2, U0=-1, U2=1
+   E = -1.000000  deg  8   [20: 0, mixed: 8, 4bar: 0]
+   E = -0.000000  deg 20   [20: 20, mixed: -0, 4bar: 0]
+   E = +1.500000  deg 32   [20: 0, mixed: 32, 4bar: 0]
+   E = +2.000000  deg  4   [20: -0, mixed: 0, 4bar: 4]
+
+U0 P0 + U2 P2, U0=1, U2=-1
+   E = -2.000000  deg  4   [20: -0, mixed: 0, 4bar: 4]
+   E = -1.500000  deg 32   [20: 0, mixed: 32, 4bar: 0]
+   E = -0.000000  deg 20   [20: 20, mixed: 0, 4bar: -0]
+   E = +1.000000  deg  8   [20: 0, mixed: 8, 4bar: 0]
+
+U0 P0 + U2 P2, U0=-1, U2=-0.5
+   E = -1.750000  deg  4   [20: -0, mixed: -0, 4bar: 4]
+   E = -1.375000  deg  8   [20: 0, mixed: 8, 4bar: 0]
+   E = -0.750000  deg 32   [20: 0, mixed: 32, 4bar: 0]
+   E = -0.000000  deg 20   [20: 20, mixed: 0, 4bar: -0]
+
+Casimir = 15/2 + sum_pairs(-5 P0 - P2 + P10) : True
+Q^2 = (2 - C - C^dag)/3 ; 3 - K vs 3Q^2 on triv/mixed/sign: [np.float64(0.0), np.float64(3.0), np.float64(6.0)] [np.float64(0.0), np.float64(3.0), np.float64(0.0)]
+
+single-site H_Delta(y=(0, 0, 0.3), Delta=0.1) eigenvalues: [0.023377 0.023377 0.086623 0.086623]
+
+sum_i H_Delta(y=(0, 0, 0.3), Delta=0.1)
+   E = +0.070132  deg  8   [20: 4, mixed: 4, 4bar: 0]
+   E = +0.133377  deg 24   [20: 6, mixed: 16, 4bar: 2]
+   E = +0.196623  deg 24   [20: 6, mixed: 16, 4bar: 2]
+   E = +0.259868  deg  8   [20: 4, mixed: 4, 4bar: -0]
+   ground: <S^2> = 2.25 , <T^2> = 2.4
+   in 20: E=0.070132 deg 4  weight on S=1/2: 1.200
+   in 20: E=0.133377 deg 6  weight on S=1/2: 0.800
+   in 20: E=0.196623 deg 6  weight on S=1/2: 0.800
+   in 20: E=0.259868 deg 4  weight on S=1/2: 1.200
+   [Hf, Casimir] = 0: True   [Hf, K] = 0: True   [Hf, S^2] = 0: False
+
+single-site H_Delta(y=(0.2, 0.1, 0.25), Delta=0.05) eigenvalues: [0.041794 0.041794 0.075706 0.075706]
+
+sum_i H_Delta(y=(0.2, 0.1, 0.25), Delta=0.05)
+   E = +0.125383  deg  8   [20: 4, mixed: 4, 4bar: -0]
+   E = +0.159294  deg 24   [20: 6, mixed: 16, 4bar: 2]
+   E = +0.193206  deg 24   [20: 6, mixed: 16, 4bar: 2]
+   E = +0.227117  deg  8   [20: 4, mixed: 4, 4bar: -0]
+   ground: <S^2> = 2.25 , <T^2> = 2.2826
+   in 20: E=0.125383 deg 4  weight on S=1/2: 1.304
+   in 20: E=0.159294 deg 6  weight on S=1/2: 0.696
+   in 20: E=0.193206 deg 6  weight on S=1/2: 0.696
+   in 20: E=0.227117 deg 4  weight on S=1/2: 1.304
+   [Hf, Casimir] = 0: True   [Hf, K] = 0: True   [Hf, S^2] = 0: False
+
+single-site H_Delta(y=(0, 0, 0), Delta=0.2) eigenvalues: [0.   0.   0.08 0.08]
+
+sum_i H_Delta(y=(0, 0, 0), Delta=0.2)
+   E = +0.000000  deg  8   [20: 4, mixed: 4, 4bar: 0]
+   E = +0.080000  deg 24   [20: 6, mixed: 16, 4bar: 2]
+   E = +0.160000  deg 24   [20: 6, mixed: 16, 4bar: 2]
+   E = +0.240000  deg  8   [20: 4, mixed: 4, 4bar: 0]
+   ground: <S^2> = 2.25 , <T^2> = 3.75
+   in 20: E=0.000000 deg 4  weight on S=1/2: -0.000
+   in 20: E=0.080000 deg 6  weight on S=1/2: 2.000
+   in 20: E=0.160000 deg 6  weight on S=1/2: 2.000
+   in 20: E=0.240000 deg 4  weight on S=1/2: 0.000
+   [Hf, Casimir] = 0: True   [Hf, K] = 0: True   [Hf, S^2] = 0: True
+
+=== N / Delta theorem ===
+dim span(Brauer diagrams) = 14
+  all commute with collective so(5): True
+dim commutant of A = <so(5)_coll, S3> : 4 (expected 4: blocks 20, (16,2), (4,2), (4,sign))
+S^2 in A: True ;  T^2 in A: False ;  T_z^2 in A: True ; sum_{i<j} sigma_i.sigma_j in A: True
+commutant of so(5)_coll restricted to the 20 (Burnside: 1 => A|20 = End(20)): 1
+commutant of spin x isospin inside End(20): 2 (2 => {a P_N + b P_Delta} = f(S))
+Sp(4)-commutant restricted to the 20: 1 (1 => scalar => N and Delta degenerate)
+S^2 on the 20: N -> 0.75 , Delta -> 3.75  => Delta - N = 3 J_s for H = J_s S^2
+collective so(5) elements commuting with spin x isospin: 0
+collective so(5) elements commuting with spin only: 1 (Gamma4 = 2 T_z)

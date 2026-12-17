@@ -9,3 +9,4 @@
 | 1144 | computations/1144_consistency_checks | SPARC, weak field, alpha, mass window, Affleck-Dine order |
 | verif_finale | computations/verif_finale_v26_2 | final independent checks of article v26.2 (equations, text) |
 | 1145 | computations/1145_stiff_cohesion_bars | stiff cohesion: shifted bar resonance, but radiation removes saturation; needed stiffness excluded by SPARC (NO); plus article form update |
+| 1190 | computations/1190_trio_baryon | rotor trio as baryon: Wigner supermultiplet N+Delta in symmetric 20; N-Delta splitting needs S^2 which breaks Spin(5) protection; Z2 confines pairs not trios |
