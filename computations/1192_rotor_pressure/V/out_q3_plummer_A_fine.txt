@@ -1,0 +1,6 @@
+Plummer a=3.0 M=6e+10 r_s=0.01: min over lnP of max|dV/V|[1,500] = 0.7068 (lnP=14.80)
+Plummer a=3.0 M=6e+10 r_s=0.05: min over lnP of max|dV/V|[1,500] = 0.5714 (lnP=16.54)
+Plummer a=3.0 M=6e+10 r_s=0.2: min over lnP of max|dV/V|[1,500] = 0.3350 (lnP=18.30)
+Plummer a=2.0 M=1e+09 r_s=0.01: min over lnP of max|dV/V|[1,500] = 0.6225 (lnP=11.86)
+Plummer a=2.0 M=1e+09 r_s=0.05: min over lnP of max|dV/V|[1,500] = 0.5064 (lnP=13.52)
+Plummer a=2.0 M=1e+09 r_s=0.2: min over lnP of max|dV/V|[1,500] = 0.3766 (lnP=15.66)

@@ -11,3 +11,4 @@
 | 1145 | computations/1145_stiff_cohesion_bars | stiff cohesion: shifted bar resonance, but radiation removes saturation; needed stiffness excluded by SPARC (NO); plus article form update |
 | 1190 | computations/1190_trio_baryon | rotor trio as baryon: Wigner supermultiplet N+Delta in symmetric 20; N-Delta splitting needs S^2 which breaks Spin(5) protection; Z2 confines pairs not trios |
 | 1191 | computations/1191_rotors_impose_k_eq_f | can rotors impose k = f? infall cannot pay the rotor deficit; no existing feedback (no-go theorem, phase criterion is a k in {f,1} switch); torques have no target; contact pressure gives 1 kpc core; missing piece = non-unitary evolution of contrast A, to be added |
+| 1192 | computations/1192_rotor_pressure | rotor-supplied pressure of the charge: EP of bodies kept (zero net force), no universal EOS, exact BTFR plateau but transition 8-15% off, dSph charge heated and unbound (NO); abandoned for the complement rule (1193) |

@@ -1,0 +1,45 @@
+=== Q2: plateau densities rho = V^2/(4 pi G r^2), r in [3 r_b, 300 kpc]
+V_f=   50  M_b=4.16e+08  r_b=  0.72 kpc  plateau rho in [5.14e+02, 1.00e+07] Msun/kpc^3  required c_s^2 = V^2/2 = 1250 (km/s)^2
+V_f=  100  M_b=6.66e+09  r_b=  2.86 kpc  plateau rho in [2.06e+03, 2.51e+06] Msun/kpc^3  required c_s^2 = V^2/2 = 5000 (km/s)^2
+V_f=  200  M_b=1.07e+11  r_b= 11.45 kpc  plateau rho in [8.22e+03, 6.27e+05] Msun/kpc^3  required c_s^2 = V^2/2 = 20000 (km/s)^2
+V_f=  300  M_b=5.39e+11  r_b= 25.77 kpc  plateau rho in [1.85e+04, 2.79e+05] Msun/kpc^3  required c_s^2 = V^2/2 = 45000 (km/s)^2
+pairwise overlaps (both plateaux contain the same rho, a barotrope would need two c_s^2):
+  V=50 & V=100: overlap [2.06e+03, 2.51e+06]
+  V=50 & V=200: overlap [8.22e+03, 6.27e+05]
+  V=50 & V=300: overlap [1.85e+04, 2.79e+05]
+  V=100 & V=200: overlap [8.22e+03, 6.27e+05]
+  V=100 & V=300: overlap [1.85e+04, 2.79e+05]
+  V=200 & V=300: overlap [1.85e+04, 2.79e+05]
+
+=== Q1: counter-example, friction relative to a 'vacuum frame', a = U/tau
+  satellite orbiting the host (host vacuum frame) U= 200 km/s tau=  0.1 Gyr: a = 6.34e-11 m/s^2 =  1955.6 (km/s)^2/kpc = 0.560 a0
+  satellite orbiting the host (host vacuum frame) U= 200 km/s tau=  1.0 Gyr: a = 6.34e-12 m/s^2 =   195.6 (km/s)^2/kpc = 0.056 a0
+  satellite orbiting the host (host vacuum frame) U= 200 km/s tau= 10.0 Gyr: a = 6.34e-13 m/s^2 =    19.6 (km/s)^2/kpc = 0.006 a0
+  MW halo vs CMB frame (Local Group motion)     U= 600 km/s tau=  0.1 Gyr: a = 1.90e-10 m/s^2 =  5866.8 (km/s)^2/kpc = 1.680 a0
+  MW halo vs CMB frame (Local Group motion)     U= 600 km/s tau=  1.0 Gyr: a = 1.90e-11 m/s^2 =   586.7 (km/s)^2/kpc = 0.168 a0
+  MW halo vs CMB frame (Local Group motion)     U= 600 km/s tau= 10.0 Gyr: a = 1.90e-12 m/s^2 =    58.7 (km/s)^2/kpc = 0.017 a0
+  compare: V^2/r at r=75.0 kpc (V=200.0) = 533.3 (km/s)^2/kpc
+  compare: V^2/r at r=300.0 kpc (V=200.0) = 133.3 (km/s)^2/kpc
+  dSph internal field at r_1/2: 3 sigma^2/r_1/2 = 1000 (km/s)^2/kpc
+
+=== Q5: degeneracy n lambda^3 of a charge at sigma^2 = V_f^2/2 (rho = V_f^2/(4 pi G r^2))
+  V_f=  50 r=  10.0 kpc m=1.0e-03 eV: n lambda^3 = 2.04e+19
+  V_f=  50 r=  10.0 kpc m=6.0e-03 eV: n lambda^3 = 1.57e+16
+  V_f=  50 r=  10.0 kpc m=1.2e-02 eV: n lambda^3 = 9.84e+14
+  V_f=  50 r= 100.0 kpc m=1.0e-03 eV: n lambda^3 = 2.04e+17
+  V_f=  50 r= 100.0 kpc m=6.0e-03 eV: n lambda^3 = 1.57e+14
+  V_f=  50 r= 100.0 kpc m=1.2e-02 eV: n lambda^3 = 9.84e+12
+  V_f=  50 r= 500.0 kpc m=1.0e-03 eV: n lambda^3 = 8.16e+15
+  V_f=  50 r= 500.0 kpc m=6.0e-03 eV: n lambda^3 = 6.30e+12
+  V_f=  50 r= 500.0 kpc m=1.2e-02 eV: n lambda^3 = 3.94e+11
+  V_f=50.0: n lambda^3 < 1 at 500 kpc requires m < 1.05e-07 eV
+  V_f= 200 r=  10.0 kpc m=1.0e-03 eV: n lambda^3 = 5.10e+18
+  V_f= 200 r=  10.0 kpc m=6.0e-03 eV: n lambda^3 = 3.94e+15
+  V_f= 200 r=  10.0 kpc m=1.2e-02 eV: n lambda^3 = 2.46e+14
+  V_f= 200 r= 100.0 kpc m=1.0e-03 eV: n lambda^3 = 5.10e+16
+  V_f= 200 r= 100.0 kpc m=6.0e-03 eV: n lambda^3 = 3.94e+13
+  V_f= 200 r= 100.0 kpc m=1.2e-02 eV: n lambda^3 = 2.46e+12
+  V_f= 200 r= 500.0 kpc m=1.0e-03 eV: n lambda^3 = 2.04e+15
+  V_f= 200 r= 500.0 kpc m=6.0e-03 eV: n lambda^3 = 1.57e+12
+  V_f= 200 r= 500.0 kpc m=1.2e-02 eV: n lambda^3 = 9.84e+10
+  V_f=200.0: n lambda^3 < 1 at 500 kpc requires m < 1.49e-07 eV

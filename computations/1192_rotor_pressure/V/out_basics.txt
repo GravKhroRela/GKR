@@ -1,0 +1,43 @@
+a0 = 3492.9870 (km/s)^2/kpc
+point mass 6e10: r_b = 8.5952 kpc, V_f = 173.272 km/s (PDF: 8.5954, 173.273)
+max |V'(p)-b|/b (t form) = 3.802345599979162e-11
+b=0.0001: p=9.96253914e-03  sqrt(b)-3b/8=9.96250000e-03
+b=0.01: p=9.62898454e-02  sqrt(b)-3b/8=9.62500000e-02
+r=10 r_b: g_law/a0 = 1.06289845e-01, 1/r+5/(8r^2) = 1.06250000e-01
+r=30 r_b: g_law/a0 = 3.40292342e-02, 1/r+5/(8r^2) = 3.40277778e-02
+r=100 r_b: g_law/a0 = 1.00625391e-02, 1/r+5/(8r^2) = 1.00625000e-02
+
+Theta / (V_f^2/2) for point mass:
+  r/r_b=    0.1 (r=    0.86 kpc)  Theta/(Vf^2/2) = 66.373982  sigma=  998.19 km/s   (Theta-Vf^2/2)/(Vf^2/2)*(r/r_b)^2 = 0.6537
+  r/r_b=    0.3 (r=    2.58 kpc)  Theta/(Vf^2/2) = 3.911117  sigma=  242.31 km/s   (Theta-Vf^2/2)/(Vf^2/2)*(r/r_b)^2 = 0.2620
+  r/r_b=    1.0 (r=    8.60 kpc)  Theta/(Vf^2/2) = 1.139542  sigma=  130.79 km/s   (Theta-Vf^2/2)/(Vf^2/2)*(r/r_b)^2 = 0.1395
+  r/r_b=    2.0 (r=   17.19 kpc)  Theta/(Vf^2/2) = 1.029718  sigma=  124.33 km/s   (Theta-Vf^2/2)/(Vf^2/2)*(r/r_b)^2 = 0.1189
+  r/r_b=    3.0 (r=   25.79 kpc)  Theta/(Vf^2/2) = 1.012525  sigma=  123.29 km/s   (Theta-Vf^2/2)/(Vf^2/2)*(r/r_b)^2 = 0.1127
+  r/r_b=    5.0 (r=   42.98 kpc)  Theta/(Vf^2/2) = 1.004323  sigma=  122.79 km/s   (Theta-Vf^2/2)/(Vf^2/2)*(r/r_b)^2 = 0.1081
+  r/r_b=   10.0 (r=   85.95 kpc)  Theta/(Vf^2/2) = 1.001048  sigma=  122.59 km/s   (Theta-Vf^2/2)/(Vf^2/2)*(r/r_b)^2 = 0.1048
+  r/r_b=   30.0 (r=  257.86 kpc)  Theta/(Vf^2/2) = 1.000114  sigma=  122.53 km/s   (Theta-Vf^2/2)/(Vf^2/2)*(r/r_b)^2 = 0.1026
+  r/r_b=  100.0 (r=  859.52 kpc)  Theta/(Vf^2/2) = 1.000010  sigma=  122.52 km/s   (Theta-Vf^2/2)/(Vf^2/2)*(r/r_b)^2 = 0.1019
+  r/r_b= 1000.0 (r= 8595.23 kpc)  Theta/(Vf^2/2) = 1.000000  sigma=  122.52 km/s   (Theta-Vf^2/2)/(Vf^2/2)*(r/r_b)^2 = 0.1016
+  small r: r/r_b=0.01: Theta/(Vf^2 r_b^3/(32 r^3)) = 1.00060
+  small r: r/r_b=0.03: Theta/(Vf^2 r_b^3/(32 r^3)) = 1.00542
+
+Plummer a=3: b_max = 3.1595 at r = 2.1213 kpc
+  r=   0.05  b=   0.1368  p=0.32064  sigma=sqrt(Theta)=        8.10 km/s  Theta/(Vf^2/2)=0.004373
+  r=   0.20  b=   0.5436  p=0.55136  sigma=sqrt(Theta)=       23.63 km/s  Theta/(Vf^2/2)=0.0372
+  r=   0.50  b=   1.3130  p=0.72470  sigma=sqrt(Theta)=       50.95 km/s  Theta/(Vf^2/2)=0.1729
+  r=   1.00  b=   2.3362  p=0.82795  sigma=sqrt(Theta)=      102.76 km/s  Theta/(Vf^2/2)=0.7034
+  r=   2.00  b=   3.1523  p=0.87295  sigma=sqrt(Theta)=      501.25 km/s  Theta/(Vf^2/2)=16.74
+  r=   2.10  b=   3.1593  p=0.87326  sigma=sqrt(Theta)=     1230.87 km/s  Theta/(Vf^2/2)=100.9
+  r=   2.12  b=   3.1595  p=0.87327  sigma=sqrt(Theta)=     4973.62 km/s  Theta/(Vf^2/2)=1648
+  r=   2.13  b=   3.1595  p=0.87327  sigma=sqrt(Theta)=     1945.16 km/s  Theta/(Vf^2/2)=252.1
+  r=   2.20  b=   3.1567  p=0.87314  sigma=sqrt(Theta)=      658.23 km/s  Theta/(Vf^2/2)=28.86
+  r=   3.00  b=   2.9022  p=0.86127  sigma=sqrt(Theta)=      231.67 km/s  Theta/(Vf^2/2)=3.575
+  r=   5.00  b=   1.8632  p=0.78956  sigma=sqrt(Theta)=      159.80 km/s  Theta/(Vf^2/2)=1.701
+  r=  10.00  b=   0.6492  p=0.58591  sigma=sqrt(Theta)=      132.02 km/s  Theta/(Vf^2/2)=1.161
+  r=  20.00  b=   0.1786  p=0.35886  sigma=sqrt(Theta)=      124.83 km/s  Theta/(Vf^2/2)=1.038
+  r=  50.00  b=   0.0294  p=0.16062  sigma=sqrt(Theta)=      122.88 km/s  Theta/(Vf^2/2)=1.006
+  r= 100.00  b=   0.0074  p=0.08315  sigma=sqrt(Theta)=      122.61 km/s  Theta/(Vf^2/2)=1.001
+  r= 300.00  b=   0.0008  p=0.02834  sigma=sqrt(Theta)=      122.53 km/s  Theta/(Vf^2/2)=1
+  r= 500.00  b=   0.0003  p=0.01708  sigma=sqrt(Theta)=      122.52 km/s  Theta/(Vf^2/2)=1
+exact SIS+point: r=20.0: (Vf^2/2) drho/dr + rho g = 0.000e+00 (scale 2.085e+09)
+exact SIS+point: r=50.0: (Vf^2/2) drho/dr + rho g = -1.490e-08 (scale 1.334e+08)
