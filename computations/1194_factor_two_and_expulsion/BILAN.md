@@ -36,3 +36,10 @@ La version couplée (facteur 2 par c = 1) repose sur trois choix posés et écho
 12. Que la paroi est acquise.
 13. Que la variante est sans conséquence hors du domaine (V chute d'un facteur 2 à 3 à la paroi : satellites lointains, Groupe local, flot de Hubble local).
 14. Que les suites 1–3 de l'Amendement A (phase v26, vagues, paroi progressive) sont vérifiées par V (E seul).
+
+## Erratum (17 déc., après la relecture de l'auteur)
+1. **Bilan d'expulsion incomplet** : les 1,5–1,6e53 J (E et V) ne comptent que la montée jusqu'à la paroi ; la marche M_c σ*² ajoute 2,08e53 J (moitié de la charge de la Voie lactée) ou 4,04e53 J (toute la charge) : total ≈ 3,6e53 et ≈ 7e53 J (auteur).
+2. **« Énergie libérée » par la charge en trop (E, Q7 et suite 2)** : la quantité ∫(g_c² − g_gardé²)/8πG dV n'est pas un gain mais le coût gravitationnel de la redistribution (la même quantité que le travail de montée, calculé autrement : rapport ≈ 0,92–0,99). Les rapports « 0,1–0,3 » de E sont sans objet. Le seul gain possible doit venir du hamiltonien des rotors, pas du champ newtonien.
+3. **Conservation du spectre** : l'évolution unitaire conserve les valeurs propres de la matrice d'occupation, pas le contraste dans une base qui évolue (R197, R219, auteur). Un contraste effectif local est donc admissible sans évolution non unitaire ; l'objection « A local contre la conservation du spectre » (V, C3 et C6) est levée, au prix de l'énergie du désalignement.
+4. **Vagues** (auteur, reproduit) : la charge en transit gravite ; pour rester à 5 % de la loi (6e10 M☉, 630 km/s depuis 10 kpc), débit ≤ 41,7 / 13,4 / 8,0 / 4,0 M☉/an à 100 / 300 / 500 / 1000 kpc, contre 550 M☉/an requis pour 3,3e12 M☉ en 6 Gyr : circulation permanente exclue.
+5. **Lentilles empilées** (Mistele et al. 2024) : moyenne sur des galaxies isolées, pas un domaine de 1 Mpc pour chaque galaxie.
