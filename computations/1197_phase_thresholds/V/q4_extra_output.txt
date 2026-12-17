@@ -1,0 +1,19 @@
+X-COP MHSE R200, f*=0.015: A2319 h/p=0.91
+
+Gastaldello groups vs model halo (inherited charge, protocol models) with the same total NFW mass at r_D
+      NGC5044 Delta= 1250 r_D obs  295 model  296 kpc | M/M_law obs 1.69  model 1.57 (model h/p 1.66, M500 model 2.69e+13)
+      NGC1550 Delta= 2500 r_D obs  215 model  215 kpc | M/M_law obs 1.91  model 1.90 (model h/p 2.06, M500 model 2.95e+13)
+      NGC2563 Delta= 2500 r_D obs  185 model  186 kpc | M/M_law obs 2.21  model 1.79 (model h/p 1.92, M500 model 1.87e+13)
+         A262 Delta= 2500 r_D obs  292 model  293 kpc | M/M_law obs 2.24  model 2.10 (model h/p 2.34, M500 model 7.82e+13)
+       NGC533 Delta= 1250 r_D obs  262 model  263 kpc | M/M_law obs 1.36  model 1.50 (model h/p 1.57, M500 model 1.88e+13)
+         MKW4 Delta= 1250 r_D obs  353 model  356 kpc | M/M_law obs 1.55  model 1.67 (model h/p 1.79, M500 model 4.74e+13)
+       IC1860 Delta= 1250 r_D obs  319 model  321 kpc | M/M_law obs 1.71  model 1.62 (model h/p 1.71, M500 model 3.46e+13)
+      NGC5129 Delta= 1250 r_D obs  226 model  228 kpc | M/M_law obs 1.20  model 1.42 (model h/p 1.47, M500 model 1.20e+13)
+      NGC4325 Delta= 2500 r_D obs  208 model  210 kpc | M/M_law obs 2.20  model 1.88 (model h/p 2.03, M500 model 2.73e+13)
+   ESO5520200 Delta= 1250 r_D obs  422 model  426 kpc | M/M_law obs 2.07  model 1.77 (model h/p 1.91, M500 model 8.24e+13)
+         AWM4 Delta= 1250 r_D obs  465 model  470 kpc | M/M_law obs 2.16  model 1.82 (model h/p 1.98, M500 model 1.11e+14)
+   ESO3060170 Delta= 2500 r_D obs  343 model  347 kpc | M/M_law obs 2.70  model 2.20 (model h/p 2.49, M500 model 1.34e+14)
+        RGH80 Delta=  500 r_D obs  397 model  402 kpc | M/M_law obs 0.82  model 1.15 (model h/p 1.16, M500 model 1.85e+13)
+       MS0116 Delta= 1250 r_D obs  405 model  410 kpc | M/M_law obs 2.52  model 1.75 (model h/p 1.89, M500 model 7.33e+13)
+        A2717 Delta=  500 r_D obs  710 model  721 kpc | M/M_law obs 1.39  model 1.39 (model h/p 1.46, M500 model 1.07e+14)
+      RXJ1159 Delta=  500 r_D obs  584 model  599 kpc | M/M_law obs 1.39  model 1.32 (model h/p 1.36, M500 model 6.13e+13)
