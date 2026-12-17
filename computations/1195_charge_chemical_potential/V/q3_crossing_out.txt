@@ -1,0 +1,19 @@
+== Milky Way-like S1 with crossing allowed: iterations=376 last delta=9.9e-08, inverted neighbour pairs=43
+   Dneed(NFW)=1.222 Dneed(final)=1.230 D_eff=0.99 ; max h_f/p in range=1.379 ; law exact everywhere: False
+   r=  1.0  h_NFW=0.796 h_f=0.081 p=0.879  h_NFW/h_f=9.83  closed(h_f>=p)=False
+   r=  3.0  h_NFW=0.734 h_f=0.029 p=0.816  h_NFW/h_f=25.30  closed(h_f>=p)=False
+   r=  5.1  h_NFW=0.679 h_f=0.033 p=0.743  h_NFW/h_f=20.78  closed(h_f>=p)=False
+   r= 10.0  h_NFW=0.571 h_f=0.047 p=0.578  h_NFW/h_f=12.18  closed(h_f>=p)=False
+   r= 15.0  h_NFW=0.488 h_f=0.492 p=0.451  h_NFW/h_f=0.99  closed(h_f>=p)=True
+   r= 20.0  h_NFW=0.423 h_f=0.427 p=0.362  h_NFW/h_f=0.99  closed(h_f>=p)=True
+   r= 30.0  h_NFW=0.330 h_f=0.332 p=0.257  h_NFW/h_f=0.99  closed(h_f>=p)=True
+   r= 50.0  h_NFW=0.221 h_f=0.222 p=0.161  h_NFW/h_f=0.99  closed(h_f>=p)=True
+== Milky Way-like (range 1-30 kpc) S1 with crossing allowed: iterations=376 last delta=9.9e-08, inverted neighbour pairs=43
+   Dneed(NFW)=1.133 Dneed(final)=1.141 D_eff=0.99 ; max h_f/p in range=1.295 ; law exact everywhere: False
+   r=  1.0  h_NFW=0.796 h_f=0.081 p=0.879  h_NFW/h_f=9.83  closed(h_f>=p)=False
+   r=  3.0  h_NFW=0.734 h_f=0.029 p=0.815  h_NFW/h_f=25.27  closed(h_f>=p)=False
+   r=  5.0  h_NFW=0.680 h_f=0.033 p=0.745  h_NFW/h_f=20.85  closed(h_f>=p)=False
+   r= 10.1  h_NFW=0.570 h_f=0.047 p=0.576  h_NFW/h_f=12.09  closed(h_f>=p)=False
+   r= 15.2  h_NFW=0.486 h_f=0.490 p=0.447  h_NFW/h_f=0.99  closed(h_f>=p)=True
+   r= 20.1  h_NFW=0.422 h_f=0.425 p=0.360  h_NFW/h_f=0.99  closed(h_f>=p)=True
+   r= 30.0  h_NFW=0.330 h_f=0.332 p=0.257  h_NFW/h_f=0.99  closed(h_f>=p)=True

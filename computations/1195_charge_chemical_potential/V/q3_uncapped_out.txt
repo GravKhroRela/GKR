@@ -1,0 +1,58 @@
+
+== Dwarf M*=1e9 Mb=1e9 Rd=1.2, Moster UNCAPPED : Mb=1.0e+09 Rd=1.2 M200=9.938e+10 c=10.52 rs=9.1 ; observed range (0.3, 10.0) kpc ; Dneed(NFW) = 1.474 ; max h/p (NFW) = 1.642
+  S1   no-crossing=False  Dneed(final)=1.474  D_eff=Dneed(NFW)/Dneed(final)=1.00  max h_f/p=1.642  law exact (h_f<=p) everywhere in range: False
+       r=  0.30 kpc  h_NFW/h_f = 1.92   h_f/p = 0.507
+       r=  0.61 kpc  h_NFW/h_f = 1.61   h_f/p = 0.618
+       r=  1.00 kpc  h_NFW/h_f = 1.00   h_f/p = 1.023
+       r=  3.02 kpc  h_NFW/h_f = 1.00   h_f/p = 1.192
+       r= 10.00 kpc  h_NFW/h_f = 1.00   h_f/p = 1.642
+       shell initially at   1.0 kpc ->   1.01 kpc (x1.00)
+       shell initially at   5.1 kpc ->   5.07 kpc (x1.00)
+       shell initially at  20.2 kpc ->  20.19 kpc (x1.00)
+  S1G  no-crossing=True  Dneed(final)=1.474  D_eff=Dneed(NFW)/Dneed(final)=1.00  max h_f/p=1.642  law exact (h_f<=p) everywhere in range: False
+       r=  0.30 kpc  h_NFW/h_f = 1.00   h_f/p = 0.975
+       r=  0.61 kpc  h_NFW/h_f = 1.00   h_f/p = 0.995
+       r=  1.00 kpc  h_NFW/h_f = 1.00   h_f/p = 1.023
+       r=  3.02 kpc  h_NFW/h_f = 1.00   h_f/p = 1.192
+       r= 10.00 kpc  h_NFW/h_f = 1.00   h_f/p = 1.642
+       shell initially at   1.0 kpc ->   1.01 kpc (x1.00)
+       shell initially at   5.1 kpc ->   5.07 kpc (x1.00)
+       shell initially at  20.2 kpc ->  20.19 kpc (x1.00)
+  S3   no-crossing=True  Dneed(final)=1.599  D_eff=Dneed(NFW)/Dneed(final)=0.92  max h_f/p=1.888  law exact (h_f<=p) everywhere in range: False
+       r=  0.30 kpc  h_NFW/h_f = 0.52   h_f/p = 1.887
+       r=  0.61 kpc  h_NFW/h_f = 0.54   h_f/p = 1.827
+       r=  1.00 kpc  h_NFW/h_f = 0.58   h_f/p = 1.766
+       r=  3.02 kpc  h_NFW/h_f = 0.73   h_f/p = 1.636
+       r= 10.00 kpc  h_NFW/h_f = 0.92   h_f/p = 1.776
+       shell initially at   1.0 kpc ->   0.74 kpc (x0.73)
+       shell initially at   5.1 kpc ->   4.38 kpc (x0.86)
+       shell initially at  20.2 kpc ->  19.56 kpc (x0.97)
+
+== Dwarf M*=1e9 Mb=3e9 Rd=1.2, Moster UNCAPPED : Mb=3.0e+09 Rd=1.2 M200=9.938e+10 c=10.52 rs=9.1 ; observed range (0.3, 10.0) kpc ; Dneed(NFW) = 0.870 ; max h/p (NFW) = 0.978
+  S1   no-crossing=True  Dneed(final)=0.854  D_eff=Dneed(NFW)/Dneed(final)=1.02  max h_f/p=0.960  law exact (h_f<=p) everywhere in range: True
+       r=  0.30 kpc  h_NFW/h_f = 21.38   h_f/p = 0.032
+       r=  0.61 kpc  h_NFW/h_f = 10.33   h_f/p = 0.066
+       r=  1.00 kpc  h_NFW/h_f = 9.20   h_f/p = 0.075
+       r=  3.02 kpc  h_NFW/h_f = 4.87   h_f/p = 0.155
+       r= 10.00 kpc  h_NFW/h_f = 1.02   h_f/p = 0.960
+       shell initially at   1.0 kpc ->   2.63 kpc (x2.61)
+       shell initially at   5.1 kpc ->   6.38 kpc (x1.26)
+       shell initially at  20.2 kpc ->  20.19 kpc (x1.00)
+  S1G  no-crossing=True  Dneed(final)=0.870  D_eff=Dneed(NFW)/Dneed(final)=1.00  max h_f/p=0.978  law exact (h_f<=p) everywhere in range: True
+       r=  0.30 kpc  h_NFW/h_f = 4.14   h_f/p = 0.163
+       r=  0.61 kpc  h_NFW/h_f = 2.61   h_f/p = 0.259
+       r=  1.00 kpc  h_NFW/h_f = 1.94   h_f/p = 0.353
+       r=  3.02 kpc  h_NFW/h_f = 1.15   h_f/p = 0.657
+       r= 10.00 kpc  h_NFW/h_f = 1.00   h_f/p = 0.978
+       shell initially at   1.0 kpc ->   1.32 kpc (x1.31)
+       shell initially at   5.1 kpc ->   5.17 kpc (x1.02)
+       shell initially at  20.2 kpc ->  20.21 kpc (x1.00)
+  S3   no-crossing=True  Dneed(final)=1.620  D_eff=Dneed(NFW)/Dneed(final)=0.54  max h_f/p=2.048  law exact (h_f<=p) everywhere in range: False
+       r=  0.30 kpc  h_NFW/h_f = 0.33   h_f/p = 2.047
+       r=  0.61 kpc  h_NFW/h_f = 0.35   h_f/p = 1.918
+       r=  1.00 kpc  h_NFW/h_f = 0.38   h_f/p = 1.780
+       r=  3.02 kpc  h_NFW/h_f = 0.54   h_f/p = 1.403
+       r= 10.00 kpc  h_NFW/h_f = 0.82   h_f/p = 1.190
+       shell initially at   1.0 kpc ->   0.58 kpc (x0.58)
+       shell initially at   5.1 kpc ->   3.54 kpc (x0.70)
+       shell initially at  20.2 kpc ->  18.42 kpc (x0.91)

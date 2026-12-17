@@ -1,0 +1,29 @@
+# 1195 — BILAN : la charge est-elle défavorisée dans un domaine polarisé ? (conditions 1 et 4)
+
+17 décembre 2026. E : E/ANALYTIQUE.md, e1195.py, e1195_runs.py. V : V/V_1195.md (code indépendant, n'a pas lu E). Demande de l'auteur : travailler en priorité sur les quatre conditions d'une v27.
+
+## Résultats (E et V concordent ; V précise ou corrige E là où indiqué)
+
+| Critère | Retenu | Contenu |
+|---|---|---|
+| C1 dichotomie | **OUI, avec réserves (V)** | (a) [D, 3D] Si la charge tombe comme les baryons pour toute variation, E = F[ρ_b + ρ_c] et μ_c ≡ μ_b ; la loi exacte pour les baryons est alors impossible dès qu'il y a de la charge. Seule échappatoire : un décalage uniforme du potentiel chimique par phase, donc un saut à la paroi (la chaleur latente v26 en est un, de signe attractif). L'invariance par translation n'est pas nécessaire (V). Correction (V) : l'obstruction donne « fonction de b + h seule », pas « newtonienne ». **L'énergie de la note « minimum collectif » est dans ce cas** (e(C, n) ne dépend que de n = b + q) : dans le hamiltonien des rotors tel qu'écrit, **impossibilité nette**. (b) La branche h < p de la réduction (annexe I) donne Δμ_c > 0 : g_bar ne dépend pas de h, g_mob ne dépend pas de b (découplage exact en géométrie alignée) ; Δμ_c = a0∫(b − v′(h))₊ dr, c'est-à-dire la charge qui ne sent plus le puits des baryons (Voie lactée, D = 2 : 0,73 |Φ_N,b| à 8 kpc, V ; 0,56 V_f² à 10 kpc, E). Mais **la contrainte X ≥ h qui crée cette branche n'est pas dérivée du hamiltonien** (V) : c'est un postulat. |
+| C2 conservation | **OUI à la lettre, sous réserve** | Énergie [D] : ε est C¹ (les max/min ne cassent que la dérivée seconde) ; forces = dérivées exactes (E : 1,5e-8 et 1,2e-4) ; dynamique de coquilles avec changements de branche, ΔE/E → 0 comme dt (V). Impulsion [D] pour toute énergie invariante par translation ; vérifiée par V sur deux sphères de Plummer décalées avec trois énergies 3D explicites (somme des forces nulle à 1e-8–1e-3, décroissante avec la résolution). Réserves (V) : (i) la contrainte X ≥ h n'a pas de forme vectorielle unique — M1 (|X| ≥ |h|) viole la limite newtonienne pour des champs non alignés ; M2 (X = h + y b̂) donne une **répulsion baryons–charge** de 3 à 8 % de Newton à d = 6 et 20 : le découplage ne vaut qu'en géométrie alignée ; (ii) la conservation suppose que X suit son minimum instantanément et sans dissipation, en tension avec une évolution unitaire qui conserve le spectre. |
+| C3 dilution à la formation | **NON** | E : les régions en excès (h > p) restent newtoniennes (« pas de cliquet par le haut ») ; le découplage dilue là où ce n'est pas nécessaire. V : deux scénarios — S1 (NFW en équilibre dans b + h puis ouverture) **bistable** : les zones d'abord polarisées se vident (h divisé par 10–25 sous 10 kpc dans la Voie lactée) et restent polarisées, l'anneau fermé 10,7–248 kpc ne bouge pas (D_eff = 0,99) ; S3 (NFW de simulation sans baryons) **contracte** (D_eff = 0,50 ; naine 0,55 ; naine riche en gaz 0,31). Une dilution uniforme D ne décrit pas la réponse. Aperçu de la condition 2 (E) : g_bar = b + max(h, p), charge non diluée, SPARC : 51 % des galaxies à 5 % de la loi (halos plafonnés), 20 % (Moster). |
+| C4 observables | **pas NON** | Aucune contradiction établie (données citées de mémoire, non revérifiées, V). Tensions conditionnelles (V) : avec le critère de phase scalaire et D = 2, le cœur de Sgr et Crater II seraient polarisés ; pour Sgr, l'écart d'accélération étoiles–charge vaudrait 13 fois sa liaison interne, contre le test du principe d'équivalence sur son courant (Kesden & Kamionkowski 2006). Dérive galaxie–halo sous champ extérieur (Voie lactée dans le champ de M31) : ~45 km/s, 20 kpc par Gyr. Barres : pas de friction par la charge en zone polarisée (favorable). Lentilles : couplage de la lumière non défini (ouvert). Amas et membres : en phase fermée selon le critère h < p (V) — à concilier avec la v26, qui rend polarisés les membres au-dessus de 30–55 km/s. |
+
+## Verdict
+- **Condition 1 : impossibilité nette dans le hamiltonien actuel des rotors.** Il ne dépend que de b + q : la charge et les baryons y sont indiscernables, aucune sélection en volume n'est possible. Un Δμ_c > 0 demande un ingrédient nouveau, de l'une de deux formes seulement : (i) un saut de potentiel chimique de la charge à la paroi (de signe opposé à la chaleur latente actuelle), qui laisse la chute libre en volume ; (ii) la contrainte X ≥ h de la réduction, qui découple la charge des baryons au prix de sa chute libre, non dérivée et ambiguë en 3D.
+- **Condition 4 : remplie pour l'énergie et l'impulsion** dans toute réalisation dérivée d'une énergie invariante par translation, sous l'hypothèse d'un X instantané et non dissipatif.
+- **Mais aucune des deux formes ne dilue la charge en excès** : l'excès (h > p, anneau 10–250 kpc dans la Voie lactée) est newtonien et reste en place. Les conditions 2 et 3 ne peuvent pas être remplies avec ces seuls ingrédients : il faut une action du côté de l'excès (le manque déjà identifié en annexe I), ou un inventaire de charge plus faible que ΛCDM dans les galaxies.
+
+## Ce que le dossier ne doit pas affirmer (fusion E et V)
+1. Que Δμ_c > 0 est dérivé du hamiltonien des rotors.
+2. Que Δμ_c > 0 traduit une expulsion active : c'est l'absence d'attraction par les baryons.
+3. Que l'obstruction impose une énergie « newtonienne » (seulement fonction de b + h).
+4. Que baryons et charge sont découplés en 3D, ou que les forces mutuelles sont fixées hors symétrie.
+5. Que la conservation de l'énergie vaut sans hypothèse sur la dynamique de X.
+6. Que la formation produit D ≈ 2, ou qu'une dilution uniforme décrit la réponse.
+7. Que l'amas de la Balle confirme la non-chute libre.
+8. Que les données de Q4 ont été vérifiées.
+9. Que les membres d'amas sont compatibles (non calculé).
+10. Qu'un saut de chaleur latente inversé est compatible avec la sélection de phase de la v26 (non examiné).
