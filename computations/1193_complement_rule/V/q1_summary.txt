@@ -1,0 +1,49 @@
+N galaxies = 153 (Q<=2, i>=30)
+points with V_law^2<=0 excluded from deviation: 2
+
+| D | frac <=5% | dev max med | q16 | q84 | q90 | max | dchi2 med (rule-law) | dchi2 q16 | dchi2 q84 | frac dchi2>0 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1.0 | 0.203 | 0.190 | 0.035 | 0.582 | 0.759 | 1.97 | 13.4 | -25.1 | 735.3 | 0.67 |
+| 1.5 | 0.569 | 0.012 | 0.000 | 0.314 | 0.450 | 1.43 | 0.0 | 0.0 | 32.8 | 0.40 |
+| 2.0 | 0.719 | 0.000 | 0.000 | 0.152 | 0.268 | 1.10 | 0.0 | 0.0 | 1.6 | 0.24 |
+| 3.0 | 0.882 | 0.000 | 0.000 | 0.000 | 0.064 | 0.72 | 0.0 | 0.0 | 0.0 | 0.10 |
+
+D_min per galaxy (clipped at 1): median 1.36, q16 1.00, q84 2.49, q90 3.10, max 8.26
+D_crit unclipped: median 1.36 q16 0.96 q84 2.49
+  frac D_crit <= 1: 0.203
+  frac D_crit <= 1.5: 0.569
+  frac D_crit <= 2: 0.719
+  frac D_crit <= 3: 0.882
+  frac D_crit <= 5: 0.987
+  frac D_crit <= 10: 1.000
+D needed for 80% of galaxies within 5%: 2.27
+
+By baryonic mass bin: N, median D_crit, frac within 5% at D=1, median dev D=1
+  logMb [7,9): N=30, Dcrit med=1.63, frac5%=0.07, dev med=0.298
+  logMb [9,9.5): N=34, Dcrit med=1.44, frac5%=0.09, dev med=0.217
+  logMb [9.5,10): N=25, Dcrit med=1.24, frac5%=0.24, dev med=0.132
+  logMb [10,10.5): N=13, Dcrit med=0.86, frac5%=0.62, dev med=0.005
+  logMb [10.5,11): N=29, Dcrit med=1.09, frac5%=0.41, dev med=0.079
+  logMb [11,12): N=22, Dcrit med=2.39, frac5%=0.00, dev med=0.488
+
+Tully-Fisher at last point: Delta = log V_rule - log V_law
+  law: slope dlogV/dlogMb = 0.2586 (=> BTF slope 3.87), scatter in logV 0.0243 dex
+  obs: slope dlogV/dlogMb = 0.2690 (=> BTF slope 3.72), scatter 0.0738 dex
+  D=1.0: Delta median 0.0060, mean 0.0394, std 0.0667, max 0.334, frac Delta>0.021 (5%) 0.39; slope dDelta/dlogMb 0.0352; rule: dlogV/dlogMb 0.2939 (BTF slope 3.40), scatter 0.0560; rms(logVobs - logVrule) 0.1147 vs law 0.0763
+  D=1.5: Delta median 0.0000, mean 0.0159, std 0.0429, max 0.251, frac Delta>0.021 (5%) 0.14; slope dDelta/dlogMb 0.0223; rule: dlogV/dlogMb 0.2810 (BTF slope 3.56), scatter 0.0404; rms(logVobs - logVrule) 0.0906 vs law 0.0763
+  D=2.0: Delta median 0.0000, mean 0.0082, std 0.0278, max 0.193, frac Delta>0.021 (5%) 0.10; slope dDelta/dlogMb 0.0131; rule: dlogV/dlogMb 0.2718 (BTF slope 3.68), scatter 0.0318; rms(logVobs - logVrule) 0.0818 vs law 0.0763
+  D=3.0: Delta median 0.0000, mean 0.0021, std 0.0116, max 0.114, frac Delta>0.021 (5%) 0.03; slope dDelta/dlogMb 0.0035; rule: dlogV/dlogMb 0.2622 (BTF slope 3.81), scatter 0.0255; rms(logVobs - logVrule) 0.0769 vs law 0.0763
+
+Worst 10 galaxies by D_crit: name, logM*, logM200, c200, Dcrit, dev(D=1)
+  DDO064: 7.89 10.52 11.7 8.26 1.967
+  UGC07577: 7.35 10.29 12.4 5.00 1.296
+  UGC02487: 11.43 14.11 5.1 4.99 1.159
+  UGC05750: 9.22 11.10 10.3 4.90 1.251
+  NGC3109: 7.99 10.56 11.6 4.80 1.242
+  UGCA444: 6.78 10.05 13.1 4.35 1.143
+  UGC06667: 8.84 10.93 10.7 4.32 1.118
+  UGC09133: 11.20 13.53 5.8 3.69 0.922
+  UGC01281: 8.25 10.67 11.3 3.66 0.947
+  UGC05829: 8.45 10.76 11.1 3.57 0.921
+
+Median fraction of points with g_c > p_star at D=1: 0.73
