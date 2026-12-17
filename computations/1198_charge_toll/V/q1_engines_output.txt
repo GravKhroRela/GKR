@@ -1,0 +1,23 @@
+U = a0^2/4piG = 2.2575e+11 Msun (km/s)^2/kpc^3
+rho_bar_c = 35.36 Msun/kpc^3 ; Pi_birth, Pi_coex, Pi_ret = 5.459e+07 2.740e+07 1.370e+07 (Msun (km/s)^2/kpc^3)
+G_ouv: min over h<p = 7.206e-10 (>0 expected), max over h>=p = 0.000e+00 (0 expected), rel. err vs integral = 6.81e-07
+G_ouv at background (b=h=0): 0.0
+equilibrium: random search, 2000000 trials with dmu>0, rho_c>rho_bar: 0 solutions (0 expected)
+
+Most favourable toll bounds dmu_max(rho_c) [(km/s)^2] and sqrt [km/s]:
+       rho_c   H1 birth/ret       sqrt    H2 coex/ret       sqrt
+     1.0e+02     6.3252e+05    795.309     2.1196e+05    460.392
+     1.0e+03     4.2385e+04    205.875     1.4203e+04    119.178
+     1.0e+04     4.1031e+03     64.055     1.3750e+03     37.081
+     1.0e+05     4.0900e+02     20.224     1.3706e+02     11.707
+     1.0e+06     4.0887e+01      6.394     1.3702e+01      3.702
+     1.0e+07     4.0886e+00      2.022     1.3701e+00      1.171
+     1.0e+08     4.0886e-01      0.639     1.3701e-01      0.370
+brute force H1 rho_c=1e+04: dmu_max = 4.0799e+03 (formula 4.1031e+03)
+brute force H1 rho_c=1e+06: dmu_max = 4.0799e+01 (formula 4.0887e+01)
+
+birth of an excess region (G=0) with dmu>0 while background unborn: impossible by subtraction [(rho_c-rho_bar)dmu<0].
+z=0: rho_bar_c(z) = 35.4 ; with dmu>0 the background closure margin grows as (1+z)^3
+z=1: rho_bar_c(z) = 282.9 ; with dmu>0 the background closure margin grows as (1+z)^3
+z=3: rho_bar_c(z) = 2263.0 ; with dmu>0 the background closure margin grows as (1+z)^3
+v26 latent heat transposed to the uniform background: birth density reached at z = 1.93, coexistence at z = 1.33

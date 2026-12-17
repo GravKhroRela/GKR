@@ -1,0 +1,68 @@
+==============================================================================
+Q3.1 Cohesion contact: g = 4 pi G kappa lambda^3 m^2 ; a = m g/(4 pi hbar^2) ; sigma = 8 pi a^2
+==============================================================================
+  mc2 =   0.006 eV: a = 6.992e-17 cm, sigma/m = 1.149e+04 cm^2/g (formula 1.5e15 (mc2/1eV)^5 = 1.166e+04)
+  mc2 =   0.012 eV: a = 5.594e-16 cm, sigma/m = 3.676e+05 cm^2/g (formula 1.5e15 (mc2/1eV)^5 = 3.732e+05)
+  mc2 =       1 eV: a = 3.237e-10 cm, sigma/m = 1.477e+15 cm^2/g (formula 1.5e15 (mc2/1eV)^5 = 1.500e+15)
+  mc2 =       2 eV: a = 2.590e-09 cm, sigma/m = 4.728e+16 cm^2/g (formula 1.5e15 (mc2/1eV)^5 = 4.800e+16)
+  mc2 = 1.0 eV, rho = 0.01 Msun/pc^3: mean free path = 1.00e+09 cm = 1.00e+04 km
+  mc2 = 1.0 eV, rho = 0.1 Msun/pc^3: mean free path = 1.00e+08 cm = 1.00e+03 km
+  mc2 = 1.0 eV: k a at v = 200 km/s = 1.09e-08 (Born regime if << 1)
+  mc2 = 2.0 eV, rho = 0.01 Msun/pc^3: mean free path = 3.12e+07 cm = 3.12e+02 km
+  mc2 = 2.0 eV, rho = 0.1 Msun/pc^3: mean free path = 3.12e+06 cm = 3.12e+01 km
+  mc2 = 2.0 eV: k a at v = 200 km/s = 1.75e-07 (Born regime if << 1)
+  bar-driven push a_P/g ~ 0.03 at 1e-2 eV (v26), scaling m^5:
+     mc2 = 1.0 eV: a_P/g ~ 3.0e+08
+     mc2 = 2.0 eV: a_P/g ~ 9.6e+09
+
+==============================================================================
+Q3.2 Primordial production (Affleck-Dine, Psi^6 operator): n/s = 0.38 N_q (M_UV/M_Pl,red)^(3/2)
+==============================================================================
+  rho_DM/s0 = 0.4374 eV  (Planck 2018: Omega_c h^2 = 0.12)
+  mc2 =   0.006 eV: required n/s = 7.289e+01 -> M_UV/M_Pl,red = 63.40 (N_q=0.38) .. 129.61 (N_q=0.13);  T_osc ~ 1.2 TeV
+  mc2 =   0.012 eV: required n/s = 3.645e+01 -> M_UV/M_Pl,red = 39.94 (N_q=0.38) .. 81.65 (N_q=0.13);  T_osc ~ 1.6 TeV
+  mc2 =     0.5 eV: required n/s = 8.747e-01 -> M_UV/M_Pl,red = 3.32 (N_q=0.38) .. 6.79 (N_q=0.13);  T_osc ~ 10.6 TeV
+  mc2 =       1 eV: required n/s = 4.374e-01 -> M_UV/M_Pl,red = 2.09 (N_q=0.38) .. 4.28 (N_q=0.13);  T_osc ~ 15.0 TeV
+  mc2 =       2 eV: required n/s = 2.187e-01 -> M_UV/M_Pl,red = 1.32 (N_q=0.38) .. 2.70 (N_q=0.13);  T_osc ~ 21.2 TeV
+  mc2 =       3 eV: required n/s = 1.458e-01 -> M_UV/M_Pl,red = 1.01 (N_q=0.38) .. 2.06 (N_q=0.13);  T_osc ~ 26.0 TeV
+  check: the window 6e-3..1.2e-2 eV must give 40..130 (article)
+
+==============================================================================
+Q3.3 Occupation numbers (1196, m = 2 eV, n lambda^3 propto m^-4)
+==============================================================================
+  SPARC significant points, min   : 2 eV (140,)  ->  1 eV (2240.0,)
+  X-COP 0.1 R500                  : 2 eV (24, 111)  ->  1 eV (384.0, 1780.0)
+  X-COP R500                      : 2 eV (0.09, 0.36)  ->  1 eV (1.44, 5.76)
+  X-COP R200                      : 2 eV (0.03, 0.1)  ->  1 eV (0.48, 1.6)
+  Gastaldello groups at r_D       : 2 eV (0.79, 23.5)  ->  1 eV (12.6, 376.0)
+  dwarfs                          : 2 eV (10000000.0, 5000000000.0)  ->  1 eV (160000000.0, 80000000000.0)
+  mc2 = 1.0 eV, rho = 0.01 Msun/pc^3, sigma = 141 km/s: n = 3.80e+08 cm^-3, spacing = 13.8 micron, thermal lambda = 0.105 cm, n lambda^3 = 4.38e+05, h/(m 200 km/s) = 0.186 cm
+  mc2 = 2.0 eV, rho = 0.01 Msun/pc^3, sigma = 141 km/s: n = 1.90e+08 cm^-3, spacing = 17.4 micron, thermal lambda = 0.052 cm, n lambda^3 = 2.74e+04, h/(m 200 km/s) = 0.093 cm
+
+==============================================================================
+Q3.4 Other bounds
+==============================================================================
+  v26 Bose route (lens radii, charge condensed where it carries the law): mc2 <~ 3.4-4.5 eV
+  1075 (v21): domain charge condenses only for sigma < 344 km/s (m/1eV)^(-4/3):
+     mc2 = 1.0: sigma_c = 344 km/s
+     mc2 = 1.4: sigma_c = 220 km/s
+     mc2 = 1.8: sigma_c = 157 km/s
+     mc2 = 2.0: sigma_c = 137 km/s
+  thermal relic (decoupled relativistic, g = 2 bosonic dof):
+     mc2 = 1.0 eV, g*s(dec) = 10.75: Omega h^2 = 1.42e-02  (charge needs 0.12)
+     mc2 = 1.0 eV, g*s(dec) = 106.75: Omega h^2 = 1.43e-03  (charge needs 0.12)
+     mc2 = 2.0 eV, g*s(dec) = 10.75: Omega h^2 = 2.83e-02  (charge needs 0.12)
+     mc2 = 2.0 eV, g*s(dec) = 106.75: Omega h^2 = 2.85e-03  (charge needs 0.12)
+
+==============================================================================
+Q4 orders of magnitude (same species for vacuum and charge rotors)
+==============================================================================
+  rho_Lambda c^2 = 3323 eV/cm^3 ; rho_DM c^2 = 1264 eV/cm^3 ; ratio = 2.63
+  duo 1.0 eV: cosmic duo density 1264 cm^-3 -> rotors 7587 cm^-3; vacuum rotors if each carried 0.17 eV of rest energy: 19939 cm^-3
+  duo 2.0 eV: cosmic duo density 632 cm^-3 -> rotors 3794 cm^-3; vacuum rotors if each carried 0.33 eV of rest energy: 9970 cm^-3
+  B^2/(4 pi G) = 5.500e-09 erg/cm^3 = 3433 eV/cm^3 (should match rho_Lambda c^2)
+  polarisation scale a0/(4 pi G) = 1.350e-02 g/cm^2
+   mass dipole per rotor at n = 1e+04 cm^-3: 1.35e-06 g cm -> separation for 1.0 eV/c^2: 7.57e+26 cm = 2.45e+05 kpc
+   mass dipole per rotor at n = 4e+08 cm^-3: 3.37e-11 g cm -> separation for 1.0 eV/c^2: 1.89e+22 cm = 6.13e+00 kpc
+  V = 50 km/s: V^2/c^2 = 2.8e-08 (compare gamma = 1e-7, 2 gamma = 2e-7)
+  V = 200 km/s: V^2/c^2 = 4.5e-07 (compare gamma = 1e-7, 2 gamma = 2e-7)

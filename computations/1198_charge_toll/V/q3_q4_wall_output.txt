@@ -1,0 +1,89 @@
+=== Q3: entry into the open phase (per unit mass, normal motion relative to the wall)
+v26 latent heat (1071): v_in^2 = v^2 + 2 sigma*^2 -> slow wall: v_in = sqrt2 sigma* = 350.7 km/s (heating)
+toll dmu=     1.0 (km/s)^2: reflection below v_n = sqrt(2 dmu) =    1.4 km/s; v_n=100 -> v_in= 100.0 ; v_n=200 -> v_in= 200.0 km/s
+toll dmu=    20.0 (km/s)^2: reflection below v_n = sqrt(2 dmu) =    6.3 km/s; v_n=100 -> v_in=  99.8 ; v_n=200 -> v_in= 199.9 km/s
+toll dmu=   120.0 (km/s)^2: reflection below v_n = sqrt(2 dmu) =   15.5 km/s; v_n=100 -> v_in=  98.8 ; v_n=200 -> v_in= 199.4 km/s
+toll dmu=  1000.0 (km/s)^2: reflection below v_n = sqrt(2 dmu) =   44.7 km/s; v_n=100 -> v_in=  89.4 ; v_n=200 -> v_in= 194.9 km/s
+toll dmu= 10000.0 (km/s)^2: reflection below v_n = sqrt(2 dmu) =  141.4 km/s; v_n=100 -> v_in=   0.0 ; v_n=200 -> v_in= 141.4 km/s
+toll dmu= 20000.0 (km/s)^2: reflection below v_n = sqrt(2 dmu) =  200.0 km/s; v_n=100 -> v_in=   0.0 ; v_n=200 -> v_in=   0.0 km/s
+Edge pressure from the toll at the wall: +rho_c dmu (compressive on the open domain). With the H1 bound,
+   rho_c=1e+03: rho_c dmu_max = 4.238e+07 = 1.55 B  (B = Pi(1) = sigma*^2 rho_coex = 2.740e+07)
+   rho_c=1e+04: rho_c dmu_max = 4.103e+07 = 1.50 B  (B = Pi(1) = sigma*^2 rho_coex = 2.740e+07)
+   rho_c=1e+05: rho_c dmu_max = 4.090e+07 = 1.49 B  (B = Pi(1) = sigma*^2 rho_coex = 2.740e+07)
+   rho_c=1e+06: rho_c dmu_max = 4.089e+07 = 1.49 B  (B = Pi(1) = sigma*^2 rho_coex = 2.740e+07)
+
+=== Q4: engine (b) with a toll; Pi = Pi_coex, eps_v = 0
+
+M200=1.0e+11 R500=65.5 R200=95.7 ; excess intervals without toll (kpc): ['1.4-93.4'] ; max h/p(<R500)=1.5977
+  dmu=    0.0 box=1x: open(kpc)=['0.1-1.2']  A_core=1.00000  max h/p(<R500)=1.5977  min pred/law in closed deficit (<2R200)=0.687
+  dmu=    0.0 box=3x: open(kpc)=['0.1-1.2']  A_core=1.00000  max h/p(<R500)=1.5977  min pred/law in closed deficit (<2R200)=0.687
+  dmu=   10.0 box=1x: open(kpc)=['0.1-0.6']  A_core=1.04130  max h/p(<R500)=1.5977  min pred/law in closed deficit (<2R200)=0.687
+  dmu=   10.0 box=3x: open(kpc)=['0.1-0.7']  A_core=1.03546  max h/p(<R500)=1.5977  min pred/law in closed deficit (<2R200)=0.687
+  dmu=   50.0 box=1x: open(kpc)=[]  A_core=1.00000  max h/p(<R500)=1.5977  min pred/law in closed deficit (<2R200)=0.687
+  dmu=   50.0 box=3x: open(kpc)=[]  A_core=1.00000  max h/p(<R500)=1.5977  min pred/law in closed deficit (<2R200)=0.687
+  dmu=  150.0 box=1x: open(kpc)=[]  A_core=1.00000  max h/p(<R500)=1.5977  min pred/law in closed deficit (<2R200)=0.687
+  dmu=  150.0 box=3x: open(kpc)=[]  A_core=1.00000  max h/p(<R500)=1.5977  min pred/law in closed deficit (<2R200)=0.687
+  dmu= 1000.0 box=1x: open(kpc)=[]  A_core=1.00000  max h/p(<R500)=1.5977  min pred/law in closed deficit (<2R200)=0.687
+  dmu= 1000.0 box=3x: open(kpc)=[]  A_core=1.00000  max h/p(<R500)=1.5977  min pred/law in closed deficit (<2R200)=0.687
+
+M200=1.0e+12 R500=139.9 R200=206.3 ; excess intervals without toll (kpc): ['11.3-109.5'] ; max h/p(<R500)=1.1692
+  dmu=    0.0 box=1x: open(kpc)=['0.1-9.7']  A_core=1.00000  max h/p(<R500)=1.1691  min pred/law in closed deficit (<2R200)=0.573
+  dmu=    0.0 box=3x: open(kpc)=['0.1-9.7']  A_core=1.00000  max h/p(<R500)=1.1691  min pred/law in closed deficit (<2R200)=0.573
+  dmu=   10.0 box=1x: open(kpc)=['0.1-9.0']  A_core=1.00000  max h/p(<R500)=1.1691  min pred/law in closed deficit (<2R200)=0.573
+  dmu=   10.0 box=3x: open(kpc)=['0.1-9.0']  A_core=0.99928  max h/p(<R500)=1.1691  min pred/law in closed deficit (<2R200)=0.573
+  dmu=   50.0 box=1x: open(kpc)=['0.1-7.5']  A_core=1.00000  max h/p(<R500)=1.1691  min pred/law in closed deficit (<2R200)=0.573
+  dmu=   50.0 box=3x: open(kpc)=['0.1-7.6']  A_core=0.99625  max h/p(<R500)=1.1692  min pred/law in closed deficit (<2R200)=0.573
+  dmu=  150.0 box=1x: open(kpc)=['0.1-5.9']  A_core=1.00000  max h/p(<R500)=1.1691  min pred/law in closed deficit (<2R200)=0.573
+  dmu=  150.0 box=3x: open(kpc)=['0.1-6.1']  A_core=0.98811  max h/p(<R500)=1.1692  min pred/law in closed deficit (<2R200)=0.573
+  dmu= 1000.0 box=1x: open(kpc)=[]  A_core=1.00000  max h/p(<R500)=1.1691  min pred/law in closed deficit (<2R200)=0.573
+  dmu= 1000.0 box=3x: open(kpc)=[]  A_core=1.00000  max h/p(<R500)=1.1691  min pred/law in closed deficit (<2R200)=0.573
+
+M200=3.2e+12 R500=205.1 R200=304.0 ; excess intervals without toll (kpc): ['3.3-525.9'] ; max h/p(<R500)=1.7765
+  dmu=    0.0 box=1x: open(kpc)=['0.2-3.0']  A_core=1.00000  max h/p(<R500)=1.7765  min pred/law in closed deficit (<2R200)=0.934
+  dmu=    0.0 box=3x: open(kpc)=['0.2-3.0']  A_core=1.00000  max h/p(<R500)=1.7765  min pred/law in closed deficit (<2R200)=0.934
+  dmu=   10.0 box=1x: open(kpc)=['0.2-2.5']  A_core=1.00000  max h/p(<R500)=1.7765  min pred/law in closed deficit (<2R200)=0.934
+  dmu=   10.0 box=3x: open(kpc)=['0.2-2.5']  A_core=0.99912  max h/p(<R500)=1.7765  min pred/law in closed deficit (<2R200)=0.934
+  dmu=   50.0 box=1x: open(kpc)=['0.5-1.6']  A_core=1.01521  max h/p(<R500)=1.7765  min pred/law in closed deficit (<2R200)=0.934
+  dmu=   50.0 box=3x: open(kpc)=['0.4-1.7']  A_core=1.01250  max h/p(<R500)=1.7765  min pred/law in closed deficit (<2R200)=0.934
+  dmu=  150.0 box=1x: open(kpc)=[]  A_core=1.00000  max h/p(<R500)=1.7765  min pred/law in closed deficit (<2R200)=0.934
+  dmu=  150.0 box=3x: open(kpc)=[]  A_core=1.00000  max h/p(<R500)=1.7765  min pred/law in closed deficit (<2R200)=0.934
+  dmu= 1000.0 box=1x: open(kpc)=[]  A_core=1.00000  max h/p(<R500)=1.7765  min pred/law in closed deficit (<2R200)=0.934
+  dmu= 1000.0 box=3x: open(kpc)=[]  A_core=1.00000  max h/p(<R500)=1.7765  min pred/law in closed deficit (<2R200)=0.934
+
+=== Q4: engine (b) with a toll; Pi = 0 (most favourable to opening), eps_v = 0
+
+M200=1.0e+11 R500=65.5 R200=95.7 ; excess intervals without toll (kpc): ['1.4-93.4'] ; max h/p(<R500)=1.5977
+  dmu=    0.0 box=1x: open(kpc)=['0.1-1.4', '93.9-574.5']  A_core=1.00000  max h/p(<R500)=1.5977  min pred/law in closed deficit (<2R200)=none
+  dmu=    0.0 box=3x: open(kpc)=['0.1-1.4', '93.9-574.5']  A_core=1.00000  max h/p(<R500)=1.5977  min pred/law in closed deficit (<2R200)=none
+  dmu=   10.0 box=1x: open(kpc)=['0.1-0.7', '231.6-574.5']  A_core=1.03643  max h/p(<R500)=1.6013  min pred/law in closed deficit (<2R200)=0.689
+  dmu=   10.0 box=3x: open(kpc)=['0.1-0.7', '231.6-574.5']  A_core=1.03643  max h/p(<R500)=1.6013  min pred/law in closed deficit (<2R200)=0.689
+  dmu=   50.0 box=1x: open(kpc)=[]  A_core=1.00000  max h/p(<R500)=1.5977  min pred/law in closed deficit (<2R200)=0.687
+  dmu=   50.0 box=3x: open(kpc)=[]  A_core=1.00000  max h/p(<R500)=1.5977  min pred/law in closed deficit (<2R200)=0.687
+  dmu=  150.0 box=1x: open(kpc)=[]  A_core=1.00000  max h/p(<R500)=1.5977  min pred/law in closed deficit (<2R200)=0.687
+  dmu=  150.0 box=3x: open(kpc)=[]  A_core=1.00000  max h/p(<R500)=1.5977  min pred/law in closed deficit (<2R200)=0.687
+  dmu= 1000.0 box=1x: open(kpc)=[]  A_core=1.00000  max h/p(<R500)=1.5977  min pred/law in closed deficit (<2R200)=0.687
+  dmu= 1000.0 box=3x: open(kpc)=[]  A_core=1.00000  max h/p(<R500)=1.5977  min pred/law in closed deficit (<2R200)=0.687
+
+M200=1.0e+12 R500=139.9 R200=206.3 ; excess intervals without toll (kpc): ['11.3-109.5'] ; max h/p(<R500)=1.1692
+  dmu=    0.0 box=1x: open(kpc)=['0.1-11.2', '110.2-1237.7']  A_core=1.00000  max h/p(<R500)=1.1691  min pred/law in closed deficit (<2R200)=none
+  dmu=    0.0 box=3x: open(kpc)=['0.1-11.2', '110.2-1237.7']  A_core=1.00000  max h/p(<R500)=1.1691  min pred/law in closed deficit (<2R200)=none
+  dmu=   10.0 box=1x: open(kpc)=['0.1-9.3', '143.0-1237.7']  A_core=0.99973  max h/p(<R500)=1.1697  min pred/law in closed deficit (<2R200)=0.925
+  dmu=   10.0 box=3x: open(kpc)=['0.1-9.3', '143.0-1237.7']  A_core=0.99973  max h/p(<R500)=1.1697  min pred/law in closed deficit (<2R200)=0.925
+  dmu=   50.0 box=1x: open(kpc)=['0.1-7.7', '199.6-1237.7']  A_core=0.99841  max h/p(<R500)=1.1721  min pred/law in closed deficit (<2R200)=0.817
+  dmu=   50.0 box=3x: open(kpc)=['0.1-7.7', '199.6-1237.7']  A_core=0.99841  max h/p(<R500)=1.1721  min pred/law in closed deficit (<2R200)=0.817
+  dmu=  150.0 box=1x: open(kpc)=['0.1-6.0', '320.2-1237.7']  A_core=0.99405  max h/p(<R500)=1.1781  min pred/law in closed deficit (<2R200)=0.660
+  dmu=  150.0 box=3x: open(kpc)=['0.1-6.0', '320.2-1237.7']  A_core=0.99405  max h/p(<R500)=1.1781  min pred/law in closed deficit (<2R200)=0.660
+  dmu= 1000.0 box=1x: open(kpc)=[]  A_core=1.00000  max h/p(<R500)=1.1691  min pred/law in closed deficit (<2R200)=0.573
+  dmu= 1000.0 box=3x: open(kpc)=[]  A_core=1.00000  max h/p(<R500)=1.1691  min pred/law in closed deficit (<2R200)=0.573
+
+M200=3.2e+12 R500=205.1 R200=304.0 ; excess intervals without toll (kpc): ['3.3-525.9'] ; max h/p(<R500)=1.7765
+  dmu=    0.0 box=1x: open(kpc)=['0.2-3.2', '529.1-1823.8']  A_core=1.00000  max h/p(<R500)=1.7765  min pred/law in closed deficit (<2R200)=none
+  dmu=    0.0 box=3x: open(kpc)=['0.2-3.2', '529.1-1823.8']  A_core=1.00000  max h/p(<R500)=1.7765  min pred/law in closed deficit (<2R200)=none
+  dmu=   10.0 box=1x: open(kpc)=['0.2-2.6', '654.3-1823.8']  A_core=0.99925  max h/p(<R500)=1.7769  min pred/law in closed deficit (<2R200)=0.934
+  dmu=   10.0 box=3x: open(kpc)=['0.2-2.6', '654.3-1823.8']  A_core=0.99925  max h/p(<R500)=1.7769  min pred/law in closed deficit (<2R200)=0.934
+  dmu=   50.0 box=1x: open(kpc)=['0.4-1.7', '880.7-1823.8']  A_core=1.01280  max h/p(<R500)=1.7783  min pred/law in closed deficit (<2R200)=0.935
+  dmu=   50.0 box=3x: open(kpc)=['0.4-1.7', '880.7-1823.8']  A_core=1.01280  max h/p(<R500)=1.7783  min pred/law in closed deficit (<2R200)=0.935
+  dmu=  150.0 box=1x: open(kpc)=['1439.6-1823.8']  A_core=1.00140  max h/p(<R500)=1.7790  min pred/law in closed deficit (<2R200)=0.935
+  dmu=  150.0 box=3x: open(kpc)=['1439.6-1823.8']  A_core=1.00140  max h/p(<R500)=1.7790  min pred/law in closed deficit (<2R200)=0.935
+  dmu= 1000.0 box=1x: open(kpc)=[]  A_core=1.00000  max h/p(<R500)=1.7765  min pred/law in closed deficit (<2R200)=0.934
+  dmu= 1000.0 box=3x: open(kpc)=[]  A_core=1.00000  max h/p(<R500)=1.7765  min pred/law in closed deficit (<2R200)=0.934

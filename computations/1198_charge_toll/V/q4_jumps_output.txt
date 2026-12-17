@@ -1,0 +1,16 @@
+M200=1.0e+11: max over envelope of G_ouv U/rho_c = 25.2 (km/s)^2 at r=574 kpc (6.00 R200), sigma there 26 km/s
+   dmu=  10: inner wall at 231 kpc (2.42 R200; h=p at 94 kpc), jump exp(dmu/sigma^2) = 1.0084
+   dmu=  50: no open envelope
+   dmu= 150: no open envelope
+M200=1.0e+12: max over envelope of G_ouv U/rho_c = 496.1 (km/s)^2 at r=1238 kpc (6.00 R200), sigma there 57 km/s
+   dmu=  10: inner wall at 143 kpc (0.69 R200; h=p at 110 kpc), jump exp(dmu/sigma^2) = 1.0009
+   dmu=  50: inner wall at 197 kpc (0.96 R200; h=p at 110 kpc), jump exp(dmu/sigma^2) = 1.0054
+   dmu= 150: inner wall at 316 kpc (1.53 R200; h=p at 110 kpc), jump exp(dmu/sigma^2) = 1.0202
+M200=3.2e+12: max over envelope of G_ouv U/rho_c = 201.4 (km/s)^2 at r=1824 kpc (6.00 R200), sigma there 85 km/s
+   dmu=  10: inner wall at 652 kpc (2.15 R200; h=p at 529 kpc), jump exp(dmu/sigma^2) = 1.0007
+   dmu=  50: inner wall at 876 kpc (2.88 R200; h=p at 529 kpc), jump exp(dmu/sigma^2) = 1.0043
+   dmu= 150: inner wall at 1439 kpc (4.73 R200; h=p at 529 kpc), jump exp(dmu/sigma^2) = 1.0177
+M200=1.0e+13: max over envelope of G_ouv U/rho_c = 112382.9 (km/s)^2 at r=2666 kpc (6.00 R200), sigma there 142 km/s
+   dmu=  10: inner wall at 317 kpc (0.71 R200; h=p at 305 kpc), jump exp(dmu/sigma^2) = 1.0002
+   dmu=  50: inner wall at 332 kpc (0.75 R200; h=p at 305 kpc), jump exp(dmu/sigma^2) = 1.0010
+   dmu= 150: inner wall at 353 kpc (0.79 R200; h=p at 305 kpc), jump exp(dmu/sigma^2) = 1.0031

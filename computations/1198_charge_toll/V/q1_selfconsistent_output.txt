@@ -1,0 +1,35 @@
+1e11      r=14.5 kpc b=0.0049 h=0.1089 p=0.0681 h/p=1.598 sigma=54
+    D=0.657 (h/p after = 1.050): G_ouv U = 0.000e+00  vs  toll cost D rho_c dmu = 4.299e+08  -> does not pay
+    D=0.626 (h/p after = 1.000): G_ouv U = 0.000e+00  vs  toll cost D rho_c dmu = 4.570e+08  -> does not pay
+    D=0.595 (h/p after = 0.950): G_ouv U = 1.899e+05  vs  toll cost D rho_c dmu = 4.817e+08  -> does not pay
+    D=0.563 (h/p after = 0.900): G_ouv U = 7.458e+05  vs  toll cost D rho_c dmu = 5.038e+08  -> does not pay
+    D=0.501 (h/p after = 0.800): G_ouv U = 2.873e+06  vs  toll cost D rho_c dmu = 5.397e+08  -> does not pay
+    D=0.376 (h/p after = 0.600): G_ouv U = 1.062e+07  vs  toll cost D rho_c dmu = 5.731e+08  -> does not pay
+1e12      r=37.7 kpc b=0.0253 h=0.1752 p=0.1499 h/p=1.169 sigma=115
+    D=0.898 (h/p after = 1.050): G_ouv U = 0.000e+00  vs  toll cost D rho_c dmu = 4.336e+08  -> does not pay
+    D=0.855 (h/p after = 1.000): G_ouv U = 0.000e+00  vs  toll cost D rho_c dmu = 6.004e+08  -> does not pay
+    D=0.813 (h/p after = 0.950): G_ouv U = 2.238e+06  vs  toll cost D rho_c dmu = 7.576e+08  -> does not pay
+    D=0.770 (h/p after = 0.900): G_ouv U = 8.773e+06  vs  toll cost D rho_c dmu = 9.047e+08  -> does not pay
+    D=0.684 (h/p after = 0.800): G_ouv U = 3.367e+07  vs  toll cost D rho_c dmu = 1.166e+09  -> does not pay
+    D=0.513 (h/p after = 0.600): G_ouv U = 1.236e+08  vs  toll cost D rho_c dmu = 1.538e+09  -> does not pay
+3e12      r=64.4 kpc b=0.0155 h=0.2058 p=0.1188 h/p=1.731 sigma=158
+    D=0.606 (h/p after = 1.050): G_ouv U = 0.000e+00  vs  toll cost D rho_c dmu = 1.730e+09  -> does not pay
+    D=0.578 (h/p after = 1.000): G_ouv U = 0.000e+00  vs  toll cost D rho_c dmu = 1.809e+09  -> does not pay
+    D=0.549 (h/p after = 0.950): G_ouv U = 1.072e+06  vs  toll cost D rho_c dmu = 1.879e+09  -> does not pay
+    D=0.520 (h/p after = 0.900): G_ouv U = 4.207e+06  vs  toll cost D rho_c dmu = 1.940e+09  -> does not pay
+    D=0.462 (h/p after = 0.800): G_ouv U = 1.617e+07  vs  toll cost D rho_c dmu = 2.035e+09  -> does not pay
+    D=0.347 (h/p after = 0.600): G_ouv U = 5.953e+07  vs  toll cost D rho_c dmu = 2.095e+09  -> does not pay
+ell 2e12  r=60.2 kpc b=0.0166 h=0.2009 p=0.1228 h/p=1.635 sigma=151
+    D=0.642 (h/p after = 1.050): G_ouv U = 0.000e+00  vs  toll cost D rho_c dmu = 1.559e+09  -> does not pay
+    D=0.611 (h/p after = 1.000): G_ouv U = 0.000e+00  vs  toll cost D rho_c dmu = 1.649e+09  -> does not pay
+    D=0.581 (h/p after = 0.950): G_ouv U = 1.189e+06  vs  toll cost D rho_c dmu = 1.730e+09  -> does not pay
+    D=0.550 (h/p after = 0.900): G_ouv U = 4.664e+06  vs  toll cost D rho_c dmu = 1.802e+09  -> does not pay
+    D=0.489 (h/p after = 0.800): G_ouv U = 1.793e+07  vs  toll cost D rho_c dmu = 1.917e+09  -> does not pay
+    D=0.367 (h/p after = 0.600): G_ouv U = 6.598e+07  vs  toll cost D rho_c dmu = 2.017e+09  -> does not pay
+ell 5e12  r=42.1 kpc b=0.0592 h=0.4235 p=0.2217 h/p=1.910 sigma=188
+    D=0.550 (h/p after = 1.050): G_ouv U = 0.000e+00  vs  toll cost D rho_c dmu = 1.063e+10  -> does not pay
+    D=0.523 (h/p after = 1.000): G_ouv U = 0.000e+00  vs  toll cost D rho_c dmu = 1.095e+10  -> does not pay
+    D=0.497 (h/p after = 0.950): G_ouv U = 7.997e+06  vs  toll cost D rho_c dmu = 1.123e+10  -> does not pay
+    D=0.471 (h/p after = 0.900): G_ouv U = 3.128e+07  vs  toll cost D rho_c dmu = 1.146e+10  -> does not pay
+    D=0.419 (h/p after = 0.800): G_ouv U = 1.196e+08  vs  toll cost D rho_c dmu = 1.178e+10  -> does not pay
+    D=0.314 (h/p after = 0.600): G_ouv U = 4.363e+08  vs  toll cost D rho_c dmu = 1.176e+10  -> does not pay

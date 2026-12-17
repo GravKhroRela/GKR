@@ -1,0 +1,190 @@
+
+=== halo M200=1e+10 : M200=1.00e+10 M500=8.19e+09 R500=30.6 R200=44.4 Re=1.21 c=13.26 M*=4.55e+06 gas=False
+excess intervals (kpc): ['0.03-133.3']  in R500: ['0.001-4.35']
+max h/p = 5.751 at r = 5.33 kpc (0.174 R500): rho_c=9.667e+05, sigma=25.8, dmu_H1=4.230e+01, dmu_H2=1.417e+01
+   agitated dilution at that point (local H1): exp(-dmu/sigma^2) = 0.938525 ; needed <= 0.1826
+   dmu needed (agitated, h/p -> 1.05): 1.134e+03 (km/s)^2 = 26.80 x dmu_H1
+   condensate: Delta rho/rho_c (H1) = 8.096e+00 ; needed 0.826 ; dmu needed 4.271e+00 = 1.01e-01 x dmu_H1
+   densest point of excess region: rho_c=1.108e+09 at r=0.031 kpc -> single dmu <= 3.689e-02 (km/s)^2 ; max(1-Dglob)=2.50e-03
+      r/R500    r kpc     h/p      rho_c     dmu_H1     sigma     1-D_ag      need  cond frac
+       0.010     0.31   3.184  9.473e+07  4.316e-01      11.4  3.301e-03     0.670  8.430e-04
+       0.030     0.92   4.165  2.308e+07  1.771e+00      17.7  5.625e-03     0.748  1.420e-02
+       0.100     3.06   5.519  3.078e+06  1.328e+01      24.3  2.225e-02     0.810  7.987e-01
+       0.300     9.17   5.515  2.704e+05  1.512e+02      25.9  2.017e-01     0.810  1.000e+00
+       0.500    15.33   4.912  7.259e+04  5.635e+02      24.8  6.000e-01     0.786  1.000e+00
+       1.000    30.66   3.790  1.095e+04  3.745e+03      22.0  9.996e-01     0.723  1.000e+00
+       1.500    45.84   3.118  3.500e+03  1.180e+04      20.0  1.000e+00     0.663  1.000e+00
+       2.000    61.31   2.663  1.515e+03  2.763e+04      18.6  1.000e+00     0.606  1.000e+00
+   at 15 Re = 18.1 kpc: h/p=4.660 (excess=True), M/M_law=(b+h)/(b+p)=4.646, 1-D_ag(H1)=7.770e-01
+
+=== halo M200=3e+10 : M200=3.00e+10 M500=2.43e+10 R500=44.0 R200=64.1 Re=1.75 c=11.87 M*=6.16e+07 gas=False
+excess intervals (kpc): ['0.04-177.8']  in R500: ['0.001-4.04']
+max h/p = 3.063 at r = 8.73 kpc (0.198 R500): rho_c=7.071e+05, sigma=36.4, dmu_H1=5.782e+01, dmu_H2=1.938e+01
+   agitated dilution at that point (local H1): exp(-dmu/sigma^2) = 0.957309 ; needed <= 0.3428
+   dmu needed (agitated, h/p -> 1.05): 1.419e+03 (km/s)^2 = 24.54 x dmu_H1
+   condensate: Delta rho/rho_c (H1) = 1.513e+01 ; needed 0.674 ; dmu needed 2.512e+00 = 4.34e-02 x dmu_H1
+   densest point of excess region: rho_c=9.447e+08 at r=0.044 kpc -> single dmu <= 4.328e-02 (km/s)^2 ; max(1-Dglob)=1.41e-03
+      r/R500    r kpc     h/p      rho_c     dmu_H1     sigma     1-D_ag      need  cond frac
+       0.010     0.44   1.616  8.197e+07  4.988e-01      16.0  1.943e-03     0.350  1.126e-03
+       0.030     1.32   2.113  2.070e+07  1.975e+00      24.4  3.313e-03     0.503  1.765e-02
+       0.100     4.41   2.877  2.900e+06  1.410e+01      33.7  1.235e-02     0.635  8.993e-01
+       0.300    13.21   2.989  2.697e+05  1.516e+02      36.6  1.071e-01     0.649  1.000e+00
+       0.500    21.96   2.712  7.495e+04  5.458e+02      35.3  3.539e-01     0.613  1.000e+00
+       1.000    43.94   2.134  1.152e+04  3.559e+03      31.7  9.710e-01     0.508  1.000e+00
+       1.500    66.09   1.767  3.650e+03  1.131e+04      28.9  1.000e+00     0.406  1.000e+00
+       2.000    87.90   1.521  1.611e+03  2.594e+04      26.9  1.000e+00     0.310  1.000e+00
+   at 15 Re = 26.1 kpc: h/p=2.582 (excess=True), M/M_law=(b+h)/(b+p)=2.566, 1-D_ag(H1)=5.129e-01
+
+=== halo M200=1e+11 : M200=1.00e+11 M500=8.01e+10 R500=65.5 R200=95.7 Re=2.61 c=10.51 M*=1.01e+09 gas=False
+excess intervals (kpc): ['1.42-93.3']  in R500: ['0.022-1.42']
+max h/p = 1.598 at r = 14.56 kpc (0.222 R500): rho_c=5.372e+05, sigma=53.7, dmu_H1=7.612e+01, dmu_H2=2.551e+01
+   agitated dilution at that point (local H1): exp(-dmu/sigma^2) = 0.973994 ; needed <= 0.6572
+   dmu needed (agitated, h/p -> 1.05): 1.213e+03 (km/s)^2 = 15.93 x dmu_H1
+   condensate: Delta rho/rho_c (H1) = 2.622e+01 ; needed 0.374 ; dmu needed 9.953e-01 = 1.31e-02 x dmu_H1
+   densest point of excess region: rho_c=2.783e+07 at r=1.421 kpc -> single dmu <= 1.469e+00 (km/s)^2 ; max(1-Dglob)=1.21e-03
+      r/R500    r kpc     h/p      rho_c     dmu_H1     sigma     1-D_ag      need  cond frac
+       0.030     1.97   1.086  1.819e+07  2.248e+00      38.1  1.550e-03     0.033  2.287e-02
+       0.100     6.54   1.471  2.734e+06  1.495e+01      49.6  6.068e-03     0.286  1.000e+00
+       0.300    19.70   1.577  2.681e+05  1.525e+02      53.9  5.108e-02     0.334  1.000e+00
+       0.500    32.78   1.454  7.624e+04  5.365e+02      52.4  1.774e-01     0.278  1.000e+00
+       1.000    65.59   1.167  1.198e+04  3.423e+03      47.4  7.821e-01     0.100  1.000e+00
+   at 15 Re = 39.2 kpc: h/p=1.390 (excess=True), M/M_law=(b+h)/(b+p)=1.379, 1-D_ag(H1)=2.762e-01
+
+=== halo M200=3e+11 : M200=3.00e+11 M500=2.37e+11 R500=94.1 R200=138.1 Re=3.76 c=9.41 M*=9.22e+09 gas=False
+excess intervals (kpc): ['10.84-43.7']  in R500: ['0.115-0.46']
+max h/p = 1.065 at r = 22.31 kpc (0.237 R500): rho_c=4.585e+05, sigma=78.6, dmu_H1=8.918e+01, dmu_H2=2.988e+01
+   agitated dilution at that point (local H1): exp(-dmu/sigma^2) = 0.985684 ; needed <= 0.9863
+   dmu needed (agitated, h/p -> 1.05): 8.537e+01 (km/s)^2 = 0.96 x dmu_H1
+   condensate: Delta rho/rho_c (H1) = 3.599e+01 ; needed 0.061 ; dmu needed 3.397e-02 = 3.81e-04 x dmu_H1
+   densest point of excess region: rho_c=1.983e+06 at r=10.835 kpc -> single dmu <= 2.062e+01 (km/s)^2 ; max(1-Dglob)=3.57e-03
+      r/R500    r kpc     h/p      rho_c     dmu_H1     sigma     1-D_ag      need  cond frac
+       0.300    28.22   1.057  2.694e+05  1.518e+02      78.5  2.432e-02     0.006  1.000e+00
+   at 15 Re = 56.5 kpc: h/p=0.946 (excess=False), M/M_law=(b+h)/(b+p)=0.949, 1-D_ag(H1)=1.392e-01
+
+=== halo M200=1e+12 : M200=1.00e+12 M500=7.79e+11 R500=139.9 R200=206.3 Re=5.62 c=8.33 M*=3.43e+10 gas=False
+excess intervals (kpc): ['11.22-109.7']  in R500: ['0.080-0.78']
+max h/p = 1.169 at r = 37.63 kpc (0.269 R500): rho_c=3.417e+05, sigma=114.9, dmu_H1=1.197e+02, dmu_H2=4.010e+01
+   agitated dilution at that point (local H1): exp(-dmu/sigma^2) = 0.990982 ; needed <= 0.8981
+   dmu needed (agitated, h/p -> 1.05): 1.420e+03 (km/s)^2 = 11.87 x dmu_H1
+   condensate: Delta rho/rho_c (H1) = 6.478e+01 ; needed 0.145 ; dmu needed 1.882e-01 = 1.57e-03 x dmu_H1
+   densest point of excess region: rho_c=3.443e+06 at r=11.223 kpc -> single dmu <= 1.187e+01 (km/s)^2 ; max(1-Dglob)=1.04e-03
+      r/R500    r kpc     h/p      rho_c     dmu_H1     sigma     1-D_ag      need  cond frac
+       0.100    13.96   1.046  2.390e+06  1.711e+01     109.2  1.434e-03    -0.004  1.000e+00
+       0.300    41.85   1.167  2.695e+05  1.517e+02     114.9  1.143e-02     0.101  1.000e+00
+       0.500    70.06   1.109  7.946e+04  5.148e+02     112.3  3.997e-02     0.053  1.000e+00
+   at 15 Re = 84.3 kpc: h/p=1.070 (excess=True), M/M_law=(b+h)/(b+p)=1.065, 1-D_ag(H1)=6.495e-02
+
+=== halo M200=3e+12 : M200=3.00e+12 M500=2.30e+12 R500=200.8 R200=297.5 Re=8.10 c=7.46 M*=5.98e+10 gas=False
+excess intervals (kpc): ['3.64-487.3']  in R500: ['0.018-2.43']
+max h/p = 1.731 at r = 64.46 kpc (0.321 R500): rho_c=2.288e+05, sigma=157.8, dmu_H1=1.787e+02, dmu_H2=5.990e+01
+   agitated dilution at that point (local H1): exp(-dmu/sigma^2) = 0.992845 ; needed <= 0.6065
+   dmu needed (agitated, h/p -> 1.05): 1.245e+04 (km/s)^2 = 69.63 x dmu_H1
+   condensate: Delta rho/rho_c (H1) = 1.445e+02 ; needed 0.422 ; dmu needed 4.866e-01 = 2.72e-03 x dmu_H1
+   densest point of excess region: rho_c=2.329e+07 at r=3.638 kpc -> single dmu <= 1.756e+00 (km/s)^2 ; max(1-Dglob)=1.52e-04
+      r/R500    r kpc     h/p      rho_c     dmu_H1     sigma     1-D_ag      need  cond frac
+       0.030     6.02   1.092  1.264e+07  3.235e+00     117.6  2.337e-04     0.038  4.735e-02
+       0.100    20.09   1.470  2.220e+06  1.842e+01     141.5  9.188e-04     0.286  1.000e+00
+       0.300    60.26   1.730  2.656e+05  1.540e+02     157.5  6.188e-03     0.393  1.000e+00
+       0.500   100.35   1.684  8.136e+04  5.027e+02     156.8  2.023e-02     0.376  1.000e+00
+       1.000   201.04   1.442  1.376e+04  2.979e+03     146.3  1.298e-01     0.272  1.000e+00
+       1.500   300.95   1.246  4.593e+03  8.970e+03     136.4  3.824e-01     0.157  1.000e+00
+       2.000   400.51   1.100  2.068e+03  2.012e+04     128.4  7.050e-01     0.045  1.000e+00
+   at 15 Re = 121.4 kpc: h/p=1.635 (excess=True), M/M_law=(b+h)/(b+p)=1.593, 1-D_ag(H1)=3.296e-02
+
+=== halo M200=1e+13 : M200=1.00e+13 M500=7.55e+12 R500=298.2 R200=444.4 Re=12.10 c=6.60 M*=9.74e+10 gas=True
+excess intervals (kpc): ['0.30-303.4']  in R500: ['0.001-1.02']
+max h/p = 2.154 at r = 45.08 kpc (0.151 R500): rho_c=1.015e+06, sigma=208.9, dmu_H1=4.027e+01, dmu_H2=1.349e+01
+   agitated dilution at that point (local H1): exp(-dmu/sigma^2) = 0.999077 ; needed <= 0.4874
+   dmu needed (agitated, h/p -> 1.05): 3.136e+04 (km/s)^2 = 778.68 x dmu_H1
+   condensate: Delta rho/rho_c (H1) = 7.338e+00 ; needed 0.536 ; dmu needed 2.813e+00 = 6.99e-02 x dmu_H1
+   densest point of excess region: rho_c=4.242e+08 at r=0.298 kpc -> single dmu <= 9.638e-02 (km/s)^2 ; max(1-Dglob)=5.36e-05
+      r/R500    r kpc     h/p      rho_c     dmu_H1     sigma     1-D_ag      need  cond frac
+       0.010     2.99   1.292  3.916e+07  1.044e+00     107.6  9.010e-05     0.187  4.934e-03
+       0.030     8.97   1.562  1.108e+07  3.689e+00     144.5  1.767e-04     0.328  6.160e-02
+       0.100    29.77   2.083  2.061e+06  1.984e+01     192.0  5.383e-04     0.496  1.000e+00
+       0.300    89.36   1.945  2.637e+05  1.551e+02     229.0  2.953e-03     0.460  1.000e+00
+       0.500   148.84   1.580  8.316e+04  4.919e+02     233.4  8.989e-03     0.335  1.000e+00
+       1.000   298.33   1.016  1.450e+04  2.827e+03     223.8  5.485e-02    -0.033  1.000e+00
+   at 15 Re = 181.1 kpc: h/p=1.419 (excess=True), M/M_law=(b+h)/(b+p)=1.374, 1-D_ag(H1)=1.453e-02
+
+=== elliptical X M500=2e+12 : M200=2.60e+12 M500=2.00e+12 R500=191.5 R200=283.6 Re=7.72 c=7.56 M*=5.62e+10 gas=False
+excess intervals (kpc): ['4.49-406.0']  in R500: ['0.023-2.12']
+max h/p = 1.635 at r = 60.09 kpc (0.314 R500): rho_c=2.409e+05, sigma=151.3, dmu_H1=1.697e+02, dmu_H2=5.687e+01
+   agitated dilution at that point (local H1): exp(-dmu/sigma^2) = 0.992610 ; needed <= 0.6420
+   dmu needed (agitated, h/p -> 1.05): 1.014e+04 (km/s)^2 = 59.74 x dmu_H1
+   condensate: Delta rho/rho_c (H1) = 1.303e+02 ; needed 0.389 ; dmu needed 4.662e-01 = 2.75e-03 x dmu_H1
+   densest point of excess region: rho_c=1.743e+07 at r=4.489 kpc -> single dmu <= 2.346e+00 (km/s)^2 ; max(1-Dglob)=1.92e-04
+      r/R500    r kpc     h/p      rho_c     dmu_H1     sigma     1-D_ag      need  cond frac
+       0.030     5.74   1.047  1.284e+07  3.184e+00     115.0  2.406e-04    -0.003  4.588e-02
+       0.100    19.16   1.399  2.242e+06  1.824e+01     136.9  9.733e-04     0.250  1.000e+00
+       0.300    57.46   1.635  2.662e+05  1.536e+02     151.1  6.705e-03     0.358  1.000e+00
+       0.500    95.67   1.586  8.127e+04  5.033e+02     150.1  2.209e-02     0.338  1.000e+00
+       1.000   191.65   1.353  1.370e+04  2.992e+03     139.8  1.420e-01     0.224  1.000e+00
+       1.500   286.89   1.168  4.567e+03  9.023e+03     130.2  4.129e-01     0.101  1.000e+00
+       2.000   383.92   1.027  2.022e+03  2.058e+04     122.2  7.477e-01    -0.022  1.000e+00
+   at 15 Re = 115.7 kpc: h/p=1.539 (excess=True), M/M_law=(b+h)/(b+p)=1.503, 1-D_ag(H1)=3.604e-02
+
+=== elliptical X M500=3e+12 : M200=3.92e+12 M500=3.00e+12 R500=219.2 R200=325.2 Re=8.86 c=7.26 M*=6.69e+10 gas=False
+excess intervals (kpc): ['2.07-677.8']  in R500: ['0.009-3.09']
+max h/p = 1.928 at r = 73.66 kpc (0.336 R500): rho_c=2.063e+05, sigma=170.7, dmu_H1=1.982e+02, dmu_H2=6.641e+01
+   agitated dilution at that point (local H1): exp(-dmu/sigma^2) = 0.993224 ; needed <= 0.5446
+   dmu needed (agitated, h/p -> 1.05): 1.771e+04 (km/s)^2 = 89.39 x dmu_H1
+   condensate: Delta rho/rho_c (H1) = 1.777e+02 ; needed 0.481 ; dmu needed 5.079e-01 = 2.56e-03 x dmu_H1
+   densest point of excess region: rho_c=4.679e+07 at r=2.074 kpc -> single dmu <= 8.739e-01 (km/s)^2 ; max(1-Dglob)=9.74e-05
+      r/R500    r kpc     h/p      rho_c     dmu_H1     sigma     1-D_ag      need  cond frac
+       0.010     2.19   1.005  4.401e+07  9.290e-01      96.2  1.003e-04    -0.045  3.905e-03
+       0.030     6.58   1.181  1.228e+07  3.331e+00     122.7  2.211e-04     0.111  5.020e-02
+       0.100    21.95   1.613  2.180e+06  1.876e+01     150.8  8.245e-04     0.349  1.000e+00
+       0.300    65.85   1.925  2.645e+05  1.546e+02     170.1  5.326e-03     0.454  1.000e+00
+       0.500   109.66   1.884  8.153e+04  5.017e+02     170.1  1.718e-02     0.443  1.000e+00
+       1.000   219.72   1.624  1.388e+04  2.954e+03     159.4  1.097e-01     0.353  1.000e+00
+       1.500   328.94   1.407  4.644e+03  8.872e+03     148.9  3.297e-01     0.254  1.000e+00
+       2.000   437.77   1.245  2.093e+03  1.987e+04     140.3  6.357e-01     0.156  1.000e+00
+   at 15 Re = 132.7 kpc: h/p=1.833 (excess=True), M/M_law=(b+h)/(b+p)=1.780, 1-D_ag(H1)=2.789e-02
+
+=== elliptical X M500=4e+12 : M200=5.25e+12 M500=4.00e+12 R500=241.3 R200=358.4 Re=9.76 c=7.05 M*=7.53e+10 gas=True
+excess intervals (kpc): ['0.24-210.4']  in R500: ['0.001-0.87']
+max h/p = 1.786 at r = 40.73 kpc (0.169 R500): rho_c=8.516e+05, sigma=178.2, dmu_H1=4.801e+01, dmu_H2=1.609e+01
+   agitated dilution at that point (local H1): exp(-dmu/sigma^2) = 0.998490 ; needed <= 0.5878
+   dmu needed (agitated, h/p -> 1.05): 1.688e+04 (km/s)^2 = 351.56 x dmu_H1
+   condensate: Delta rho/rho_c (H1) = 1.043e+01 ; needed 0.440 ; dmu needed 1.897e+00 = 3.95e-02 x dmu_H1
+   densest point of excess region: rho_c=4.617e+08 at r=0.241 kpc -> single dmu <= 8.855e-02 (km/s)^2 ; max(1-Dglob)=5.53e-05
+      r/R500    r kpc     h/p      rho_c     dmu_H1     sigma     1-D_ag      need  cond frac
+       0.010     2.42   1.085  4.243e+07  9.636e-01      99.5  9.733e-05     0.032  4.202e-03
+       0.030     7.25   1.285  1.189e+07  3.439e+00     129.0  2.066e-04     0.183  5.351e-02
+       0.100    24.18   1.702  2.136e+06  1.914e+01     163.4  7.163e-04     0.383  1.000e+00
+       0.300    72.55   1.663  2.633e+05  1.553e+02     189.0  4.335e-03     0.368  1.000e+00
+       0.500   120.82   1.382  8.171e+04  5.006e+02     190.8  1.366e-02     0.240  1.000e+00
+   at 15 Re = 146.2 kpc: h/p=1.253 (excess=True), M/M_law=(b+h)/(b+p)=1.228, 1-D_ag(H1)=2.200e-02
+
+=== elliptical X M500=5e+12 : M200=6.58e+12 M500=5.00e+12 R500=259.9 R200=386.5 Re=10.53 c=6.89 M*=8.25e+10 gas=True
+excess intervals (kpc): ['0.26-240.0']  in R500: ['0.001-0.92']
+max h/p = 1.910 at r = 42.21 kpc (0.162 R500): rho_c=9.071e+05, sigma=188.5, dmu_H1=4.507e+01, dmu_H2=1.510e+01
+   agitated dilution at that point (local H1): exp(-dmu/sigma^2) = 0.998733 ; needed <= 0.5496
+   dmu needed (agitated, h/p -> 1.05): 2.127e+04 (km/s)^2 = 471.93 x dmu_H1
+   condensate: Delta rho/rho_c (H1) = 9.194e+00 ; needed 0.477 ; dmu needed 2.208e+00 = 4.90e-02 x dmu_H1
+   densest point of excess region: rho_c=4.481e+08 at r=0.260 kpc -> single dmu <= 9.124e-02 (km/s)^2 ; max(1-Dglob)=5.48e-05
+      r/R500    r kpc     h/p      rho_c     dmu_H1     sigma     1-D_ag      need  cond frac
+       0.010     2.60   1.153  4.125e+07  9.912e-01     102.2  9.494e-05     0.089  4.446e-03
+       0.030     7.81   1.375  1.160e+07  3.525e+00     134.1  1.960e-04     0.237  5.622e-02
+       0.100    25.92   1.828  2.122e+06  1.926e+01     172.7  6.459e-04     0.425  1.000e+00
+       0.300    77.77   1.763  2.656e+05  1.540e+02     202.1  3.763e-03     0.405  1.000e+00
+       0.500   130.26   1.450  8.184e+04  4.998e+02     204.7  1.185e-02     0.276  1.000e+00
+   at 15 Re = 157.6 kpc: h/p=1.312 (excess=True), M/M_law=(b+h)/(b+p)=1.280, 1-D_ag(H1)=1.903e-02
+
+Thomas-Fermi radius of a pure condensate with kappa=0.10 kpc^2: pi*sqrt(kappa) = 0.993 kpc
+4 pi G kappa = 5.4047e-06 kpc^3 (km/s)^2/Msun
+
+Summary: label | max h/p | dmu needed | dmu_H1 local | ratio | universal single dmu (min over objects)
+halo M200=1e+10               5.751   1.134e+03   4.230e+01      26.8  dglob=3.689e-02
+halo M200=3e+10               3.063   1.419e+03   5.782e+01      24.5  dglob=4.328e-02
+halo M200=1e+11               1.598   1.213e+03   7.612e+01      15.9  dglob=1.469e+00
+halo M200=3e+11               1.065   8.537e+01   8.918e+01       1.0  dglob=2.062e+01
+halo M200=1e+12               1.169   1.420e+03   1.197e+02      11.9  dglob=1.187e+01
+halo M200=3e+12               1.731   1.245e+04   1.787e+02      69.6  dglob=1.756e+00
+halo M200=1e+13               2.154   3.136e+04   4.027e+01     778.7  dglob=9.638e-02
+elliptical X M500=2e+12       1.635   1.014e+04   1.697e+02      59.7  dglob=2.346e+00
+elliptical X M500=3e+12       1.928   1.771e+04   1.982e+02      89.4  dglob=8.739e-01
+elliptical X M500=4e+12       1.786   1.688e+04   4.801e+01     351.6  dglob=8.855e-02
+elliptical X M500=5e+12       1.910   2.127e+04   4.507e+01     471.9  dglob=9.124e-02
+universal toll bound (one constant for all objects, H1): 3.689e-02 (km/s)^2 -> sqrt = 0.192 km/s

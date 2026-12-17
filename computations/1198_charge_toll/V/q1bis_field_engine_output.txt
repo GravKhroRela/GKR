@@ -1,0 +1,37 @@
+object                        r kpc        g     h/p     rho_c   dmu_need      W_req  W_req/g^2
+halo 1e10                      5.33   0.0716   5.751  9.66e+05  1.134e+03  4.974e-03      0.970
+halo 1e11                     14.58   0.1135   1.598  5.36e+05  1.213e+03  3.000e-03      0.233
+halo 3e11                     22.36   0.1584   1.065  4.56e+05  8.537e+01  2.938e-04      0.012
+halo 1e12                     37.83   0.1999   1.169  3.38e+05  1.420e+03  2.245e-03      0.056
+halo 3e12                     64.45   0.2211   1.731  2.29e+05  1.245e+04  1.274e-02      0.261
+ell M500=2e12                 60.16   0.2178   1.635  2.40e+05  1.014e+04  1.091e-02      0.230
+ell M500=5e12                 42.22   0.4820   1.910  9.07e+05  2.127e+04  8.557e-02      0.368
+
+Minimal non-decreasing W(g) meeting every excess point (thermal toll, the most favourable):
+         g        W_min    W_min/g^2
+     0.050   2.1550e-03       0.8620
+     0.100   1.0691e-02       1.0691
+     0.200   4.6200e-02       1.1550
+     0.500   9.2632e-02       0.3705
+     1.000   2.3510e-01       0.2351
+     2.000   2.4973e-01       0.0624
+     5.000   2.4973e-01       0.0100
+    10.000   2.4973e-01       0.0025
+
+deficit points (h<p) with g above the smallest excess g = 0.0009: 2504 of 2504
+Size of the change of the field equation: for W = w g^n the open-phase coefficient changes by n W/g^2 (relative).
+Examples of deficit points sharing g with excess points (would be opened and their law changed):
+   halo 1e12        r=  125.3 kpc g=0.050 h/p=0.960  W_min(g)/g^2=0.8540 -> relative change of the law ~ 1.708 (n=2)
+   halo 3e11        r=   44.7 kpc g=0.075 h/p=0.996  W_min(g)/g^2=0.9840 -> relative change of the law ~ 1.968 (n=2)
+   halo 3e11        r=   10.7 kpc g=0.307 h/p=0.998  W_min(g)/g^2=0.6872 -> relative change of the law ~ 1.374 (n=2)
+   halo 3e11        r=    6.5 kpc g=0.462 h/p=0.905  W_min(g)/g^2=0.3633 -> relative change of the law ~ 0.727 (n=2)
+   halo 1e11        r=    0.6 kpc g=0.690 h/p=0.840  W_min(g)/g^2=0.3477 -> relative change of the law ~ 0.695 (n=2)
+   halo 1e12        r=    5.6 kpc g=1.031 h/p=0.864  W_min(g)/g^2=0.2242 -> relative change of the law ~ 0.448 (n=2)
+   halo 1e12        r=    3.4 kpc g=1.540 h/p=0.790  W_min(g)/g^2=0.1053 -> relative change of the law ~ 0.211 (n=2)
+   halo 3e11        r=    0.4 kpc g=2.303 h/p=0.616  W_min(g)/g^2=0.0471 -> relative change of the law ~ 0.094 (n=2)
+   halo 1e12        r=    0.8 kpc g=3.437 h/p=0.707  W_min(g)/g^2=0.0211 -> relative change of the law ~ 0.042 (n=2)
+
+Scaling (singular isothermal sphere, charge fraction f): rho_c dmu / (U g^2) = f dmu / V_c^2 = f ln(h/p)/2 for a thermal toll.
+   h/p=1.2, f=0.84: W/g^2 >= 0.056
+   h/p=1.5, f=0.84: W/g^2 >= 0.150
+   h/p=2.0, f=0.84: W/g^2 >= 0.271
