@@ -1,0 +1,45 @@
+rows read: 75
+
+Most precise slice check: mean relative error of V per bin (All sample, R<=1 Mpc)
+  bin 1: N=12, median e/V=0.154
+  bin 2: N=12, median e/V=0.128
+  bin 3: N=12, median e/V=0.076
+  bin 4: N=12, median e/V=0.045
+  All bin1 R<=1000 kpc N=12: chi2(delta=0)=  4.54 (logM=10.304, g_b,min=2.5e-05 a0); best delta=-0.0010 chi2=  4.39; 1sig [-0.0035,+0.0020] 2sig [-0.0060,+0.0060]
+  All bin1 R<=3000 kpc N=13: chi2(delta=0)=  6.76 (logM=10.289, g_b,min=1.3e-05 a0); best delta=+0.0010 chi2=  6.64; 1sig [-0.0015,+0.0040] 2sig [-0.0035,+0.0080]
+  All bin2 R<=1000 kpc N=12: chi2(delta=0)= 13.43 (logM=10.737, g_b,min=6.8e-05 a0); best delta=+0.0030 chi2= 12.93; 1sig [-0.0010,+0.0080] 2sig [-0.0045,+0.0145]
+  All bin2 R<=3000 kpc N=14: chi2(delta=0)= 16.85 (logM=10.717, g_b,min=1.9e-05 a0); best delta=+0.0055 chi2= 14.09; 1sig [+0.0025,+0.0100] 2sig [-0.0005,+0.0155]
+  All bin3 R<=1000 kpc N=12: chi2(delta=0)= 18.45 (logM=11.041, g_b,min=1.4e-04 a0); best delta=-0.0085 chi2= 12.27; 1sig [-0.0115,-0.0055] 2sig [-0.0145,-0.0020]
+  All bin3 R<=3000 kpc N=15: chi2(delta=0)= 19.21 (logM=11.038, g_b,min=2.2e-05 a0); best delta=-0.0040 chi2= 17.03; 1sig [-0.0065,-0.0015] 2sig [-0.0090,+0.0015]
+  All bin4 R<=1000 kpc N=12: chi2(delta=0)= 36.44 (logM=11.363, g_b,min=2.9e-04 a0); best delta=-0.0125 chi2= 25.95; 1sig [-0.0160,-0.0090] 2sig [-0.0195,-0.0055]
+  All bin4 R<=3000 kpc N=15: chi2(delta=0)= 36.47 (logM=11.363, g_b,min=4.6e-05 a0); best delta=-0.0090 chi2= 29.23; 1sig [-0.0120,-0.0060] 2sig [-0.0150,-0.0025]
+  LTG bin1 R<=1000 kpc N=12: chi2(delta=0)=  5.48 (logM=10.248, g_b,min=2.2e-05 a0); best delta=+0.0015 chi2=  5.33; 1sig [-0.0020,+0.0055] 2sig [-0.0045,+0.0120]
+  LTG bin1 R<=3000 kpc N=13: chi2(delta=0)=  5.69 (logM=10.247, g_b,min=1.2e-05 a0); best delta=+0.0015 chi2=  5.51; 1sig [-0.0015,+0.0060] 2sig [-0.0045,+0.0120]
+  LTG bin2 R<=1000 kpc N=12: chi2(delta=0)= 16.47 (logM=10.678, g_b,min=5.9e-05 a0); best delta=+0.0100 chi2= 14.11; 1sig [+0.0035,+0.0195] 2sig [-0.0020,+0.0200]
+  LTG bin2 R<=3000 kpc N=13: chi2(delta=0)= 17.11 (logM=10.675, g_b,min=1.7e-05 a0); best delta=+0.0105 chi2= 14.27; 1sig [+0.0040,+0.0200] 2sig [-0.0015,+0.0200]
+  LTG bin3 R<=1000 kpc N=12: chi2(delta=0)=  5.87 (logM=10.975, g_b,min=1.2e-04 a0); best delta=+0.0005 chi2=  5.86; 1sig [-0.0045,+0.0065] 2sig [-0.0095,+0.0135]
+  LTG bin3 R<=3000 kpc N=15: chi2(delta=0)=  7.59 (logM=10.965, g_b,min=1.8e-05 a0); best delta=+0.0040 chi2=  6.83; 1sig [-0.0005,+0.0090] 2sig [-0.0040,+0.0155]
+  LTG bin4 R<=1000 kpc N=12: chi2(delta=0)=  8.73 (logM=11.240, g_b,min=2.2e-04 a0); best delta=-0.0090 chi2=  7.39; 1sig [-0.0155,-0.0015] 2sig [-0.0200,+0.0075]
+  LTG bin4 R<=3000 kpc N=15: chi2(delta=0)=  9.08 (logM=11.245, g_b,min=3.5e-05 a0); best delta=-0.0075 chi2=  7.52; 1sig [-0.0125,-0.0020] 2sig [-0.0175,+0.0050]
+  ETG bin2 R<=1000 kpc N=12: chi2(delta=0)=  8.29 (logM=10.925, g_b,min=1.1e-04 a0); best delta=-0.0070 chi2=  7.16; 1sig [-0.0120,-0.0005] 2sig [-0.0170,+0.0075]
+  ETG bin2 R<=3000 kpc N=15: chi2(delta=0)=  8.65 (logM=10.935, g_b,min=1.7e-05 a0); best delta=-0.0040 chi2=  7.62; 1sig [-0.0075,-0.0005] 2sig [-0.0110,+0.0050]
+  ETG bin3 R<=1000 kpc N=12: chi2(delta=0)= 28.40 (logM=11.146, g_b,min=1.7e-04 a0); best delta=-0.0150 chi2= 13.89; 1sig [-0.0180,-0.0115] 2sig [-0.0200,-0.0080]
+  ETG bin3 R<=3000 kpc N=15: chi2(delta=0)= 28.69 (logM=11.145, g_b,min=2.8e-05 a0); best delta=-0.0085 chi2= 21.43; 1sig [-0.0110,-0.0055] 2sig [-0.0140,-0.0025]
+  ETG bin4 R<=1000 kpc N=12: chi2(delta=0)= 36.85 (logM=11.399, g_b,min=3.1e-04 a0); best delta=-0.0120 chi2= 27.97; 1sig [-0.0155,-0.0085] 2sig [-0.0190,-0.0045]
+  ETG bin4 R<=3000 kpc N=15: chi2(delta=0)= 37.06 (logM=11.398, g_b,min=4.9e-05 a0); best delta=-0.0075 chi2= 31.91; 1sig [-0.0105,-0.0045] 2sig [-0.0140,-0.0010]
+
+Note: bounds at the edge of the grid (+-0.02) mean the 2-sigma interval extends beyond the grid.
+
+Robustness (All sample):
+  bin3 50<=R<=1000 N=10: chi2(0)=9.93 best=-0.0065 (chi2=7.02) 1sig [-0.0100,-0.0030] 2sig [-0.0135,+0.0010]
+  bin4 50<=R<=1000 N=10: chi2(0)=6.61 best=-0.0060 (chi2=4.94) 1sig [-0.0100,-0.0015] 2sig [-0.0140,+0.0030]
+  4 bins combined 50<=R<=1000: best=-0.0015, chi2=27.21 vs chi2(0)=27.64; 1sig [-0.0030,+0.0005] 2sig [-0.0045,+0.0025]
+  bin3 100<=R<=1000 N=8: chi2(0)=8.04 best=-0.0055 (chi2=6.61) 1sig [-0.0095,-0.0010] 2sig [-0.0130,+0.0040]
+  bin4 100<=R<=1000 N=8: chi2(0)=6.16 best=-0.0065 (chi2=4.67) 1sig [-0.0110,-0.0015] 2sig [-0.0155,+0.0045]
+  4 bins combined 100<=R<=1000: best=+0.0005, chi2=23.45 vs chi2(0)=23.46; 1sig [-0.0015,+0.0025] 2sig [-0.0035,+0.0055]
+  bin3 100<=R<=3000 N=11: chi2(0)=9.22 best=-0.0010 (chi2=9.17) 1sig [-0.0040,+0.0025] 2sig [-0.0070,+0.0070]
+  bin4 100<=R<=3000 N=11: chi2(0)=6.33 best=-0.0035 (chi2=5.73) 1sig [-0.0075,+0.0010] 2sig [-0.0110,+0.0060]
+  4 bins combined 100<=R<=3000: best=+0.0030, chi2=28.97 vs chi2(0)=31.73; 1sig [+0.0015,+0.0050] 2sig [-0.0005,+0.0075]
+  bin3 200<=R<=1000 N=6: chi2(0)=6.41 best=-0.0040 (chi2=6.00) 1sig [-0.0090,+0.0020] 2sig [-0.0135,+0.0105]
+  bin4 200<=R<=1000 N=6: chi2(0)=1.18 best=+0.0005 (chi2=1.18) 1sig [-0.0065,+0.0080] 2sig [-0.0125,+0.0180]
+  4 bins combined 200<=R<=1000: best=+0.0020, chi2=14.24 vs chi2(0)=14.57; 1sig [-0.0010,+0.0055] 2sig [-0.0035,+0.0100]

@@ -1,0 +1,42 @@
+MRT galaxies read: 175
+RAR points kept: 2696 from 147 galaxies; g_b/a0 range 7.35e-03 .. 5.78e+01
+  points with g_b < 1e-2 a0: 9 ; < 3e-2 a0: 177
+
+Residuals log10(g_obs/g_law), delta=0, a0=1.132e-10 fixed (mean, std, N) by g_b bin:
+  g_b/a0 in [ 0.001,  0.01): mean=+0.0532 std=0.2407 N=9
+  g_b/a0 in [ 0.010,  0.03): mean=-0.0225 std=0.1656 N=168
+  g_b/a0 in [ 0.030,  0.10): mean=-0.0146 std=0.1414 N=740
+  g_b/a0 in [ 0.100,  0.30): mean=-0.0094 std=0.1216 N=566
+  g_b/a0 in [ 0.300,  1.00): mean=-0.0006 std=0.1250 N=568
+  g_b/a0 in [ 1.000,  3.00): mean=-0.0111 std=0.1360 N=355
+  g_b/a0 in [ 3.000, 30.00): mean=-0.0277 std=0.1061 N=282
+
+ML fit (a0, delta, sigma_int free): a0=1.0802e-10 m/s^2, delta=+0.00647, sigma_int=0.1227 dex
+Profile -2 Delta lnL in delta:
+  delta=-0.030: 2DlnL=   14.69   a0_best=0.9935e-10
+  delta=-0.020: 2DlnL=    7.99   a0_best=1.0160e-10
+  delta=-0.010: 2DlnL=    3.20   a0_best=1.0394e-10
+  delta=-0.005: 2DlnL=    1.57   a0_best=1.0515e-10
+  delta=+0.000: 2DlnL=    0.51   a0_best=1.0639e-10
+  delta=+0.005: 2DlnL=    0.03   a0_best=1.0764e-10
+  delta=+0.010: 2DlnL=    0.16   a0_best=1.0893e-10
+  delta=+0.020: 2DlnL=    2.36   a0_best=1.1157e-10
+  delta=+0.030: 2DlnL=    7.34   a0_best=1.1430e-10
+Galaxy bootstrap (150): delta = +0.00571, 68% [-0.02402,+0.03401], 95% [-0.06313,+0.06934]
+
+Systematics on delta (ML):
+  Y_disk=0.4, Y_bul=0.6: delta=+0.05824, a0=1.6795e-10, sigma_int=0.1253
+  Y_disk=0.6, Y_bul=0.8: delta=-0.07096, a0=0.7451e-10, sigma_int=0.1238
+  Y_disk=0.5, Y_bul=0.7: delta=+0.00647, a0=1.0802e-10, sigma_int=0.1227
+  only g_b < 0.3 a0 (N=1483): delta=+0.00824, a0=1.0850e-10
+  only g_b < 3 a0 (N=2406): delta=+0.01085, a0=1.0983e-10
+
+BTFR: delta-induced shift of log V_flat (outer points, Y=0.5/0.7), mean removed (absorbed by a0)
+  galaxies with V_flat: 123 ; median outer g_b/a0 = 0.094, 10% quantile = 0.0296
+  delta=-0.020: std of log V shift = 0.0033 dex, max-min = 0.0168; slope (OLS logM|logV) 3.485 -> 3.518
+  delta=-0.010: std of log V shift = 0.0016 dex, max-min = 0.0084; slope (OLS logM|logV) 3.485 -> 3.502
+  delta=-0.005: std of log V shift = 0.0008 dex, max-min = 0.0042; slope (OLS logM|logV) 3.485 -> 3.493
+  delta=+0.005: std of log V shift = 0.0008 dex, max-min = 0.0042; slope (OLS logM|logV) 3.485 -> 3.476
+  delta=+0.010: std of log V shift = 0.0016 dex, max-min = 0.0084; slope (OLS logM|logV) 3.485 -> 3.468
+  delta=+0.020: std of log V shift = 0.0033 dex, max-min = 0.0168; slope (OLS logM|logV) 3.485 -> 3.451
+  comparison: intrinsic BTFR scatter sigma_perp=0.026 dex <-> ~0.027 dex in log V (slope 3.85)

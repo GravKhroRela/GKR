@@ -1,0 +1,39 @@
+(i) Author's table check: g/g_law with g = g_b + q
+  g_b=1e-02 a0 : delta=-1% -> 1.043 ; delta=+1% -> 0.959
+  g_b=1e-04 a0 : delta=-1% -> 1.604 ; delta=+1% -> 0.623
+  g_b=1e-06 a0 : delta=-1% -> 10.019 ; delta=+1% -> 0.100
+  small-field expansion: q = (a0/2)[-delta + sqrt(delta^2 + 4 g_b/a0)];  q/q_law -> 1 - delta/(2 sqrt(g_b/a0))
+  delta<0: zero-baryon equilibrium has q = |delta| a0 (+O(delta^2)) : spontaneous field, unbounded mass M_c(r) ~ |delta| a0 r^2/G
+
+(ii) eta, lambda:  delta = lam(2-lam) eta^2 - 1  ;  a0_eff = a0/(lam eta^3)
+  lam=1, eta=0.97: delta = eta^2-1 = -0.0591
+  lam=1, eta=0.99: delta = eta^2-1 = -0.0199
+  lam=1, eta=1.0: delta = eta^2-1 = +0.0000
+  lam=1, eta=1.01: delta = eta^2-1 = +0.0201
+  lam=1, eta=1.03: delta = eta^2-1 = +0.0609
+  eta=1, lam=0.99: delta = -(1-lam)^2 = -0.00010 ; a0_eff/a0 = 1.0101
+  eta=1, lam=0.95: delta = -(1-lam)^2 = -0.00250 ; a0_eff/a0 = 1.0526
+  eta=1, lam=0.9: delta = -(1-lam)^2 = -0.01000 ; a0_eff/a0 = 1.1111
+  eta=1, lam=0.8: delta = -(1-lam)^2 = -0.04000 ; a0_eff/a0 = 1.2500
+  eta=1, lam=0.5: delta = -(1-lam)^2 = -0.25000 ; a0_eff/a0 = 2.0000
+  delta = 0 manifold: eta^2 = 1/(lam(2-lam)) ; e.g. lam=0.9 -> eta = 1.00504
+  numerical: lam=0.9, eta=1.00000: c1=-0.010000  formula=-0.010000
+  numerical: lam=1.0, eta=1.02000: c1=+0.040400  formula=+0.040400
+  numerical: lam=0.9, eta=1.00504: c1=-0.000000  formula=+0.000000
+
+(iii) decentred spheres (gap eps between sphere and zero-field point)
+  check eps=0, g_b=1e-02: g=1.0628984538e-01  law=1.0628984538e-01
+  check eps=0, g_b=1e-04: g=1.0062539141e-02  law=1.0062539141e-02
+  eps>0: c_F = F''(0) = 3 eps ln(1+1/(3eps)) ; delta_eff = 2c_F/(1-c_F)
+   eps        c_F(formula)  c_F(num)    delta_eff   g/g_law at g_b = 1e-1, 1e-2, 1e-3, 1e-4 a0
+     1e-05   3.124303e-04  3.124303e-04  +0.00063    0.9999  0.9992  0.9964  0.9851
+     1e-04   2.433608e-03  2.433608e-03  +0.00488    0.9986  0.9922  0.9643  0.8588
+     3e-04   6.312614e-03  6.312614e-03  +0.01271    0.9959  0.9766  0.8956  0.6317
+     1e-03   1.743642e-02  1.743642e-02  +0.03549    0.9864  0.9233  0.6885  0.2873
+     1e-02   1.060835e-01  1.060835e-01  +0.23735    0.8695  0.4751  0.1616  0.0518
+  eps<0 (sphere encloses the zero-field point for D>|eps|): F has a negative y^2 (log-divergent) part
+   eps       zero-baryon spontaneous field q0/a0     g/g_law at g_b = 1e-1, 1e-2, 1e-3, 1e-4 a0
+     -1e-05   4.8484e-04                          1.0001  1.0008  1.0036  1.0150
+     -1e-04   3.6517e-03                          1.0014  1.0079  1.0365  1.1564
+     -3e-04   9.3074e-03                          1.0041  1.0237  1.1118  1.5010
+     -1e-03   2.5244e-02                          1.0137  1.0802  1.3925  2.7995

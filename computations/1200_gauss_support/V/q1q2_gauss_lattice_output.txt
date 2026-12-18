@@ -1,0 +1,19 @@
+Lattice N=24, box [6,14)^3 (V=512 sites)
+  A (2 charges)                      Q_enc=2  flux=-1.8518518519  -(Q_enc - nbar V)=-1.8518518519   max|div E + (n-nbar)|=5.6e-16
+      energy links=0.4848403279  Parseval sum_k |n_k|^2/(2 khat^2)=0.4848403279; +curl field: |div curl|max=2.2e-15, flux=-1.8518518519, energy=7368.2442 (higher)
+  B (4 charges)                      Q_enc=4  flux=-3.7777777778  -(Q_enc - nbar V)=-3.7777777778   max|div E + (n-nbar)|=5.7e-16
+      energy links=0.7518193776  Parseval sum_k |n_k|^2/(2 khat^2)=0.7518193776; +curl field: |div curl|max=1.8e-15, flux=-3.7777777778, energy=7543.1093 (higher)
+  B2 (4 charges, other placement)    Q_enc=4  flux=-3.7777777778  -(Q_enc - nbar V)=-3.7777777778   max|div E + (n-nbar)|=5.7e-16
+      energy links=0.7342557836  Parseval sum_k |n_k|^2/(2 khat^2)=0.7342557836; +curl field: |div curl|max=2.2e-15, flux=-3.7777777778, energy=7470.1675 (higher)
+
+Integer link variables (rotor angular momenta L in Z) vs Z2 reduction (convention div L = +n, flux outward):
+  A (2 charges)                      Gauss law exact: True; integer outward flux = +2; Z2 flux (mod 2) = 0
+  B (4 charges)                      Gauss law exact: True; integer outward flux = +4; Z2 flux (mod 2) = 0
+  B2 (4 charges, other placement)    Gauss law exact: True; integer outward flux = +4; Z2 flux (mod 2) = 0
+  -> integer flux distinguishes 2 from 4; Z2 flux gives 0 for both (only parity), as found for R57.
+
+Site-local energy E = sum_x [a n_x^2 + b sum_nn n_x n_y]: K(k) = 2a + 2b sum_i cos k_i (bounded)
+  k= 0.001: K_local=1.400000   K_Gauss=1/khat^2=1.000000e+06   1/k^2=1.000000e+06
+  k=  0.01: K_local=1.400010   K_Gauss=1/khat^2=1.000008e+04   1/k^2=1.000000e+04
+  k=   0.1: K_local=1.400999   K_Gauss=1/khat^2=1.000834e+02   1/k^2=1.000000e+02
+  k=     1: K_local=1.491940   K_Gauss=1/khat^2=1.087671e+00   1/k^2=1.000000e+00

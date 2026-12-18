@@ -1,0 +1,72 @@
+Convergence check (qmax=0.1 a0, d=6b): grid doubling
+  grid (350, 700): E_mut(V exact)=1.0671661025e-04  quad cross=1.0914532752e-02
+  grid (700, 1400): E_mut(V exact)=1.0671669684e-04  quad cross=1.0914532797e-02
+  grid (1400, 2800): E_mut(V exact)=1.0671669609e-04  quad cross=1.0914532797e-02
+
+Quadratic cross term vs G mA mB / d (support +; gravity is its negative, so the sum is 0 at second order):
+  d=  4 b: cross=1.57480771e-02  G M^2/d=1.68750000e-02  ratio=0.933219
+  d=  8 b: cross=8.29680193e-03  G M^2/d=8.43750000e-03  ratio=0.983325
+  d= 16 b: cross=4.20085977e-03  G M^2/d=4.21875000e-03  ratio=0.995759
+  d= 32 b: cross=2.10677225e-03  G M^2/d=2.10937500e-03  ratio=0.998766
+
+qmax = 0.01 a0 per group (M = 0.0260 in G=a0=b=1 units), equal masses
+   d/b     E_mut(V exact)     E_mut(cubic)      ratio to G M^2/d    E_mut*d^3 (cubic)
+    2.0  +9.979364e-07  +9.928942e-07   +2.9568e-03        +7.943154e-06
+    3.0  +5.092570e-07  +5.073147e-07   +2.2634e-03        +1.369750e-05
+    4.0  +2.791105e-07  +2.782726e-07   +1.6540e-03        +1.780945e-05
+    6.0  +1.047016e-07  +1.044874e-07   +9.3068e-04        +2.256928e-05
+    8.0  +4.895964e-08  +4.888493e-08   +5.8026e-04        +2.502909e-05
+    9.0  +3.549050e-08  +3.544262e-08   +4.7321e-04        +2.583767e-05
+   12.0  +1.588116e-08  +1.586536e-08   +2.8233e-04        +2.741534e-05
+   16.0  +6.975504e-09  +6.970396e-09   +1.6535e-04        +2.855074e-05
+   24.0  +2.144938e-09  +2.143917e-09   +7.6264e-05        +2.963751e-05
+   32.0  +9.212122e-10  +9.208874e-10   +4.3672e-05        +3.017564e-05
+   48.0  +2.800772e-10  +2.799868e-10   +1.9917e-05        +3.096430e-05
+  large-d power law of |E_mut| (cubic): d^-2.927
+  four-config R=2b: DE(V exact)=+1.1867e-07  DE(cubic)=+1.1818e-07  DE/(G M^2/(12R))=+4.2193e-03   [gravity alone: -1, support^2 alone: +1]
+  four-config R=3b: DE(V exact)=+4.9602e-08  DE(cubic)=+4.9468e-08  DE/(G M^2/(12R))=+2.6454e-03   [gravity alone: -1, support^2 alone: +1]
+  four-config R=4b: DE(V exact)=+2.4173e-08  DE(cubic)=+2.4125e-08  DE/(G M^2/(12R))=+1.7190e-03   [gravity alone: -1, support^2 alone: +1]
+
+qmax = 0.1 a0 per group (M = 0.2598 in G=a0=b=1 units), equal masses
+   d/b     E_mut(V exact)     E_mut(cubic)      ratio to G M^2/d    E_mut*d^3 (cubic)
+    2.0  +1.046633e-03  +9.928942e-04   +3.1011e-02        +7.943154e-03
+    3.0  +5.277756e-04  +5.073147e-04   +2.3457e-02        +1.369750e-02
+    4.0  +2.870442e-04  +2.782726e-04   +1.7010e-02        +1.780945e-02
+    6.0  +1.067167e-04  +1.044874e-04   +9.4859e-03        +2.256928e-02
+    8.0  +4.966000e-05  +4.888493e-05   +5.8856e-03        +2.502909e-02
+    9.0  +3.593892e-05  +3.544262e-05   +4.7919e-03        +2.583767e-02
+   12.0  +1.602886e-05  +1.586536e-05   +2.8496e-03        +2.741534e-02
+   16.0  +7.023200e-06  +6.970396e-06   +1.6648e-03        +2.855074e-02
+   24.0  +2.154466e-06  +2.143917e-06   +7.6603e-04        +2.963751e-02
+   32.0  +9.242379e-07  +9.208874e-07   +4.3816e-04        +3.017564e-02
+   48.0  +2.809310e-07  +2.799868e-07   +1.9977e-04        +3.096430e-02
+  large-d power law of |E_mut| (cubic): d^-2.927
+  four-config R=2b: DE(V exact)=+1.2327e-04  DE(cubic)=+1.1818e-04  DE/(G M^2/(12R))=+4.3830e-02   [gravity alone: -1, support^2 alone: +1]
+  four-config R=3b: DE(V exact)=+5.0868e-05  DE(cubic)=+4.9468e-05  DE/(G M^2/(12R))=+2.7129e-02   [gravity alone: -1, support^2 alone: +1]
+  four-config R=4b: DE(V exact)=+2.4625e-05  DE(cubic)=+2.4125e-05  DE/(G M^2/(12R))=+1.7511e-02   [gravity alone: -1, support^2 alone: +1]
+
+qmax = 0.5 a0 per group (M = 1.2990 in G=a0=b=1 units), equal masses
+   d/b     E_mut(V exact)     E_mut(cubic)      ratio to G M^2/d    E_mut*d^3 (cubic)
+    2.0  +1.732847e-01  +1.241118e-01   +2.0537e-01        +9.928942e-01
+    3.0  +8.070898e-02  +6.341434e-02   +1.4348e-01        +1.712187e+00
+    4.0  +4.193893e-02  +3.478408e-02   +9.9411e-02        +2.226181e+00
+    6.0  +1.482087e-02  +1.306093e-02   +5.2696e-02        +2.821160e+00
+    8.0  +6.713457e-03  +6.110617e-03   +3.1827e-02        +3.128636e+00
+    9.0  +4.814574e-03  +4.430328e-03   +2.5678e-02        +3.229709e+00
+   12.0  +2.108714e-03  +1.983170e-03   +1.4995e-02        +3.426917e+00
+   16.0  +9.116375e-04  +8.712995e-04   +8.6437e-03        +3.568843e+00
+   24.0  +2.760166e-04  +2.679896e-04   +3.9256e-03        +3.704689e+00
+   32.0  +1.176331e-04  +1.151109e-04   +2.2307e-03        +3.771955e+00
+   48.0  +3.574496e-05  +3.499834e-05   +1.0167e-03        +3.870537e+00
+  large-d power law of |E_mut| (cubic): d^-2.927
+  four-config R=2b: DE(V exact)=+1.9011e-02  DE(cubic)=+1.4773e-02  DE/(G M^2/(12R))=+2.7037e-01   [gravity alone: -1, support^2 alone: +1]
+  four-config R=3b: DE(V exact)=+7.3004e-03  DE(cubic)=+6.1834e-03  DE/(G M^2/(12R))=+1.5574e-01   [gravity alone: -1, support^2 alone: +1]
+  four-config R=4b: DE(V exact)=+3.4077e-03  DE(cubic)=+3.0156e-03  DE/(G M^2/(12R))=+9.6929e-02   [gravity alone: -1, support^2 alone: +1]
+
+Unequal masses (cubic, d=16b, qmax of A=0.1): scaling of E_mut with mB
+  mB/mA=0.25: E_mut=+9.437741e-07   E_mut/(mA mB (mA+mB))=+1.722116e-04
+  mB/mA=0.5: E_mut=+2.513945e-06   E_mut/(mA mB (mA+mB))=+1.911344e-04
+  mB/mA=1.0: E_mut=+6.970396e-06   E_mut/(mA mB (mA+mB))=+1.987338e-04
+  mB/mA=2.0: E_mut=+2.011156e-05   E_mut/(mA mB (mA+mB))=+1.911344e-04
+
+Point-mass far-zone estimate: near each source the cross term averages to 2|q_A||q_B|^2 >0 ; in the region between the groups |q_A+q_B| < |q_A|+|q_B| (negative contribution).
