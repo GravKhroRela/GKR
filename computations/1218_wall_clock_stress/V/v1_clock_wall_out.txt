@@ -1,0 +1,25 @@
+Units: K0 = 1, (P/2)lam_kh = 1 => Pi0 = 1. Wall lam = (1 - tanh((r-Rh)/w))/2.
+
+(a,b) relaxation and energy, flux free (isolated domain):
+   Rh     w    ell |  max|Kb - 1/(1+lam)| (all r)  (|r-Rh|>3w+4ell) | E_clock / int Pi(lam) dV  | 10-90% width of Kb vs of lam
+   300 100.0   2.0 |  8.13e-05            2.69e-06       |   1.000050               |  219.24  218.63
+   300  30.0   2.0 |  6.51e-04            2.17e-05       |   1.000210               |   66.26   65.94
+   300   5.0   2.0 |  2.18e-02            5.16e-05       |   1.001284               |   12.94   11.11
+   300   1.0   5.0 |  2.04e-01            1.97e-04       |   1.014183               |   16.72    2.85
+   300   1.0  15.0 |  2.49e-01            1.16e-03       |   1.048706               |   49.34    2.85
+   300   0.3  30.0 |  2.63e-01            2.33e-03       |   1.105291               |   98.48    1.35
+  -> K_bar follows the local law K0/(1+lam); departures only within ~ell of a lam gradient; no other length.
+
+(c,d) force on the wall: dE/dRh / (4 pi Rh^2)  vs  local  int (W K)^2 |lam'| dV / (4 pi Rh^2)  vs  (1+a)^2 Pi(1)
+  constraint     Rh     w    Rf  | a=A/K0 meas  pred   | dE/dR/4piR^2  local-force  (1+a)^2 int Pi'|lam'|dV/S | sign
+   False        300    10  1500 |  0.00000  0.00000  |   0.51201     0.51254     0.51234  | inward (F up)
+   False        300    60  1500 |  0.00000  0.00000  |   0.58788     0.58792     0.58788  | inward (F up)
+   True         300    10  1500 |  0.00416  0.00416  |   0.51629     0.51681     0.51661  | inward (F up)
+   True         300    10   700 |  0.04254  0.04251  |   0.55651     0.55663     0.55636  | inward (F up)
+   True         300    60   600 |  0.09033  0.09036  |   0.69869     0.69870     0.69864  | inward (F up)
+   True         300    10   400 |  0.27991  0.27968  |   0.83877     0.83883     0.83816  | inward (F up)
+  (for a broad wall the force per area at Rh is spread; the integrated identity uses int (W K)^2 |lam'| dr = (1+a)^2 Pi(lam_c).)
+  -> dE/dRh > 0: the clock always resists growth of the polarisable volume; global compression (a > 0)
+     raises K inside to (K0 + A)/2 and pushes the wall INWARD.
+
+(e) tilt (aether peculiar flow) n_r(r) = (1/r^2) int dK r^2 dr, flux free, Rh=300, w=60, ell=2:

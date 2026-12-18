@@ -1,0 +1,22 @@
+(1) selection thresholds (birth : coexistence : return = 1 : 1/2 : 1/4), units of mean charge density
+   f = 0.000  a = 0.0000:  25.10 / 12.60 / 6.30   (shift 0.0 %, ratios unchanged)
+   f = 0.003  a = 0.0015:  25.18 / 12.64 / 6.32   (shift 0.3 %, ratios unchanged)
+   f = 0.010  a = 0.0050:  25.35 / 12.73 / 6.36   (shift 1.0 %, ratios unchanged)
+   f = 0.020  a = 0.0101:  25.61 / 12.86 / 6.43   (shift 2.0 %, ratios unchanged)
+   own computation of birth threshold: Pi0/(sig*^2 rho_bar_c) = 25.3 (article 25.1; Omega_c convention)
+
+(2) background stability ratio (net cost / latent heat) >= 7.9 -> x (1+a)^2 : 7.92 - 8.06  (more stable; f(z~1) < f(0))
+
+(3) clock tilt = aether peculiar flow relative to the static galaxy, |v_ae| ~ (H/2) r (relaxed interior):
+   r =     8 kpc: v_ae ~   0.27 km/s ; (v/c)^2 = 8.1e-13 ; alpha1-type correction |alpha1| (v/c)^2 = 9.7e-18
+   r =    50 kpc: v_ae ~   1.69 km/s ; (v/c)^2 = 3.2e-11 ; alpha1-type correction |alpha1| (v/c)^2 = 3.8e-16
+   r =   180 kpc: v_ae ~   6.07 km/s ; (v/c)^2 = 4.1e-10 ; alpha1-type correction |alpha1| (v/c)^2 = 4.9e-15
+   r =   500 kpc: v_ae ~  16.85 km/s ; (v/c)^2 = 3.2e-09 ; alpha1-type correction |alpha1| (v/c)^2 = 3.8e-14
+   clock-mode speed: the static solution is a zero-energy tilt + local dK; the perturbation operator (quadratic action)
+   is unchanged at linear order; corrections O(n^2) <= 5e-09. Speed = c as in the article (no new term added).
+
+(4) velocity bump: new radial force on baryons from the clock sector
+   r =    10 kpc: G_N jump alpha/2 = 1.5e-06 -> dV/V = 7.5e-07 (only at the wall); tilt-induced dV/V ~ (v_ae/c)^2 ~ 1e-12
+   r =    30 kpc: G_N jump alpha/2 = 1.5e-06 -> dV/V = 7.5e-07 (only at the wall); tilt-induced dV/V ~ (v_ae/c)^2 ~ 1e-11
+   r =   100 kpc: G_N jump alpha/2 = 1.5e-06 -> dV/V = 7.5e-07 (only at the wall); tilt-induced dV/V ~ (v_ae/c)^2 ~ 1e-10
+   -> no bump: the clock adds no force inside the domain; a 0.01-dex SPARC-level bump would need dV/V ~ 1e-2.

@@ -1,0 +1,19 @@
+(i) dispersion check: exact root vs approximation (units mc^2)
+   d=0.0e+00 V=-1.0e-06 k2=1.0e-06:  eps exact=+1.499999e-06  approx=+1.500000e-06  gamma-part of eps = -1.125e-12
+   d=1.0e-07 V=-1.0e-06 k2=1.0e-06:  eps exact=+1.499999e-06  approx=+1.500000e-06  gamma-part of eps = -1.125e-12
+   d=1.0e-09 V=-7.0e-07 k2=0.0e+00:  eps exact=+6.999998e-07  approx=+7.000000e-07  gamma-part of eps = -2.450e-13
+   d=5.0e-01 V=-1.0e-06 k2=1.0e-06:  eps exact=+1.487499e-06  approx=+1.487500e-06  gamma-part of eps = -1.250e-08
+
+(ii) Milky Way wall, clock-rate quantities
+   |mu|/mc^2 (generous) = 1.13e-06;  sig*^2/c^2 = 6.84e-07
+   wall (r0=180,w=25): DeltaPhi/c^2 = 4.12e-08 (lapse; cancels in the mismatch);  n^2/2 = 2.3e-10;  n v_c/c = 1.5e-09
+        (a) pressure via charge <= 5.9e-15 Pi0 ;  (b) clock feedback dK/K ~ 4.0e-15 -> 4.0e-15 Pi0
+   wall (r0=180,w=600): DeltaPhi/c^2 = 2.60e-07 (lapse; cancels in the mismatch);  n^2/2 = 1.5e-09;  n v_c/c = 3.8e-09
+        (a) pressure via charge <= 1.8e-14 Pi0 ;  (b) clock feedback dK/K ~ 9.6e-14 -> 9.6e-14 Pi0
+   wall (r0=250,w=600): DeltaPhi/c^2 = 1.72e-07 (lapse; cancels in the mismatch);  n^2/2 = 1.9e-09;  n v_c/c = 4.3e-09
+        (a) pressure via charge <= 2.1e-14 Pi0 ;  (b) clock feedback dK/K ~ 9.6e-14 -> 9.6e-14 Pi0
+
+(iii) hypothetical lapse relaxation (K -> K0/2 by Q_T -> 1/2 inside instead of by tilt):
+   w =   25 kpc:  a.C.a cost ~ 8.8e+08 Pi0  (vs gain 0.5 Pi0)  -> excluded; L_TPsi would be ~0.38 Pi0 (only in this excluded case)
+   w =  100 kpc:  a.C.a cost ~ 5.5e+07 Pi0  (vs gain 0.5 Pi0)  -> excluded; L_TPsi would be ~0.38 Pi0 (only in this excluded case)
+   w =  600 kpc:  a.C.a cost ~ 1.5e+06 Pi0  (vs gain 0.5 Pi0)  -> excluded; L_TPsi would be ~0.38 Pi0 (only in this excluded case)
