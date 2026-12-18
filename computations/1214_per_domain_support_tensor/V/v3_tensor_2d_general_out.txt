@@ -1,0 +1,30 @@
+N=64 (b) mu = 0 branch: L-BFGS nit = 64
+  [N=64] (b): P_v-eq residual max 3.4e-09 (|P_v|max 0.129, |P_c|max 0.171, max|X|/lam 0.053), n_vac max 1.8e-01, |Lc|max 1.2e-01, |mu|max 0.0e+00
+      full T      : strong max rel 7.8e-06, L2 rel 6.3e-06, weak max rel 4.1e-08
+      full T incl. off-shell P_v term (exact Noether identity): strong max rel 7.8e-06
+      no Christoffel terms: strong max rel 1.0e-02, weak max rel 6.6e-04  (=> these terms are required)
+N=64 (c) n_vac = 0 branch: L-BFGS nit = 45
+  [N=64] (c): P_v-eq residual max 1.7e-07 (|P_v|max 0.005, |P_c|max 0.171, max|X|/lam 0.166), n_vac max 1.1e-17, |Lc|max 4.6e-19, |mu|max 6.9e-01
+      full T      : strong max rel 6.4e-04, L2 rel 1.2e-04, weak max rel 4.4e-06
+      full T incl. off-shell P_v term (exact Noether identity): strong max rel 6.4e-04
+      no Christoffel terms: strong max rel 5.8e-01, weak max rel 4.0e-02  (=> these terms are required)
+N=128 (b) mu = 0 branch: L-BFGS nit = 128
+  [N=128] (b): P_v-eq residual max 1.0e-08 (|P_v|max 0.129, |P_c|max 0.171, max|X|/lam 0.053), n_vac max 1.8e-01, |Lc|max 1.2e-01, |mu|max 0.0e+00
+      full T      : strong max rel 2.3e-06, L2 rel 1.4e-06, weak max rel 4.3e-09
+      full T incl. off-shell P_v term (exact Noether identity): strong max rel 2.3e-06
+      no Christoffel terms: strong max rel 1.0e-02, weak max rel 6.6e-04  (=> these terms are required)
+N=128 (c) n_vac = 0 branch: L-BFGS nit = 36
+  [N=128] (c): P_v-eq residual max 2.4e-08 (|P_v|max 0.005, |P_c|max 0.171, max|X|/lam 0.166), n_vac max 2.5e-17, |Lc|max 3.1e-19, |mu|max 6.9e-01
+      full T      : strong max rel 1.7e-04, L2 rel 2.7e-05, weak max rel 1.5e-07
+      full T incl. off-shell P_v term (exact Noether identity): strong max rel 1.7e-04
+      no Christoffel terms: strong max rel 5.8e-01, weak max rel 4.0e-02  (=> these terms are required)
+N=192 (b) mu = 0 branch: L-BFGS nit = 186
+  [N=192] (b): P_v-eq residual max 3.4e-08 (|P_v|max 0.129, |P_c|max 0.171, max|X|/lam 0.053), n_vac max 1.8e-01, |Lc|max 1.2e-01, |mu|max 0.0e+00
+      full T      : strong max rel 1.2e-06, L2 rel 8.9e-07, weak max rel 4.6e-09
+      full T incl. off-shell P_v term (exact Noether identity): strong max rel 1.2e-06
+      no Christoffel terms: strong max rel 1.0e-02, weak max rel 6.6e-04  (=> these terms are required)
+N=192 (c) n_vac = 0 branch: L-BFGS nit = 67
+  [N=192] (c): P_v-eq residual max 5.6e-08 (|P_v|max 0.005, |P_c|max 0.171, max|X|/lam 0.166), n_vac max 4.3e-17, |Lc|max 3.2e-19, |mu|max 6.9e-01
+      full T      : strong max rel 7.4e-05, L2 rel 1.1e-05, weak max rel 2.2e-08
+      full T incl. off-shell P_v term (exact Noether identity): strong max rel 7.4e-05
+      no Christoffel terms: strong max rel 5.9e-01, weak max rel 4.0e-02  (=> these terms are required)

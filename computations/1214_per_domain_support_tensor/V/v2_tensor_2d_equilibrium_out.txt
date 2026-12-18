@@ -1,0 +1,29 @@
+Test (a): non-spherical equilibrium, lambda = 1, kappa = 0, n_vac = 0 (P_vac transverse, mu active)
+  N=64: L-BFGS nit=1281, max|EL residual|/max rho_b = 1.89e-05, max g = 0.811, max q = 0.466
+  [N=64] max|D.P_v| = 2.41e-14 ; |P_v|max/|P_c|max = 0.099 ; max|curl S|/max|S| = 1.76e-15
+  [N=64] equilibrium: max|grad Phi - grad Lambda_rhobar| / max|grad Phi| = 1.16e-05
+  [N=64] full (V_1214)             : strong max 5.1e-02 | strong L2 8.4e-03 | strong max (|grad L|>0.15 max) 5.1e-02 | weak (12 test fields) max 1.7e-04
+  [N=64] V_1213 form, X=P_v+P_c    : strong max 5.1e-02 | strong L2 8.4e-03 | strong max (|grad L|>0.15 max) 5.1e-02 | weak (12 test fields) max 1.7e-04
+  [N=64] same form with P_c only   : strong max 8.3e-02 | strong L2 1.0e-02 | strong max (|grad L|>0.15 max) 8.3e-02 | weak (12 test fields) max 7.1e-03
+  [N=64] article                   : strong max 4.5e+00 | strong L2 5.9e-01 | strong max (|grad L|>0.15 max) 4.5e+00 | weak (12 test fields) max 1.0e-01
+  [N=64] int rho_c grad Phi = [-0.00355609 -0.00333667], int rho_b grad Phi = [0.00355609 0.00333667]  (sum ~ 0; support force = -int rho_c grad Phi)
+  N=128: L-BFGS nit=1070, max|EL residual|/max rho_b = 4.47e-07, max g = 0.810, max q = 0.466
+  [N=128] max|D.P_v| = 1.04e-13 ; |P_v|max/|P_c|max = 0.092 ; max|curl S|/max|S| = 4.42e-15
+  [N=128] equilibrium: max|grad Phi - grad Lambda_rhobar| / max|grad Phi| = 3.42e-08
+  [N=128] full (V_1214)             : strong max 3.6e-02 | strong L2 3.4e-03 | strong max (|grad L|>0.15 max) 3.6e-02 | weak (12 test fields) max 1.2e-05
+  [N=128] V_1213 form, X=P_v+P_c    : strong max 3.6e-02 | strong L2 3.4e-03 | strong max (|grad L|>0.15 max) 3.6e-02 | weak (12 test fields) max 1.2e-05
+  [N=128] same form with P_c only   : strong max 6.5e-02 | strong L2 5.5e-03 | strong max (|grad L|>0.15 max) 6.5e-02 | weak (12 test fields) max 5.6e-03
+  [N=128] article                   : strong max 1.1e+01 | strong L2 6.8e-01 | strong max (|grad L|>0.15 max) 1.1e+01 | weak (12 test fields) max 7.8e-02
+  [N=128] int rho_c grad Phi = [-3.5001408e-04 -1.9755237e-05], int rho_b grad Phi = [3.5001408e-04 1.9755237e-05]  (sum ~ 0; support force = -int rho_c grad Phi)
+  Danskin check (non-spherical):
+  bump at (-6,-3): dE_II = +5.040019e-04, -int (Lambda-<Lambda>) d rho = +5.040019e-04, ratio = 1.000000
+  bump at (+3,+0): dE_II = +2.686360e-04, -int (Lambda-<Lambda>) d rho = +2.686360e-04, ratio = 1.000000
+  bump at (+0,+7): dE_II = +3.861370e-04, -int (Lambda-<Lambda>) d rho = +3.861370e-04, ratio = 1.000000
+  N=192: L-BFGS nit=1647, max|EL residual|/max rho_b = 6.57e-07, max g = 0.811, max q = 0.467
+  [N=192] max|D.P_v| = 3.43e-13 ; |P_v|max/|P_c|max = 0.092 ; max|curl S|/max|S| = 6.43e-15
+  [N=192] equilibrium: max|grad Phi - grad Lambda_rhobar| / max|grad Phi| = 4.94e-08
+  [N=192] full (V_1214)             : strong max 3.2e-02 | strong L2 1.9e-03 | strong max (|grad L|>0.15 max) 3.2e-02 | weak (12 test fields) max 4.6e-06
+  [N=192] V_1213 form, X=P_v+P_c    : strong max 3.2e-02 | strong L2 1.9e-03 | strong max (|grad L|>0.15 max) 3.2e-02 | weak (12 test fields) max 4.6e-06
+  [N=192] same form with P_c only   : strong max 4.3e-02 | strong L2 3.8e-03 | strong max (|grad L|>0.15 max) 4.3e-02 | weak (12 test fields) max 4.3e-03
+  [N=192] article                   : strong max 1.5e+01 | strong L2 6.4e-01 | strong max (|grad L|>0.15 max) 1.5e+01 | weak (12 test fields) max 5.8e-02
+  [N=192] int rho_c grad Phi = [1.60165642e-04 4.49108091e-05], int rho_b grad Phi = [-1.60165642e-04 -4.49108091e-05]  (sum ~ 0; support force = -int rho_c grad Phi)
