@@ -1,0 +1,64 @@
+=== 1. tilt cost in L_TPsi around the comoving slicing (u at rest, Qphi = 1) ===
+T = a x0 + b.x ; F/(gamma c^2 rho/2) = (Q_T - g_rel)^2, Q_T = sqrt(a^2-b^2), g_rel = a/Q_T
+  pure tilt b = 1e-01 (a = 1): F = 1.010e-04, F/b^4 = 1.0101
+  pure tilt b = 3e-02 (a = 1): F = 8.107e-07, F/b^4 = 1.0009
+  pure tilt b = 1e-02 (a = 1): F = 1.000e-08, F/b^4 = 1.0001
+  pure tilt b = 3e-03 (a = 1): F = 8.100e-11, F/b^4 = 1.0000
+  -> no quadratic gradient term: F = (dT_0 - (grad dT)^2)^2 + ... (ghost-condensate form, no (lap)^2 term)
+  tilt b = 1e-01 with a = 1.00990195: Hm = 2.2e-16, F = 4.9e-32  (exact zero-cost family)
+  tilt b = 1e-02 with a = 1.00009999: Hm = 0.0e+00, F = 4.9e-32  (exact zero-cost family)
+  linearised Hm about w = -Qphi u: dHm = Qphi u.d(dT) -> dT constant along the flow (frozen, advected)
+  characteristics of Hm = 0: dx/ds = dHm/dw = -2w - Qphi u = Qphi u  -> comoving with the charge
+
+=== 2. can L_TPsi hold the slices against the penalty? ===
+  max tilt cost (v_t -> c): gamma c^2 rho/8 = 1.123e+09 rho  vs latent gain sigma*^2 rho = 6.150e+10 rho
+  tilt v_t =     30 km/s: cost/gain = 1.83e-18
+  tilt v_t =    210 km/s: cost/gain = 4.40e-15
+  tilt v_t =   3000 km/s: cost/gain = 1.83e-10
+
+=== 3. effective penalty of a finite polarised region (quasi-static clock) ===
+  minimise  sum_x [alpha_b + dlam*lam(x)] K(x)^2  with sum_x K(x) fixed (= global expansion)
+  top-hat fill 0.01, alpha_b = 3e-06: net coefficient per polarised volume = 7.519e-07  (formula alpha_b dlam/(alpha_b+dlam) = 7.500e-07; bare dlam = 1e-06)
+  top-hat fill 0.01, alpha_b = 1e-06: net coefficient per polarised volume = 5.025e-07  (formula alpha_b dlam/(alpha_b+dlam) = 5.000e-07; bare dlam = 1e-06)
+  top-hat fill 0.01, alpha_b = 1e-07: net coefficient per polarised volume = 9.174e-08  (formula alpha_b dlam/(alpha_b+dlam) = 9.091e-08; bare dlam = 1e-06)
+  top-hat fill 0.01, alpha_b = 1e-09: net coefficient per polarised volume = 1.009e-09  (formula alpha_b dlam/(alpha_b+dlam) = 9.990e-10; bare dlam = 1e-06)
+  top-hat fill 0.01, alpha_b = 0e+00: net coefficient per polarised volume = 0.000e+00  (formula alpha_b dlam/(alpha_b+dlam) = 0.000e+00; bare dlam = 1e-06)
+  top-hat fill 0.10, alpha_b = 3e-06: net coefficient per polarised volume = 7.692e-07  (formula alpha_b dlam/(alpha_b+dlam) = 7.500e-07; bare dlam = 1e-06)
+  top-hat fill 0.10, alpha_b = 1e-06: net coefficient per polarised volume = 5.263e-07  (formula alpha_b dlam/(alpha_b+dlam) = 5.000e-07; bare dlam = 1e-06)
+  top-hat fill 0.10, alpha_b = 1e-07: net coefficient per polarised volume = 1.000e-07  (formula alpha_b dlam/(alpha_b+dlam) = 9.091e-08; bare dlam = 1e-06)
+  top-hat fill 0.10, alpha_b = 1e-09: net coefficient per polarised volume = 1.110e-09  (formula alpha_b dlam/(alpha_b+dlam) = 9.990e-10; bare dlam = 1e-06)
+  top-hat fill 0.10, alpha_b = 0e+00: net coefficient per polarised volume = 0.000e+00  (formula alpha_b dlam/(alpha_b+dlam) = 0.000e+00; bare dlam = 1e-06)
+  cos^2 mode, alpha_b = 0, grid 1000: <dlam lam K^2>/<dlam lam> = 2.000e-03 (-> 0)
+  cos^2 mode, alpha_b = 0, grid 10000: <dlam lam K^2>/<dlam lam> = 2.000e-04 (-> 0)
+  cos^2 mode, alpha_b = 0, grid 100000: <dlam lam K^2>/<dlam lam> = 2.000e-05 (-> 0)
+
+=== 4. clock relaxation time (alpha = 0, no completion): omega^2 = P dlam lam k^4/(gamma rho) ===
+  z= 0, L=   1000 kpc, lam=1e+00: t_relax = 6.49e+09 s = 1.42e-08 / H(z)  (light time 2.26e-04/H)
+  z= 0, L=   1000 kpc, lam=1e-16: t_relax = 6.49e+17 s = 1.42e+00 / H(z)  (light time 2.26e-04/H)
+  z= 0, L=   1000 kpc, lam=1e-93: t_relax = 2.05e+56 s = 4.50e+38 / H(z)  (light time 2.26e-04/H)
+  z=10, L=    100 kpc, lam=1e+00: t_relax = 2.37e+09 s = 1.06e-07 / H(z)  (light time 4.60e-04/H)
+  z= 0, L=      1 kpc, lam=1e-93: t_relax = 2.05e+50 s = 4.50e+32 / H(z)  (light time 2.26e-07/H)
+  with the v26 completion (alpha_hat ~ dlam in the domain) the clock mode has speed c: t_relax ~ L/c
+
+=== 5. local clock mode inside a polarised domain ===
+  rho = 5e-02 Msun/pc^3: v_T^2 > 0 (stable), Lifshitz omega ~ k^2, group velocity at k = 1/l_Psi: 5.16e+07 c
+  rho = 1e-03 Msun/pc^3: v_T^2 > 0 (stable), Lifshitz omega ~ k^2, group velocity at k = 1/l_Psi: 3.65e+08 c
+  rho = 1e-05 Msun/pc^3: v_T^2 > 0 (stable), Lifshitz omega ~ k^2, group velocity at k = 1/l_Psi: 3.65e+09 c
+
+=== 6. khronometric PPN (Blas-Sanctuary form), beta = 0 ===
+  check v26: alpha=3e-06, lam = alpha/(1-2alpha): alpha1 = -1.200e-05 (= -4alpha), alpha2 = 0.00e+00
+  check v26 unsmoothed penalty: lam = 2 alpha/(1-2alpha): alpha2 = -7.500e-07  (-alpha/4 = -7.500e-07)
+  alpha = beta = 0, lam = dlam = 1e-06: alpha1 = -0.0e+00, alpha2 = -0.0e+00
+     with completion alpha_hat = dlam/(1+2dlam) = 1.000e-06: alpha1 = -4.000e-06, alpha2 = -1.1e-22
+  alpha = beta = 0, lam = dlam = 1e-03: alpha1 = -0.0e+00, alpha2 = -0.0e+00
+     with completion alpha_hat = dlam/(1+2dlam) = 9.980e-04: alpha1 = -3.992e-03, alpha2 = 0.0e+00
+  alpha = beta = 0, lam = dlam = 3e-02: alpha1 = -0.0e+00, alpha2 = -0.0e+00
+     with completion alpha_hat = dlam/(1+2dlam) = 2.830e-02: alpha1 = -1.132e-01, alpha2 = -1.7e-18
+  smoothing suppression (r/l_Psi)^2 for binary pulsar orbit (~1e9 m): 4.2e-15
+  smoothing suppression (r/l_Psi)^2 for neutron star (1e4 m): 4.2e-25
+  smoothing suppression (r/l_Psi)^2 for Solar System (40 AU): 1.5e-07
+  bounds: |alpha2_hat| < 1.6e-9 (solitary MSPs), |alpha1_hat| < 2.1e-5 (binaries)
+
+=== 7. G_cos with alpha = 0 and a global (unweighted) lambda: G_cos/G_N = (2+beta+3 lam)/(2-alpha) ===
+  if dlam were not multiplied by lam(u): G_cos/G - 1 = 1.5e-06; with lam(u) = 0 on the background: 0 exactly
+  if dlam were not multiplied by lam(u): G_cos/G - 1 = 1.5e-02; with lam(u) = 0 on the background: 0 exactly
