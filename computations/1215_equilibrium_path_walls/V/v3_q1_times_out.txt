@@ -1,0 +1,13 @@
+MW 6e10: M_b=6.0e+10, V_f=173.3
+   r    sqrt(2r^3/GMb)  2/omega(exact)  P_par=2pi/omega   [Gyr]
+   50       0.96           0.94            2.94
+  100       2.72           2.68            8.42
+  150       5.00           4.95           15.54
+  200       7.70           7.64           23.99
+  300      14.14          14.07           44.19
+ t = 10.0 Gyr: reach with sqrt(2r^3/GMb) =   238 kpc ; with one period P_par =   112 kpc
+ t = 13.8 Gyr: reach with sqrt(2r^3/GMb) =   295 kpc ; with one period P_par =   139 kpc
+
+Convexity margin if the criticality used the bare G (1213: eps = -alpha_hat/2 ~ -3e-6 to -5e-6):
+  |eps|=3e-06: calV''(q) < |eps| for q < 1.50e-06 a0 = 1.7e-16 m/s^2 (r > 32 Mpc for the MW); with 4piG_N: exact
+  |eps|=5e-06: calV''(q) < |eps| for q < 2.50e-06 a0 = 2.8e-16 m/s^2 (r > 25 Mpc for the MW); with 4piG_N: exact

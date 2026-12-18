@@ -1,0 +1,41 @@
+=== A. formula checks ===
+max rel |calV'(num) - calV'|      = 3.33957517195671e-07
+max rel |calV''(num) - calV''|    = 6.295477694706619e-09
+min calV'' on (0,a0)              = 2.000002250035493e-06 (>0: strictly convex)
+rhobar = 32.78 Msun/kpc^3, D = 5.060e+07, Pi(1) = 2.530e+07 Msun(km/s)^2/kpc^3 (= sig*^2 x 12.55 rhobar)
+
+=== B. reduced energy E*(R): labelled charge confined inside, kappa = 0, sharp wall ===
+MW 6e10: V_f = 173.3 km/s, M_c(r_ex=180) = 1.214e+12, area-law radius sqrt(G Mc/a0) = 38.7 kpc
+  R=  60.0: E*(law+shell) = -5.950665e+16, E*(SLSQP n=48) = -5.948658e+16, rel diff = +3.37e-04, success=True
+  R= 120.0: E*(law+shell) = -3.122603e+16, E*(SLSQP n=48) = -3.119488e+16, rel diff = +9.98e-04, success=True
+  R= 250.0: E*(law+shell) = -1.551375e+16, E*(SLSQP n=48) = -1.547058e+16, rel diff = +2.78e-03, success=True
+  finite-difference dE*/dR vs closed form [U1(q_b) or V(q_L)+g_b(q_b-q_L)+q_b^2/2]/4piG + Pi(1):
+   R=  60.0  FD=9.44198e+14  closed=9.44197e+14  ratio=1.000001  (>0: energy falls when the wall retreats)
+   R= 100.0  FD=3.39047e+14  closed=3.39047e+14  ratio=1.000001  (>0: energy falls when the wall retreats)
+   R= 150.0  FD=1.54031e+14  closed=1.54031e+14  ratio=1.000001  (>0: energy falls when the wall retreats)
+   R= 179.0  FD=1.12304e+14  closed=1.12304e+14  ratio=1.000001  (>0: energy falls when the wall retreats)
+   R= 181.0  FD=1.10219e+14  closed=1.10219e+14  ratio=1.000001  (>0: energy falls when the wall retreats)
+   R= 250.0  FD=7.14205e+13  closed=7.14204e+13  ratio=1.000001  (>0: energy falls when the wall retreats)
+   R= 400.0  FD=7.08074e+13  closed=7.08074e+13  ratio=1.000001  (>0: energy falls when the wall retreats)
+  E*(R) monotonic increasing on [R_area, 500 kpc]: True ; E*(500)-E*(R_area) = 9.320e+16 Msun(km/s)^2 = 76752 (km/s)^2 per Msun of charge
+
+=== C. same balance as a momentum-flux budget across the slab (wall + edge pile) ===
+  force/area on slab = tau_rr(out) - tau_rr(in); tau = support U1(q)/4piG (inside only) + Pi (inside) + grav. Maxwell -(g)^2/8piG
+   R=  80.0: stress budget -6.58853e+09, energy -6.58853e+09, ratio 1.00000000 (negative = inward)
+   R= 140.0: stress budget -7.12173e+08, energy -7.12173e+08, ratio 1.00000000 (negative = inward)
+   R= 179.0: stress budget -2.78920e+08, energy -2.78920e+08, ratio 1.00000000 (negative = inward)
+
+=== D. who can hold the wall? (per unit area, Msun (km/s)^2 / kpc^3) ===
+ P_in = U1(q_b)/4piG + Pi(1) + P_u, P_u = K_u/(2R^2) (1114 estimate of the K_u layer; Laplace tension adds INWARD)
+ cold pile can return at most V(q_b)/4piG; dust crossing at speed v returns rho v (sqrt(v^2+2 sig*^2) - v) < sig*^2 rho
+ galaxy     R   q_b/a0  q_b^2/8piG  V(q_b)/4piG   Pi(1)     P_u     deficit   rho_out(v->inf)  rho_out(v=V_f)  Mdot_min  Mc/t_H
+ Mb=3e9     107  0.0177  3.53e+07   4.20e+05   2.53e+07  2.66e+08  3.27e+08     162.2 rb     437.6 rb   1.4e+11  1.2e+10
+ Mb=3e9     268  0.0028  9.03e+05   1.71e+03   2.53e+07  4.26e+07  6.88e+07      34.1 rb      92.1 rb   1.8e+11  1.2e+10
+ Mb=3e10    137  0.0430  2.09e+08   6.14e+06   2.53e+07  1.63e+08  3.97e+08     196.7 rb     354.8 rb   2.7e+11  4.8e+10
+ Mb=3e10    342  0.0069  5.35e+06   2.46e+04   2.53e+07  2.60e+07  5.66e+07      28.1 rb      50.7 rb   2.4e+11  4.8e+10
+ MW 6e10    180  0.0461  2.40e+08   7.59e+06   2.53e+07  9.41e+07  3.60e+08     178.5 rb     290.7 rb   4.3e+11  8.8e+10
+ MW 6e10    450  0.0074  6.15e+06   3.04e+04   2.53e+07  1.51e+07  4.65e+07      23.1 rb      37.6 rb   3.5e+11  8.8e+10
+ Mb=1e11    254  0.0423  2.02e+08   5.84e+06   2.53e+07  4.73e+07  2.75e+08     136.3 rb     207.3 rb   6.5e+11  1.6e+11
+ Mb=1e11    635  0.0068  5.17e+06   2.34e+04   2.53e+07  7.56e+06  3.80e+07      18.9 rb      28.7 rb   5.6e+11  1.6e+11
+ (rb = rhobar; Mdot_min = 4piR^2 deficit/(sqrt2 sig*) = smallest infall of unlabelled dust that holds the wall, Msun/Gyr;
+  Mc/t_H = order of the present accretion rate of the halo)

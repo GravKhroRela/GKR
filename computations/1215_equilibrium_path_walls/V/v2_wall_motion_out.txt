@@ -1,0 +1,25 @@
+=== 1. gap phase (wall beyond the charge, only the state-field inertia resists) ===
+ Mb=3e9   R_w=  268 kpc, gap  160 kpc: w=  237 kpc, gamma=2.57e+10, a=2.40e+08 (km/s)^2/kpc, c^2/a =    374 kpc, crossing ~   1.7 Myr
+ Mb=3e10  R_w=  342 kpc, gap  206 kpc: w=  171 kpc, gamma=3.57e+10, a=1.42e+08 (km/s)^2/kpc, c^2/a =    631 kpc, crossing ~   2.7 Myr
+ MW 6e10  R_w=  450 kpc, gap  270 kpc: w=  189 kpc, gamma=3.24e+10, a=1.29e+08 (km/s)^2/kpc, c^2/a =    695 kpc, crossing ~   3.1 Myr
+ Mb=1e11  R_w=  635 kpc, gap  381 kpc: w=  234 kpc, gamma=2.61e+10, a=1.31e+08 (km/s)^2/kpc, c^2/a =    684 kpc, crossing ~   3.5 Myr
+
+=== 2. snowplow phase from r_ex (charge edge) to the area law ===
+ --- K_u layer pressure omitted ---
+ Mb=3e9   r_ex= 107: v0=   75 km/s, v_max=  199 km/s (step holds charge below sqrt2 sig*=351), t(0.8 r_ex)= 0.28 Gyr, t(0.5 r_ex)= 0.66 Gyr, t(area law, R=  14 kpc)= 0.95 Gyr; sweep heat/eps_b = 0.07 M_c; V_c/V_f just outside wall: 1.42 at 0.5 r_ex, 2.72 at the end
+ Mb=3e10  r_ex= 137: v0=  107 km/s, v_max=  274 km/s (step holds charge below sqrt2 sig*=351), t(0.8 r_ex)= 0.24 Gyr, t(0.5 r_ex)= 0.54 Gyr, t(area law, R=  28 kpc)= 0.72 Gyr; sweep heat/eps_b = 0.13 M_c; V_c/V_f just outside wall: 1.42 at 0.5 r_ex, 2.18 at the end
+ MW 6e10  r_ex= 180: v0=  126 km/s, v_max=  318 km/s (step holds charge below sqrt2 sig*=351), t(0.8 r_ex)= 0.28 Gyr, t(0.5 r_ex)= 0.60 Gyr, t(area law, R=  39 kpc)= 0.79 Gyr; sweep heat/eps_b = 0.16 M_c; V_c/V_f just outside wall: 1.42 at 0.5 r_ex, 2.14 at the end
+ Mb=1e11  r_ex= 254: v0=  145 km/s, v_max=  371 km/s (step holds charge below sqrt2 sig*=351), t(0.8 r_ex)= 0.34 Gyr, t(0.5 r_ex)= 0.74 Gyr, t(area law, R=  52 kpc)= 0.99 Gyr; sweep heat/eps_b = 0.20 M_c; V_c/V_f just outside wall: 1.42 at 0.5 r_ex, 2.19 at the end
+ --- K_u layer pressure included ---
+ Mb=3e9   r_ex= 107: v0=  174 km/s, v_max=  254 km/s (step holds charge below sqrt2 sig*=351), t(0.8 r_ex)= 0.13 Gyr, t(0.5 r_ex)= 0.31 Gyr, t(area law, R=  14 kpc)= 0.48 Gyr; sweep heat/eps_b = 0.23 M_c; V_c/V_f just outside wall: 1.42 at 0.5 r_ex, 2.72 at the end
+ Mb=3e10  r_ex= 137: v0=  139 km/s, v_max=  288 km/s (step holds charge below sqrt2 sig*=351), t(0.8 r_ex)= 0.19 Gyr, t(0.5 r_ex)= 0.45 Gyr, t(area law, R=  28 kpc)= 0.61 Gyr; sweep heat/eps_b = 0.17 M_c; V_c/V_f just outside wall: 1.42 at 0.5 r_ex, 2.18 at the end
+ MW 6e10  r_ex= 180: v0=  146 km/s, v_max=  327 km/s (step holds charge below sqrt2 sig*=351), t(0.8 r_ex)= 0.25 Gyr, t(0.5 r_ex)= 0.53 Gyr, t(area law, R=  39 kpc)= 0.72 Gyr; sweep heat/eps_b = 0.19 M_c; V_c/V_f just outside wall: 1.42 at 0.5 r_ex, 2.14 at the end
+ Mb=1e11  r_ex= 254: v0=  159 km/s, v_max=  377 km/s (step holds charge below sqrt2 sig*=351), t(0.8 r_ex)= 0.30 Gyr, t(0.5 r_ex)= 0.68 Gyr, t(area law, R=  52 kpc)= 0.93 Gyr; sweep heat/eps_b = 0.21 M_c; V_c/V_f just outside wall: 1.42 at 0.5 r_ex, 2.19 at the end
+
+=== 3. what the law zone looks like during the retreat (MW, K_u included) ===
+  t=0.25 Gyr: wall at  140.6 kpc; law intact for r<140.6; shell 2.75e+11 Msun; V_c(1.1 R)=  188 km/s vs law  173; enclosed mass at r>r_ex unchanged (M_b+M_c=1.27e+12)
+  t=0.50 Gyr: wall at   94.7 kpc; law intact for r< 94.7; shell 5.95e+11 Msun; V_c(1.1 R)=  229 km/s vs law  173; enclosed mass at r>r_ex unchanged (M_b+M_c=1.27e+12)
+  end: all charge in a shell at R=39 kpc with q=a0 (area law), V_c just outside = 375 km/s
+
+=== 4. cooling-limited alternative: hot rim pressure ===
+  MW at r_ex: rim needs sigma = sqrt(P_in/rho_law) = 126 km/s = 0.73 V_f (law needs sigma_p < 0.12 V_c; degenerate charge puts heat in a normal fraction <= 1e-9 that escapes, 1117)
