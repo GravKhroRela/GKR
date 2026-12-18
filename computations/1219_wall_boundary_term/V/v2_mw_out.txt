@@ -1,0 +1,48 @@
+constants: Pi0 = 5.0991e+07  K_u = 6.2072e+12  l_K = sqrt(K_u/Pi0) = 348.9 kpc  a0 = 3493.0  N = 1.2143e+12
+a0^2/4piG = 4427.3 Pi0 ; gamma0 = sqrt(K_u Pi0) = 348.9 Pi0 kpc ; tension unit a0^2 l_K/4piG = 1.545e+06 Pi0 kpc
+
+Q0 / base.  Units Pi0.  F_base = Pi(1)+B+C (1216: 76.37 17.31 4.44 1.83 / 54.54 12.69 3.60 1.63)
+   r0     w   R_h |  F_base  |  F_kappa total     cross        quad       bulk(lam^3) | kappa needed for F_kappa = -F_base
+   180    25   192 |   76.373 | +2.129e-05  -4.258e-05  -1.017e-20  +6.387e-05 | n/a (inward)
+   180   100   230 |   17.314 | +9.368e-06  -1.874e-05  -1.229e-21  +2.811e-05 | n/a (inward)
+   180   300   330 |    4.439 | +1.791e-06  -3.582e-06  -8.411e-23  +5.374e-06 | n/a (inward)
+   180   600   480 |    1.833 | +3.176e-07  -6.353e-07  -8.383e-24  +9.530e-07 | n/a (inward)
+   250    25   262 |   54.539 | +3.230e-06  -6.459e-06  -2.479e-21  +9.689e-06 | n/a (inward)
+   250   100   300 |   12.691 | +1.742e-06  -3.484e-06  -3.325e-22  +5.226e-06 | n/a (inward)
+   250   300   400 |    3.604 | +4.657e-07  -9.314e-07  -2.958e-23  +1.397e-06 | n/a (inward)
+   250   600   550 |    1.630 | +1.079e-07  -2.157e-07  -3.587e-24  +3.236e-07 | n/a (inward)
+
+Q2.  Required coefficient k for Ghat = k (a0^2 l_K/4piG)(q/a0)^n   (sign: + = aligned layer, negative wall energy)
+   r0     w   R_h |   n=0.0      n=0.5      n=1.5      n=2.0      n=3.0   |  U1-form  | |k| l (kpc), n=2 | q/a0 at R_h
+   180    25   192 | +4.758e-03  +4.734e-02  -1.171e+00  -2.911e+00  -3.594e+01 | -5.513e+00 |      1016       | 0.0403
+   180   100   230 | +1.285e-03  +1.519e-02  -5.252e-01  -1.537e+00  -2.605e+01 | -2.954e+00 |       536       | 0.0283
+   180   300   330 | +4.673e-04  +7.745e-03  -5.074e-01  -2.004e+00  -5.945e+01 | -3.918e+00 |       699       | 0.0137
+   180   600   480 | +2.768e-04  +6.482e-03  -8.039e-01  -4.241e+00  -2.103e+02 | -8.369e+00 |      1480       | 0.0065
+   250    25   262 | +4.633e-03  +6.289e-02  -2.895e+00  -9.821e+00  -2.259e+02 | -1.908e+01 |      3426       | 0.0217
+   250   100   300 | +1.230e-03  +1.901e-02  -1.129e+00  -4.340e+00  -1.274e+02 | -8.485e+00 |      1514       | 0.0166
+   250   300   400 | +4.620e-04  +9.373e-03  -9.349e-01  -4.596e+00  -2.151e+02 | -9.061e+00 |      1603       | 0.0093
+   250   600   550 | +2.841e-04  +7.737e-03  -1.336e+00  -8.452e+00  -6.249e+02 | -1.675e+01 |      2949       | 0.0049
+   n = 1 (G ~ q): J_d = 0 identically -> no k can supply the gain (latent heat).
+   scaling with another length l: k(l) = k(l_K) * l_K / l ;  l_K/sqrt(kappa) = 1103 ; l_K/(c^2/a0) = 1.4e-05
+
+Energy of the n=2 dipole layer at k_req (positive) vs latent heat of the domain sig*^2 N = 7.468e+16:
+   r0= 180 w=  25:  E_w = 1.739e+17  = 2.33 sig*^2 N
+   r0= 180 w= 100:  E_w = 6.490e+16  = 0.87 sig*^2 N
+   r0= 180 w= 300:  E_w = 4.254e+16  = 0.57 sig*^2 N
+   r0= 180 w= 600:  E_w = 4.443e+16  = 0.59 sig*^2 N
+   r0= 250 w=  25:  E_w = 3.155e+17  = 4.22 sig*^2 N
+   r0= 250 w= 100:  E_w = 1.073e+17  = 1.44 sig*^2 N
+   r0= 250 w= 300:  E_w = 6.545e+16  = 0.88 sig*^2 N
+   r0= 250 w= 600:  E_w = 6.595e+16  = 0.88 sig*^2 N
+
+Q3(e). Ripples of a thin wall (w = 25 kpc), modes l=1,2.  f(r) = Pi(1) + U1(q)/4piG - p_d(r) is the volume
+energy difference in/out; equilibrium 2 gamma/R + f(R) = 0 ; E2 coefficient = gamma(l(l+1)-2) + R^2 f'(R).
+The dipole term is a flux (int Ghat q_hat.dA): it adds NO tension, only the pressure p_d(r) = (2/r)(1-n)Ghat.
+   r0=180 n=2.0: k=-2.911e+00 gamma=6956 Pi0 kpc  p_d(R_h)=76.0 Pi0  R^2 f'=+7.030e+04  E2(l=1)=+7.030e+04  E2(l=2)=+9.813e+04  [Pi0 kpc]
+        scalar variant -Ghat|grad lam| (a true tension): gamma_eff = gamma - Ghat = +1.428e+04 Pi0 kpc  (positive)
+   r0=180 n=0.5: k=+4.734e-02 gamma=6956 Pi0 kpc  p_d(R_h)=76.3 Pi0  R^2 f'=+2.649e+04  E2(l=1)=+2.649e+04  E2(l=2)=+5.431e+04  [Pi0 kpc]
+        scalar variant -Ghat|grad lam| (a true tension): gamma_eff = gamma - Ghat = -7.733e+03 Pi0 kpc  -> NEGATIVE: short ripples unstable
+   r0=250 n=2.0: k=-9.821e+00 gamma=6956 Pi0 kpc  p_d(R_h)=54.4 Pi0  R^2 f'=+7.030e+04  E2(l=1)=+7.030e+04  E2(l=2)=+9.812e+04  [Pi0 kpc]
+        scalar variant -Ghat|grad lam| (a true tension): gamma_eff = gamma - Ghat = +1.410e+04 Pi0 kpc  (positive)
+   r0=250 n=0.5: k=+6.289e-02 gamma=6956 Pi0 kpc  p_d(R_h)=54.5 Pi0  R^2 f'=+2.750e+04  E2(l=1)=+2.750e+04  E2(l=2)=+5.533e+04  [Pi0 kpc]
+        scalar variant -Ghat|grad lam| (a true tension): gamma_eff = gamma - Ghat = -7.354e+03 Pi0 kpc  -> NEGATIVE: short ripples unstable

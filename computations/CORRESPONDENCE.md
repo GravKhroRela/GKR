@@ -38,3 +38,4 @@
 | 1216 | computations/1216_wall_rotor_reaction | Paroi : la réaction des rotors P(r) ne tient pas la paroi ; bilan exact F = Π + 2K_u∫u′²/r + C − J_c ; minimum 1,6–1,8 D manquant (V) |
 | 1217 | computations/1217_wall_outer_halo_pressure | Paroi : la pression du halo extérieur ne la tient pas (1,3–9 % du besoin) ; tenir la paroi exigerait ≥ 1e12 M☉ de charge chaude non soutenue dans le domaine, ce qui casse la loi (V) |
 | 1218 | computations/1218_wall_clock_stress | Paroi : la contrainte de l'horloge est la pénalité Π(λ) elle-même, vers l'intérieur ; le secteur K ne peut jamais pousser une paroi (V). Note : le numéro 1217 a aussi servi, le même jour, au dossier « pont rotors–Verlinde » d'une autre session (hors dépôt). |
+| 1219 | computations/1219_wall_boundary_term | Paroi : un terme de bord en q² (couche dipolaire, G<0) tient la paroi sans toucher la loi, le fond ni la criticité, mais bouleverse la sélection (naines, groupes) (V) |

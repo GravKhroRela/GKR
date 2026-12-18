@@ -1,0 +1,43 @@
+(d1) groups / clusters.  R_old: outermost Delta_sel<0 ; R_new: outermost wall radius R with Delta_sel(R) + 2 gamma0/R < p_d(R),
+     bulk metastable (Delta_sel < q^2/8piG) on all of [0, R]; grid up to 6 R500
+     (radii in units of R500; '-' = none).  Pi(1) = Pi0/2 (relaxed clock).
+   M200       c    R500 | R_old  | n=2  k=-1.5 | n=2  k=-4.2 | n=2  k=-9.8 | n=3/2 k=-0.5 | n=3/2 k=-2.9 | n=1/2 k=+0.006 | n=1/2 k=+0.063
+  1.0e+12  8.36    143 |  3.06  |        2.47 |        3.17 |        3.32 |         2.83 |         3.32 |           3.32 |           3.32
+  3.0e+12  7.48    206 |  2.77  |        2.90 |        3.40 |        3.40 |         3.28 |         3.40 |           3.40 |           3.40
+  5.0e+12  7.11    244 |  2.41  |        3.09 |        3.44 |        3.44 |         3.44 |         3.44 |           3.44 |           3.44
+  1.2e+13  6.51    325 |  0.44  |        3.34 |        3.50 |        3.50 |         3.50 |         3.50 |           3.10 |           3.50
+  2.5e+13  6.04    413 |  0.11  |         -   |         -   |         -   |          -   |          -   |            -   |            -  
+  1.0e+14  5.25    651 |   -    |         -   |         -   |         -   |          -   |          -   |            -   |            -  
+  1.0e+15  4.16   1382 |   -    |         -   |         -   |         -   |          -   |          -   |            -   |            -  
+   (article v27: polarisable to 1.9 R500 at 5e12, 0.24 R500 at 1.2e13, nowhere above ~2.5e13)
+
+(d2) dwarfs: birth threshold V_crit (cored isothermal charge, rho = rho0/(1+(r/rc)^2), u = 0 at R).
+     operator  -K_u chi'' + (pi^2/2) W chi,  W = Pi0 - sig*^2 rho + P_q(0) - D_d,  D_d = (1/r^2) d_r(r^2 Ghat)  [n=2: Ghat = k l_K q^2/4piG]
+     singular isothermal threshold V_inf = sqrt(2 G K_u / pi sig*^2) = 16.62 km/s
+     rc   R  |  V_crit(k=0)  k=-1.5   k=-4.2   k=-9.8  (km/s)
+    0.1   30 |   22.34     >300      >300      >300 
+    0.3    3 |   35.80     >300      >300      >300 
+    0.5   10 |   30.54     >300      >300      >300 
+    1.0   10 |   35.80     >300      >300      >300 
+    1.0   30 |   28.46     >300      >300      >300 
+    2.0   30 |   32.45     >300      >300      >300 
+   ('>300': mu_min > 0 up to V = 300 km/s, no birth from lam = 0: the q^2 cost of the core/cusp, (1/r^2)(r^2 |Ghat|)' > 0,
+    grows like V^4 while the latent heat grows like V^2)
+
+(d2') same, n=1/2 (k=+0.006, +0.063) and n=3/2 (k=-0.5,-2.9): bulk source ratio to latent heat in a singular
+      isothermal halo: R_s = -(2-n) k l_K a0 (q/a0)^(n-1) / sig*^2  (negative = extra gain)
+   n=0.5 k=+0.006:  q/a0 = 0.003, 0.01, 0.03  ->  R_s = -3.26, -1.78, -1.03
+   n=0.5 k=+0.063:  q/a0 = 0.003, 0.01, 0.03  ->  R_s = -34.19, -18.73, -10.81
+   n=1.5 k=-0.5:  q/a0 = 0.003, 0.01, 0.03  ->  R_s = +0.27, +0.50, +0.86
+   n=1.5 k=-2.9:  q/a0 = 0.003, 0.01, 0.03  ->  R_s = +1.57, +2.87, +4.98
+   n=2.0 k=-1.5:  q/a0 = 0.003, 0.01, 0.03  ->  R_s = +0.00, +0.00, +0.00
+   n=2.0 k=-9.8:  q/a0 = 0.003, 0.01, 0.03  ->  R_s = +0.00, +0.00, +0.00
+
+(b) nucleation in a uniform overdensity delta (charge mean 0.26 rho_crit): surface term per unit volume 3 Ghat(q_R)/R
+   delta= 12.6 R=  300 kpc  q/a0=6.4e-04 | n=2.0,k=-1.5: +9.46e-03 ; n=2.0,k=-9.8: +6.18e-02 ; n=0.5,k=+0.006: -2.34e+00 ; n=0.5,k=+0.063: -2.46e+01  [Pi0; + = cost]
+   delta= 12.6 R= 1000 kpc  q/a0=2.1e-03 | n=2.0,k=-1.5: +3.15e-02 ; n=2.0,k=-9.8: +2.06e-01 ; n=0.5,k=+0.006: -1.28e+00 ; n=0.5,k=+0.063: -1.35e+01  [Pi0; + = cost]
+   delta= 12.6 R= 3000 kpc  q/a0=6.4e-03 | n=2.0,k=-1.5: +9.46e-02 ; n=2.0,k=-9.8: +6.18e-01 ; n=0.5,k=+0.006: -7.41e-01 ; n=0.5,k=+0.063: -7.78e+00  [Pi0; + = cost]
+   delta= 25.1 R=  300 kpc  q/a0=1.3e-03 | n=2.0,k=-1.5: +3.75e-02 ; n=2.0,k=-9.8: +2.45e-01 ; n=0.5,k=+0.006: -3.31e+00 ; n=0.5,k=+0.063: -3.47e+01  [Pi0; + = cost]
+   delta= 25.1 R= 1000 kpc  q/a0=4.2e-03 | n=2.0,k=-1.5: +1.25e-01 ; n=2.0,k=-9.8: +8.18e-01 ; n=0.5,k=+0.006: -1.81e+00 ; n=0.5,k=+0.063: -1.90e+01  [Pi0; + = cost]
+   delta= 25.1 R= 3000 kpc  q/a0=1.3e-02 | n=2.0,k=-1.5: +3.75e-01 ; n=2.0,k=-9.8: +2.45e+00 ; n=0.5,k=+0.006: -1.05e+00 ; n=0.5,k=+0.063: -1.10e+01  [Pi0; + = cost]
+   compare: net selection energy density at birth ~ Pi0 (latent heat 25 rho_bar sig*^2 = 0.99 Pi0)
