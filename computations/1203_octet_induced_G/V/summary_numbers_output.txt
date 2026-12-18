@@ -1,0 +1,12 @@
+avgf K_tot(M) ~ c1 M^2 + cL M^2 lnM + ... : c1=0.05694 cL=0.03381 (1/3pi^2=0.03377); zero crossing M*=0.186
+
+M      coupling                K        kappa        d/l_P e0 [hbar c/d^4]     |e0|/eps_L
+0.01   (B) mean         0.397901       0.3141       3.1623       -2.38769     1.844e+121
+0.01   (B) avgf        -0.000010  -12655.6720   none (G<0)       -2.38769              -
+0.01   (A) lapse       0 (exact)     infinite         none       -2.38769              -
+0.10   (B) mean         0.396211       0.3155       3.1556       -2.39667     1.866e+121
+0.10   (B) avgf        -0.000224    -558.4811   none (G<0)       -2.39667              -
+0.10   (A) lapse       0 (exact)     infinite         none       -2.39667              -
+1.00   (B) mean         0.322296       0.3878       2.8461       -3.13731     3.692e+121
+1.00   (B) avgf         0.015605       8.0101       0.6263       -3.13731     1.575e+124
+1.00   (A) lapse       0 (exact)     infinite         none       -3.13731              -

@@ -1,0 +1,25 @@
+Part 1a: planar sheet, E = sum A (Phi_{x+1}-Phi_x)^2 + rho Phi, rho = sigma (delta_x0 - 1/L)
+  A=+1 : Phi(sheet)-Phi(far) = -4.0001 ; Hessian eigenvalues in [0.019, 8.000] -> minimum ; test mass energy m*Phi lowest at sheet? True
+  A=-1 : Phi(sheet)-Phi(far) = +4.0001 ; Hessian eigenvalues in [-8.000, -0.019] -> maximum ; test mass energy m*Phi lowest at sheet? False
+
+Part 1b: two point masses in 3D, Phi solves stationarity of int [A (grad Phi)^2 + rho Phi]
+  A=+1 : r=3 E_int=-0.01251 (-1/(8 pi A r)=-0.01326) | r=5 E_int=-0.00679 (-1/(8 pi A r)=-0.00796) | r=8 E_int=-0.00375 (-1/(8 pi A r)=-0.00497) | r=12 E_int=-0.00210 (-1/(8 pi A r)=-0.00332)
+  A=-1 : r=3 E_int=+0.01251 (-1/(8 pi A r)=+0.01326) | r=5 E_int=+0.00679 (-1/(8 pi A r)=+0.00796) | r=8 E_int=+0.00375 (-1/(8 pi A r)=+0.00497) | r=12 E_int=+0.00210 (-1/(8 pi A r)=+0.00332)
+
+Part 2: full-zone kernel c(k) along x (infinite lattice, Nx=400, Nt=100)
+  M=0.1 (A) lapse  c(k=0.1,0.5,1,2,2.8) = -0.00000 -0.00014 -0.00114 -0.00318 -0.00063
+  M=0.1 (B) mean   c(k=0.1,0.5,1,2,2.8) = -2.38108 -2.33508 -2.20531 -1.83376 -1.61429
+  M=0.1 (B) avgf   c(k=0.1,0.5,1,2,2.8) = -2.38306 -2.38361 -2.38755 -2.39517 -2.38425
+  M=1.0 (A) lapse  c(k=0.1,0.5,1,2,2.8) = -0.00000 -0.00001 -0.00015 -0.00052 -0.00010
+  M=1.0 (B) mean   c(k=0.1,0.5,1,2,2.8) = -2.01834 -1.98046 -1.87110 -1.55219 -1.36749
+  M=1.0 (B) avgf   c(k=0.1,0.5,1,2,2.8) = -2.01988 -2.01801 -2.01209 -1.98651 -1.96315
+
+Part 3: lattice Dirac sea + smooth mass sheet (Gaussian, width 2.5 sites), exact diagonalisation, L=32, Lt=8, M=0.3
+  (A) tadpole per site dE/dphi_x / Lt^2 = -2.46599 (uniform: spread 5.0e-12)
+      Hessian (zero-mean subspace) eigenvalues: min -7.0001e-01  max -2.3056e-04  -> negative definite (stationary point is a MAXIMUM)
+      stationary profile phi(x)-phi(L/2), x=0,2,..,16: +9169.2431 +8736.4894 +7564.2953 +5937.1574 +4161.0980 +2499.5626 +1161.1512 +297.3657 +0.0000
+      => phi at the sheet is higher than far away: repulsive
+  (B) tadpole per site dE/dphi_x / Lt^2 = -4.77555 (uniform: spread 6.2e-12)
+      Hessian (zero-mean subspace) eigenvalues: min -5.9846e+02  max -3.9930e+02  -> negative definite (stationary point is a MAXIMUM)
+      stationary profile phi(x)-phi(L/2), x=0,2,..,16: +0.0172 +0.0124 +0.0046 +0.0009 +0.0001 +0.0000 +0.0000 +0.0000 +0.0000
+      => phi at the sheet is higher than far away: repulsive
