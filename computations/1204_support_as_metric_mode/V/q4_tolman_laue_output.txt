@@ -1,0 +1,27 @@
+(W) uniform charge a=0, b=1 in a ball R=5 + wall (tension tau = pR/2)
+   int 3p d^3x = +523.583374, wall int T^kk = -523.598776, total = -1.54e-02  (Laue)
+   r=  1.0: force on a baryon / Newtonian force of rho_c = +1.00030 ; psi_c = -0.00e+00 ; lens/dyn (phi+psi)/(2phi) = +0.500
+   r=  3.0: force on a baryon / Newtonian force of rho_c = +1.00010 ; psi_c = -0.00e+00 ; lens/dyn (phi+psi)/(2phi) = +0.500
+   r=  4.9: force on a baryon / Newtonian force of rho_c = +1.00006 ; psi_c = -0.00e+00 ; lens/dyn (phi+psi)/(2phi) = +0.500
+   r=  5.1: force on a baryon / Newtonian force of rho_c = -0.00003 ; psi_c = -0.00e+00 ; lens/dyn (phi+psi)/(2phi) = +0.500
+   r= 10.0: force on a baryon / Newtonian force of rho_c = -0.00003 ; psi_c = -0.00e+00 ; lens/dyn (phi+psi)/(2phi) = +0.500
+   r= 50.0: force on a baryon / Newtonian force of rho_c = -0.00003 ; psi_c = -0.00e+00 ; lens/dyn (phi+psi)/(2phi) = +0.500
+   self-energy of charge+wall = +0.000e+00  (Newtonian of rho_c: -32897.0685)
+   far field (r > R): exterior mass = int J1 + wall energy = 0 -> interaction with outside baryons 0, not 1;
+   interior: wall potential constant inside a SPHERE -> interior force normal (I=1 locally) but lensing 1/2.
+   inertia of charge+wall = total energy = 0 (+ wall energy) : the charge region carries no inertial mass.
+
+(S) non-uniform charge with isotropic pressure p = rho_c/3 (b = 1): static conservation d_j T^ij = d_i p = 0
+   max |d_r p| = 1.011e-01 != 0 ; gravitational body force (J1+p) grad phi is O(G) -> cannot balance an O(1) gradient
+   => an isotropic-pressure charge must be UNIFORM inside its domain (p const), contrary to a q(x) following the baryons.
+
+(A) anisotropic self-stress T^ij = (delta_ij lap - d_i d_j) Phi : d_i T^ij = 0 identically, T^kk = 2 lap Phi
+   non-compact Phi: int_(r<  2.0) T^kk = 11.631659   (int f = 15.749610) ; |T_rr|(R) ~ 1.16e-01 ~ 1/R^3
+   non-compact Phi: int_(r<  5.0) T^kk = 15.749367   (int f = 15.749610) ; |T_rr|(R) ~ 1.00e-02 ~ 1/R^3
+   non-compact Phi: int_(r< 20.0) T^kk = 15.749610   (int f = 15.749610) ; |T_rr|(R) ~ 1.57e-04 ~ 1/R^3
+   non-compact Phi: int_(r<100.0) T^kk = 15.749610   (int f = 15.749610) ; |T_rr|(R) ~ 1.25e-06 ~ 1/R^3
+   compact Phi (window at r~10): int T^kk = -3.18e-14  (Laue: 0)
+   => a self-stressed medium can have local trace = rho_c anywhere, but if the stress is confined the
+      trace integrates to zero (compensating regions of opposite trace, where rho_c = 0 or b != 1);
+      if not confined, the stress falls as 1/r^3 to infinity and sigma = 8piG Phi ~ 1/r: long-range slip,
+      psi_c = 0 for a = 0 -> lensing mass = 1/2 dynamical mass everywhere (gamma_c = 0).

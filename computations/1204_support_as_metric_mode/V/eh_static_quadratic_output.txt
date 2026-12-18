@@ -1,0 +1,32 @@
+(a) pointwise check of sqrt(-g) R = -8 N Om lap(Om) - 2 div(Om^2 grad N)
+   trial 0: sqrt(-g)R = +5.98380983   closed form = +5.98380882   rel.diff = 1.7e-07
+   trial 1: sqrt(-g)R = +7.37308024   closed form = +7.37308093   rel.diff = 9.4e-08
+   trial 2: sqrt(-g)R = +2.08257142   closed form = +2.08257198   rel.diff = 2.7e-07
+   trial 3: sqrt(-g)R = -1.93447577   closed form = -1.93447412   rel.diff = 8.5e-07
+   trial 4: sqrt(-g)R = +5.64900178   closed form = +5.64899615   rel.diff = 1.0e-06
+   trial 5: sqrt(-g)R = -4.07133241   closed form = -4.07133341   rel.diff = 2.5e-07
+   max relative difference = 1.0e-06  (finite-difference noise level)
+
+(b) int sqrt(-g)R d^3x for phi = eps f, psi = eps g ; coefficient of eps^2
+   eps=1.0e-02: O(eps) coeff = +2.29e-03 (total derivative, expected 0); O(eps^2) coeff = +4.356476
+   eps=5.0e-03: O(eps) coeff = +5.73e-04 (total derivative, expected 0); O(eps^2) coeff = +4.354760
+   eps=2.5e-03: O(eps) coeff = +1.43e-04 (total derivative, expected 0); O(eps^2) coeff = +4.354331
+   prediction int[-4 grad f.grad g + 2|grad g|^2] = +4.354188
+   => S_EH^(2) = (1/16piG) int [-4 grad phi.grad psi + 2|grad psi|^2]
+   => E_grav = -L = (1/8piG) int [2 grad phi.grad psi - |grad psi|^2]
+   no (grad phi)^2 term: phi (lapse) is a Lagrange multiplier [Hamiltonian constraint].
+
+(c) a_mu = u^nu nabla_nu u_mu for u = N^-1 d_t : a_i = Gamma^0_{00} type term = d_i ln N
+   a_i (Christoffel) = [ 0.04052503 -0.12470979 -0.10160567]
+   d_i ln N          = [ 0.04052503 -0.1247098  -0.10160567]
+   with N = sqrt(1+2phi): a_i = d_i phi + O(phi^2) ; a_mu a^mu = |grad phi|^2 (mostly-plus)
+
+(d) linearised Einstein tensor for phi = eps f, psi = eps g (pointwise, eps = 1e-4)
+   G_00 = +7.571891e-05   2 lap psi = +7.569207e-05
+   sum_i G_ii = -1.562679e-04   2 lap(phi-psi) = -1.562320e-04
+   G_00 = -2.147201e-04   2 lap psi = -2.146673e-04
+   sum_i G_ii = +3.457137e-04   2 lap(phi-psi) = +3.456593e-04
+   G_00 = -1.818689e-04   2 lap psi = -1.817900e-04
+   sum_i G_ii = +2.636231e-05   2 lap(phi-psi) = +2.631958e-05
+   => G_00 = 8piG rho  : lap psi = 4piG rho ;  G_ii = 8piG*3p : lap(phi-psi) = 12piG p
+   => lap phi = 4piG(rho+3p) (Tolman). Traceless part: (d_i d_j - delta_ij lap/3)(phi-psi) = -8piG Pi_ij

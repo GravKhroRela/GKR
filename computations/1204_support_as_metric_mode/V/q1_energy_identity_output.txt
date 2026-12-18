@@ -1,0 +1,18 @@
+(A) spherical source, radial grid
+   E_grav = +15.7349023081   E_mat = -31.4698046504   E_mat/E_grav = -2.00000000 (expected -2)
+   E_tot  = -15.7349023423
+   RHS    = -15.7349023081    rel.diff = 2.2e-09
+   slip term (1/8piG) int|grad sigma|^2 = +0.5230564213  (>0 on shell)
+
+(B) non-spherical source, 3D FFT box 128^3
+   E_tot = -14.2919319654   RHS = -14.2919319654   rel.diff = 9.9e-16
+
+(C) off-shell quadratic form per Fourier mode, units k^2/8piG
+   in (phi, psi):   M = [[0.0, 1.0], [1.0, -1.0]]  eigenvalues = [-1.618034, 0.618034]
+   in (phi, sigma): M = [[1.0, 0.0], [0.0, -1.0]]  => E_grav = (1/8piG) int[ |grad phi|^2 - |grad sigma|^2 ]
+   sigma has stiffness -1/8piG off shell (wrong sign: conformal-mode); the + sign of the
+   on-shell identity is the generic flip E* = -E_grav* of a quadratic functional with linear source.
+
+   (Gaussian check: analytic W = -G M^2/(2 sqrt(pi) s), s^2=1/2 : -12.3697147256)
+(D) Newtonian functional E = (1/8piG) int|grad phi|^2 + int rho phi
+   E_grav = +12.3697147253 (>0)  E_tot = -12.3697147465 = -E_grav (-12.3697147253) : same flip
