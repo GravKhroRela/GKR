@@ -1,0 +1,11 @@
+Q1: extended identity on arbitrary (non-equilibrium) profiles, units Pi0 = 5.0991e+07 Msun (km/s)^2/kpc^3
+L1, rho_h0 = 0e+00 Msun/kpc^3      LHS =  1334.979706 Pi0   RHS =  1334.979706 Pi0   rel.err = 1.5e-11 | P_ext =   -0.0000 (Jeans form    0.0000)  G_h =   0.0000
+L1, rho_h0 = 1e+05 Msun/kpc^3      LHS =  1343.231441 Pi0   RHS =  1343.231441 Pi0   rel.err = 1.5e-11 | P_ext =    8.1755 (Jeans form    8.1755)  G_h =  16.4273
+L1, rho_h0 = 1e+06 Msun/kpc^3      LHS =  1417.497060 Pi0   RHS =  1417.497060 Pi0   rel.err = 1.3e-11 | P_ext =   81.7552 (Jeans form   81.7552)  G_h = 164.2726
+L2, rho_h0 = 0e+00 Msun/kpc^3      LHS =  1334.979706 Pi0   RHS =  1334.979706 Pi0   rel.err = 1.5e-11 | P_ext =    0.0000 (Jeans form    0.0000)  G_h =   0.0000
+L2, rho_h0 = 1e+05 Msun/kpc^3      LHS =  1351.406963 Pi0   RHS =  1351.406963 Pi0   rel.err = 1.5e-11 | P_ext =   -0.0000 (Jeans form    0.0000)  G_h =  16.4273
+L2, rho_h0 = 1e+06 Msun/kpc^3      LHS =  1499.252274 Pi0   RHS =  1499.252274 Pi0   rel.err = 1.4e-11 | P_ext =   -0.0000 (Jeans form    0.0000)  G_h = 164.2726
+
+Limit rho_h -> 0: P_ext = G_h = 0 and the identity is that of 1216 (rows rho_h0 = 0).
+virial wall (180,25), s = 175: lhs = 3.791505e+13  rhs = 3.791505e+13  rel = 2.7e-13;  P_ext / (sig*^2 max_wall rho) = 0.409 (<= 1)
+virial wall (250,600), s = 175: lhs = 4.181789e+14  rhs = 4.181789e+14  rel = 5.2e-14;  P_ext / (sig*^2 max_wall rho) = 0.309 (<= 1)
