@@ -1,0 +1,25 @@
+=== A. formula checks ===
+ units: D = 5.0991e+07 Msun(km/s)^2/kpc^3, K_u = 6.2072e+12 Msun(km/s)^2/kpc, a0 = 3493.0 (km/s)^2/kpc, rhobar = 32.78
+ max |U1 - U1_article|/U1 = 6.66e-16;  U1(a0)/a0^2 = 2.1667 (13/6 = 2.1667)
+ closed-form antiderivative: max rel err of dF/dt vs sqrt(1+t)/(t(1-t)) = 7.8e-10
+ ell = 111.06 kpc, sqrt2 ell = 157.06 kpc, L90->10 = 595.43 kpc (quad 595.43; author 595.44)
+ plane tension 2(sqrt2-1)sqrt(K_u D)/pi = 9.797e+06 J/m^2 (author 9.80e6)
+
+=== B. identity on random non-solution profiles (left = right) ===
+  case 0: Rw=  171 w=  105 N=1.30e+12  B=3.026e+08 C=8.954e+07 Jc=-1.451e+11  left=+1.455225e+11  right=+1.455225e+11  rel=+1.1e-10
+  case 1: Rw=  323 w=   35 N=1.26e+12  B=4.859e+08 C=2.509e+07 Jc=-1.990e+11  left=+1.995274e+11  right=+1.995274e+11  rel=+2.6e-12
+  case 2: Rw=  179 w=  102 N=6.53e+11  B=3.518e+08 C=4.138e+07 Jc=-1.404e+11  left=+1.408238e+11  right=+1.408238e+11  rel=+6.5e-11
+  case 3: Rw=  224 w=  101 N=1.50e+12  B=3.239e+08 C=2.365e+08 Jc=-2.757e+11  left=+2.762169e+11  right=+2.762169e+11  rel=+2.7e-10
+  case 4: Rw=  358 w=   52 N=1.72e+12  B=2.763e+08 C=3.750e+07 Jc=-2.921e+11  left=+2.924653e+11  right=+2.924653e+11  rel=+1.8e-11
+
+=== C. thin-wall limit vs 1215 (MW, law + edge pile inside a sharp wall at R) ===
+  R=  100 wall ell= 2.00: F = -3.51807e+10  1215 closed form (+exact K_u) = 4.86036e+10  ratio = -0.72383;  C = 2.6415e+09 vs U1(GN/R^2)/4piG = 2.7969e+09;  Jc = 4.3058e+10 vs [V(qb)-V(qL)-gb(qb-qL)]/4piG = 2.2429e+10
+  R=  100 wall ell= 0.50: F = 2.32168e+10  1215 closed form (+exact K_u) = 2.54409e+10  ratio = 0.91258;  C = 2.7467e+09 vs U1(GN/R^2)/4piG = 2.7969e+09;  Jc = 3.9606e+08 vs [V(qb)-V(qL)-gb(qb-qL)]/4piG = 3.5860e+08
+  R=  100 wall ell= 0.12: F = 8.60057e+10  1215 closed form (+exact K_u) = 8.64242e+10  ratio = 0.99516;  C = 2.7836e+09 vs U1(GN/R^2)/4piG = 2.7969e+09;  Jc = 1.6582e+08 vs [V(qb)-V(qL)-gb(qb-qL)]/4piG = 1.6190e+08
+  R=  150 wall ell= 2.00: F = 3.81256e+09  1215 closed form (+exact K_u) = 6.17279e+09  ratio = 0.61764;  C = 4.9685e+08 vs U1(GN/R^2)/4piG = 5.2112e+08;  Jc = 1.8321e+08 vs [V(qb)-V(qL)-gb(qb-qL)]/4piG = 1.2304e+08
+  R=  150 wall ell= 0.50: F = 1.44267e+10  1215 closed form (+exact K_u) = 1.46578e+10  ratio = 0.98424;  C = 5.1421e+08 vs U1(GN/R^2)/4piG = 5.2112e+08;  Jc = 6.7049e+06 vs [V(qb)-V(qL)-gb(qb-qL)]/4piG = 5.9825e+06
+  R=  150 wall ell= 0.12: F = 5.61171e+10  1215 closed form (+exact K_u) = 5.61659e+10  ratio = 0.99913;  C = 5.1933e+08 vs U1(GN/R^2)/4piG = 5.2112e+08;  Jc = 2.6255e+06 vs [V(qb)-V(qL)-gb(qb-qL)]/4piG = 2.5414e+06
+
+=== D. author's limit: no own field (q = 0), S + J constant = D/2 ===
+  R_half=  200: x_c = 0.6714; Delta Pi (S-P = D/2) = -0.0660 D (<= 0 : author) ; 2K_u int u'^2/r = 0.6505 D (> 0) -> no sphere
+  R_half=  400: x_c = 0.8018; Delta Pi (S-P = D/2) = -0.0441 D (<= 0 : author) ; 2K_u int u'^2/r = 0.3802 D (> 0) -> no sphere
