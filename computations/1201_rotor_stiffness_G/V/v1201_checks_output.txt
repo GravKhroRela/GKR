@@ -1,0 +1,58 @@
+=== A. Scales ===
+check lP from hbar,G,c: 1.6163e-35 m (given 1.616e-35)
+kappa=       1: d = sqrt(pi/kappa) lP = 1.772 lP = 2.864e-35 m, t = hbar c/2d = 3.445e+18 GeV
+kappa=   0.167: d = sqrt(pi/kappa) lP = 4.342 lP = 7.016e-35 m, t = hbar c/2d = 1.406e+18 GeV
+kappa=    0.01: d = sqrt(pi/kappa) lP = 17.725 lP = 2.864e-34 m, t = hbar c/2d = 3.445e+17 GeV
+m=  0.006 eV: Gm^2/hbar c = 2.415e-61, g^2 = 3.034e-60, Compton length = 3.289e-05 m, kappa if d=Compton: 7.585e-61
+m=  0.012 eV: Gm^2/hbar c = 9.659e-61, g^2 = 1.214e-59, Compton length = 1.644e-05 m, kappa if d=Compton: 3.034e-60
+m=      1 eV: Gm^2/hbar c = 6.708e-57, g^2 = 8.429e-56, Compton length = 1.973e-07 m, kappa if d=Compton: 2.107e-56
+m=      2 eV: Gm^2/hbar c = 2.683e-56, g^2 = 3.372e-55, Compton length = 9.866e-08 m, kappa if d=Compton: 8.428e-56
+d=8.40e-05 m: kappa needed = pi (lP/d)^2 = 1.163e-61; t = 1.175e-03 eV; M/t for M=6,12 meV: 5.11, 10.2; for 1,2 eV: 851, 1.7e+03
+d=7.10e-05 m: kappa needed = pi (lP/d)^2 = 1.627e-61; t = 1.390e-03 eV; M/t for M=6,12 meV: 4.32, 8.64; for 1,2 eV: 720, 1.44e+03
+d=1.00e-06 m: kappa needed = pi (lP/d)^2 = 8.204e-58; t = 9.866e-02 eV; M/t for M=6,12 meV: 0.0608, 0.122; for 1,2 eV: 10.1, 20.3
+d=1.00e-15 m: kappa needed = pi (lP/d)^2 = 8.204e-40; t = 9.866e+07 eV; M/t for M=6,12 meV: 6.08e-11, 1.22e-10; for 1,2 eV: 1.01e-08, 2.03e-08
+Planckian lattice kappa=1: M/t (M=6 meV) = 1.742e-30; g^2 = kappa (M/t)^2 = 3.034e-60 vs 4pi (M/EP)^2 = 3.034e-60
+epsilon_Lambda = B^2/4piG = 6.181e-10 J/m^3 ; rho_Lambda c^2 (Omega_L=0.685, h=0.674) = 5.253e-10 J/m^3
+lattice with t/d^3 = epsilon_Lambda (t = hbar c/2d): d = 7.111e-05 m
+  d=8.40e-05 m, m=0.006 eV: saturation flux E_* = B d^2/(4 pi G m) = 5.663e+29 quanta; 1/g = 5.741e+29
+  d=8.40e-05 m, m=0.012 eV: saturation flux E_* = B d^2/(4 pi G m) = 2.832e+29 quanta; 1/g = 2.870e+29
+  d=8.40e-05 m, m=1 eV: saturation flux E_* = B d^2/(4 pi G m) = 3.398e+27 quanta; 1/g = 3.444e+27
+  d=7.11e-05 m, m=0.006 eV: saturation flux E_* = B d^2/(4 pi G m) = 4.059e+29 quanta; 1/g = 5.741e+29
+  d=7.11e-05 m, m=0.012 eV: saturation flux E_* = B d^2/(4 pi G m) = 2.029e+29 quanta; 1/g = 2.870e+29
+  d=7.11e-05 m, m=1 eV: saturation flux E_* = B d^2/(4 pi G m) = 2.435e+27 quanta; 1/g = 3.444e+27
+
+=== B. Real flux + Gauss, periodic L^3 lattice (d=1, J=1) ===
+ r   E_pair    2J[G(0)-G(r)] model   -> V(r)=E-2J G(0)   compare -2J/(4 pi r)   Gauss err
+  1   0.33333   -0.17213   -0.15915   ratio 1.082   1.4e-16
+  2   0.41967   -0.08579   -0.07958   ratio 1.078   1.1e-16
+  4   0.46484   -0.04063   -0.03979   ratio 1.021   3.3e-16
+  6   0.47862   -0.02684   -0.02653   ratio 1.012   2.2e-16
+  8   0.48529   -0.02018   -0.01989   ratio 1.014   1.1e-16
+ 12   0.49170   -0.01376   -0.01326   ratio 1.038   2.2e-16
+Interpretation: V(r) -> -(2J d)/(4 pi r) (opposite charges). With J = hbar c g^2/(2d): |V| = (g^2/4pi) hbar c / r, i.e. alpha_eff = g^2/4pi.  Finite-L periodic offsets explain ratio != 1 at large r.
+Parseval check: flux energy 26993.453840 vs sum |rho_k|^2/k_lat^2 /N = 26993.453840
+=> with J = 2 pi G m^2/d and rho_mass = m rho/d^3: energy = 2 pi G sum |rho_mass,k|^2/k^2 -> K = 4 pi G/k^2
+
+=== C. Integer flux, electric term only: exact MILP minimum ===
+ pair (L1 distance)   integer min   real min
+  (1, 3, 3)->(2, 3, 3) L1= 1      1.000     0.3376
+  (1, 3, 3)->(3, 3, 3) L1= 2      2.000     0.4319
+  (1, 3, 3)->(5, 3, 3) L1= 4      4.000     0.5050
+  (1, 1, 3)->(4, 4, 3) L1= 6      6.000     0.5193
+  (1, 1, 1)->(5, 5, 5) L1=12     12.000     0.6281
+=> integer flux without a magnetic (plaquette) term: energy = J x L1 distance (linear string), real flux: bounded, Coulomb-like.
+
+=== D. Order n ===
+n=0: G_eff(M)/G_eff(6 meV) for M = 6,12 meV,1,2 eV: [1.0e+00 2.5e-01 3.6e-05 9.0e-06]
+n=1: G_eff(M)/G_eff(6 meV) for M = 6,12 meV,1,2 eV: [1.    0.5   0.006 0.003]
+n=2: G_eff(M)/G_eff(6 meV) for M = 6,12 meV,1,2 eV: [1. 1. 1. 1.]
+n=3: G_eff(M)/G_eff(6 meV) for M = 6,12 meV,1,2 eV: [  1.         2.       166.666667 333.333333]
+n=2: u''(0) = 2 J d/m^2 = 4 kappa c^3 d^2/hbar (lattice only); = 4 pi G  <=>  kappa d^2 = pi lP^2
+
+=== E. Rotor series U1(p) ===
+g4=+0.0: U1/(p^2/2) = [1.000667 1.001335 1.002675];  remainder/(p^4/a0^2) = [0.2503 0.2505 0.251 ]
+g4=+1.0: U1/(p^2/2) = [1.000667 1.001336 1.002676];  remainder/(p^4/a0^2) = [0.3059 0.3063 0.307 ]
+g4=-2.0: U1/(p^2/2) = [1.000667 1.001334 1.002671];  remainder/(p^4/a0^2) = [0.1389 0.1389 0.139 ]
+g2=-0.50: U1''(0) coefficient (U1/p^2*2) = 1.000000   (formula 2(1+g2)*2 - 1 = 1.000)
+g2=-0.40: U1''(0) coefficient (U1/p^2*2) = 1.400000   (formula 2(1+g2)*2 - 1 = 1.400)
+g2=+0.00: U1''(0) coefficient (U1/p^2*2) = 3.000002   (formula 2(1+g2)*2 - 1 = 3.000)
