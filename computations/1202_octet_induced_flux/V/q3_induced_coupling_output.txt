@@ -1,0 +1,19 @@
+Q3 - induced coupling vs target
+m = 0.006 eV : lambdabar_C = 3.289e-05 m, target (m/M_P)^2 = 2.415e-61
+   d = l_P      : M/b = 4.914e-31, chi = 9.5210, g_ind^2/4pi = 8.3581e-03, 1/(g^2/4pi) = 119.6, ratio to target = 3.46e+58
+   d = 1e-20 m  : M/b = 3.041e-16, chi = 4.9198, g_ind^2/4pi = 1.6175e-02, 1/(g^2/4pi) = 61.8, ratio to target = 6.70e+58
+   d = 1 fm     : M/b = 3.041e-11, chi = 3.3645, g_ind^2/4pi = 2.3652e-02, 1/(g^2/4pi) = 42.3, ratio to target = 9.79e+58
+   d = 1 nm     : M/b = 3.041e-05, chi = 1.4981, g_ind^2/4pi = 5.3119e-02, 1/(g^2/4pi) = 18.8, ratio to target = 2.20e+59
+   d = 1 um     : M/b = 3.041e-02 (not small; see q2 table)
+   chi needed for target: 3.295e+59 -> ln(b/M) = 2.439e+60, i.e. b/M = exp(2.44e+60)
+   bare coupling needed (1/g0^2 = 1/g^2 - chi): g0^2/4pi = 2.4152e-61 (= target to 0.0e+00)
+m = 2.0 eV : lambdabar_C = 9.866e-08 m, target (m/M_P)^2 = 2.684e-56
+   d = l_P      : M/b = 1.638e-28, chi = 8.7362, g_ind^2/4pi = 9.1089e-03, 1/(g^2/4pi) = 109.8, ratio to target = 3.39e+53
+   d = 1e-20 m  : M/b = 1.014e-13, chi = 4.1350, g_ind^2/4pi = 1.9245e-02, 1/(g^2/4pi) = 52.0, ratio to target = 7.17e+53
+   d = 1 fm     : M/b = 1.014e-08, chi = 2.5797, g_ind^2/4pi = 3.0847e-02, 1/(g^2/4pi) = 32.4, ratio to target = 1.15e+54
+   d = 1 nm     : M/b = 1.014e-02 (not small; see q2 table)
+   d = 1 um     : M/b = 1.014e+01 (not small; see q2 table)
+   chi needed for target: 2.965e+54 -> ln(b/M) = 2.195e+55, i.e. b/M = exp(2.20e+55)
+   bare coupling needed (1/g0^2 = 1/g^2 - chi): g0^2/4pi = 2.6835e-56 (= target to 0.0e+00)
+Upper bound: for every g0, g_eff^2/4pi <= 1/(4 pi chi); the sea can only lower g^2 from g0^2,
+and cannot produce a value 1e-56..1e-61 unless g0^2/4pi itself is put equal to it.

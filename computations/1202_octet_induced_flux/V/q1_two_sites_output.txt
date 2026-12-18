@@ -1,0 +1,21 @@
+Q1 - two sites, one link, Gauss law
+Case A: no bare electric term (g0^2 = 0): spectrum vs external charge q
+  sector N=0: spectrum [0.] identical for q=-5..5 : True
+  sector N=1: spectrum [-1.  1.] identical for q=-5..5 : True
+  sector N=2: spectrum [0.] identical for q=-5..5 : True
+  => ground energy independent of q => stiffness K = 0 exactly
+Case B: bare term g0^2, static charges only (t = 0): E0(q) = g0^2 q^2 / 2 for N=0
+  g0^2=0.3: K = 0.150000000000  (g0^2/2 = 0.150000000000)
+  g0^2=1.0: K = 0.500000000000  (g0^2/2 = 0.500000000000)
+  g0^2=2.5: K = 1.250000000000  (g0^2/2 = 1.250000000000)
+Case C: bare term g0^2 plus one dynamical fermion hopping (N=1)
+  exact: E0(q) = g0^2(2q^2+2q+1)/4 - sqrt(g0^4(2q+1)^2/16 + t^2)
+  K(q) = g0^2/2 - g0^4 t^2 / (8 s^3),  s = sqrt(g0^4(2q+1)^2/16 + t^2)
+  g0^2=0.3, q=0: K_num=0.13884426 K_formula=0.13884426 g0^2/2=0.1500 | E0 matrix=-0.9278085560 E0 2x2=-0.9278085560
+  g0^2=0.3, q=3: K_num=0.14219149 K_formula=0.14219149 g0^2/2=0.1500 | E0 matrix=0.7455643002 E0 2x2=0.7455643002
+  g0^2=0.3, q=10: K_num=0.14826753 K_formula=0.14826753 g0^2/2=0.1500 | E0 matrix=14.7093566793 E0 2x2=14.7093566793
+  g0^2=1.0, q=0: K_num=0.38586559 K_formula=0.38586559 g0^2/2=0.5000 | E0 matrix=-0.7807764064 E0 2x2=-0.7807764064
+  g0^2=1.0, q=3: K_num=0.48473419 K_formula=0.48473419 g0^2/2=0.5000 | E0 matrix=4.2344355629 E0 2x2=4.2344355629
+  g0^2=1.0, q=10: K_num=0.49918113 K_formula=0.49918113 g0^2/2=0.5000 | E0 matrix=49.9056104184 E0 2x2=49.9056104184
+  => with hopping matter the stiffness is g0^2/2 minus a polarization term of order g0^4/t;
+     it vanishes identically when g0 = 0 (case A).
