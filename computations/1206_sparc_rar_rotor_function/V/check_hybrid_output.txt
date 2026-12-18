@@ -1,0 +1,41 @@
+1) G closed form vs quadrature
+   y=  0.00  quad=0.000000000000e+00  closed=0.000000000000e+00
+   y=  0.01  quad=-4.901124831307e-05  closed=-4.901124831307e-05
+   y=  0.10  quad=-4.110867017454e-03  closed=-4.110867017454e-03
+   y=  0.30  quad=-2.615207231557e-02  closed=-2.615207231557e-02
+   y=  1.00  quad=-1.341769111735e-01  closed=-1.341769111735e-01
+   y=  3.00  quad=-4.645030121210e-01  closed=-4.645030121210e-01
+   y= -0.70  quad=-8.601255645486e-02  closed=-8.601255645486e-02
+
+2) convexity of F: min of F'' on a grid (numerical)
+   min F''=1.500e-04 at y=0.0000; F''(0)~1.500e-04
+
+3) W_t' from root finding vs finite difference of brute-force W_t
+   z=0.0500  W'(root)=0.005537  W'(brute FD)=0.005537
+   z=0.2785  W'(root)=0.083301  W'(brute FD)=0.083301
+   z=1.0000  W'(root)=0.422650  W'(brute FD)=0.422650
+   z=3.0000  W'(root)=1.417571  W'(brute FD)=1.417571
+
+4) control: a_rot = a0, g_N = a0  ->  a/a0
+   exact (param)=1.671462  table=1.671462  direct W_t'=1.671462  (author: 1.671)
+
+5) asymptotes
+   x=g_N/a_rot= 1.0e-06  a/a_rot=1.000625e-03  sqrt(x)=1.000000e-03  x+1=1.000001e+00
+   x=g_N/a_rot= 1.0e-04  a/a_rot=1.006254e-02  sqrt(x)=1.000000e-02  x+1=1.000100e+00
+   x=g_N/a_rot= 1.0e-02  a/a_rot=1.062898e-01  sqrt(x)=1.000000e-01  x+1=1.010000e+00
+   x=g_N/a_rot= 1.0e+02  a/a_rot=1.009996e+02  sqrt(x)=1.000000e+01  x+1=1.010000e+02
+   x=g_N/a_rot= 1.0e+04  a/a_rot=1.000100e+04  sqrt(x)=1.000000e+02  x+1=1.000100e+04
+
+6) table interpolation accuracy (max |dlog10|) on x in [1e-4,1e4]
+   max |log10(table/exact)| = 1.02e-08
+
+7) comparison of shapes at equal scale a (a_rot=a0=1.2e-10): log10(g_obs/g_bar)
+   log gbar     H1      M       S
+    -12.0   1.0638  1.0593  1.0594
+    -11.5   0.8320  0.8244  0.8248
+    -11.0   0.6129  0.6008  0.6021
+    -10.5   0.4142  0.3963  0.3999
+    -10.0   0.2461  0.2228  0.2315
+     -9.5   0.1210  0.0954  0.1117
+     -9.0   0.0476  0.0249  0.0446
+     -8.5   0.0161  0.0026  0.0156

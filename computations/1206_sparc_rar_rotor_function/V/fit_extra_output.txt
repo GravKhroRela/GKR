@@ -1,0 +1,47 @@
+galaxies in table: 175, rotmod files: 175
+name mismatches table/rotmod: []
+total points (all galaxies): 3391
+galaxies removed: Q=3: 12, Inc<30 (Q<=2): 10
+after cuts: 147 galaxies, 2696 points
+negative Vgas: 258, negative Vdisk: 0, negative Vbul: 0
+points removed (g_bar<=0 somewhere on the Y grid): 0
+N points = 2696, N galaxies = 147, with bulge = 31
+=== Mode A: eta control and sandwich errors ===
+  H1: lnL = 1668.914
+   Hessian  H1: a = (1.0639 +- 0.0170)e-10, sigma_int = 0.1227 +- 0.0019
+   sandwich H1: a = (1.0639 +- 0.0702)e-10, sigma_int = 0.1227 +- 0.0078
+  H2: lnL = 1670.159
+   Hessian  H2: a = (1.1200 +- 0.0409)e-10, sigma_int = 0.1227 +- 0.0019, eta = 1.0312 +- 0.0204
+   sandwich H2: a = (1.1200 +- 0.1335)e-10, sigma_int = 0.1227 +- 0.0078, eta = 1.0312 +- 0.0701
+  M: lnL = 1664.370
+   Hessian  M: a = (1.1695 +- 0.0181)e-10, sigma_int = 0.1231 +- 0.0019
+   sandwich M: a = (1.1695 +- 0.0761)e-10, sigma_int = 0.1231 +- 0.0079
+  M2: lnL = 1666.892
+   Hessian  M2: a = (1.0915 +- 0.0373)e-10, sigma_int = 0.1229 +- 0.0019, eta = 0.9581 +- 0.0179
+   sandwich M2: a = (1.0915 +- 0.1209)e-10, sigma_int = 0.1229 +- 0.0079, eta = 0.9581 +- 0.0606
+  S: lnL = 1665.646
+   Hessian  S: a = (1.1405 +- 0.0180)e-10, sigma_int = 0.1229 +- 0.0019
+   sandwich S: a = (1.1405 +- 0.0744)e-10, sigma_int = 0.1229 +- 0.0079
+  S2: lnL = 1665.865
+   Hessian  S2: a = (1.1640 +- 0.0403)e-10, sigma_int = 0.1229 +- 0.0019, eta = 1.0126 +- 0.0192
+   sandwich S2: a = (1.1640 +- 0.1315)e-10, sigma_int = 0.1229 +- 0.0079, eta = 1.0126 +- 0.0658
+  2dlnL: H2-H1 = 2.490, M2-M = 5.044, S2-S = 0.440
+
+=== Mode B: eta control and sandwich errors ===
+  H1: lnL = 2961.890  (63 evals)
+   Hessian  H1: a = (0.8731 +- 0.0141)e-10, sigma_int = 0.0556 +- 0.0012
+   sandwich H1: a = (0.8731 +- 0.0689)e-10, sigma_int = 0.0556 +- 0.0052
+  H2: lnL = 2978.169  (98 evals)
+   Hessian  H2: a = (1.0495 +- 0.0383)e-10, sigma_int = 0.0543 +- 0.0012, eta = 1.1805 +- 0.0350
+   sandwich H2: a = (1.0495 +- 0.1302)e-10, sigma_int = 0.0543 +- 0.0053, eta = 1.1805 +- 0.1025
+     (eta - 1)/sigma_sandwich = 1.76
+  M2: lnL = 2967.405  (133 evals)
+   Hessian  M2: a = (1.0086 +- 0.0345)e-10, sigma_int = 0.0545 +- 0.0012, eta = 1.0953 +- 0.0313
+   sandwich M2: a = (1.0086 +- 0.1199)e-10, sigma_int = 0.0545 +- 0.0053, eta = 1.0953 +- 0.0943
+     (eta - 1)/sigma_sandwich = 1.01
+  S2: lnL = 2961.134  (121 evals)
+   Hessian  S2: a = (1.0833 +- 0.0371)e-10, sigma_int = 0.0548 +- 0.0012, eta = 1.1622 +- 0.0335
+   sandwich S2: a = (1.0833 +- 0.1306)e-10, sigma_int = 0.0548 +- 0.0053, eta = 1.1622 +- 0.1016
+     (eta - 1)/sigma_sandwich = 1.60
+  (lnL of M and S in mode B from fit_B_output.txt: M 2962.230, S 2947.130)
+  2dlnL: H2-H1 = 32.556, M2-M = 10.349, S2-S = 28.007

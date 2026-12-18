@@ -1,0 +1,14 @@
+F=1.00
+  k=  1 (median r0=   11.6 kpc =  0.10 R200): shift median +0.119 low +0.310 std 0.142 | refit a_rot 0.188 a0, added sigma_int 0.108, dlnL -695.5
+  k=  2 (median r0=   23.3 kpc =  0.20 R200): shift median +0.034 low +0.139 std 0.079 | refit a_rot 0.506 a0, added sigma_int 0.073, dlnL -358.8
+  k=  4 (median r0=   46.5 kpc =  0.40 R200): shift median +0.010 low +0.050 std 0.039 | refit a_rot 0.717 a0, added sigma_int 0.043, dlnL -132.3
+  k=  8 (median r0=   93.0 kpc =  0.81 R200): shift median +0.004 low +0.020 std 0.021 | refit a_rot 0.806 a0, added sigma_int 0.027, dlnL -53.1
+  k= 16 (median r0=  186.0 kpc =  1.61 R200): shift median +0.002 low +0.011 std 0.014 | refit a_rot 0.836 a0, added sigma_int 0.020, dlnL -30.5
+  k= 32 (median r0=  372.0 kpc =  3.22 R200): shift median +0.002 low +0.008 std 0.012 | refit a_rot 0.846 a0, added sigma_int 0.018, dlnL -23.5
+F=0.84
+  k=  1 (median r0=   11.6 kpc =  0.10 R200): shift median +0.103 low +0.279 std 0.129 | refit a_rot 0.235 a0, added sigma_int 0.100, dlnL -614.7
+  k=  2 (median r0=   23.3 kpc =  0.20 R200): shift median +0.029 low +0.121 std 0.070 | refit a_rot 0.545 a0, added sigma_int 0.067, dlnL -300.7
+  k=  4 (median r0=   46.5 kpc =  0.40 R200): shift median +0.009 low +0.042 std 0.034 | refit a_rot 0.739 a0, added sigma_int 0.039, dlnL -107.7
+  k=  8 (median r0=   93.0 kpc =  0.81 R200): shift median +0.003 low +0.017 std 0.018 | refit a_rot 0.817 a0, added sigma_int 0.024, dlnL -43.0
+  k= 16 (median r0=  186.0 kpc =  1.61 R200): shift median +0.002 low +0.009 std 0.012 | refit a_rot 0.843 a0, added sigma_int 0.018, dlnL -24.7
+  k= 32 (median r0=  372.0 kpc =  3.22 R200): shift median +0.001 low +0.007 std 0.010 | refit a_rot 0.852 a0, added sigma_int 0.016, dlnL -19.1

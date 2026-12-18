@@ -1,0 +1,16 @@
+  Moster-NFW      | t=0.03: F(median)=0.057 F(med low)=0.028 F(std)=0.054 | t=0.05: F(median)=0.098 F(med low)=0.049 F(std)=0.107
+      F=0.03: added sigma_int after refit 0.0000, a_rot refit 0.761 a0 (x0.858), dlnL +8.1
+      F=0.05: added sigma_int after refit 0.0072, a_rot refit 0.692 a0 (x0.780), dlnL +0.1
+      F=0.2: added sigma_int after refit 0.0404, a_rot refit 0.369 a0 (x0.416), dlnL -113.8
+  Behroozi-NFW    | t=0.03: F(median)=0.053 F(med low)=0.027 F(std)=0.047 | t=0.05: F(median)=0.092 F(med low)=0.047 F(std)=0.094
+      F=0.03: added sigma_int after refit 0.0000, a_rot refit 0.752 a0 (x0.848), dlnL +5.8
+      F=0.05: added sigma_int after refit 0.0131, a_rot refit 0.680 a0 (x0.767), dlnL -7.5
+      F=0.2: added sigma_int after refit 0.0493, a_rot refit 0.350 a0 (x0.394), dlnL -165.5
+  Moster-Burkert  | t=0.03: F(median)=0.217 F(med low)=0.055 F(std)=0.103 | t=0.05: F(median)=0.375 F(med low)=0.095 F(std)=0.196
+      F=0.03: added sigma_int after refit 0.0103, a_rot refit 0.831 a0 (x0.937), dlnL -6.5
+      F=0.05: added sigma_int after refit 0.0154, a_rot refit 0.797 a0 (x0.899), dlnL -15.7
+      F=0.2: added sigma_int after refit 0.0438, a_rot refit 0.606 a0 (x0.683), dlnL -135.1
+  Moster-coreNFW  | t=0.03: F(median)=0.079 F(med low)=0.036 F(std)=0.061 | t=0.05: F(median)=0.136 F(med low)=0.062 F(std)=0.117
+      F=0.03: added sigma_int after refit 0.0025, a_rot refit 0.785 a0 (x0.885), dlnL +1.7
+      F=0.05: added sigma_int after refit 0.0128, a_rot refit 0.728 a0 (x0.821), dlnL -9.2
+      F=0.2: added sigma_int after refit 0.0491, a_rot refit 0.444 a0 (x0.501), dlnL -167.7

@@ -1,0 +1,30 @@
+Check W_t(0) = 0.0  W_t'(0) = 0.0  -> no contribution on an FLRW background where a = 0
+
+Active phase (lam=1, alpha=2): effective stiffness about background a
+  a/a0       long=L''/2   trans=L'/(2a)   alpha_eff,long  alpha_eff,trans   2a0/a
+  1.000e+00  0.71512989   0.47457244     5.697e-01       1.051e+00      2.000e+00
+  1.000e+01  0.99462605   0.90312038     1.075e-02       1.938e-01      2.000e-01
+  1.000e+02  0.99999225   0.99000392     1.551e-05       1.999e-02      2.000e-02
+  1.000e+03  0.99999999   0.99900000     1.612e-08       2.000e-03      2.000e-03
+  5.385e+05  1.00000000   0.99999814     5.852e-09       3.714e-06      3.714e-06
+  4.942e+07  1.00000267   0.99999998     -5.335e-06       4.093e-08      4.047e-08
+
+Pure khronometric (no W_t) with lam*alpha: alpha1 = -4 alpha_eff (beta = 0), alpha2 = alpha_eff^2/(2(lambda'+beta)) -> singular if beta = lambda' = 0 (Blas-Pujolas-Sibiryakov 2010)
+  Earth orbit, active phase, alpha_eff ~ 2a0/a = 4.05e-08: |alpha1| ~ 4 alpha_eff = 1.6e-07 (LLR bound ~1e-4)
+  beta+lambda' = 1e-07: alpha2 ~ 8.2e-09 (bound ~1e-9 pulsars, 2.4e-7 solar spin) [heuristic]
+  beta+lambda' = 1e-04: alpha2 ~ 8.2e-12 (bound ~1e-9 pulsars, 2.4e-7 solar spin) [heuristic]
+  beta+lambda' = 1e-02: alpha2 ~ 8.2e-14 (bound ~1e-9 pulsars, 2.4e-7 solar spin) [heuristic]
+
+Perturbation accelerations a_pert ~ c^2 Phi k_phys (Phi ~ 1e-5), units of a0:
+  z =       0: k = 0.01/0.1/1 Mpc^-1 -> 2.43e-03 / 2.43e-02 / 2.43e-01 a0
+  z =      10: k = 0.01/0.1/1 Mpc^-1 -> 2.67e-02 / 2.67e-01 / 2.67e+00 a0
+  z =     100: k = 0.01/0.1/1 Mpc^-1 -> 2.45e-01 / 2.45e+00 / 2.45e+01 a0
+  z =    1100: k = 0.01/0.1/1 Mpc^-1 -> 2.67e+00 / 2.67e+01 / 2.67e+02 a0
+  z =   10000: k = 0.01/0.1/1 Mpc^-1 -> 2.43e+01 / 2.43e+02 / 2.43e+03 a0
+  BBN t =     1 s: horizon-scale a_pert ~ c*Phi*H = 1.50e+03 m/s^2 = 1.25e+13 a0
+  BBN t =   180 s: horizon-scale a_pert ~ c*Phi*H = 8.33e+00 m/s^2 = 6.94e+10 a0
+
+G ratios (BPS 2010, eqs 5.30-5.32): G_N = G/(1 - alpha/2), G_cos = G/(1 + 3lambda'/2 + beta/2)
+  pure khronometric alpha=2 (no W_t)           : G_N/G = inf, G_cos/G = 1.0, G_cos/G_N = 0.0
+  hybrid frozen (alpha_eff=0)                  : G_N/G = 1.0, G_cos/G = 1.0, G_cos/G_N = 1.0
+  hybrid active, strong field (alpha_eff ~ 0)  : G_N/G = 1.0, G_cos/G = 1.0, G_cos/G_N = 1.0

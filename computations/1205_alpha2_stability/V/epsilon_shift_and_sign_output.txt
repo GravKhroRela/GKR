@@ -1,0 +1,54 @@
+=== Q1a. relative shift of a for eps != 0 (exact, full W) ===
+delta = a(eps)/a(0) - 1 ; small-eps deep-MOND estimate: -eps/(2 sqrt(gN/a0))
+   gN/a0       eps         a(0)       a(eps)      delta   estimate #roots
+   1e-03     1e-04  3.22490e-02  3.21961e-02    -0.0016    -0.0016      1
+   1e-03     1e-03  3.22490e-02  3.17235e-02    -0.0163    -0.0158      1
+   1e-03     1e-02  3.22490e-02  2.73991e-02    -0.1504    -0.1581      1
+   1e-03    -1e-04  3.22490e-02  3.23021e-02     0.0016     0.0016      1
+   1e-03    -1e-03  3.22490e-02  3.27837e-02     0.0166     0.0158      1
+   1e-03    -1e-02  3.22490e-02  3.80150e-02     0.1788     0.1581      1
+   1e-04     1e-04  1.00625e-02  1.00117e-02    -0.0050    -0.0050      1
+   1e-04     1e-03  1.00625e-02  9.56622e-03    -0.0493    -0.0500      1
+   1e-04     1e-02  1.00625e-02  6.19349e-03    -0.3845    -0.5000      1
+   1e-04    -1e-04  1.00625e-02  1.01136e-02     0.0051     0.0050      1
+   1e-04    -1e-03  1.00625e-02  1.05851e-02     0.0519     0.0500      1
+   1e-04    -1e-02  1.00625e-02  1.64193e-02     0.6317     0.5000      1
+   1e-05     1e-04  3.16853e-03  3.11863e-03    -0.0157    -0.0158      1
+   1e-05     1e-03  3.16853e-03  2.70541e-03    -0.1462    -0.1581      1
+   1e-05     1e-02  3.16853e-03  9.16161e-04    -0.7109    -1.5811      1
+   1e-05    -1e-04  3.16853e-03  3.21923e-03     0.0160     0.0158      1
+   1e-05    -1e-03  3.16853e-03  3.71147e-03     0.1714     0.1581      1
+   1e-05    -1e-02  3.16853e-03  1.10549e-02     2.4890     1.5811      3
+
+Max |eps| for |delta| <= 10%, 5%, 1% (positive eps, exact solve):
+  gN/a0=1e-03: eps_max(10%,5%,1%) = ['6.44e-03', '3.13e-03', '6.12e-04']   (2*tol*sqrt(gN): 6.32e-03, 3.16e-03, 6.32e-04)
+  gN/a0=1e-04: eps_max(10%,5%,1%) = ['2.09e-03', '1.01e-03', '1.99e-04']   (2*tol*sqrt(gN): 2.00e-03, 1.00e-03, 2.00e-04)
+  gN/a0=1e-05: eps_max(10%,5%,1%) = ['6.65e-04', '3.23e-04', '6.33e-05']   (2*tol*sqrt(gN): 6.32e-04, 3.16e-04, 6.32e-05)
+
+=== Q1b. eps > 0: Newtonian leak at very small gN (a -> gN/eps when gN << eps^2 a0) ===
+  eps=1e-03 gN=1e-04: a=9.5662e-03  gN/eps=1.0000e-01  sqrt(gN)=1.0000e-02
+  eps=1e-03 gN=1e-06: a=6.1817e-04  gN/eps=1.0000e-03  sqrt(gN)=1.0000e-03
+  eps=1e-03 gN=1e-08: a=9.9020e-06  gN/eps=1.0000e-05  sqrt(gN)=1.0000e-04
+  eps=1e-03 gN=1e-10: a=9.9990e-08  gN/eps=1.0000e-07  sqrt(gN)=1.0000e-05
+
+=== Q1c. eps < 0: spontaneous field without source (gN = 0) ===
+  eps=-1e-04: roots(gN=0) = ['-1.0001e-04', '0.0000e+00', '1.0001e-04']
+     a_spont/a0 = 1.000125e-04  (|eps| = 1.0e-04),  h(a_spont) = -1.6714e-13  vs -|eps|^3/6 = -1.6667e-13  (<0: a=0 is NOT the minimum)
+     h''(0) = eps < 0 -> loss of ellipticity for a < a_inflex; h'(a)/a < 0 for a < a_spont
+     inflection a_i = 5.0005e-05 (deep-MOND estimate |eps|/2 = 5.0000e-05)
+     multiple spherical branches for 0 < gN < gN_c = eps^2/4 = 2.500e-09: roots at gN=eps^2/8 -> ['-8.537e-05', '-1.464e-05', '1.113e-04']
+  eps=-1e-03: roots(gN=0) = ['-1.0013e-03', '0.0000e+00', '1.0013e-03']
+     a_spont/a0 = 1.001251e-03  (|eps| = 1.0e-03),  h(a_spont) = -1.6698e-10  vs -|eps|^3/6 = -1.6667e-10  (<0: a=0 is NOT the minimum)
+     h''(0) = eps < 0 -> loss of ellipticity for a < a_inflex; h'(a)/a < 0 for a < a_spont
+     inflection a_i = 5.0047e-04 (deep-MOND estimate |eps|/2 = 5.0000e-04)
+     multiple spherical branches for 0 < gN < gN_c = eps^2/4 = 2.500e-07: roots at gN=eps^2/8 -> ['-8.547e-04', '-1.464e-04', '1.114e-03']
+  eps=-1e-02: roots(gN=0) = ['-1.0126e-02', '0.0000e+00', '1.0126e-02']
+     a_spont/a0 = 1.012626e-02  (|eps| = 1.0e-02),  h(a_spont) = -1.6983e-07  vs -|eps|^3/6 = -1.6667e-07  (<0: a=0 is NOT the minimum)
+     h''(0) = eps < 0 -> loss of ellipticity for a < a_inflex; h'(a)/a < 0 for a < a_spont
+     inflection a_i = 5.0473e-03 (deep-MOND estimate |eps|/2 = 5.0000e-03)
+     multiple spherical branches for 0 < gN < gN_c = eps^2/4 = 2.500e-05: roots at gN=eps^2/8 -> ['-8.647e-03', '-1.464e-03', '1.127e-02']
+
+=== Q1d. physical scales (a0 = 1.2e-10 m/s^2, G = 6.674e-11) ===
+  eps=-1e-04: spontaneous a = 1.20e-14 m/s^2; vacuum energy shift -2.86e-24 J/m^3 = 3.7e-15 rho_crit c^2; MW-like (M=6e10 Msun) radius where sqrt(G M a0)/r = |eps| a0 : 83.71 Mpc
+  eps=-1e-03: spontaneous a = 1.20e-13 m/s^2; vacuum energy shift -2.86e-21 J/m^3 = 3.7e-12 rho_crit c^2; MW-like (M=6e10 Msun) radius where sqrt(G M a0)/r = |eps| a0 : 8.37 Mpc
+  eps=-1e-02: spontaneous a = 1.20e-12 m/s^2; vacuum energy shift -2.86e-18 J/m^3 = 3.7e-09 rho_crit c^2; MW-like (M=6e10 Msun) radius where sqrt(G M a0)/r = |eps| a0 : 0.84 Mpc

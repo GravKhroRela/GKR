@@ -1,0 +1,6 @@
+galaxies in table: 175, rotmod files: 175
+name mismatches table/rotmod: []
+total points (all galaxies): 3391
+galaxies removed: Q=3: 12, Inc<30 (Q<=2): 10
+after cuts: 147 galaxies, 2696 points
+negative Vgas: 258, negative Vdisk: 0, negative Vbul: 0

@@ -1,0 +1,109 @@
+no-halo H1 fit: a_rot=1.0639e-10 (0.887 a0) sigma_int=0.1227 lnL=1668.91  N=2696
+points with g_bar<0.1 a0: 957  galaxies with such points: 113
+
+== halo properties (Moster+13, DM14, h=0.7)
+  log M*: min 6.81 median 9.53 max 11.39
+  log M200c: min 10.07 median 11.24 max 14.02; c200 median 9.9
+  galaxies with M* < 10^8.3 (below Li&White range) : 23 ; < 10^7.4 (below Baldry ext.): 3
+   DDO154    log M*=7.42 log M200=10.32 c=12.3 rs=4.6 kpc
+   NGC2403   log M*=9.70 log M200=11.33 c=9.7 rs=12.7 kpc
+   NGC3198   log M*=10.28 log M200=11.71 c=8.9 rs=18.5 kpc
+   UGC02885  log M*=11.30 log M200=13.81 c=5.5 rs=150.7 kpc
+   NGC6503   log M*=9.81 log M200=11.39 c=9.6 rs=13.4 kpc
+
+== Q2: Moster + NFW
+  [Moster-NFW] F=0.10  f median=0.206 (g_bar<0.1a0: 0.460)  shift median=+0.051 dex (low: +0.094)  std(shift)=0.048 (low 0.043; gal-to-gal 0.039)
+      fixed a_rot: rms resid 0.1325 -> 0.1371
+      refit: a_rot=6.653e-11 (0.554 a0, x0.625)  sigma_int 0.1227 -> 0.1249  added (quadr.) +0.0232 dex  dlnL=-35.5  median resid low/high g_bar after refit -0.018/+0.004
+    refit residual by log g_bar bin: [-12.5,-11.5):-0.024 [-11.5,-11.0):-0.023 [-11.0,-10.5):+0.014 [-10.5,-10.0):+0.025 [-10.0,-9.5):+0.035 [-9.5,-9.0):-0.006 [-9.0,-8.0):-0.012 
+    shift (fixed a_rot) by log g_bar bin: [-12.5,-11.5):+0.136 [-11.5,-11.0):+0.090 [-11.0,-10.5):+0.059 [-10.5,-10.0):+0.032 [-10.0,-9.5):+0.017 [-9.5,-9.0):+0.008 [-9.0,-8.0):+0.003 
+  [Moster-NFW] F=0.30  f median=0.619 (g_bar<0.1a0: 1.380)  shift median=+0.133 dex (low: +0.218)  std(shift)=0.096 (low 0.072; gal-to-gal 0.075)
+      fixed a_rot: rms resid 0.1325 -> 0.1567
+      refit: a_rot=2.993e-11 (0.249 a0, x0.281)  sigma_int 0.1227 -> 0.1327  added (quadr.) +0.0505 dex  dlnL=-176.7  median resid low/high g_bar after refit -0.023/+0.014
+    refit residual by log g_bar bin: [-12.5,-11.5):-0.033 [-11.5,-11.0):-0.024 [-11.0,-10.5):+0.014 [-10.5,-10.0):+0.050 [-10.0,-9.5):+0.041 [-9.5,-9.0):+0.003 [-9.0,-8.0):-0.008 
+    shift (fixed a_rot) by log g_bar bin: [-12.5,-11.5):+0.290 [-11.5,-11.0):+0.211 [-11.0,-10.5):+0.151 [-10.5,-10.0):+0.087 [-10.0,-9.5):+0.049 [-9.5,-9.0):+0.023 [-9.0,-8.0):+0.008 
+  [Moster-NFW] F=1.00  f median=2.065 (g_bar<0.1a0: 4.601)  shift median=+0.317 dex (low: +0.444)  std(shift)=0.165 (low 0.099; gal-to-gal 0.123)
+      fixed a_rot: rms resid 0.1325 -> 0.2019
+      refit: a_rot=1.000e-13 (0.001 a0, x0.001)  sigma_int 0.1227 -> 0.1650  added (quadr.) +0.1102 dex  dlnL=-712.2  median resid low/high g_bar after refit -0.049/-0.031
+    refit residual by log g_bar bin: [-12.5,-11.5):-0.008 [-11.5,-11.0):-0.055 [-11.0,-10.5):-0.057 [-10.5,-10.0):-0.026 [-10.0,-9.5):-0.025 [-9.5,-9.0):-0.037 [-9.0,-8.0):-0.025 
+    shift (fixed a_rot) by log g_bar bin: [-12.5,-11.5):+0.542 [-11.5,-11.0):+0.436 [-11.0,-10.5):+0.345 [-10.5,-10.0):+0.229 [-10.0,-9.5):+0.143 [-9.5,-9.0):+0.072 [-9.0,-8.0):+0.028 
+
+  with cosmic baryon fraction removed (condensate = (1-f_b) M200, f_b=0.157):
+  [Moster-NFW x(1-fb)] F=0.84  f median=1.741 (g_bar<0.1a0: 3.878)  shift median=+0.285 dex (low: +0.407)  std(shift)=0.154 (low 0.096; gal-to-gal 0.116)
+      fixed a_rot: rms resid 0.1325 -> 0.1944
+      refit: a_rot=5.341e-13 (0.004 a0, x0.005)  sigma_int 0.1227 -> 0.1512  added (quadr.) +0.0884 dex  dlnL=-491.6  median resid low/high g_bar after refit +0.003/-0.017
+    refit residual by log g_bar bin: [-12.5,-11.5):+0.044 [-11.5,-11.0):-0.003 [-11.0,-10.5):-0.011 [-10.5,-10.0):+0.003 [-10.0,-9.5):-0.002 [-9.5,-9.0):-0.025 [-9.0,-8.0):-0.019 
+    shift (fixed a_rot) by log g_bar bin: [-12.5,-11.5):+0.502 [-11.5,-11.0):+0.398 [-11.0,-10.5):+0.311 [-10.5,-10.0):+0.202 [-10.0,-9.5):+0.124 [-9.5,-9.0):+0.061 [-9.0,-8.0):+0.023 
+
+  F needed for median shift = 0.03 / 0.05 dex (fixed a_rot), Moster-NFW:
+    target 0.03: F = 0.057
+    target 0.05: F = 0.098
+    std(shift) = 0.03: F = 0.054
+    std(shift) = 0.05: F = 0.107
+
+== robustness 1: Behroozi+13 SHMR (Mvir->M200c), NFW
+  log M200c (Behroozi): median 11.35  median diff vs Moster +0.09 dex (range -0.43..+0.83)
+  [Behroozi-NFW] F=0.10  f median=0.221 (g_bar<0.1a0: 0.479)  shift median=+0.054 dex (low: +0.097)  std(shift)=0.052 (low 0.048; gal-to-gal 0.039)
+      fixed a_rot: rms resid 0.1325 -> 0.1382
+      refit: a_rot=6.448e-11 (0.537 a0, x0.606)  sigma_int 0.1227 -> 0.1263  added (quadr.) +0.0298 dex  dlnL=-58.5  median resid low/high g_bar after refit -0.021/+0.004
+    refit residual by log g_bar bin: [-12.5,-11.5):-0.024 [-11.5,-11.0):-0.025 [-11.0,-10.5):+0.013 [-10.5,-10.0):+0.027 [-10.0,-9.5):+0.035 [-9.5,-9.0):-0.005 [-9.0,-8.0):-0.011 
+    shift (fixed a_rot) by log g_bar bin: [-12.5,-11.5):+0.130 [-11.5,-11.0):+0.095 [-11.0,-10.5):+0.063 [-10.5,-10.0):+0.033 [-10.0,-9.5):+0.018 [-9.5,-9.0):+0.008 [-9.0,-8.0):+0.003 
+  [Behroozi-NFW] F=0.30  f median=0.663 (g_bar<0.1a0: 1.436)  shift median=+0.140 dex (low: +0.224)  std(shift)=0.102 (low 0.077; gal-to-gal 0.076)
+      fixed a_rot: rms resid 0.1325 -> 0.1602
+      refit: a_rot=2.779e-11 (0.232 a0, x0.261)  sigma_int 0.1227 -> 0.1374  added (quadr.) +0.0617 dex  dlnL=-255.2  median resid low/high g_bar after refit -0.021/+0.013
+    refit residual by log g_bar bin: [-12.5,-11.5):-0.025 [-11.5,-11.0):-0.023 [-11.0,-10.5):+0.011 [-10.5,-10.0):+0.047 [-10.0,-9.5):+0.040 [-9.5,-9.0):+0.001 [-9.0,-8.0):-0.008 
+    shift (fixed a_rot) by log g_bar bin: [-12.5,-11.5):+0.279 [-11.5,-11.0):+0.219 [-11.0,-10.5):+0.158 [-10.5,-10.0):+0.090 [-10.0,-9.5):+0.050 [-9.5,-9.0):+0.023 [-9.0,-8.0):+0.009 
+  [Behroozi-NFW] F=1.00  f median=2.208 (g_bar<0.1a0: 4.786)  shift median=+0.333 dex (low: +0.456)  std(shift)=0.173 (low 0.105; gal-to-gal 0.124)
+      fixed a_rot: rms resid 0.1325 -> 0.2084
+      refit: a_rot=1.000e-13 (0.001 a0, x0.001)  sigma_int 0.1227 -> 0.1847  added (quadr.) +0.1381 dex  dlnL=-995.5  median resid low/high g_bar after refit -0.066/-0.036
+    refit residual by log g_bar bin: [-12.5,-11.5):-0.013 [-11.5,-11.0):-0.075 [-11.0,-10.5):-0.080 [-10.5,-10.0):-0.040 [-10.0,-9.5):-0.034 [-9.5,-9.0):-0.042 [-9.0,-8.0):-0.025 
+    shift (fixed a_rot) by log g_bar bin: [-12.5,-11.5):+0.523 [-11.5,-11.0):+0.447 [-11.0,-10.5):+0.358 [-10.5,-10.0):+0.237 [-10.0,-9.5):+0.147 [-9.5,-9.0):+0.073 [-9.0,-8.0):+0.029 
+
+== robustness 2: cored halos (same M200)
+  [Moster-Burkert(r0=rs)] F=0.10  f median=0.054 (g_bar<0.1a0: 0.238)  shift median=+0.014 dex (low: +0.053)  std(shift)=0.029 (low 0.028; gal-to-gal 0.021)
+      fixed a_rot: rms resid 0.1325 -> 0.1353
+      refit: a_rot=8.678e-11 (0.723 a0, x0.816)  sigma_int 0.1227 -> 0.1256  added (quadr.) +0.0265 dex  dlnL=-49.0  median resid low/high g_bar after refit -0.025/+0.001
+    refit residual by log g_bar bin: [-12.5,-11.5):-0.040 [-11.5,-11.0):-0.026 [-11.0,-10.5):+0.012 [-10.5,-10.0):+0.018 [-10.0,-9.5):+0.029 [-9.5,-9.0):-0.011 [-9.0,-8.0):-0.014 
+    shift (fixed a_rot) by log g_bar bin: [-12.5,-11.5):+0.086 [-11.5,-11.0):+0.050 [-11.0,-10.5):+0.023 [-10.5,-10.0):+0.006 [-10.0,-9.5):+0.001 [-9.5,-9.0):+0.000 [-9.0,-8.0):+0.000 
+  [Moster-Burkert(r0=rs)] F=0.30  f median=0.163 (g_bar<0.1a0: 0.715)  shift median=+0.041 dex (low: +0.134)  std(shift)=0.068 (low 0.057; gal-to-gal 0.050)
+      fixed a_rot: rms resid 0.1325 -> 0.1483
+      refit: a_rot=6.177e-11 (0.515 a0, x0.581)  sigma_int 0.1227 -> 0.1354  added (quadr.) +0.0571 dex  dlnL=-225.9  median resid low/high g_bar after refit -0.051/+0.018
+    refit residual by log g_bar bin: [-12.5,-11.5):-0.110 [-11.5,-11.0):-0.047 [-11.0,-10.5):+0.019 [-10.5,-10.0):+0.050 [-10.0,-9.5):+0.057 [-9.5,-9.0):+0.006 [-9.0,-8.0):-0.007 
+    shift (fixed a_rot) by log g_bar bin: [-12.5,-11.5):+0.202 [-11.5,-11.0):+0.129 [-11.0,-10.5):+0.063 [-10.5,-10.0):+0.017 [-10.0,-9.5):+0.004 [-9.5,-9.0):+0.001 [-9.0,-8.0):+0.000 
+  [Moster-Burkert(r0=rs)] F=1.00  f median=0.543 (g_bar<0.1a0: 2.383)  shift median=+0.119 dex (low: +0.310)  std(shift)=0.142 (low 0.097; gal-to-gal 0.102)
+      fixed a_rot: rms resid 0.1325 -> 0.1928
+      refit: a_rot=2.251e-11 (0.188 a0, x0.212)  sigma_int 0.1227 -> 0.1637  added (quadr.) +0.1083 dex  dlnL=-695.5  median resid low/high g_bar after refit -0.090/+0.055
+    refit residual by log g_bar bin: [-12.5,-11.5):-0.173 [-11.5,-11.0):-0.085 [-11.0,-10.5):+0.024 [-10.5,-10.0):+0.106 [-10.0,-9.5):+0.106 [-9.5,-9.0):+0.031 [-9.0,-8.0):+0.003 
+    shift (fixed a_rot) by log g_bar bin: [-12.5,-11.5):+0.413 [-11.5,-11.0):+0.301 [-11.0,-10.5):+0.172 [-10.5,-10.0):+0.054 [-10.0,-9.5):+0.014 [-9.5,-9.0):+0.003 [-9.0,-8.0):+0.000 
+  [Moster-coreNFW(rc=1.75Re)] F=0.10  f median=0.148 (g_bar<0.1a0: 0.364)  shift median=+0.038 dex (low: +0.077)  std(shift)=0.045 (low 0.042; gal-to-gal 0.031)
+      fixed a_rot: rms resid 0.1325 -> 0.1370
+      refit: a_rot=7.324e-11 (0.610 a0, x0.688)  sigma_int 0.1227 -> 0.1260  added (quadr.) +0.0283 dex  dlnL=-55.3  median resid low/high g_bar after refit -0.024/+0.007
+    refit residual by log g_bar bin: [-12.5,-11.5):-0.040 [-11.5,-11.0):-0.023 [-11.0,-10.5):+0.006 [-10.5,-10.0):+0.024 [-10.0,-9.5):+0.038 [-9.5,-9.0):-0.004 [-9.0,-8.0):-0.010 
+    shift (fixed a_rot) by log g_bar bin: [-12.5,-11.5):+0.112 [-11.5,-11.0):+0.074 [-11.0,-10.5):+0.047 [-10.5,-10.0):+0.021 [-10.0,-9.5):+0.008 [-9.5,-9.0):+0.002 [-9.0,-8.0):+0.000 
+  [Moster-coreNFW(rc=1.75Re)] F=0.30  f median=0.444 (g_bar<0.1a0: 1.093)  shift median=+0.100 dex (low: +0.185)  std(shift)=0.094 (low 0.075; gal-to-gal 0.065)
+      fixed a_rot: rms resid 0.1325 -> 0.1571
+      refit: a_rot=3.963e-11 (0.330 a0, x0.372)  sigma_int 0.1227 -> 0.1381  added (quadr.) +0.0634 dex  dlnL=-273.3  median resid low/high g_bar after refit -0.040/+0.028
+    refit residual by log g_bar bin: [-12.5,-11.5):-0.079 [-11.5,-11.0):-0.029 [-11.0,-10.5):+0.006 [-10.5,-10.0):+0.050 [-10.0,-9.5):+0.065 [-9.5,-9.0):+0.016 [-9.0,-8.0):-0.002 
+    shift (fixed a_rot) by log g_bar bin: [-12.5,-11.5):+0.249 [-11.5,-11.0):+0.178 [-11.0,-10.5):+0.124 [-10.5,-10.0):+0.058 [-10.0,-9.5):+0.025 [-9.5,-9.0):+0.005 [-9.0,-8.0):+0.001 
+  [Moster-coreNFW(rc=1.75Re)] F=1.00  f median=1.481 (g_bar<0.1a0: 3.645)  shift median=+0.255 dex (low: +0.394)  std(shift)=0.174 (low 0.111; gal-to-gal 0.115)
+      fixed a_rot: rms resid 0.1325 -> 0.2108
+      refit: a_rot=3.421e-12 (0.029 a0, x0.032)  sigma_int 0.1227 -> 0.1714  added (quadr.) +0.1197 dex  dlnL=-808.6  median resid low/high g_bar after refit -0.037/+0.041
+    refit residual by log g_bar bin: [-12.5,-11.5):-0.057 [-11.5,-11.0):-0.031 [-11.0,-10.5):-0.014 [-10.5,-10.0):+0.041 [-10.0,-9.5):+0.073 [-9.5,-9.0):+0.030 [-9.0,-8.0):+0.007 
+    shift (fixed a_rot) by log g_bar bin: [-12.5,-11.5):+0.482 [-11.5,-11.0):+0.385 [-11.0,-10.5):+0.297 [-10.5,-10.0):+0.165 [-10.0,-9.5):+0.077 [-9.5,-9.0):+0.018 [-9.0,-8.0):+0.003 
+
+== robustness 3: scatter of SHMR (0.15 dex in M*) and of c (0.11 dex), 10 realisations, NFW
+  F=0.3: shift median +0.133, low +0.220, std(shift) 0.104, sigma_int refit 0.1410 (added +0.0688), dlnL -324.0
+  F=1.0: shift median +0.317, low +0.445, std(shift) 0.174, sigma_int refit 0.1866 (added +0.1404), dlnL -1029.6
+
+== C2 verdict table (Moster-NFW): OUI if |median shift|>0.05 or added dispersion>0.05
+  F=0.1: median +0.051, low +0.094, std(shift) 0.048, added sigma_int (refit) +0.023  -> OUI
+  F=0.3: median +0.133, low +0.218, std(shift) 0.096, added sigma_int (refit) +0.050  -> OUI
+  F=1.0: median +0.317, low +0.444, std(shift) 0.165, added sigma_int (refit) +0.110  -> OUI
+
+== reference: pure Newtonian + full halo (LCDM-like, no rotor modification), sigma_int fitted
+  Moster-NFW F=1.00: median resid -0.040 (low -0.047), sigma_int 0.1648, dlnL vs H1 no-halo -709.0
+  Moster-NFW F=0.84: median resid -0.001 (low +0.012), sigma_int 0.1514, dlnL vs H1 no-halo -493.8
+  Behroozi-NFW F=1.00: median resid -0.050 (low -0.065), sigma_int 0.1845, dlnL vs H1 no-halo -992.3
+  Behroozi-NFW F=0.84: median resid -0.014 (low -0.004), sigma_int 0.1668, dlnL vs H1 no-halo -731.6
+  Moster-coreNFW F=1.00: median resid +0.037 (low +0.023), sigma_int 0.1754, dlnL vs H1 no-halo -870.0
+  Moster-coreNFW F=0.84: median resid +0.069 (low +0.080), sigma_int 0.1792, dlnL vs H1 no-halo -931.4

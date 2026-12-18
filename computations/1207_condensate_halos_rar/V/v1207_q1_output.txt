@@ -1,0 +1,39 @@
+== 1. model checks
+  G( 0.00) quad= 0.0000000000e+00 closed= 0.0000000000e+00
+  G( 0.01) quad=-4.9011248313e-05 closed=-4.9011248313e-05
+  G( 0.10) quad=-4.1108670175e-03 closed=-4.1108670175e-03
+  G( 0.30) quad=-2.6152072316e-02 closed=-2.6152072316e-02
+  G( 1.00) quad=-1.3417691117e-01 closed=-1.3417691117e-01
+  G( 3.00) quad=-4.6450301212e-01 closed=-4.6450301212e-01
+  G(-0.70) quad=-8.6012556455e-02 closed=-8.6012556455e-02
+  z=0.05  W'(envelope=F'(y*))=0.005537  W'(brute FD)=0.005542
+  z=0.30  W'(envelope=F'(y*))=0.092356  W'(brute FD)=0.092355
+  z=1.00  W'(envelope=F'(y*))=0.422650  W'(brute FD)=0.422650
+  z=3.00  W'(envelope=F'(y*))=1.417571  W'(brute FD)=1.417571
+  control a_rot=a0, g_N=a0 -> a/a0 = 1.671461542044545  exact: 1.6714615413877703
+  x=g_N/a_rot= 1.0e-06  a/a_rot=1.000625e-03  sqrt(x)=1.000000e-03  slope dln a/dln gN=0.5003
+  x=g_N/a_rot= 1.0e-03  a/a_rot=3.224902e-02  sqrt(x)=3.162278e-02  slope dln a/dln gN=0.5097
+  x=g_N/a_rot= 1.0e-01  a/a_rot=3.800413e-01  sqrt(x)=3.162278e-01  slope dln a/dln gN=0.5858
+  x=g_N/a_rot= 1.0e+00  a/a_rot=1.671462e+00  sqrt(x)=1.000000e+00  slope dln a/dln gN=0.7166
+  x=g_N/a_rot= 1.0e+01  a/a_rot=1.097344e+01  sqrt(x)=3.162278e+00  slope dln a/dln gN=0.9152
+  x=g_N/a_rot= 1.0e+03  a/a_rot=1.001000e+03  sqrt(x)=3.162278e+01  slope dln a/dln gN=0.9990
+
+== 2. SPARC selection and no-halo fit (H1, Yd=0.5, Yb=0.7)
+  points=2696  galaxies=147
+  a_rot = 1.0639e-10 m/s^2 (0.887 a0)   sigma_int = 0.1227 dex   lnL = 1668.91
+  residual median -0.0053  std 0.1325
+
+== 3. Q1: shift of RAR in g_bar if g_N = (1+f) g_bar
+  Delta(g_bar,f) = log10 a((1+f)g_bar) - log10 a(g_bar)  ~ s(g_N) log10(1+f), s in [1/2,1]
+  deep regime: a = sqrt(a_rot g_N)  =>  Delta = 0.5 log10(1+f)  (equivalent to a_rot -> (1+f) a_rot)
+  log g_bar= -12.0  slope=0.529  f_max(0.03 dex)=0.139  f_max(0.05 dex)=0.242  shift for f=0.1/0.3/1: 0.022/0.060/0.161
+  log g_bar= -11.5  slope=0.550  f_max(0.03 dex)=0.134  f_max(0.05 dex)=0.232  shift for f=0.1/0.3/1: 0.023/0.063/0.168
+  log g_bar= -11.0  slope=0.583  f_max(0.03 dex)=0.125  f_max(0.05 dex)=0.217  shift for f=0.1/0.3/1: 0.024/0.067/0.180
+  log g_bar= -10.5  slope=0.636  f_max(0.03 dex)=0.114  f_max(0.05 dex)=0.197  shift for f=0.1/0.3/1: 0.026/0.073/0.198
+  log g_bar= -10.0  slope=0.712  f_max(0.03 dex)=0.101  f_max(0.05 dex)=0.174  shift for f=0.1/0.3/1: 0.030/0.082/0.223
+  log g_bar=  -9.5  slope=0.812  f_max(0.03 dex)=0.088  f_max(0.05 dex)=0.151  shift for f=0.1/0.3/1: 0.034/0.094/0.254
+  log g_bar=  -9.0  slope=0.911  f_max(0.03 dex)=0.079  f_max(0.05 dex)=0.134  shift for f=0.1/0.3/1: 0.038/0.105/0.281
+  analytic deep limit f_max(0.03) = 10^0.06 - 1 = 0.1482 ; Newtonian limit = 10^0.03 - 1 = 0.0715
+  analytic deep limit f_max(0.05) = 10^0.10 - 1 = 0.2589
+  NB: a CONSTANT f in the deep regime is exactly degenerate with a_rot (a_rot_fit = (1+f) a_rot_true);
+      only the radial/galaxy-to-galaxy VARIATION of f is observable without an independent a_rot.

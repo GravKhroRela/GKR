@@ -1,0 +1,86 @@
+SPARC: 175 galaxies, 3391 points
+
+Upsilon_disk=0.5, Upsilon_bul=0.7: max g_bar = 7.340e-09 m/s^2 = 61.2 a0
+  top points: galaxy, R[kpc], g_bar/a0, g_obs/a0
+   UGC06787       0.24     61.2     48.7
+   NGC6946        0.19     54.5     33.3
+   UGC06787       0.35     51.9     49.0
+   UGC06787       0.12     50.6     40.4
+   UGC03546       0.63     46.9     29.4
+   UGC06787       0.47     41.7     42.5
+   UGC05253       0.25     37.0     58.6
+   NGC7814        0.63     36.1     30.1
+  percentile 99% of g_bar: 20.2 a0
+  percentile 99.9% of g_bar: 49.2 a0
+  fraction of points with g_bar > 10 a0: 0.0271; > 30 a0: 0.0041
+
+Upsilon_disk=0.7, Upsilon_bul=0.9: max g_bar = 9.439e-09 m/s^2 = 78.7 a0
+  top points: galaxy, R[kpc], g_bar/a0, g_obs/a0
+   UGC06787       0.24     78.7     48.7
+   NGC6946        0.19     70.1     33.3
+   UGC06787       0.35     66.7     49.0
+   UGC06787       0.12     65.0     40.4
+   UGC03546       0.63     60.5     29.4
+   UGC06787       0.47     53.7     42.5
+   UGC05253       0.25     47.6     58.6
+   NGC7814        0.63     46.5     30.1
+  percentile 99% of g_bar: 26.0 a0
+  percentile 99.9% of g_bar: 63.3 a0
+  fraction of points with g_bar > 10 a0: 0.0372; > 30 a0: 0.0074
+
+max g_obs = 1.921e-08 = 160.1 a0 (UGC02953, R=0.09 kpc)
+
+Active-phase relative excess a/gN - 1 at high field:
+  gN=    3 a0 -> a/gN - 1 = 0.2887
+  gN=   10 a0 -> a/gN - 1 = 0.0973
+  gN=   30 a0 -> a/gN - 1 = 0.0332
+  gN=  100 a0 -> a/gN - 1 = 0.0100
+  gN=  300 a0 -> a/gN - 1 = 0.0033
+  gN= 1000 a0 -> a/gN - 1 = 0.0010
+
+Illustrative enclosed-mass accelerations GM(<r)/r^2 (order of magnitude, assumed masses):
+  MW bulge, M(<1 kpc)~3e9 Msun              : 4.18e-10 m/s^2 =       3.5 a0
+  giant E, M*(<Re=3 kpc)~5e10               : 7.75e-10 m/s^2 =       6.5 a0
+  giant E core, M(<100 pc)~5e9              : 6.97e-08 m/s^2 =     580.9 a0
+  nuclear star cluster 1e7 Msun, 5 pc       : 5.58e-08 m/s^2 =     464.7 a0
+  globular cluster core 1e5 Msun, 1 pc      : 1.39e-08 m/s^2 =     116.2 a0
+  open cluster 1e3 Msun, 2 pc               : 3.49e-11 m/s^2 =       0.3 a0
+
+Solar accelerations:
+  Earth 1 AU        : 5.930e-03 m/s^2 = 4.942e+07 a0
+  Saturn 9.58 AU    : 6.461e-05 m/s^2 = 5.385e+05 a0
+  Uranus 19.2 AU    : 1.609e-05 m/s^2 = 1.341e+05 a0
+  Neptune 30.07 AU  : 6.558e-06 m/s^2 = 5.465e+04 a0
+  100 AU            : 5.930e-07 m/s^2 = 4.942e+03 a0
+
+Requirement at Saturn (independent phase field lambda): lambda < 1e-14/a0 = 8.33e-05
+Check with model: residual a - gN at Saturn for lambda = lam_max: 1.0000016765175646e-14 m/s^2
+If lambda = lambda(a) enters the energy explicitly, residual = a0 (lambda + a lambda'(a)) (to O(a0^2/a)):
+  for lambda = (a_th/a)^n tail: residual = |1 - n| lambda a0
+
+Max threshold a_th (units a0) compatible with Saturn for lambda = 1/(1+(a/a_th)^n):
+  n=1: a_th < 4.487e+01 a0 (phase field) ; < inf a0 (lambda(a) in energy)
+  n=2: a_th < 4.916e+03 a0 (phase field) ; < 4.915e+03 a0 (lambda(a) in energy)
+  n=3: a_th < 2.352e+04 a0 (phase field) ; < 1.867e+04 a0 (lambda(a) in energy)
+  n=4: a_th < 5.145e+04 a0 (phase field) ; < 3.909e+04 a0 (lambda(a) in energy)
+  n=6: a_th < 1.125e+05 a0 (phase field) ; < 8.606e+04 a0 (lambda(a) in energy)
+  n=8: a_th < 1.664e+05 a0 (phase field) ; < 1.305e+05 a0 (lambda(a) in energy)
+  step function: a_th < 5.38e+05 a0
+
+Frozen-bubble radius r = sqrt(GM_sun/a_th):
+  a_th = 1e+03 a0 : r = 3.326e+13 m = 222.3 AU
+  a_th = 1e+04 a0 : r = 1.052e+13 m = 70.3 AU
+  a_th = 1e+05 a0 : r = 3.326e+12 m = 22.2 AU
+  g_sun = 1.8 a0 at r = 5240 AU = 25.4 mpc
+  g_sun = 1.0 a0 at r = 7030 AU = 34.1 mpc
+
+SPARC residuals log10(g_obs/g_pred), Upsilon 0.5/0.7 (median [16,84] pct):
+  g_bar in (3,10] a0, N= 228, Newton  : +0.044 [-0.068,+0.155]
+  g_bar in (3,10] a0, N= 228, hybrid  : -0.033 [-0.142,+0.077]
+  g_bar in (3,10] a0, N= 228, McGaugh : -0.007 [-0.119,+0.103]
+  g_bar in (10,30] a0, N=  78, Newton  : +0.007 [-0.087,+0.138]
+  g_bar in (10,30] a0, N=  78, hybrid  : -0.023 [-0.118,+0.111]
+  g_bar in (10,30] a0, N=  78, McGaugh : -0.004 [-0.098,+0.129]
+  g_bar in (30,100] a0, N=  14, Newton  : -0.041 [-0.191,+0.191]
+  g_bar in (30,100] a0, N=  14, hybrid  : -0.052 [-0.203,+0.179]
+  g_bar in (30,100] a0, N=  14, McGaugh : -0.042 [-0.192,+0.190]

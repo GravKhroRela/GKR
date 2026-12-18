@@ -1,0 +1,8 @@
+eta=0.0036: dOmega/dt = -4.51 km/s/kpc/Gyr ; Omega/|dOmega/dt| = 7.8 Gyr
+eta=0.0025: dOmega/dt = -3.13 km/s/kpc/Gyr ; Omega/|dOmega/dt| = 11.2 Gyr
+eta=0.0047: dOmega/dt = -5.89 km/s/kpc/Gyr ; Omega/|dOmega/dt| = 5.9 Gyr
+significance of non-zero deceleration (Gaussian): 3.2 sigma
+model braking = 0 x observed -> dOmega/dt = -0.0 km/s/kpc/Gyr ; tension with -4.5+-1.4: 3.2 sigma
+model braking = 0.25 x observed -> dOmega/dt = -1.1 km/s/kpc/Gyr ; tension with -4.5+-1.4: 2.4 sigma
+model braking = 1 x observed -> dOmega/dt = -4.5 km/s/kpc/Gyr ; tension with -4.5+-1.4: 0.0 sigma
+model braking = 4 x observed -> dOmega/dt = -18.0 km/s/kpc/Gyr ; tension with -4.5+-1.4: 9.6 sigma

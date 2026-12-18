@@ -1,0 +1,43 @@
+=== 1. closed form of G vs quadrature ===
+y=   0.001  G_quad=-4.990011249988435e-07  G_closed=-4.990011250033687e-07  diff= 4.53e-18
+y=    0.05  G_quad=-1.132005102815204e-03  G_closed=-1.132005102815213e-03  diff= 9.54e-18
+y=     0.3  G_quad=-2.615207231556821e-02  G_closed=-2.615207231556822e-02  diff= 6.94e-18
+y=       1  G_quad=-1.341769111734738e-01  G_closed=-1.341769111734739e-01  diff= 5.55e-17
+y=       5  G_quad=-7.972215374917506e-01  G_closed=-7.972215374917511e-01  diff= 4.44e-16
+
+=== 2. convexity of F (F'' >= 0 ?) ===
+min F''(y) on [0,1e4] = 0.000000e+00 at y = 0; F''(0) = 0.000e+00
+F''(0) = 1 - 3c = 0 exactly (tangency); F'' ~ 6y for small y.
+
+=== 3. global vs local minimiser (sanity) ===
+z=  0.01  y*(root)=0.009720658823  y*(bounded min)=0.009720658842
+z=   0.1  y*(root)=0.082194267804  y*(bounded min)=0.082194267799
+z=     1  y*(root)=0.577350269190  y*(bounded min)=0.577350269005
+z=    10  y*(root)=5.083243940623  y*(bounded min)=5.083243872582
+
+=== 4. small-z series: (W - z^3)/z^4 -> -45/8 = -5.625 ===
+z= 1.0e-02  W/z^3=0.9474893022  (W-z^3)/z^4=-5.251070
+z= 3.0e-03  W/z^3=0.9834805879  (W-z^3)/z^4=-5.506471
+z= 1.0e-03  W/z^3=0.9944151585  (W-z^3)/z^4=-5.584841
+z= 3.0e-04  W/z^3=0.9983159967  (W-z^3)/z^4=-5.613344
+Next coefficient check: series by hand W = z^3 - 45/8 z^4 + c5 z^5; numerically fitted c5 below
+  (W - z^3 + 45/8 z^4)/z^5 = 39.8337, 40.1585, 39.9993
+
+=== 5. large-z asymptote: W - (z^2/4 - z/12 + 13/432) vs -1/(108 z) ===
+z=   10.0  remainder=-9.101032e-04  -1/(108z)=-9.259259e-04  ratio=0.982911
+z=   30.0  remainder=-3.069119e-04  -1/(108z)=-3.086420e-04  ratio=0.994395
+z=  100.0  remainder=-9.243786e-05  -1/(108z)=-9.259259e-05  ratio=0.998329
+z= 1000.0  remainder=-9.263982e-06  -1/(108z)=-9.259259e-06  ratio=1.000510
+
+=== 6. solve g_N = 12 a0 W'(a/(6 a0)), eps = 0 ===
+g_N/a0=  1.0  a/a0=1.671462  (author: 1.67146, 3.86603, 10.9734)  sqrt(gN)=1.00000  gN+1=2.00000
+g_N/a0=  3.0  a/a0=3.866025  (author: 1.67146, 3.86603, 10.9734)  sqrt(gN)=1.73205  gN+1=4.00000
+g_N/a0= 10.0  a/a0=10.973443  (author: 1.67146, 3.86603, 10.9734)  sqrt(gN)=3.16228  gN+1=11.00000
+Deep-MOND check: g_N = 1e-6 a0 ->
+  a/a0 = 1.00062504e-03, sqrt(g_N/a0) = 1.00000000e-03
+
+=== 7. high-acceleration residual a - g_N (eps = 0), side check ===
+  g_N/a0=1e+02: (a - g_N)/a0 = 0.999616  (asymptote: 1 - 4 (a0/a)^2 -> 1; noise ~1e-5 at 1e6)
+  g_N/a0=1e+04: (a - g_N)/a0 = 1.000000  (asymptote: 1 - 4 (a0/a)^2 -> 1; noise ~1e-5 at 1e6)
+  g_N/a0=1e+06: (a - g_N)/a0 = 1.000011  (asymptote: 1 - 4 (a0/a)^2 -> 1; noise ~1e-5 at 1e6)
+  => if the active phase extended to the Solar System, an extra constant radial acceleration ~a0 would remain.

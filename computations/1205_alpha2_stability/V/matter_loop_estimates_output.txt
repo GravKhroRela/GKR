@@ -1,0 +1,34 @@
+M_Pl = 1.2209e+19 GeV, reduced = 2.4353e+18 GeV, 1/(16 pi G) = 2.9654e+36 GeV^2
+
+=== Q3a. finite parts m^2 ln m^2 of known particles (|weights|, upper bound on |eps|) ===
+  top (Dirac x3 colours)   m= 172.600  |d(1/16piG)| <= 7.319e+03 GeV^2 (log up to M_Pl: 77.6)  -> |eps| <= 2.47e-33
+  bottom                   m=   4.180  |d(1/16piG)| <= 4.704e+00 GeV^2 (log up to M_Pl: 85.0)  -> |eps| <= 1.59e-36
+  charm                    m=   1.270  |d(1/16piG)| <= 4.464e-01 GeV^2 (log up to M_Pl: 87.4)  -> |eps| <= 1.51e-37
+  tau                      m=   1.777  |d(1/16piG)| <= 2.891e-01 GeV^2 (log up to M_Pl: 86.7)  -> |eps| <= 9.75e-38
+  W+- (2 Proca)            m=  80.370  |d(1/16piG)| <= 1.618e+03 GeV^2 (log up to M_Pl: 79.1)  -> |eps| <= 5.46e-34
+  Z (Proca)                m=  91.190  |d(1/16piG)| <= 1.038e+03 GeV^2 (log up to M_Pl: 78.9)  -> |eps| <= 3.50e-34
+  Higgs (1 real, xi=0)     m= 125.250  |d(1/16piG)| <= 6.477e+02 GeV^2 (log up to M_Pl: 78.2)  -> |eps| <= 2.18e-34
+  sum of |contributions| -> |eps| <= 3.58e-33   [Ca]
+  tree-level Higgs non-minimal coupling xi=1: d(1/16piG) = xi v^2/2 = 3.031e+04 GeV^2 -> eps = 1.02e-32
+  tree-level Higgs non-minimal coupling xi=10000: d(1/16piG) = xi v^2/2 = 3.031e+08 GeV^2 -> eps = 1.02e-28
+
+=== Q3b. cutoff-dependent part (Sakharov) ===
+Convention V (proper time, per real scalar unit): 1/(16piG_ind) = N L^2/(192 pi^2)  [Visser 2002 eq.(29) with k1=-1/6]
+Convention of the protocol: 1/(16piG_ind) = N L^2/(96 pi^2) (factor 2 larger)
+  |eps|<=1.0e-03, N=   1: L_max = 2.371e+18 GeV (V)  1.676e+18 GeV (protocol)  = 0.194 / 0.137 M_Pl
+  |eps|<=1.0e-03, N=  10: L_max = 7.496e+17 GeV (V)  5.301e+17 GeV (protocol)  = 0.061 / 0.043 M_Pl
+  |eps|<=1.0e-03, N= 100: L_max = 2.371e+17 GeV (V)  1.676e+17 GeV (protocol)  = 0.019 / 0.014 M_Pl
+  |eps|<=6.6e-04, N=   1: L_max = 1.926e+18 GeV (V)  1.362e+18 GeV (protocol)  = 0.158 / 0.112 M_Pl
+  |eps|<=6.6e-04, N=  10: L_max = 6.090e+17 GeV (V)  4.306e+17 GeV (protocol)  = 0.050 / 0.035 M_Pl
+  |eps|<=6.6e-04, N= 100: L_max = 1.926e+17 GeV (V)  1.362e+17 GeV (protocol)  = 0.016 / 0.011 M_Pl
+  |eps|<=6.3e-05, N=   1: L_max = 5.950e+17 GeV (V)  4.207e+17 GeV (protocol)  = 0.049 / 0.034 M_Pl
+  |eps|<=6.3e-05, N=  10: L_max = 1.882e+17 GeV (V)  1.330e+17 GeV (protocol)  = 0.015 / 0.011 M_Pl
+  |eps|<=6.3e-05, N= 100: L_max = 5.950e+16 GeV (V)  4.207e+16 GeV (protocol)  = 0.005 / 0.003 M_Pl
+  closed form: L_max = M_Pl sqrt(12 pi eps/N) (V) ; M_Pl sqrt(6 pi eps/N) (protocol)
+
+=== Q3c. Standard-Model weighted count N_eff (scalar units, xi=0) ===
+  4 real Higgs scalars (+4) + 45 Weyl fermions (+45) + 12 gauge vectors (-48) = 1  (with 3 nu_R: 4)
+  => sign of 1/G_ind (hence of eps) is NOT fixed by 'N fields'; near-cancellation in the SM; xi_H shifts it by -6 xi_H x 4.
+
+=== Q3d. fully induced gravity (1/G_0 -> 0) ===
+  eps = G_eff/G_ind -> 1 : alpha_eff -> 0, the MOND tangency is completely lost.

@@ -1,0 +1,54 @@
+=== Q4a. kappa(T) = F_T''(0): closed form vs quadrature vs numerical 2nd derivative ===
+T=  1e-04  closed=2.07944154e-04  quad=2.07944154e-04  fd=2.087183e-04  3 ln2 T=2.079442e-04
+T=  1e-03  closed=2.07944154e-03  quad=2.07944154e-03  fd=2.079542e-03  3 ln2 T=2.079442e-03
+T=  1e-02  closed=2.07944154e-02  quad=2.07944154e-02  fd=2.079443e-02  3 ln2 T=2.079442e-02
+T=  3e-02  closed=6.23832462e-02  quad=6.23832462e-02  fd=6.238327e-02  3 ln2 T=6.238325e-02
+T=  1e-01  closed=2.07562607e-01  quad=2.07562607e-01  fd=2.075627e-01  3 ln2 T=2.079442e-01
+T=  3e-01  closed=5.31232647e-01  quad=5.31232647e-01  fd=5.312327e-01  3 ln2 T=6.238325e-01
+T=  1e+00  closed=8.36331281e-01  quad=8.36331281e-01  fd=8.363313e-01  3 ln2 T=2.079442e+00
+T=  1e+01  closed=9.83336419e-01  quad=9.83336419e-01  fd=9.833364e-01  3 ln2 T=2.079442e+01
+High-T limit: kappa -> 1 - 1/(6T) + ... -> 1 (rotors switched off, eps_T -> 2 eta... i.e. W'' -> 1/2)
+
+=== Q4b. effective eps_T = 2 kappa/(1+kappa) (eta = 1) and check on the envelope ===
+T=1e-04: kappa=2.07944e-04, kappa/(1+kappa)=2.07901e-04, W''(0) numeric=2.07901e-04, eps_T=4.1580e-04 (~6 ln2 T = 4.1589e-04)
+T=1e-03: kappa=2.07944e-03, kappa/(1+kappa)=2.07513e-03, W''(0) numeric=2.07513e-03, eps_T=4.1503e-03 (~6 ln2 T = 4.1589e-03)
+T=1e-02: kappa=2.07944e-02, kappa/(1+kappa)=2.03708e-02, W''(0) numeric=2.03708e-02, eps_T=4.0742e-02 (~6 ln2 T = 4.1589e-02)
+
+=== Q4c. convexity of F_T (needed for the envelope argument) ===
+T=1e-03: min F_T'' on [1e-4,2] = 2.1315e-03
+T=1e-02: min F_T'' on [1e-4,2] = 2.0800e-02
+T=1e-01: min F_T'' on [1e-4,2] = 2.0756e-01
+
+=== Q4d. bound on T from |eps_T| <= eps_max ===
+eps_max=1.0e-03: T_max = 2.4057e-04 (units of y) = 7.2171e-04 Delta_max  [linear estimate eps/(6 ln2) = 2.4045e-04]
+eps_max=6.3e-04: T_max = 1.5153e-04 (units of y) = 4.5459e-04 Delta_max  [linear estimate eps/(6 ln2) = 1.5148e-04]
+eps_max=6.3e-05: T_max = 1.5149e-05 (units of y) = 4.5446e-05 Delta_max  [linear estimate eps/(6 ln2) = 1.5148e-05]
+Sign: kappa(T) > 0 for all T > 0 -> eps_T > 0 (Newtonian-leak side, never the unstable side).
+Low-T law is LINEAR in T (not Boltzmann-suppressed) because the gap density 3*D*(1/D) = 3 per unit D extends to D = 0 (gapless spectrum).
+
+=== Q4e. counter-check with a gapped spectrum: gaps on [D_min, 1/3], same weight 3 D ===
+  Dmin=0.01: T=1e-03  delta kappa = 3 int(1-tanh) = 6.183e-12  ~ 3T e^(-2Dmin/T) = 6.183e-12
+  Dmin=0.01: T=3e-03  delta kappa = 3 int(1-tanh) = 1.145e-05  ~ 3T e^(-2Dmin/T) = 1.145e-05
+  Dmin=0.01: T=1e-02  delta kappa = 3 int(1-tanh) = 3.808e-03  ~ 3T e^(-2Dmin/T) = 4.060e-03
+  Dmin=0.05: T=1e-03  delta kappa = 3 int(1-tanh) = 0.000e+00  ~ 3T e^(-2Dmin/T) = 1.116e-46
+  Dmin=0.05: T=3e-03  delta kappa = 3 int(1-tanh) = 2.934e-17  ~ 3T e^(-2Dmin/T) = 3.004e-17
+  Dmin=0.05: T=1e-02  delta kappa = 3 int(1-tanh) = 1.362e-06  ~ 3T e^(-2Dmin/T) = 1.362e-06
+
+=== Q4f. full thermal law g_N = 12 W_T'(a/6) vs T=0 law with eps = eps_T (a0 = 1) ===
+  T=1e-04 gN=1e-03: a_thermal=3.22490e-02  a(eps_T)=3.20294e-02  a(T=0)=3.22490e-02  shift_thermal=+0.0000  shift_eps_T=-0.0068
+  T=1e-04 gN=1e-04: a_thermal=1.00625e-02  a(eps_T)=9.85299e-03  a(T=0)=1.00625e-02  shift_thermal=-0.0000  shift_eps_T=-0.0208
+  T=1e-04 gN=1e-05: a_thermal=3.16852e-03  a(eps_T)=2.96632e-03  a(T=0)=3.16853e-03  shift_thermal=-0.0000  shift_eps_T=-0.0638
+  T=1e-03 gN=1e-03: a_thermal=3.22489e-02  a(eps_T)=3.01276e-02  a(T=0)=3.22490e-02  shift_thermal=-0.0000  shift_eps_T=-0.0658
+  T=1e-03 gN=1e-04: a_thermal=9.95422e-03  a(eps_T)=8.17084e-03  a(T=0)=1.00625e-02  shift_thermal=-0.0108  shift_eps_T=-0.1880
+  T=1e-03 gN=1e-05: a_thermal=2.20218e-03  a(eps_T)=1.70804e-03  a(T=0)=3.16853e-03  shift_thermal=-0.3050  shift_eps_T=-0.4609
+
+=== Q4g. T_max from the FULL thermal law: |a_T/a_0 - 1| <= tol ===
+(the linear term eps_T only acts for z = a/(6 a0) <~ T; above, the cubic law is restored)
+  gN=1e-03: z0=a/(6a0)=5.375e-03; T_max(10%)=6.009e-03 (= 1.12 z0, 1.80e-02 Delta_max); T_max(1%)=3.120e-03 (= 0.58 z0, 9.36e-03 Delta_max)
+  gN=1e-04: z0=a/(6a0)=1.677e-03; T_max(10%)=1.894e-03 (= 1.13 z0, 5.68e-03 Delta_max); T_max(1%)=9.834e-04 (= 0.59 z0, 2.95e-03 Delta_max)
+  gN=1e-05: z0=a/(6a0)=5.281e-04; T_max(10%)=5.981e-04 (= 1.13 z0, 1.79e-03 Delta_max); T_max(1%)=3.107e-04 (= 0.59 z0, 9.32e-04 Delta_max)
+
+=== Q4h. alternative reading (unit density, level energy D*sqrt(D^2+y^2)): kappa ~ sqrt(T) ===
+  kappa_alt(T) = 3 int_0^c [1 - tanh(D^2/T)] dD ~ 3 I sqrt(T), I = int_0^inf (1 - tanh u^2) du = 0.758128
+  T=1e-04: kappa_alt=2.2744e-02  vs 3 I sqrt(T)=2.2744e-02  vs kappa (reading V) = 2.0794e-04
+  T=1e-03: kappa_alt=7.1922e-02  vs 3 I sqrt(T)=7.1922e-02  vs kappa (reading V) = 2.0794e-03

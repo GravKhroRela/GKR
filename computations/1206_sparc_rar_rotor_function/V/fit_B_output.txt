@@ -1,0 +1,92 @@
+galaxies in table: 175, rotmod files: 175
+name mismatches table/rotmod: []
+total points (all galaxies): 3391
+galaxies removed: Q=3: 12, Inc<30 (Q<=2): 10
+after cuts: 147 galaxies, 2696 points
+negative Vgas: 258, negative Vdisk: 0, negative Vbul: 0
+points removed (g_bar<=0 somewhere on the Y grid): 0
+N points = 2696, N galaxies = 147, with bulge = 31
+
+[H1] (B) max lnL = 2961.890  AIC(globals only, k=2) = -5919.781   [38 s, 63 evals]
+   a = (0.8731 +- 0.0141) e-10 m/s^2 (Hessian of profile)
+   sigma_int = 0.0556 +- 0.0012 dex
+   per-galaxy log10(Yd/0.5): mean +0.0546, median +0.0252, std 0.2207, at |.|>0.45: 11
+   per-galaxy log10(Yb/0.7) (bulge gal.): mean -0.0420, std 0.1723
+   binned residuals (log g_bar(best Y) bin, N, median, err(median), mean):
+     [-12.50,-12.00)  N=   5  med=-0.1060 +- 0.1111  mean=-0.0401
+     [-12.00,-11.50)  N= 123  med=-0.0249 +- 0.0127  mean=-0.0234
+     [-11.50,-11.00)  N= 618  med=-0.0046 +- 0.0054  mean=-0.0115
+     [-11.00,-10.50)  N= 650  med=+0.0140 +- 0.0024  mean=+0.0116
+     [-10.50,-10.00)  N= 550  med=+0.0047 +- 0.0025  mean=-0.0002
+     [-10.00, -9.50)  N= 402  med=-0.0005 +- 0.0024  mean=-0.0060
+     [ -9.50, -9.00)  N= 261  med=-0.0158 +- 0.0028  mean=-0.0198
+     [ -9.00, -8.50)  N=  79  med=+0.0007 +- 0.0037  mean=-0.0003
+     [ -8.50, -8.00)  N=   8  med=+0.0989 +- 0.0622  mean=+0.0959
+
+[H2] (B) max lnL = 2978.169  AIC(globals only, k=3) = -5950.337   [77 s, 97 evals]
+   a = (1.0495 +- 0.0383) e-10 m/s^2 (Hessian of profile)
+   eta = 1.1805 +- 0.0350;  corr(log a, log eta) = 0.899
+   sigma_int = 0.0543 +- 0.0012 dex
+   per-galaxy log10(Yd/0.5): mean +0.0758, median +0.0514, std 0.2240, at |.|>0.45: 11
+   per-galaxy log10(Yb/0.7) (bulge gal.): mean +0.0071, std 0.1752
+   binned residuals (log g_bar(best Y) bin, N, median, err(median), mean):
+     [-12.50,-12.00)  N=   5  med=-0.1061 +- 0.1111  mean=-0.0399
+     [-12.00,-11.50)  N= 120  med=-0.0237 +- 0.0127  mean=-0.0227
+     [-11.50,-11.00)  N= 594  med=-0.0063 +- 0.0049  mean=-0.0124
+     [-11.00,-10.50)  N= 648  med=+0.0123 +- 0.0026  mean=+0.0092
+     [-10.50,-10.00)  N= 539  med=+0.0058 +- 0.0021  mean=+0.0004
+     [-10.00, -9.50)  N= 413  med=+0.0029 +- 0.0024  mean=+0.0016
+     [ -9.50, -9.00)  N= 273  med=-0.0093 +- 0.0021  mean=-0.0143
+     [ -9.00, -8.50)  N=  91  med=-0.0010 +- 0.0036  mean=-0.0094
+     [ -8.50, -8.00)  N=  13  med=+0.0988 +- 0.0324  mean=+0.0848
+
+[M] (B) max lnL = 2962.230  AIC(globals only, k=2) = -5920.461   [13 s, 78 evals]
+   a = (0.9157 +- 0.0144) e-10 m/s^2 (Hessian of profile)
+   sigma_int = 0.0552 +- 0.0012 dex
+   per-galaxy log10(Yd/0.5): mean +0.0678, median +0.0459, std 0.2226, at |.|>0.45: 11
+   per-galaxy log10(Yb/0.7) (bulge gal.): mean -0.0258, std 0.1708
+   binned residuals (log g_bar(best Y) bin, N, median, err(median), mean):
+     [-12.50,-12.00)  N=   5  med=-0.1110 +- 0.1108  mean=-0.0441
+     [-12.00,-11.50)  N= 122  med=-0.0304 +- 0.0125  mean=-0.0263
+     [-11.50,-11.00)  N= 598  med=-0.0058 +- 0.0054  mean=-0.0131
+     [-11.00,-10.50)  N= 651  med=+0.0135 +- 0.0026  mean=+0.0103
+     [-10.50,-10.00)  N= 547  med=+0.0067 +- 0.0022  mean=+0.0018
+     [-10.00, -9.50)  N= 410  med=+0.0011 +- 0.0023  mean=-0.0013
+     [ -9.50, -9.00)  N= 270  med=-0.0122 +- 0.0024  mean=-0.0177
+     [ -9.00, -8.50)  N=  84  med=-0.0013 +- 0.0032  mean=-0.0050
+     [ -8.50, -8.00)  N=   9  med=+0.0901 +- 0.0539  mean=+0.0813
+
+[S] (B) max lnL = 2947.130  AIC(globals only, k=2) = -5890.260   [13 s, 64 evals]
+   a = (0.9237 +- 0.0145) e-10 m/s^2 (Hessian of profile)
+   sigma_int = 0.0560 +- 0.0012 dex
+   per-galaxy log10(Yd/0.5): mean +0.0592, median +0.0346, std 0.2207, at |.|>0.45: 11
+   per-galaxy log10(Yb/0.7) (bulge gal.): mean -0.0418, std 0.1698
+   binned residuals (log g_bar(best Y) bin, N, median, err(median), mean):
+     [-12.50,-12.00)  N=   5  med=-0.1129 +- 0.1108  mean=-0.0459
+     [-12.00,-11.50)  N= 124  med=-0.0294 +- 0.0131  mean=-0.0260
+     [-11.50,-11.00)  N= 610  med=-0.0059 +- 0.0053  mean=-0.0127
+     [-11.00,-10.50)  N= 649  med=+0.0147 +- 0.0025  mean=+0.0116
+     [-10.50,-10.00)  N= 549  med=+0.0070 +- 0.0023  mean=+0.0017
+     [-10.00, -9.50)  N= 410  med=+0.0000 +- 0.0021  mean=-0.0049
+     [ -9.50, -9.00)  N= 262  med=-0.0158 +- 0.0029  mean=-0.0208
+     [ -9.00, -8.50)  N=  79  med=+0.0001 +- 0.0039  mean=-0.0004
+     [ -8.50, -8.00)  N=   8  med=+0.0994 +- 0.0626  mean=+0.0963
+
+Summary mode B (lnL includes the Y prior penalty; same nuisance set for all models)
+ model    lnL       dlnL(best)   AIC       dAIC
+  H1     2961.890   -16.278   -5919.781   +30.556
+  H2     2978.169    +0.000   -5950.337    +0.000
+  M      2962.230   -15.938   -5920.461   +29.877
+  S      2947.130   -31.038   -5890.260   +60.077
+
+Likelihood ratio 2*dlnL(H2-H1) = 32.556
+
+Profile of eta (H2, mode B): eta, -2 dlnL
+   eta=0.850  -2dlnL= 131.538  a=0.7269e-10
+   eta=0.900  -2dlnL=  88.841  a=0.7756e-10
+   eta=0.950  -2dlnL=  56.379  a=0.8244e-10
+   eta=1.000  -2dlnL=  32.556  a=0.8730e-10
+   eta=1.050  -2dlnL=  16.055  a=0.9218e-10
+   eta=1.100  -2dlnL=   5.773  a=0.9706e-10
+
+elapsed 240.8 s

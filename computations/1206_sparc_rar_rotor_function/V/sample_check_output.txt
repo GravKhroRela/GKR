@@ -1,0 +1,8 @@
+galaxies with Q<=2 and Inc>=30: 153
+  no point left: UGC05005 (Npts=11, Inc=41.0, Q=1)
+  no point left: UGC07559 (Npts=7, Inc=61.0, Q=2)
+  no point left: UGC07577 (Npts=9, Inc=63.0, Q=2)
+  no point left: UGC07866 (Npts=7, Inc=44.0, Q=2)
+  no point left: UGC09992 (Npts=5, Inc=30.0, Q=2)
+  no point left: UGCA444 (Npts=36, Inc=78.0, Q=2)
+points: 2696
