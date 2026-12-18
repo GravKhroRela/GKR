@@ -1,0 +1,18 @@
+== domain with walls (lam -> 0 outside) ==
+[wall] max|X| = 0.198
+   int (rho-rhobar) Lambda' = +5.594397e-03   W = int dL/dlam lam' = +5.594397e-03   diff = -2.7e-12
+   rhobar part: -rhobar int S = -4.494206e-03 ;  F_c (particle style) = +1.100191e-03
+   force on u (field style) = -5.594397e-03   ->  F_c(field style) + F_u = -2.7e-12
+   periodic Lambda (Lambda' = -S + <S>): F_c (particle style) = +5.594397e-03  (= W : rhobar part vanishes)
+== uniform polarised phase (lam = 1 everywhere) ==
+[lam=1] max|X| = 0.198
+   int (rho-rhobar) Lambda' = -6.622532e-13   W = int dL/dlam lam' = +0.000000e+00   diff = -6.6e-13
+   rhobar part: -rhobar int S = +5.825754e-04 ;  F_c (particle style) = +5.825754e-04
+   force on u (field style) = -0.000000e+00   ->  F_c(field style) + F_u = -6.6e-13
+   periodic Lambda (Lambda' = -S + <S>): F_c (particle style) = -6.622446e-13  (= W : rhobar part vanishes)
+== symmetric charge in symmetric domain ==
+[sym] max|X| = 0.130
+   int (rho-rhobar) Lambda' = +3.469447e-18   W = int dL/dlam lam' = +8.673617e-19   diff = 2.6e-18
+   rhobar part: -rhobar int S = -0.000000e+00 ;  F_c (particle style) = +3.469447e-18
+   force on u (field style) = -8.673617e-19   ->  F_c(field style) + F_u = +2.6e-18
+   periodic Lambda (Lambda' = -S + <S>): F_c (particle style) = +3.469447e-18  (= W : rhobar part vanishes)

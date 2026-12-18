@@ -1,0 +1,33 @@
+law check y=0.001 : g(param) = 0.0060179730  g_b + q(calV') = 0.0060179730
+law check y=0.05  : g(param) = 0.3416437738  g_b + q(calV') = 0.3416437738
+law check y=0.3   : g(param) = 2.7983476715  g_b + q(calV') = 2.7983476715
+law check y=2.0   : g(param) = 23.0068496364  g_b + q(calV') = 23.0068496364
+
+ r/r_M    V^4/(G M_b a0)   (V^2 - Vf^2) r/(G M_b)   M_c(<r)/M_b   (Vf^2 r/G - 3/8 M_b)/M_b   'direct add' V^4/(G a0 (M_b+M_c))
+    1e+01   1.12975312        0.628985                9.6290         9.6250          1.063e-01
+    1e+02   1.01254694        0.625391               99.6254        99.6250          1.006e-02
+    1e+03   1.00125047        0.625039              999.6250       999.6250          1.001e-03
+    1e+04   1.00012500        0.625004             9999.6250      9999.6250          1.000e-04
+    1e+05   1.00001250        0.625000            99999.6250     99999.6250          1.000e-05
+ -> V^4 -> G M_b a0 while M_c(<r) grows ~ r: the gravitating mass is M_b + M_c (Newton, single counting),
+    and TF holds with M_b only because the law fixes M_c; 'adding' M_c to the TF source would count it twice.
+
+(sigma*/c)^2 = 6.843242904752174e-07  -> latent-heat mass defect / WEP offset of the charge in polarised phase
+V = 100 km/s : polarisation energy / rest energy of the charge ~ V^2/(2c^2) = 5.56e-08
+V = 200 km/s : polarisation energy / rest energy of the charge ~ V^2/(2c^2) = 2.23e-07
+V = 300 km/s : polarisation energy / rest energy of the charge ~ V^2/(2c^2) = 5.01e-07
+near saturation q ~ a0 at r = 10 kpc: calU1(a0)/(4piG) / (rho_c c^2) with rho_c ~ a0/(2 pi G r): 4.210375479543982e-07
+
+alpha = 3e-06: lam_kh = 3.000018e-06; alpha_hat(domain) = 5.999964e-06 ; lam_eff = 6.000036e-06; alpha_hat/(1-2 alpha_hat) = 6.000036e-06 (alpha2 = 0 condition kept)
+   G_N/G out = 1.00000150, in domain = 1.00000300, ratio in/out - 1 = 1.50e-06
+   G_cos/G_N = 0.99999400 (1-2alpha = 0.99999400) ;  G_cos/G = 0.99999550
+   if the postulate uses bare G: eps = G/G_N(domain) - 1 = -3.00e-06 (threshold of 1211: 1.35e-4)
+   long-wavelength growth time 1/sqrt(4 pi G rho |eps|) for rho = 1e-22 kg/m^3: 63 Gyr ; non-convex zone q < |eps| a0 = 3.4e-16 m/s^2
+   radius where the MW field (1e12 Msun) drops to |eps| a0: 20.3 Mpc
+
+alpha = 5e-06: lam_kh = 5.000050e-06; alpha_hat(domain) = 9.999900e-06 ; lam_eff = 1.000010e-05; alpha_hat/(1-2 alpha_hat) = 1.000010e-05 (alpha2 = 0 condition kept)
+   G_N/G out = 1.00000250, in domain = 1.00000500, ratio in/out - 1 = 2.50e-06
+   G_cos/G_N = 0.99999000 (1-2alpha = 0.99999000) ;  G_cos/G = 0.99999250
+   if the postulate uses bare G: eps = G/G_N(domain) - 1 = -5.00e-06 (threshold of 1211: 1.35e-4)
+   long-wavelength growth time 1/sqrt(4 pi G rho |eps|) for rho = 1e-22 kg/m^3: 49 Gyr ; non-convex zone q < |eps| a0 = 5.7e-16 m/s^2
+   radius where the MW field (1e12 Msun) drops to |eps| a0: 15.7 Mpc

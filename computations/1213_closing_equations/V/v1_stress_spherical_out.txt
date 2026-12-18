@@ -1,0 +1,11 @@
+max |dU1 - FD| = 3.4994140918342964e-10
+(D) max |Lambda' - (g_b+q)| / g = 1.9707486937231947e-12
+(A) max rel |div tau - (rho-rhobar) Lambda'| = 5.154215311420695e-07
+(B) article tensor: max rel |div A + (rho-rhobar) Lambda'| = 1.3843089349367848  ; ratio div A / [(rho-rhobar) Lambda'] at r = 1, 5, 20: [0.7969249495370521, 0.8376999643501062, 0.9359081191780109]
+(C) max rel |div(T^II+T^Psi) + rho Lambda'| = 5.23048359655499e-07
+    anisotropic part: full T^II (rr-thth) / article A (rr-thth) at r = 1,5,20: [-1.0000000000000004, -1.0, -1.0]  (= -1 : sign flipped)
+(E) tau_rr - calU1(q) max: 0.0  ; calV(1) = 1.666666266826575 (5/3) ; calU1(1) = 2.166666266826565 (13/6)
+    max transverse stress |tau_thth| = 1.2693885166506345  ; check q*calV'(q) = q*g_b : 2.651212582804874e-12
+    normal Stage-II stress through sphere r=5.0: tau^V_rr = calV(q) = 4.896e-03  (vs q^2/2 = 2.723e-02)
+    normal Stage-II stress through sphere r=20.0: tau^V_rr = calV(q) = 1.273e-04  (vs q^2/2 = 2.561e-03)
+    normal Stage-II stress through sphere r=40.0: tau^V_rr = calV(q) = 1.746e-05  (vs q^2/2 = 6.903e-04)
