@@ -1,0 +1,33 @@
+=== (i) unstable region: growth rate and length ===
+  |A| =  0.25 PI0: ell_A =  314.1 kpc, e-folding time ell_A/c =  1.024 Myr; linear spreading (pulled-front) speed of the KG tachyonic band = c
+  |A| =  1.00 PI0: ell_A =  157.1 kpc, e-folding time ell_A/c =  0.512 Myr; linear spreading (pulled-front) speed of the KG tachyonic band = c
+  |A| =  4.00 PI0: ell_A =   78.5 kpc, e-folding time ell_A/c =  0.256 Myr; linear spreading (pulled-front) speed of the KG tachyonic band = c
+  |A| = 20.00 PI0: ell_A =   35.1 kpc, e-folding time ell_A/c =  0.115 Myr; linear spreading (pulled-front) speed of the KG tachyonic band = c
+  (saddle point: omega^2 = c^2 k^2 - c^2/ell_A^2, k = i kappa: v = Im w / Im k = c sqrt(1 + 1/(kappa ell_A)^2) -> min = c)
+
+=== (ii) 1D planar front, dimensionless (speed in units of c) ===
+  unstable   W'(0) = 1 - S = -1.0: t=10: x=  25.1, v=1.063, t=25: x=  40.4, v=1.010, t=50: x=  65.7, v=1.005, t=100: x= 115.9, v=1.005, t=200: x= 216.4, v=1.000, t=245: x= 261.6, v=1.005
+  unstable   W'(0) = -0.2        : t=10: x=  24.1, v=1.087, t=25: x=  39.7, v=1.025, t=50: x=  65.1, v=1.005, t=100: x= 115.4, v=1.005, t=200: x= 215.7, v=1.000, t=245: x= 260.8, v=1.005
+  metastable W'(0)=+0.25, W(1)=-0.25: t=10: x=  21.3, v=0.995, t=25: x=  36.3, v=1.000, t=50: x=  61.2, v=1.000, t=100: x= 111.2, v=1.000, t=200: x= 211.1, v=1.000, t=245: x= 256.1, v=1.000
+  metastable W'(0)=+0.45, W(1)=-0.05: t=10: x=  18.2, v=0.863, t=25: x=  32.5, v=0.975, t=50: x=  57.2, v=0.990, t=100: x= 106.9, v=1.000, t=200: x= 206.6, v=0.995, t=245: x= 251.4, v=0.995
+  W(1) = +0.25 (polarised costlier) : t=10: x=   1.9, v=-0.544, t=25: x=   0.0, v=-0.001, t=50: x=   0.0, v=0.000, t=100: x=   0.0, v=0.000, t=200: x=   0.0, v=0.000, t=245: x=   0.0, v=0.000
+
+=== (iii) thin wall through dust: repulsive fixed point ===
+  v =  0.25 sig* =     62 km/s : F(v)/sig*^2 = 0.297
+  v =  0.50 sig* =    124 km/s : F(v)/sig*^2 = 0.500
+  v =  1.00 sig* =    248 km/s : F(v)/sig*^2 = 0.732
+  v =  2.00 sig* =    496 km/s : F(v)/sig*^2 = 0.899
+  v =  3.00 sig* =    744 km/s : F(v)/sig*^2 = 0.950
+  v = 10.00 sig* =   2480 km/s : F(v)/sig*^2 = 0.995
+  rho_d F(v) rises monotonically from 0 to sig*^2 rho_d: if sig*^2 rho_d < P_in no advance at any speed; otherwise v* with rho_d F(v*) = P_in is unstable (v < v*: decelerates and recedes; v > v*: runs away towards c).
+
+=== (iv) MW gap closing (wall at coexistence radius, labelled charge at the law up to r_ex) ===
+  R_w =  440 kpc, w =  100 kpc: reaches r_ex after   1.37 Myr, gamma =    2.7
+  R_w =  440 kpc, w =  300 kpc: reaches r_ex after   1.39 Myr, gamma =    2.5
+  R_w =  440 kpc, w =  600 kpc: reaches r_ex after   1.38 Myr, gamma =    2.4
+  R_w =  510 kpc, w =  100 kpc: reaches r_ex after   1.68 Myr, gamma =    2.9
+  R_w =  510 kpc, w =  300 kpc: reaches r_ex after   1.68 Myr, gamma =    2.7
+  R_w =  510 kpc, w =  600 kpc: reaches r_ex after   1.66 Myr, gamma =    2.7
+  R_w =  550 kpc, w =  100 kpc: reaches r_ex after   1.85 Myr, gamma =    3.1
+  R_w =  550 kpc, w =  300 kpc: reaches r_ex after   1.85 Myr, gamma =    2.9
+  R_w =  550 kpc, w =  600 kpc: reaches r_ex after   1.81 Myr, gamma =    2.8

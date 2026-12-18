@@ -1,0 +1,47 @@
+
+=== Mb=3e9: r_ex = 107 kpc, M_c = 1.644e+11, V_f = 82 km/s, R_area = 14.2 kpc; bump 5% when the wall is at 97.0 kpc (0.907 r_ex), 10% at 88.4 kpc ===
+   w(kpc) acc | F(r_ex)/PI0  v0   v_max  |v|>351? | t(5% bump) t(0.5 r_ex) t(area) [Gyr] | M_s at 5% bump, 0.5 r_ex | evap. | bump 0.5r_ex, end
+       0 +0 |    1.20     75    199  no          |  0.134    0.644    0.946     | 1.56e+10, 8.35e+10 |  0.07 | 1.41, 2.70
+       0 +1 |    1.20     75    208  no          |  0.103    0.523    0.794     | 1.56e+10, 8.35e+10 |  0.10 | 1.41, 2.70
+       0 -1 |    1.20     75    190  no          |  0.206    0.936    1.286     | 1.56e+10, 8.35e+10 |  0.05 | 1.41, 2.70
+
+=== Mb=3e10: r_ex = 137 kpc, M_c = 6.556e+11, V_f = 146 km/s, R_area = 28.4 kpc; bump 5% when the wall is at 124.1 kpc (0.906 r_ex), 10% at 112.9 kpc ===
+   w(kpc) acc | F(r_ex)/PI0  v0   v_max  |v|>351? | t(5% bump) t(0.5 r_ex) t(area) [Gyr] | M_s at 5% bump, 0.5 r_ex | evap. | bump 0.5r_ex, end
+       0 +0 |    4.72    107    274  no          |  0.115    0.530    0.718     | 6.37e+10, 3.38e+11 |  0.13 | 1.41, 2.13
+       0 +1 |    4.72    107    277  no          |  0.110    0.500    0.683     | 6.37e+10, 3.38e+11 |  0.14 | 1.41, 2.13
+       0 -1 |    4.72    107    270  no          |  0.129    0.564    0.759     | 6.37e+10, 3.38e+11 |  0.12 | 1.41, 2.13
+
+=== MW 6e10: r_ex = 180 kpc, M_c = 1.214e+12, V_f = 173 km/s, R_area = 38.7 kpc; bump 5% when the wall is at 163.0 kpc (0.906 r_ex), 10% at 148.3 kpc ===
+   w(kpc) acc | F(r_ex)/PI0  v0   v_max  |v|>351? | t(5% bump) t(0.5 r_ex) t(area) [Gyr] | M_s at 5% bump, 0.5 r_ex | evap. | bump 0.5r_ex, end
+       0 +0 |    5.36    126    318  no          |  0.128    0.588    0.792     | 1.18e+11, 6.27e+11 |  0.16 | 1.41, 2.09
+       0 +1 |    5.36    126    321  no          |  0.123    0.568    0.769     | 1.18e+11, 6.27e+11 |  0.17 | 1.41, 2.09
+       0 -1 |    5.36    126    316  no          |  0.136    0.611    0.819     | 1.18e+11, 6.27e+11 |  0.15 | 1.41, 2.09
+     100 +0 |   17.31    227    227  no          |  0.074    0.410    0.676     | 1.18e+11, 6.27e+11 |  0.19 | 1.41, 2.09
+     300 +0 |    4.44    115    116  no          |  0.147    0.817    1.404     | 1.18e+11, 6.27e+11 |  0.04 | 1.41, 2.09
+     600 +0 |    1.83     74     76  no          |  0.223    1.303    2.301     | 1.18e+11, 6.27e+11 |  0.02 | 1.41, 2.09
+     600 +1 |    1.83     74     86  no          |  0.198    1.118    1.887     | 1.18e+11, 6.27e+11 |  0.02 | 1.41, 2.09
+     600 -1 |    1.83     74     74  no          |  0.259    1.644    3.518     | 1.18e+11, 6.27e+11 |  0.01 | 1.41, 2.09
+
+=== Mb=1e11: r_ex = 254 kpc, M_c = 2.217e+12, V_f = 197 km/s, R_area = 52.3 kpc; bump 5% when the wall is at 230.1 kpc (0.906 r_ex), 10% at 209.4 kpc ===
+   w(kpc) acc | F(r_ex)/PI0  v0   v_max  |v|>351? | t(5% bump) t(0.5 r_ex) t(area) [Gyr] | M_s at 5% bump, 0.5 r_ex | evap. | bump 0.5r_ex, end
+       0 +0 |    4.58    145    371  yes(t=0.97) |  0.162    0.722    0.986     | 2.15e+11, 1.14e+12 |  0.20 | 1.41, 2.14
+       0 +1 |    4.58    145    373  yes(t=0.95) |  0.155    0.705    0.966     | 2.15e+11, 1.14e+12 |  0.20 | 1.41, 2.14
+       0 -1 |    4.58    145    369  yes(t=1.00) |  0.163    0.743    1.008     | 2.15e+11, 1.14e+12 |  0.19 | 1.41, 2.14
+
+=== accretion momentum vs wall force, MW (|Mdot_c v_in| / 4 pi R^2 F) ===
+  Mdot_c = 2.10e+10 Msun/Gyr, w =   0: ratio at r_ex = 0.045
+  Mdot_c = 2.10e+10 Msun/Gyr, w = 600: ratio at r_ex = 0.132
+  Mdot_c = 4.75e+10 Msun/Gyr, w =   0: ratio at r_ex = 0.102
+  Mdot_c = 4.75e+10 Msun/Gyr, w = 600: ratio at r_ex = 0.300
+  Mdot_c = 6.10e+10 Msun/Gyr, w =   0: ratio at r_ex = 0.131
+  Mdot_c = 6.10e+10 Msun/Gyr, w = 600: ratio at r_ex = 0.385
+
+=== MW recoil track, wide wall w = 600 kpc (1216 self-consistent F, lowest), no accretion ===
+  t = 0.02 Gyr: R =  178.5 kpc, |v| =    76 km/s, shell = 1.07e+10 Msun ( 0.9 % of M_c), V_c just outside / law = 1.004
+  t = 0.05 Gyr: R =  176.1 kpc, |v| =    76 km/s, shell = 2.69e+10 Msun ( 2.2 % of M_c), V_c just outside / law = 1.011
+  t = 0.10 Gyr: R =  172.3 kpc, |v| =    76 km/s, shell = 5.40e+10 Msun ( 4.4 % of M_c), V_c just outside / law = 1.022
+  t = 0.20 Gyr: R =  164.5 kpc, |v| =    75 km/s, shell = 1.08e+11 Msun ( 8.9 % of M_c), V_c just outside / law = 1.045
+  t = 0.30 Gyr: R =  156.9 kpc, |v| =    74 km/s, shell = 1.61e+11 Msun (13.3 % of M_c), V_c just outside / law = 1.070
+  t = 0.50 Gyr: R =  142.1 kpc, |v| =    71 km/s, shell = 2.64e+11 Msun (21.8 % of M_c), V_c just outside / law = 1.124
+  t = 0.75 Gyr: R =  124.5 kpc, |v| =    66 km/s, shell = 3.87e+11 Msun (31.8 % of M_c), V_c just outside / law = 1.199
+  t = 1.00 Gyr: R =  108.2 kpc, |v| =    62 km/s, shell = 5.01e+11 Msun (41.2 % of M_c), V_c just outside / law = 1.285

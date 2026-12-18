@@ -1,0 +1,23 @@
+SPARC galaxies (Q<=2, inc>=30): 153; with at least one point beyond R_area: 28 (18 %)
+R_last / R_area: median 0.70, 16-84%: 0.44-1.02
+R_last / r_ex : median 0.102, max 0.420; galaxies with R_last > 0.906 r_ex (where a 5% bump at the wall could be seen directly): 0
+observed / end-state prediction, first point beyond R_area: median 0.44 (16-84%: 0.39-0.50); last point: median 0.49 (0.39-0.54)
+fraction beyond R_area where the observed speed is >5% off the end-state Kepler curve at the first point: 100 %; observed below prediction by >20%: 100 %
+
+examples (name, M_b, r_ex, R_area, R_last, n_beyond, V_obs/V_pred first, last):
+  UGC04483     Mb=4.91e+07 r_ex=   69 R_area=  4.1 R_last=  1.2 n=  0  nan nan
+  NGC3741      Mb=2.56e+08 r_ex=   82 R_area=  6.8 R_last=  7.0 n=  1  0.34 0.34
+  UGC08550     Mb=5.28e+08 r_ex=   89 R_area=  8.4 R_last=  5.4 n=  0  nan nan
+  UGC05721     Mb=1.01e+09 r_ex=   95 R_area= 10.3 R_last=  6.7 n=  0  nan nan
+  UGC05716     Mb=1.75e+09 r_ex=  101 R_area= 12.1 R_last= 12.4 n=  1  0.36 0.36
+  UGC04499     Mb=2.24e+09 r_ex=  104 R_area= 13.1 R_last=  8.2 n=  0  nan nan
+  UGC12632     Mb=2.97e+09 r_ex=  107 R_area= 14.2 R_last= 10.7 n=  0  nan nan
+  NGC0055      Mb=4.40e+09 r_ex=  111 R_area= 16.0 R_last= 13.5 n=  0  nan nan
+  F571-8       Mb=7.45e+09 r_ex=  118 R_area= 18.8 R_last= 15.6 n=  0  nan nan
+  NGC1003      Mb=1.12e+10 r_ex=  123 R_area= 21.3 R_last= 30.2 n= 11  0.39 0.50
+  NGC4138      Mb=2.40e+10 r_ex=  134 R_area= 26.8 R_last= 18.6 n=  0  nan nan
+  UGC06786     Mb=4.34e+10 r_ex=  158 R_area= 33.7 R_last= 34.0 n=  1  0.60 0.60
+  UGC09037     Mb=5.97e+10 r_ex=  180 R_area= 38.9 R_last= 28.0 n=  0  nan nan
+  UGC06614     Mb=9.13e+10 r_ex=  239 R_area= 49.9 R_last= 64.6 n=  1  0.54 0.54
+  NGC3992      Mb=1.36e+11 r_ex=  312 R_area= 63.0 R_last= 46.0 n=  0  nan nan
+  NGC6195      Mb=2.23e+11 r_ex=  437 R_area= 84.5 R_last= 36.4 n=  0  nan nan

@@ -1,0 +1,18 @@
+# 1220 — BILAN : la course entre l'avancée du domaine et le recul de sa paroi — perdue
+
+18 décembre 2026. Dossier à temps limité ; analyse de V (V/V_1220.md, lib1220.py, scripts v0–v5 et leurs sorties), relue par E. Protocole écrit avant le calcul ; estimation analytique d'E donnée à l'auteur pendant le calcul (avancée ≈ 15 km/s, recul 75–380 km/s), confirmée par V. L'hypothèse d'E selon laquelle le halo extérieur pourrait se repolariser est réfutée (coût du champ hôte sous-estimé).
+
+## Image
+Il n'y a pas deux coureurs, mais une seule paroi tirée par une seule force, toujours vers l'intérieur au-delà du rayon d'épuisement. Le seuil avance comme une marée lente ; la paroi le quitte en deux millions d'années et s'effondre.
+
+## Résultats (V)
+- **Q1 — avancée [C, D, N].** Rayons de coexistence aujourd'hui 440–550 kpc (NFW hérité, Dutton–Macciò dépendant de z, histoires d'accrétion de Fakhouri 2010, M200 = 1,0–1,5e12 M☉, seuils ∝ H²) ; avancée 13–20 km/s aujourd'hui, 27–36 km/s en moyenne depuis z = 3 (9–46 km/s pour les trois seuils), dont 8–15 km/s par la seule baisse du seuil. r_ex grandit de 3–9 km/s. Front propre : vitesse c dans une région instable (croissance < 1 Myr) ou métastable (sans frottement) ; aucune avancée lente dans la poussière ; le vide polarisé au-delà de la charge se referme en 1,4–1,9 Myr.
+- **Q2 — recul [N, C].** Chasse-neige avec la force de 1216 : 74–370 km/s (74–320 pour la Voie lactée ; bornes basses en paroi large). Bosse de 5 % quand la coquille porte 10 % de la charge ; 52 % à 0,5 r_ex ; 2–20 % évaporés. L'accrétion pèse 5–39 % de la force.
+- **Q3 — course [D, N, C].** La région abandonnée ne contient plus de charge étiquetée. Avec le coût du champ hôte, les seuils deviennent à 180 kpc : retour 10 ρ̄, coexistence 135 ρ̄, naissance 266 ρ̄ (2 645 ρ̄ à 100 kpc) ; l'accrétion reste 5 à 50 fois sous la naissance. Aucun régime quasi stationnaire : poussée maximale (poussière pleine + accrétion) 0,63 fois la force pour la Voie lactée (0,97 dans un cas extrême), 3–9 % hors hypothèses généreuses ; un régime borné exigerait σ ≈ 0,16–0,77 V_f (la loi demande < 0,12 V_c). État final : loi d'aire, 14–52 kpc (39 kpc pour la Voie lactée), 80–98 % de la charge dans la coquille ; bosse 1,05 dès 0,906 r_ex, puis 2,1–2,7 V_f.
+- **Q4 — observations [N, C].** SPARC ne voit pas la région de la paroi (dernier point ≤ 0,42 r_ex pour les 153 galaxies) : une bosse près de r_ex n'est testable que par les lentilles. Mais SPARC exclut l'état final : 18 % des galaxies ont des données au-delà de la coquille finale, avec V_obs ≈ 0,44 fois la prédiction (médiane). Les lentilles sous 300 kpc excluent le profil képlérien de l'état final.
+
+## Erreurs du protocole (V)
+1. La « course » est mal posée : une seule paroi, une seule force nette, vers l'intérieur au-delà de r_ex. 2. Les seuils 25,1 / 12,6 / 6,3 ρ̄ négligent le coût du champ hôte, dix fois plus élevé à 180 kpc. 3. La remarque préalable est juste mais incomplète. 4. Près de r_ex, seules les lentilles contraignent. 5. ρ̄ cohérent avec Π₀ : 0,262 ρ_crit (1217 : 0,315 ; sans effet). 6. En paroi large, la loi d'aire est atteinte en 1,4–2,3 Gyr (et non 0,5–1) ; la bosse de 5 % en 0,07–0,26 Gyr.
+
+## Verdict
+**Défavorable : C1 OUI, C2 NON, C3 NON.** Le domaine naît et avance, mais il ne peut pas garder une paroi au-delà du rayon d'épuisement : il recule 5 à 25 fois plus vite que le seuil n'avance, et la région abandonnée ne peut pas se repolariser. Les observations (SPARC au-delà de la coquille finale, lentilles sous 300 kpc) excluent l'état final. La tenue des parois reste le verrou n° 1 ; le seul candidat qui tienne la paroi (1219) bouleverse la sélection.
