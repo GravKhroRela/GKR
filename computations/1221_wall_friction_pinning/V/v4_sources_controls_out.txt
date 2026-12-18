@@ -1,0 +1,58 @@
+v_max = 1.76 km/s; law density at r_ex = 17129 Msun/kpc^3 = 518.6 rho_bar
+
+=== Q3(a) collisional friction of a normal fraction (piston, v << sigma_n): P_fr = zeta rho_n sigma_n v, zeta = 2 ===
+  r0=180 w=  25 (R_h=192): F= 76.37 PI0, sigma_n= 100 km/s -> rho_n >= 1.11e+07 Msun/kpc^3 =   334937 rho_bar; available: law edge 519, NFW at R_h 197 rho_bar
+  r0=180 w=  25 (R_h=192): F= 76.37 PI0, sigma_n= 351 km/s -> rho_n >= 3.15e+06 Msun/kpc^3 =    95424 rho_bar; available: law edge 519, NFW at R_h 197 rho_bar
+  r0=180 w= 300 (R_h=330): F=  4.44 PI0, sigma_n= 100 km/s -> rho_n >= 6.43e+05 Msun/kpc^3 =    19466 rho_bar; available: law edge 519, NFW at R_h 44 rho_bar
+  r0=180 w= 300 (R_h=330): F=  4.44 PI0, sigma_n= 351 km/s -> rho_n >= 1.83e+05 Msun/kpc^3 =     5546 rho_bar; available: law edge 519, NFW at R_h 44 rho_bar
+  r0=180 w= 600 (R_h=480): F=  1.83 PI0, sigma_n= 100 km/s -> rho_n >= 2.65e+05 Msun/kpc^3 =     8038 rho_bar; available: law edge 519, NFW at R_h 15 rho_bar
+  r0=180 w= 600 (R_h=480): F=  1.83 PI0, sigma_n= 351 km/s -> rho_n >= 7.56e+04 Msun/kpc^3 =     2290 rho_bar; available: law edge 519, NFW at R_h 15 rho_bar
+
+=== Q3(g) energy absorption by the charge oscillators (saturating resonances, article: E_par ~ 2e4 (km/s)^2) ===
+  omega_0 (parallel) at r_ex = 0.300 km/s/kpc; adiabaticity omega_0 w / v for w = 300 kpc, v = 1.8 km/s: 51.17
+  omega_0 (parallel) at r_ex = 0.300 km/s/kpc; adiabaticity omega_0 w / v for w = 25 kpc, v = 100.0 km/s: 0.08
+  omega_0 (parallel) at r_ex = 0.300 km/s/kpc; adiabaticity omega_0 w / v for w = 300 kpc, v = 100.0 km/s: 0.90
+  retarding pressure <= rho E_sat = 6.72 PI0 at the law edge (one-shot: saturates) vs F = 1.6-76 PI0
+
+=== Q3(c) clock: friction <= Pi(1) = 0.5 PI0 even for a frozen clock (1218: clock carries only ~Pi) vs F >= 1.6 PI0 ===
+
+=== Q3(e) static disorder of the rotor medium (relative amplitude eps, correlation length a): coherent bound eps*e_loc, random sum suppressed by (a/w)^(3/2)(a/R) ===
+  a =  1.0e+00 kpc: suppression 5.8e-07 -> eps required 1.4e+05 (F = 1.83 PI0, wide wall)
+  a =  1.0e+01 kpc: suppression 1.8e-04 -> eps required 4.6e+02 (F = 1.83 PI0, wide wall)
+  a =  1.0e-03 kpc: suppression 1.8e-14 -> eps required 4.6e+12 (F = 1.83 PI0, wide wall)
+  a =  1.6e-38 kpc: suppression 1.9e-101 -> eps required 4.5e+99 (F = 1.83 PI0, wide wall)
+
+=== Q4: frame of the damping.  If eta_u u_t is taken in the CLOCK frame, a domain moving at v_pec feels a drag ===
+  tau_u= 370 Gyr, wall r0=180 w=600: drag 8.3e+16 Msun(km/s)^2/kpc -> galaxy decelerated by 6.6e+04 km/s/Gyr (v_pec = 600 km/s lost in 9.0 Myr); or domain lags: max domain speed 1.8 km/s x (F/F) -> galaxy leaves its domain after 0.78 Gyr
+  tau_u= 370 Gyr, wall r0=180 w=100: drag 1.1e+17 Msun(km/s)^2/kpc -> galaxy decelerated by 8.9e+04 km/s/Gyr (v_pec = 600 km/s lost in 6.8 Myr); or domain lags: max domain speed 1.8 km/s x (F/F) -> galaxy leaves its domain after 0.37 Gyr
+  tau_u= 742 Gyr, wall r0=180 w=600: drag 1.7e+17 Msun(km/s)^2/kpc -> galaxy decelerated by 1.3e+05 km/s/Gyr (v_pec = 600 km/s lost in 4.5 Myr); or domain lags: max domain speed 1.8 km/s x (F/F) -> galaxy leaves its domain after 0.78 Gyr
+  tau_u= 742 Gyr, wall r0=180 w=100: drag 2.2e+17 Msun(km/s)^2/kpc -> galaxy decelerated by 1.8e+05 km/s/Gyr (v_pec = 600 km/s lost in 3.4 Myr); or domain lags: max domain speed 1.8 km/s x (F/F) -> galaxy leaves its domain after 0.37 Gyr
+
+=== Q4: dwarfs and small halos with the same damping (growth model of v2, generous: gradient cost neglected) ===
+  M200(0)   tau_u | first local birth (z) | R(z=0) | R undamped | labelled/needed
+  3e+10    0.03 |   z = 9.0
+  3e+10  370.00 |   z = 9.0
+  3e+10  742.00 |   z = 9.0
+  1e+11    0.03 |   z = 9.0
+  1e+11     370 |   z = 9.0            |    126 |    165     | 0.88
+  1e+11     742 |   z = 9.0            |    102 |    165     | 0.79
+  4e+11    0.03 |   z = 9.0
+  4e+11     370 |   z = 9.0            |    167 |    248     | 0.81
+  4e+11     742 |   z = 9.0            |    131 |    248     | 0.71
+
+=== Q4: groups (selection frontier needs walls / return): return drive and rates with tau_u = 370 Gyr ===
+  M=5.0e+12 r=0.5 R500 (  116 kpc): E(1)= -42.23 PI0, E'(1)= -96.46 PI0 -> sweep speed    0.0 kpc/Gyr, local return rate 0.000 /Gyr
+  M=5.0e+12 r=1.0 R500 (  232 kpc): E(1)=  -5.71 PI0, E'(1)= -17.10 PI0 -> sweep speed    0.0 kpc/Gyr, local return rate 0.000 /Gyr
+  M=5.0e+12 r=2.0 R500 (  464 kpc): E(1)=  -0.43 PI0, E'(1)=  -2.42 PI0 -> sweep speed    0.0 kpc/Gyr, local return rate 0.000 /Gyr
+  M=1.2e+13 r=0.5 R500 (  155 kpc): E(1)=   2.27 PI0, E'(1)= -88.86 PI0 -> sweep speed    0.5 kpc/Gyr, local return rate 0.000 /Gyr
+  M=1.2e+13 r=1.0 R500 (  311 kpc): E(1)=   3.01 PI0, E'(1)= -16.79 PI0 -> sweep speed    1.4 kpc/Gyr, local return rate 0.000 /Gyr
+  M=1.2e+13 r=2.0 R500 (  621 kpc): E(1)=   0.91 PI0, E'(1)=  -2.48 PI0 -> sweep speed    1.0 kpc/Gyr, local return rate 0.000 /Gyr
+  M=2.5e+13 r=0.5 R500 (  198 kpc): E(1)=  65.59 PI0, E'(1)= -75.13 PI0 -> sweep speed   11.6 kpc/Gyr, local return rate 0.000 /Gyr
+  M=2.5e+13 r=1.0 R500 (  397 kpc): E(1)=  15.76 PI0, E'(1)= -15.79 PI0 -> sweep speed    5.9 kpc/Gyr, local return rate 0.000 /Gyr
+  M=2.5e+13 r=2.0 R500 (  794 kpc): E(1)=   2.94 PI0, E'(1)=  -2.48 PI0 -> sweep speed    2.6 kpc/Gyr, local return rate 0.000 /Gyr
+  M=1.0e+14 r=0.5 R500 (  315 kpc): E(1)= 320.28 PI0, E'(1)=   1.40 PI0 -> sweep speed   37.6 kpc/Gyr, local return rate 0.019 /Gyr
+  M=1.0e+14 r=1.0 R500 (  630 kpc): E(1)=  67.65 PI0, E'(1)=  -8.62 PI0 -> sweep speed   16.2 kpc/Gyr, local return rate 0.000 /Gyr
+  M=1.0e+14 r=2.0 R500 ( 1260 kpc): E(1)=  11.39 PI0, E'(1)=  -2.12 PI0 -> sweep speed    6.5 kpc/Gyr, local return rate 0.000 /Gyr
+  M=1.0e+15 r=0.5 R500 (  679 kpc): E(1)=2301.59 PI0, E'(1)=1070.17 PI0 -> sweep speed  137.4 kpc/Gyr, local return rate 14.273 /Gyr
+  M=1.0e+15 r=1.0 R500 ( 1357 kpc): E(1)= 420.99 PI0, E'(1)=  90.13 PI0 -> sweep speed   48.5 kpc/Gyr, local return rate 1.202 /Gyr
+  M=1.0e+15 r=2.0 R500 ( 2714 kpc): E(1)=  68.61 PI0, E'(1)=   4.77 PI0 -> sweep speed   18.0 kpc/Gyr, local return rate 0.064 /Gyr

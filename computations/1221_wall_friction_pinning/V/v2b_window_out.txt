@@ -1,0 +1,32 @@
+M0=1.2e+12 median, z_b = 6:
+   tau_u =    30 Gyr: R(z=0) =   306 kpc, labelled 1.20e+12, r_ex' =   179 kpc
+   tau_u =    60 Gyr: R(z=0) =   296 kpc, labelled 1.18e+12, r_ex' =   175 kpc
+   tau_u =   100 Gyr: R(z=0) =   275 kpc, labelled 1.14e+12, r_ex' =   169 kpc
+   tau_u =   150 Gyr: R(z=0) =   252 kpc, labelled 1.08e+12, r_ex' =   161 kpc
+   tau_u =   200 Gyr: R(z=0) =   234 kpc, labelled 1.04e+12, r_ex' =   154 kpc
+   tau_u =   250 Gyr: R(z=0) =   219 kpc, labelled 9.95e+11, r_ex' =   149 kpc
+   tau_u =   300 Gyr: R(z=0) =   206 kpc, labelled 9.60e+11, r_ex' =   144 kpc
+M0=1.2e+12 mean, z_b = 6:
+   tau_u =    30 Gyr: R(z=0) =   306 kpc, labelled 1.20e+12, r_ex' =   178 kpc
+   tau_u =    60 Gyr: R(z=0) =   294 kpc, labelled 1.18e+12, r_ex' =   175 kpc
+   tau_u =   100 Gyr: R(z=0) =   273 kpc, labelled 1.13e+12, r_ex' =   168 kpc
+   tau_u =   150 Gyr: R(z=0) =   249 kpc, labelled 1.07e+12, r_ex' =   160 kpc
+   tau_u =   200 Gyr: R(z=0) =   230 kpc, labelled 1.03e+12, r_ex' =   153 kpc
+   tau_u =   250 Gyr: R(z=0) =   215 kpc, labelled 9.86e+11, r_ex' =   147 kpc
+   tau_u =   300 Gyr: R(z=0) =   203 kpc, labelled 9.51e+11, r_ex' =   142 kpc
+M0=1.2e+12 frozen z=0, z_b = 6:
+   tau_u =    30 Gyr: R(z=0) =   319 kpc, labelled 1.23e+12, r_ex' =   182 kpc
+   tau_u =    60 Gyr: R(z=0) =   313 kpc, labelled 1.22e+12, r_ex' =   181 kpc
+   tau_u =   100 Gyr: R(z=0) =   305 kpc, labelled 1.20e+12, r_ex' =   178 kpc
+   tau_u =   150 Gyr: R(z=0) =   280 kpc, labelled 1.15e+12, r_ex' =   170 kpc
+   tau_u =   200 Gyr: R(z=0) =   258 kpc, labelled 1.10e+12, r_ex' =   163 kpc
+   tau_u =   250 Gyr: R(z=0) =   239 kpc, labelled 1.05e+12, r_ex' =   156 kpc
+   tau_u =   300 Gyr: R(z=0) =   225 kpc, labelled 1.01e+12, r_ex' =   151 kpc
+M0=1.5e+12 median, z_b = 6:
+   tau_u =    30 Gyr: R(z=0) =   310 kpc, labelled 1.46e+12, r_ex' =   215 kpc
+   tau_u =    60 Gyr: R(z=0) =   298 kpc, labelled 1.43e+12, r_ex' =   211 kpc
+   tau_u =   100 Gyr: R(z=0) =   278 kpc, labelled 1.37e+12, r_ex' =   202 kpc
+   tau_u =   150 Gyr: R(z=0) =   254 kpc, labelled 1.30e+12, r_ex' =   193 kpc
+   tau_u =   200 Gyr: R(z=0) =   236 kpc, labelled 1.24e+12, r_ex' =   184 kpc
+   tau_u =   250 Gyr: R(z=0) =   221 kpc, labelled 1.19e+12, r_ex' =   177 kpc
+   tau_u =   300 Gyr: R(z=0) =   208 kpc, labelled 1.15e+12, r_ex' =   171 kpc
