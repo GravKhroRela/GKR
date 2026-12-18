@@ -1,0 +1,9 @@
+SPARC: 175 galaxies in table; 153 pass Q<=2 & Inc>=30; 147 keep >=1 point; 2696 points
+mode B: 516258 virtual points, 16849 (galaxy,Upsilon) segments; clipped g_bar<=0: 0
+  eps=-0.200 done, 3s
+  eps=-0.100 done, 34s
+  eps=+0.000 done, 64s
+  eps=+0.100 done, 95s
+  eps=+0.200 done, 124s
+  eps=+0.300 done, 153s
+saved ll_B.npz (147, 51, 21, 21) 154s

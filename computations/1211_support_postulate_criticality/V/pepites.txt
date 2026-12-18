@@ -1,0 +1,967 @@
+GKR      /   Édition de synthèse                                                           18 décembre 2026
+
+
+
+
+Les pépites des rotors
+De la réponse microscopique à la loi de MOND
+
+    Le coût de redistribution produit une raideur à faible saut. Les signes alternés des
+    rotors abaissent l’énergie. R400 à R411 expliquent pourquoi la valeur de 4πG reste à
+    dériver.
+
+
+01      La loi et ses échelles
+2        La courbe de référence                      Deux régimes et quatre hypothèses
+
+3        La racine carrée de MOND                    Les deux énergies en meV
+
+4        La réponse d’une source                     La masse et le facteur 1,488
+
+5        Le coefficient 288                          Le vide et le rappel orbital
+
+6        La masse finie                              Retours et bords fixes
+
+
+02      Les cellules et la gravitation
+7        L’horloge et la gravitation                 Ce que conserve le khronon
+
+8        Les flux et les symétries                   Les occupations de moindre coût
+
+9        Les niveaux du rotor                        La mémoire et la loi de champ
+
+10       La cellule                                  Le double commutateur
+
+11       La formation des paires                     Les conditions de condensation
+
+12       Le bloc de huit cellules                    Les échanges et la raideur du champ
+
+13       La pente critique                           Les conséquences d’un écart de 1 %
+
+
+03      Les halos et les galaxies
+14       La chute libre du halo                      La courbe sans cercles
+
+15       La charge temporelle                        Les courants de retour
+
+16       Les courbes de rotation                     Plateaux et profils observés
+
+17       Les frontières du halo                      Le déclin et les orbites stables
+
+
+Les numéros de page ouvrent les chapitres. Les codes donnent accès aux calculs dans la version dé-
+pliable. L’intégrale conserve les fiches R et les applications H.
+
+
+
+
+    A Calcul analytique      C Construction conditionnelle       N Essai numérique
+    838 résultats et 26 fiches d’applications sont répertoriés dans cette édition.
+
+Sommaire | Repères        |   Le temps qui pèse                                                 1 /     17
+GKR     /   Vue d’ensemble                                                                           R1–R3 / H1–H2
+
+
+
+
+La courbe de référence
+Le champ gb vient des baryons. Les étoiles en orbite permettent de déduire le champ
+total g. Le supplément g − gb est la grandeur à expliquer.
+
+
+Deux régimes pour une seule courbe                                                                                 p. 3
+Sur la branche locale de référence, posons b = gb /a0 et p = (g − gb )/a0 . Le supplément p est
+positif et inférieur à un.
+                                          [               ]
+                                    b = 2p (1 − p)−1/2 − 1 .
+
+Supplément réduit p                       Champ baryonique b en échelle logarithmique
+    1
+                                                                                             Loi locale U1
+ 0,75                                                                                   À grand champ,
+                                                                                        le supplément tend
+                                                        p ≈ 0,671                       vers la limite p = 1.
+  0,5
+
+                                                                                             Limite profonde
+ 0,25
+                                                                                        À petit champ,
+    0
+                                                                                        p se rapproche de
+                                                                                        la racine carrée de b.
+    0,001         0,01              0,1             1               10            100
+
+
+
+
+En champ faible                                                                                                   p. 13
+                                √
+Pour p petit, b ≃ p2 et g ≃ a0 gb . En orbite circulaire autour d’une masse baryonique Mb , cela
+donne V 4 ≃ GMb a0 . Une pente interne légèrement différente de un suﬀit à changer cette limite.
+
+
+
+En champ fort                                                                                                     p. 16
+Lorsque b augmente, le supplément tend vers a0 . Sa part relative diminue. Deux modèles peuvent
+donner des courbes de rotation proches tout en attribuant des rôles différents à la charge et au
+vide.
+
+
+
+Le cadre retenu                                                                                            p. 5    p. 7
+On impose v = c pour les porteurs et Gcos = G. La courbe suppose une réponse critique et
+un partage égal du champ. La v26 en fait un équilibre de la charge. La chute libre de chaque
+élément exigerait que la force interne disparaisse.
+
+
+
+
+                                        √
+ L’échelle locale a0 coïncide avec cHΛ / 24 seulement si le vide porte l’énergie requise par bloc. HΛ
+ désigne le taux associé à la composante constante du fond.
+
+Sommaire | Repères       |   Le temps qui pèse                                                             2 /      17
+GKR    /   MOND et le spectre           R110–119, 161, 217, 221, 240, 245, 253, 270, 292, 307, 320, 332, 360, 376, 391
+
+
+
+
+La racine carrée et les deux énergies
+Le cube par axe garde une anisotropie en R391.
+
+Le terme qui donne la loi profonde
+A235 A236 A237 A238 A239 A240 A241 A242
+                                                      √
+Le champ interne réduit y produit la réponse D(y) = y( 1 + 9y 2 − 3y). Avec le partage égal de
+R73, gb = 2B0 [y − D(y)] et g = gb + B0 D(y). Comme y − D(y) ∼ 3y 2 , on obtient
+                                      g 2 ∼ a0 g b ,     a0 = B0 /6.
+Le 3 vient de la densité des écarts d’énergie près de zéro.
+
+La forme de la courbe et le rôle des baryons
+A337 C338 A243 A244 A245 A246 A247 A248 A249 C250
+Pour q = g − gb , la force interne vaut U1′ (q) = q + V ′ (q). Dans la limite locale froide en sphère,
+l’accélération vers l’extérieur vaut −gb + V ′ (q). Son annulation donne la courbe de la page 2. Des
+axes inégaux peuvent préserver les deux limites et le 72 en modifiant la première correction.
+
+La courbure du niveau neutre
+A251 A735 C736 A797 C798
+Notons u = vπ /c, où vπ est la vitesse au bord de la bande. Pour a0 = 1,132 10−10 m/s2 , la
+normalisation canonique donne
+                                              ( 2 3 3 )1/4
+                               −5/4            a0 h̄ c
+                       2
+                   mr c = E0 u      ,    E0 =              ≃ 0,55650 meV.
+                                                96G
+L’énergie du niveau au centre est nulle.
+
+Le seuil du porteur chargé
+C252 A767 C768
+Pour un saut τc , isoler
+                       √ toute la bande exige Ec > 12τc . Avec v = c, le produit 2Ec τc ℓ2 = h̄2 c2
+impose Ec = mχ c2 > 24 E0 u−1/4 . Pour 0 < u ≤ 1, le plus petit seuil vaut environ 2,72629 meV.
+
+L’échelle cosmologique
+A253 A254
+Pour obtenir le 72 cosmologique, le vide doit porter 27/2 fois le module de la densité des niveaux
+remplis avant compensation.
+
+Un premier signal longitudinal
+A449 C450
+Pour des phases pleines ou vides disposées symétriquement, un champ central à centre fixe ne crée
+aucune lecture radiale. Quatre gradients imposés selon trois axes peuvent en revanche donner un
+signal longitudinal à l’ordre quatre. La formation spontanée reste ouverte.
+
+La protection du fond
+A457 C458 A495 C496 A505 A506 A521 A522 A555 C556 A599 N600 A629 A630 A655 C656 A679 A680
+Le gain de R320 reste borné. À énergie et densité égales, la dispersion de R335 peut changer à
+coût des rotations inchangé. Sans germe, le domaine reste fermé. Le gain latent seul fragilise
+aussi le fond.
+
+ La bande et le porteur ont deux masses distinctes. Fixer v = c pour le porteur ne fixe pas vπ .
+
+Sommaire | Repères     |   Le temps qui pèse                                                             3 /      17
+GKR    /   Les masses de comparaison                R130–139, 160, 218, 241, 275, 282, 299, 309, 325, 382, 401
+
+
+
+
+Deux champs en inverse de la distance
+Avec U = Jc /3, deux signes opposés économisent τ 2 /(12U ) par lien à faible saut.
+
+Ce que révèle une paire de cellules
+A275 A276 A277 A278 A279 A280 A817 A818
+Les corrélations peuvent varier sans effet sur une cellule isolée. Les occupations doubles ren-
+seignent sur la réponse. Le gain exige une référence.
+
+Ce que mesurent trois liaisons
+A281 A282 A283 A284 A285 A286 A335 A336
+À demi-remplissage, la symétrie rend l’énergie paire sous inversion du champ interne. Les change-
+ments de direction et d’intensité donnent deux réponses distinctes. Pour les échanges pondérés
+de R133, wij = η(Ni + Nj )/2. Trois mesures donnent ηNi = wij + wik − wjk . Les rapports de
+rythmes sont accessibles si η est commun. Dans l’état symétrique, ce signal scalaire ne produit
+aucune polarisation orientée.
+
+Deux dépendances en masse
+A287 A779 A780
+
+                                                                                 √ Rgr ≃
+En prenant d’abord la réponse à une source infinitésimale, le noyau dominant donne
+CGM /ℓ avec C = 0,81974528. La loi profonde locale pour une sphère donne Rg ≃ GM a0 .
+Avec la calibration de R118,
+                              √
+                        gr      M             a0 ℓ2            6h̄vπ
+                           ≃C      ,   M∗ =         ,   M∗2 =        .
+                         g      M∗             G                 G
+
+Où les amplitudes se rejoignent
+C288
+
+                                                                  √
+                             M∗                                       6h̄vπ
+                        M× = 2 ≃ 1,48813 M∗ ,             M∗ =              .
+                             C                                         G
+À vπ = c, M∗ ≃ 5,33 10 kg et M× ≃ 7,93 10−8 kg.
+                      −8
+
+
+
+La chute libre du bloc
+A289 A290 A291 A292 A293 C294
+Le premier effet interne dans le repère du centre en chute libre est une marée. La charge mobile
+ajoute une réponse collective à grande longueur.
+
+Une seule charge mobile
+A451 A452 A497 A498 A565 C566 A579 C580 A613 A614 A633 A634 A665 A666
+Le potentiel local de la V26 demande un contraste uniforme dans R309. Dans R57, toute charge
+exacte conservée pour chaque profil de rythme se réduit au nombre et aux flux dans les secteurs
+non saturés étudiés.
+
+
+ La masse M× compare deux limites. Elle ne situe pas une transition physique.
+
+Sommaire | Repères    |   Le temps qui pèse                                                       4 /     17
+GKR   /   Le vide et le coefficient 288 R150–157, 165, 200, 212, 232, 234, 260, 268, 294, 308, 310, 330, 339, 353, 366, 375, 392
+
+
+
+La condition exacte pour obtenir 288
+La raideur 4πG de la masse reste à établir en R392.
+
+Une énergie par bloc
+A315 C316 A693 C694
+Au bord de bande, η = πEs /216 avec Es l’unité d’énergie des trois directions du bloc. De
+3c2 HΛ2 = 8πGεΛ , il vient
+                                         c2 HΛ2 ℓ3   2εΛ ℓ3
+                                    Ξ=             =        .
+                                         288Gη        Es
+La v26 et R73 demandent Ξ = 1, soit Es /2 par bloc. R339 donne K3 /K22 = 2/arot . La calibration
+de K2 reste ouverte.
+
+Deux solutions pour les mêmes échanges
+A317 A318 A319 A320 A321 C322
+Si εΛ = q 2 /2, doubler le flux q quadruple Ξ à pas et spectre fixés. La bande compensée donne
+zéro à froid et au plus 4/27 de la cible à l’état stationnaire.
+
+Conserver la valeur initiale
+A323 A324 A325 A326 A721 C722
+Sur graphe comobile fixe à flux non nul, garder Ξ = 1 exige η ∝ ℓ3 . Une erreur initiale subsiste.
+
+Un test indépendant de la loi galactique
+A327 A328 A329 C330 N747 C748 A765 A766
+                                                                    √
+À demi-remplissage sur L ≥ 4 positions, la variance donne η = (4L − 1)VL /L. Sous la loi
+locale, deux vitesses extérieures en sphère séparent masse et accélération.
+
+Ce que change l’horloge
+A345 C346 A439 A440 A799 C800
+Avec α = 0, les seuils historiques disparaissent. L’énergie volumique de R165 suit a−3 à facteurs
+bornés près. Pour le halo A, rendre l’ouverture favorable exige D > 107 en R212. Un germe
+homogène au repos de 10−5 peut alors atteindre la demi-ouverture avant ∆ ln a = 0,01448 sous
+les hypothèses indiquées. Un zéro exact persiste.
+
+Le coût d’un fond excité
+A415 A416 A535 N536
+Un déficit uniforme positif jusqu’à l’infini coûte une énergie infinie face au vide froid. À 500 kpc,
+les trois profils admettent des coûts de 1/7 000 à 1/250 de la densité du vide à occupations libres.
+La courbe ne fixe aucun transfert.
+
+Le rythme du condensat
+A479 C480 A483 A484 A551 N552 A603 C604 A631 C632 A635 A636 A675 A676
+R310 limite la préparation d’un contraste uniforme. Le bloc historique impose aussi un décalage
+minimal entre phase et horloge. Au passage à pression nulle, ce décalage doit dépasser (1 −
+f )/(f + γ).
+
+
+ À HΛ = 57,08 km/s/Mpc, il faudrait η/ℓ3 ≃ 1,600 10−11 J/m3 . La sélection du flux reste ouverte.
+
+Sommaire | Repères         |   Le temps qui pèse                                                                   5 /      17
+GKR   /   Le champ à masse finie       R140–149, 164, 186–187, 190, 204–205, 220, 224, 237, 247, 261, 272, 290, 303, 315, 328, 347, 378, 389, 406
+
+
+
+
+Le champ d’une masse finie
+Sans plafond de flux, le coût relaxé à amplitude fixée tend vers zéro aux grandes
+longueurs d’onde.
+
+Ce que le rythme seul ne peut assurer
+A295 A296 A297 A298 A299 A300 A301 A302 A303 A304 A305 C306 A709 A710 A827 A828
+Un désalignement alterné d’un degré donne une pente de 0,000305 et rétablit une réponse linéaire
+en champ très faible. Pour r = 8Gη/(3ℓc4 ) < 1, le coût garde un terme quadratique. Dès r = 1,
+la stabilité stricte manque.
+
+La précision requise
+A307 C308 A309 A310 A311 C312 A313 A314
+                                                  √
+Pour la sphère de R146 de rayon 5rM , rM =          GM /a0 , l’erreur quadratique relative après
+extraction de la racine reste sous 0,965 % de 50rM à 100rM . En R147–R149, 99 % du supplément
+profond exige χ ≥ 0,9999327 au point testé. Des blocs froids ajoutés exigent des corrélations
+lointaines.
+
+Le poids de la charge
+A343 C344 N793 N794
+Le même f pèse force et densité. Le flux contient (1 − f 2 )g. À fréquence stationnaire fixée, f = 1
+ne peut durer sur un intervalle où g > 0.
+
+La fin du plateau
+A387 A388 A389 A390 A395 N396 N771 C772
+Hors masse compacte M , à déficit fixe 0 < δ < 1, Mapp (∞) = M (1 − δ)/(2δ) et Vc finit en r−1/2 .
+Pour 6 1010 M⊙ , garder 95 % du plateau à 300 kpc exige δ ≲ 0,01004 sans porteurs extérieurs.
+
+Le nuage initial de Plummer
+A423 A424 A425 N426
+Après tri à actions conservées, ρc ∼ 3Mc (f∞ d)2 /(4πr5 ). À masses fixées, les vitesses décroissent
+avec la taille de départ d. Pour d = 247 kpc, on a au moins 221,97 km/s à 300 kpc contre 173,27
+visés.
+
+Un plateau avec des occupations différentes
+N455 A456
+Avec le halo imposé, une impulsion ajustée donne un pic de 1,979 % d’écart à la v26. Des marées
+linéaires sur une boule froide uniforme ne reproduisent pas tous ses moments orbitaux.
+
+Les deux sens de rotation
+A463 N464 A489 N490 A509 C510 A537 A538 A559 N560 A595 A596 A621 N622 A645 N646 A671 A672
+La courbure des paquets de R315 dépasse 0,606. Dans le test distinct de la V26, à rythme
+d’horloge imposé, les fréquences diffèrent mais les énergies totales coïncident. À charge d’horloge
+commune, le sens positif coûte davantage.
+
+
+ Deux intégrations en R205 indiquent qu’aucune taille du nuage de Plummer ne tient les deux
+ seuils à 2 %.
+
+Sommaire | Repères     |   Le temps qui pèse                                                                                    6 /         17
+GKR   /   La constante commune          R80–89, 158–159, 173, 176, 195, 211, 230, 239, 244, 255, 265, 279, 302, 314, 329, 344, 348, 357, 368, 379, 407
+
+
+
+
+L’horloge et la constante de gravitation
+Fixer v = c et Gcos = G laisse libre l’échelle de la raideur.
+
+L’ancienne horloge est hors du cadre
+C175 A176 A703 C704 A729 A730 A751 C752 A773 A774 A829 C830
+Pour vT = c et 0 < α < 1/2, le coeﬀicient L = α/(1 − 2α) donne
+                                    Gcos    1 − α/2
+                                         =          = 1 − 2α < 1.
+                                     G     1 + 3L/2
+Le réglage historique α = 3 10−6 donne 0,999994. L’égalité stricte impose α = L = 0 dans cette
+famille. Le seuil de compensation par le rythme seul est instable en R344.
+
+Le khronon et le travail du champ
+A331 A332 A333 C334 A367 C368 A437 A438 A503 C504 A525 A526 A711 A712
+Le condensat donne sa cinétique au khronon. Comobile, il est géodésique avant croisement dans la
+limite de poussière. Ensuite le courant moyen peut tourner. Si les deux sources chutent librement,
+l’appoint exact fournit un travail non nul sur un cycle à masses fixes.
+
+La chute commune
+A177 A178 A179 C180 A187 C188 A361 C362
+Sans gravité propre ni fuite, le centre d’énergie suit les baryons en champ uniforme. Dans R79, si
+le courant d’énergie vaut c2 fois l’impulsion, la charge stationnaire accompagne le corps au repos.
+
+Les paires et la paroi
+C181 A182 A183 A184 A185 N186 N193 C194
+Une émission neutre permet la formation d’une paire. La stabilité de la paroi dépend du coût de
+l’ouverture.
+
+L’équilibre interne du halo
+A189 N190 A191 N192 A493 C494
+La pression quadratique laisse un défaut statique supérieur à 50 % sur les 149 profils. Des cercles
+complètent le stock. Deux sources distinctes donnant le même champ ne peuvent toutes deux
+minimiser l’énergie si leurs états neutres sont librement échangeables.
+
+Un rayon cosmologique
+A405 C406
+                                                                                      √
+Sur un plateau, le terme sortant HΛ2 r appliqué aux orbites annule leur rappel à Vf /( 2HΛ ). Si
+la polarisation lit aussi ce terme, la cible peut exiger une densité négative.
+
+La pénalité d’expansion
+A475 C476 A545 A546 A573 C574 C619 N620 A643 A644 A673 A674
+Les liaisons donnent 29,16 % de la pente dans R302. Avec Gcos = G, le coeﬀicient de la pénalité
+d’expansion de la V26 disparaît. Ses trois seuils de densité ne se transfèrent pas à la nouvelle
+théorie.
+
+
+ Le rayon de stabilité d’une orbite ne détermine pas la taille du halo.
+
+Sommaire | Repères      |   Le temps qui pèse                                                                                       7 /          17
+GKR    /   Le flux et les symétries     R90–99, 163, 199, 213, 226, 262, 276, 289, 295, 311, 323, 363, 374, 381, 395, 402
+
+
+
+
+Ce que le flux peut protéger
+Le damier minimise l’énergie du modèle à saut unitaire. Chaque signe est conservé.
+
+Le cas d’une horloge dynamique
+A195 C196
+En R90, Gcos = G impose L = −α/3. Pour α ̸= 0, le mode vérifie
+                                     vT2    LGcos      1
+                                        2
+                                          =        =− .
+                                      c      αG        3
+Le mode est instable. À α = L = 0, le quotient est indéterminé. Voir R158.
+
+Les symétries locales
+A197 A198 A199 C200 A201 A202 A741 A742 A763 A764 A805 A806 A819 A820
+Les échanges du triplet donnent trois directions à 120◦ . À huit états libres, les cycles fixent les
+invariants locaux. Sur le graphe comobile, le vide libre donne 1/3 ≤ P /ε ≤ 2/3, loin de −1.
+
+Une mesure intégrée de la loi
+A203 A204 A205 A206 A207 C208 A777 A778
+Avec b = gb /asat et p = (g − gb )/asat , la loi de référence à partage égal vérifie
+                        ∫ ∞                      ∫ 1
+                                                        [               ]
+                    1+      (1 − p) db = 1 +         2p (1 − p)−1/2 − 1 dp = 8/3.
+                            0                      0
+Cette aire mesure l’énergie des niveaux remplis avant compensation.
+
+Le temps de réponse
+A209 A210 A211 A212 A213 C214
+                                       ∑                           √
+La perte de susceptibilité varie comme j |Qj | en statique et comme |ω| à impulsion nulle. Un
+coût local à deux dérivées ne reproduit pas ces deux limites.
+
+Un débit ne remplace pas la force
+A341 C342
+Sur l’anneau de R163 sans fond, un courant géodésique régulier sans tourbillon à vitesse
+                                                                                       √ unique
+et débit moyen fixe échoue. À débit variable, il dure moins de 15/4 périodes locales si 2/3 rM
+est inclus hors baryons.
+
+Le rythme peut-il exciter la bande ?
+A413 C414 A441 A442 A539 C540
+À champ interne nul, le rythme lissé crée un déficit inférieur à 3 10−28 en dix milliards d’années.
+Un saut interne peut atteindre 1/19. Pour une bande uniforme, le gain forcé vaut au moins 1/2
+en module. Une annulation isolée touche les deux sources.
+
+Les signes des carrés
+A467 N468 A567 N568 C593 A594 A605 N606 A637 C638 A661 A662
+Un foyer commun ne fixe aucune traversée centrale. Les flux fixés de R57 gardent les lignes
+sans contraste. Les anciens échanges peuvent inverser les signes des carrés, même sans courant
+incident.
+
+ La conservation d’un flux ne fixe pas sa valeur initiale.
+
+Sommaire | Repères      |   Le temps qui pèse                                                               8 /      17
+GKR    /   Les niveaux du rotor         R4–16, 188–189, 198, 214, 225, 238, 281, 306, 317, 326, 349, 365, 370, 386, 397, 405
+
+
+
+
+Deux mesures de la réponse du rotor
+Les circuits de quatre sauts distinguent deux limites en R405.
+
+Un saut et un tour lent
+A1 A2 A3 A4 A5 A6 A787 A788 A809 A810 A825 N826
+Pour un écart ∆ > 0, un saut de zéro à y depuis le doublet inférieur donne P . Un tour lent de
+même amplitude donne la phase géométrique γ.
+                                     (                )
+                                   1           ∆            γ
+                              P =      1− √             =     .
+                                   2           2
+                                             ∆ +y   2      2π
+
+Comment apparaît la racine carrée
+A7 A8 A9 A10
+Le coût commence en y 4 /(8∆2 ). Le coeﬀicient moyen diverge pour des écarts uniformes sur
+                                                                                           √
+[0, 1/3]. Intégrer le coût exact donne F (y) ∼ y 3 et F ′ (y) ∼ 3y 2 . Le raccord donne g ∼ a0 gb .
+
+La première correction et la mémoire
+A11 A12 A13 C14 C15 A16 A17 A18 C19 A20 N21
+Pour un mélange de spectres uniformes de R9, la correction vaut au moins 5gb /8. L’égalité exige
+une coupure commune. Après un saut, le déficit décroît par déphasage en t−1/2 .
+
+Les traces d’une inversion lente
+A22 A23 A24 A25 A26 C27 A28 A29 N30
+Au taux réduit s, la fraction excitée varie en s1/3 et la perte de saturation en s2/3 . Elles encadrent
+l’énergie résiduelle. À pleine activation, l’excès absolu de charge dans un volume de surface S est
+borné par a∗ S/(4πG).
+
+Deux formes de halo
+A391 A392 C393 N394 A745 C746 A755 A756
+                                                 √
+À petit déficit δ, poser x = 2δr/rM et w = Vc2 / GM a0 . Hors matière, une occupation figée
+donne w = (1 + x2 )−1/2 . À x = 1, une autre à énergie au repos égale donne 0,664 contre 0,707.
+Le cas thermique donne 0,815.
+
+Quand les occupations sont uniformes
+A411 A412 A443 N444 A491 A492
+La passivité aux deux intensités de R198 impose un contraste constant A. À demi-remplissage
+les poids sont (1 ± A)/2. Pour A = 18/19, f∞ = 0,1. Sur une ligne, le seuil passif de 73,97 %
+mesure la réponse conservée, sans mesurer un écart du fond diffus. La pénalité de R238 protège
+le contraste préparé.
+
+Le spectre du rythme
+A465 C466 A577 N578 A627 A628 A649 C650 A667 A668 A713 C714
+Le dipôle de liaison de R317 peut disparaître avec un champ mesurable. Dans R326, les transitions
+libres n’ont aucun pôle à la vitesse de la lumière aux grandes longueurs d’onde. La mer garde un
+écart avec le retour de Poisson testé.
+
+ La passivité interdit de gagner de l’énergie en permutant les occupations. Sa réalisation reste
+ ouverte.
+
+Sommaire | Repères      |   Le temps qui pèse                                                                 9 /       17
+GKR   /   La cellule à six rotors       R17–29, 166, 174, 197, 209, 223, 251, 257, 266, 280, 293, 301, 313, 321, 342, 354, 373, 380, 393, 403
+
+
+
+
+Comment la cellule conserve sa charge
+Le trio B voit le carré de la charge. Le signe interne donne un signal partiel en R403.
+
+Trois valeurs possibles de la charge
+A31 A32 C33 A34 A35 C36 A37 A38 C39 A801 A802 A821 A822
+                                                                      √
+Le cycle C de trois sites vérifie C 3 = I. La charge Q = (C − C † )/(i 3) vaut 0 ou ±1. Une paire
+opposée augmente le coût en Q2 . Un singulet des spins 4 et 5 élimine ici les neutres. Le moment
+1/27 survit, la réponse linéaire s’annule.
+
+Ce que tranche le double commutateur
+A347 A348 A363 A364
+À géométrie fixée, Ẍc = −[Hc , [Hc , Xc ]]/h̄2 en R71. Le changement de polarisation neutre seul
+est sans effet. Le courant vaut itij Pij (Qi − Qj )/h̄. À densités et énergies locales égales, deux
+états sans courant peuvent partir en sens opposés.
+
+Ce qu’exige la chute commune
+C40 A41 C42 A43 C44 C45 A46 C47 A48 A49 A50 A51
+À horloge commune et dispersion relativiste de vitesse c, la liaison Eb diminue les deux masses
+de Eb /c2 . Ici la loi profonde exige deux sources de même poids sur le même triplet.
+
+Douze rotations pour deux moments
+A52 A53 A54 A55 C56 A57 A58 C59 A60
+Deux orientations indépendantes et isotropes donnent un écart uniforme sur [0, 1/3]. À poids
+positifs, il faut douze rotations du cube pour les deux premiers moments. Une racine cubique
+reste possible à taille impaire finie.
+
+Du flux à l’échelle cosmologique
+C61 A62 A63 A64 C65 C66 A67 A68 C69
+                            √                                     √
+Si q fournit tout le vide et 2πG q = 6a∗ , Friedmann donne a∗ = c2 Λ/72. Le condensat libre
+retrouve en moyenne la fréquence mc2 /h̄.
+
+Une mémoire invisible localement
+A409 A410 A775 A776
+Sous champ classique, la bande neutre quadratique conserve le spectre de sa matrice d’occupation.
+Deux états indiscernables à portée finie peuvent donner des densités apparentes en r−5 ou r−7 .
+
+La compression conserve le spin de couleur
+A433 A434 A517 C518 A529 C530 A761 A762
+R209 interdit de créer un singulet. En R251, des états de l’octet écartés par R71 contribuent à
+l’ordre deux. À flux diagonal, le contraste peut varier sans orientation.
+
+Un octet fermé
+A461 A462 A547 A548 A575 A576 A601 A602 A617 A618 A641 A642 A657 A658 A699 A700 C723 A724
+R313 dépend des échanges. Le lien de R57 annule les six singulets hors de l’octet, même en
+transition virtuelle.
+
+
+ À mer pleine, la réponse de masse de R342 commence en k 4 .
+
+Sommaire | Repères      |   Le temps qui pèse                                                                              10 /         17
+GKR   /   La formation des paires      R55–70, 172, 210, 250, 256, 267, 287, 298, 319, 322, 341, 355, 364, 372, 383, 394, 400
+
+
+
+
+Du transport de charge aux paires
+À signes identiques, déplacer un porteur coûte Jc /3.
+
+Ce que dit le plateau
+A125 C126 A151 C152 A127 A128 A153 C154
+À transmission parfaite, la projection 1/3 et la moyenne 1/2 donnent a∗ = B/6. Avec deux voies
+équivalentes, 2(B/a∗ )2 = 72. Les écarts figés reproduisent les moments 1/6 et 1/27 mais donnent
+une racine cubique à faible champ.
+
+Une charge traverse deux liens
+C129 A130 A131 A132 A133 C134 A135 C136 A725 A726
+Parmi les quatorze singulets, on retient quatre états neutres et quatre chargés. Deux échanges
+conservent la charge totale.
+                              (+, 0, 0) −→ (+, −, +) −→ (0, 0, +).
+Un défaut de flux peut simuler une liaison. Comparer les états à flux et impulsion totale identiques.
+
+Un test sur quatre cellules
+A359 C360 A527 N528 A743 A744 A759 A760
+Sur un carré, les chemins donnent des réponses 0, +1/4, −1/4 à mêmes états locaux. Dans les
+octets de R57, les flux fixent la parité des fermions. Le blocage de certaines transitions par la
+charge ne fixe pas la réponse totale.
+
+Pourquoi la paire ne suffit pas
+A137 A138 A139 A140 A141 A142 C143 A144 A781 A782 A803 A804 A815 C816
+À flux π, au deuxième ordre, l’attraction U < 0 lie deux charges de coût individuel M lorsque
+−U /M > 3,332678 . . . dans le canal étudié. Des régions pleines et vides abaissent encore l’énergie
+et excluent la condensation de ces paires.
+
+Une rigidité à pression nulle
+C145 A146 A147 C148 C149 C150 A155 C156 A697 C698
+Avec un saut de paires entre blocs, l’état symétrique peut résister à une torsion de phase. Son
+énergie linéaire en nombre de paires donne une pression nulle. La raideur de masse de R341 varie
+en k 4 sans répulsion. Elle tend aussi vers zéro dans le test répulsif à demi-remplissage.
+
+Les paires accessibles
+A435 A436 A515 N516 A549 C550 A589 N590 A611 N612 A653 A654 A659 A660
+Le pic lissé du pli dépasse de 19,91 % sa valeur au contact. La masse naissante reste insuﬀisante.
+Sur deux cellules, les permutations internes créent au plus onze paires indépendantes sur les seize
+de R57.
+
+
+
+ La permutation donne la même dispersion aux simples et aux paires. Chaque population est
+ conservée.
+
+Sommaire | Repères     |   Le temps qui pèse                                                                 11 /        17
+GKR   /   Les huit cellules             R71–79, 169, 175, 180, 185, 216, 228, 233, 242, 258, 269, 283, 304, 312, 324, 338, 350, 359, 369, 384, 396, 408
+
+
+
+
+Comment les rotors répondent au champ
+Les modes de basse énergie doivent porter la réponse de masse.
+
+Du bloc à la loi de champ
+C157 C158 A159 A160 A161 A162 A163 A164 A691 A692 A831 C832
+Par bloc, deux cellules portent la charge et six mesurent la polarisation. À froid, si les échanges
+compensent la densité des niveaux, le coût réduit au champ interne y vaut
+                              F (y) = y 2 /2 + 1/27 + y 3 − (y 2 + 1/9)3/2 .
+Le partage égal en champ uniforme non nul donne a∗ = B0 /6 et 2(B0 /a∗ )2 = 72. Multiplier le
+poids des échanges par 1 + ϵ donne F ′′ (0) = −ϵ.
+
+Les paires résistent à la compression
+A165 A166 A167 A168
+Deux simples coûtent au moins E de plus qu’une paire. Sous répulsion 2τ ≤ w ≤ 3τ , à froid
+et demi-remplissage, au moins 1 % des paires occupent le mode uniforme en grand volume. La
+pression est positive.
+
+La chute du corps entier
+A169 A170 A171 C172 A173 C174
+À E > 12τ , en boîte ouverte sur support fixe, au moins une des accélérations initiales des centres
+de charge et d’énergie diffère de celle des baryons d’au moins 10,032 % en moyenne sur les axes.
+
+La réponse des porteurs sur le réseau
+A353 C354 A733 A734 A753 A754 A783 A784 A807 A808
+Dans une boîte ouverte de M = L3 blocs, à w = 0, l’état symétrique de p porteurs donne au
+départ ⟨Ẍc ⟩/g = (1 − 1/L)(M − p)/(M − 1). Le rapport tend vers 1/2 à demi-remplissage.
+
+La mémoire des occupations
+A365 A366 A376 A447 A448
+Deux mélanges de même énergie moyenne peuvent garder des profils moyens différents sur le cube
+fini. Les échanges limitent la vitesse de transport. Un silence linéaire exact sur des intervalles
+ouverts d’ondes et de délais annule la partie paire du contraste stationnaire. Une occupation
+scalaire par phase peut encore varier d’une phase à l’autre.
+
+La bande et la gravité
+A385 A386 A481 A482 A715 C716
+                          ∫1           √
+Avec a = 3y, poser L = 1 − 0 A(t)t dt/ t2 + a2 . Le partage égal donne GM (< r)/(a0 r2 ) = 4aL
+et g/a0 = 2a(1 + L). Le déficit δ = L(0) fixe la raideur du champ faible f = 2δ/(1 + δ).
+
+Le rôle des deux couleurs
+A471 N472 A499 C500 A531 A532 A553 A554 A581 A582 A623 C624 A639 A640 A663 A664
+Un changement de corrélations peut échapper aux sources moyennes. Dans le triplet ancien, le
+saut pur admet un mouvement relatif de coût au plus quadratique que le rythme commun ne
+prépare pas.
+
+
+ Le lecteur de R338 donne K2 = 2B02 ℓ3 /Es à froid.
+
+Sommaire | Repères      |   Le temps qui pèse                                                                                      12 /           17
+GKR   /   La pente critique             R120–129, 170, 192, 215, 227, 249, 259, 277, 285, 305, 316, 327, 343, 351, 361, 367, 387, 404
+
+
+
+
+Pourquoi la pente critique compte
+À faible saut, la raideur vaut environ (32/4375) dJc3 /(m2 τ 2 ).
+
+Ce que le bord ne mesure pas
+A255 A256 A257 A258 A259 A260 A261 A262 A701 A702
+À huit états, une charge peut franchir un bord sans signal. Deux charges opposées gardent une
+énergie positive. Les ondes longues distinguent masse du condensat et divergence de polarisation.
+Intégrer le courant conserve l’erreur initiale. La sonde signée de R343 exigerait un pas inférieur
+à 0,679 longueur de Planck pour atteindre 4πG.
+
+La forme de la bande
+A263 C264 A265 A266 A267 A268 A717 C718
+Dans une boîte finie à état fondamental simple, une énergie paire et analytique peut commencer
+à l’ordre quatre et donner une racine cubique de la source. Sur la ligne froide de portée deux,
+une symétrie qui avance les modes d’un pas en deux opérations impose, sous les conditions de
+stabilité, un zéro quadratique au centre et un zéro linéaire au bord.
+
+Le seuil de la loi profonde
+A269 A270 A271 A272 C273 A274 A737 A738 A749 A750
+Avec la référence d’énergie et le raccord à parts égales, la pente χ donne Ksat = 72/χ ≥ 72. À
+χ = 1, g 2 ∼ a0 gb relie champs total et baryonique. À χ = 0,99, le même spectre au repos autorise
+g/gb → 50,5. Les deux moments locaux 1/6 et 1/27 ne fixent pas cette pente.
+
+Le courant à demi-remplissage
+A355 A356 A789 A790 A823 A824
+Sur un tore cubique fixe avec 0 ≤ w ≤ 3τ et E > 12τ , la réponse initiale du courant vaut entre
+281/800 et 61/64 de la réponse géodésique pour toute petite onde longitudinale non uniforme
+issue du fondamental de paires.
+
+L’hypothèse d’une perte constante
+A399 A400 C445 A446
+                                                   √                   √
+Avec le déficit f de R177 et t = f r/rM fixé, Vc2 / GM a0 tend vers 2/( 4 + t2 + t) quand f → 0,
+même avec cohésion. Une occupation figée ne peut produire exactement une perte constante
+0 < f < 1 sur tout un intervalle de champ. Le contraste signé 3t5 − 2t3 annule la réponse linéaire
+uniforme à tout délai. Une impulsion donne une pente cubique, et une onde spatiale rétablit une
+réponse linéaire.
+
+Le coût de la répartition
+C469 A470 A513 A514 A533 N534 A569 A570 N585 C586 A625 A626 C647 N648 A669 A670
+La dispersion apparaît à l’ordre quatre en temps dans R305. À nombre fixé, la répartition entre
+couleurs dans R71 ne change pas l’énergie minimale. Elle ne donne pas le coût de liaison de la
+V26.
+
+
+                                                               2 3
+ Si le flux qΛ fournit seul le vide, le 72 cosmologique exige qΛ ℓ = 216η/π, avec ℓ le pas du bloc et η
+ la pente au bord.
+
+Sommaire | Repères      |   Le temps qui pèse                                                                       13 /         17
+GKR    /   La chute du halo             R100–109, 162, 171, 177, 191, 196, 203, 219, 222, 235, 248, 254, 271, 284, 296, 334, 337, 356, 358, 371, 390, 409
+
+
+
+
+La chute libre et la réponse du halo
+Le double commutateur borne le déplacement lors de la formation du halo.
+
+Un halo et sa paroi en chute libre
+C215 A216 A217 A218 A219 A220
+Sans flux extérieur, à inertie commune, le centre du halo et de sa paroi suit le champ uniforme.
+À trois états par cellule, un transfert peut échapper au bord.
+
+La chute de chaque élément
+A339 A340 A795 A796 A833 C834
+Dans la v26 positive ouverte sur tranche plate périodique, l’écart d’accélération atteint au moins
+le champ propre en norme quadratique. Une paroi lissée n’annule pas partout la force de la
+couronne ouverte.
+
+Échanger de la masse à champ fixé
+A221 A222 A223 A224 A225 A226 A689 A690 N727 C728
+À champ total fixé, R337 impose un coût en densité 4πG/k 2 pour l’échange charge–baryons. En
+condensat compensé, il décroît en k 2 .
+
+Le courant et MOND
+A357 A358 A369 C370 A731 A732 A757 A758
+En boîte
+      ∫ fixe fermée sans répulsion, l’accélération moyenne s’annule à temps long. En R177,
+L̇ = − (q − f p)J dr. Le signe moyen reste à dériver.
+
+Le bord et la mesure de l’expansion
+A227 A228 A229 A230 C231 A232 A233 C234
+                                                      √
+Sans traction, la sphère froide décroissante exige R < 3κ. Pour un saut en A−2 à masse fixe,
+d ln ω/dt = −2H. À plat avec poussière et rayonnement, trois époques isolent le vide.
+
+La charge par unité de rayon
+A397 A398 A407 C408
+À f∞ = 2δ/(1 + δ) > 0, le plateau froid exige au loin dMc /dr ∼ f∞ Vf2 /G. À masse finie, des
+occupations variables coûtent au moins une énergie logarithmique à densité de cellules fixe.
+
+Le tri et le temps
+A421 C422 C453 A454
+Le tri minimise l’énergie à aires fixées. Un état déjà ordonné peut le suivre si le champ varie
+lentement devant les périodes orbitales. Un état pur commandé peut imiter le contraste 18/19
+en champ uniforme. Depuis la préparation muette de R217, il faut évacuer (18/19)8η/(πℓ3 ) par
+unité de volume pour trois familles de lignes.
+
+Un coût pour la dilatation
+A459 N460 A485 C486 A511 C512 A523 C524 A557 N558 A583 A584 C607 A608 A683 C684
+Deux plaques en chute libre peuvent se traverser puis retrouver une seule vitesse par point. La
+lecture de l’expansion par la mer exige une inertie positive. La retenir seule changerait le coeﬀicient
+cosmologique.
+
+ À occupations et baryons fixés, un excès d’énergie conservé interdit le minimum.
+
+Sommaire | Repères      |   Le temps qui pèse                                                                                        14 /           17
+GKR   /   La charge temporelle         R30–38, 167–168, 178–179, 193, 201–202, 208, 229, 236, 243, 273, 286, 297, 318, 331, 340, 385, 398, 411
+
+
+
+
+Le mouvement de la charge temporelle
+Le coût de redistribution ne suffit pas à dériver 4πG.
+
+Compter la masse une seule fois
+C70 N71 A72 N73 A74 A75 N76 A77 A78 A79
+L’ajout direct donnerait Vf4 = Ga∗ (Mb + Mc ). En sphère locale, un accord à 1 % avec la référence
+amplifiée exige un champ de charge ajouté inférieur à 2,01 % du champ baryonique.
+
+Un porteur polarisé dans un champ donné
+A349 A350 A351 A352 A785 A786 A811 C812 A837 C838
+En R71, simple et paire de même profil ont la même accélération. Un paquet froid large retrouve
+la chute libre en champ uniforme, avec un écart à largeur finie.
+
+La chute du profil entier
+A80 C81 C82 C83 A84 A85 C86 C87
+À phase uniforme et bords libres, Schrödinger–Poisson préserve le mouvement interne en champ
+uniforme. La liaison change l’inertie.
+
+Pourquoi la mémoire des orbites compte
+A371 A372 A373
+À moments spécifiques j adaptés, une oscillation radiale s’efface en moyenne au premier ordre.
+Masse et énergie ne suﬀisent pas à choisir les orbites.
+
+Des profils sans paroi
+C401 A402
+Avec cohésion et f fixe, des halos sur cercles de même masse, énergie, ⟨j 2 ⟩ et courbe intérieure
+permettent ρc ∝ r−3−σ pour 1 < σ < 3.
+
+Les orbites et l’orientation interne
+A88 N89 N90 A91 N92 N93 A695 C696
+Avec flux, le défaut de stationnarité reste sous 0,31 % sur 149 galaxies. En phase fermée, les
+sondes gardent plus de 99,4 % de leur état.
+
+Ce qui détermine le halo trié
+A417 A418 A419 A420 C431 A432 A487 A488
+À chaque j et seuil s, une force centrale sans collisions conserve l’aire de F > s dans le plan rayon
+et vitesse radiale. À contraste uniforme fixé et baryons de Plummer, trier ces aires par énergie
+donne un unique équilibre. Dans R236, changer le cumul des moments à bords fixes donne une
+énergie concave.
+
+Une résonance de la matière
+A473 C474 A501 A502 A561 N562 A587 N588 A609 A610 A651 N652 A677 N678
+Les trois vitesses du pli peuvent rendre la densité instable. Dans un test séparé de la V26, une
+oscillation de 1 % du module au carré suﬀit à amplifier une onde relative malgré des vitesses
+instantanées réelles.
+
+ Dans le bloc de R340, la réponse croisée de la masse et du lecteur est nulle.
+
+Sommaire | Repères     |   Le temps qui pèse                                                                               15 /          17
+GKR    /   Les courbes de rotation             H1–26 / R246, 263, 278, 291, 300, 335–336, 346, 352, 388, 399, 410
+
+
+
+
+Les halos et les courbes de rotation
+Un seul porteur par maille limite la masse disponible en R410.
+
+
+
+Deux modèles, les mêmes accords
+H1 H2 H3 H4 H5 H6 H7 H8 H22 A707 C708 A719 C720 A835 C836
+En champ faible, la branche active donne vf4 = GMb a∗ , où Mb est la masse baryonique. Sur les
+149 profils SPARC retenus, le témoin v26 et la charge lissée en phase fermée obtiennent chacun
+78 accords, contre 63 pour la loi locale U1 sans lissage. En R346, à gb /arot = 10−4 , une raideur
+trop forte de 1 % réduit g de 38 % si la charge suit le lecteur.
+
+
+
+La capture et la chute libre
+H9 H10 H11 H12
+Dans le modèle radial à occupation fixée, la paroi passive accroît l’écart intégré entre les accéléra-
+tions des baryons et des porteurs. Pour un départ uniforme au repos, le front dépasse les coquilles
+entrantes sur 78,03 % de la masse en médiane.
+
+
+
+Le surplus d’énergie
+H13 H14 H15 H16 A791 C792 A813 C814
+Pour les 149 halos froids, le surplus initial par unité de masse dépasse 0,1081 VR2 , où VR est la
+vitesse circulaire au bord. Le stocker en excitations modifierait la réponse en champ faible à la
+réouverture.
+
+
+
+La mémoire des orbites
+H17 H18 H19 H20 H21 C507 N508 A541 C542
+Après doublement lent des baryons, le modèle ponctuel donne le sens de l’écart sur 3 082 des 3 152
+rayons. R246 donne trois plateaux de 156 à 182 km/s. Le cumul de vide qui les corrigerait croît
+entre 300 et 500 kpc et ne rejoint pas un bord à flux nul.
+
+
+
+La rencontre des courants
+H25 H26 H23 H24 A571 N572 N597 A598 C615 A616 A685 A686 A687 N688
+                                                    1/3
+Les seize histoires de R291 donnent Vmin ∝ Mb avant croisement. Une même pression peut
+cacher deux courants opposés. Leur dispersion locale passe de 0,000199 à 0,149197 au contact de
+R336 puis redescend.
+
+
+
+
+ Les vitesses seules ne disent pas comment le halo s’est formé ni où va le surplus d’énergie.
+
+Sommaire | Repères     |   Le temps qui pèse                                                       16 /      17
+GKR   /   Les frontières du halo        R39–54, 179–184, 194, 206–207, 231, 252, 264, 274, 288, 333, 345, 362, 377
+
+
+
+
+Les frontières du halo
+Des domaines opposés effacent aussi le cube de MOND.
+
+Le recul lors d’une capture
+A94 A95 C96 A97 A98 A99 A100 N101
+À bilan de nombre nul, une impulsion peut passer. La dispersion limite le recul.
+
+Les contraintes de la chute commune
+C102 A103 A104 N105 A106 A107 A108 N109
+À pleine ouverture, une chute au moins égale à celle des baryons impose une densité non décrois-
+sante dans le modèle continu. Le test v26 exclut 95 galaxies.
+
+Le dernier anneau est instable
+N110 C111 A112 N113 A114 N115 A116 N117
+UGC 09992 atteint 1,58 par point. À d = 1 pc et κ = 0,1 kpc2 , une fermeture partielle abaisse
+l’énergie dans les 149 cas.
+
+Le cas de l’amas SPT J2215
+A118 N119 C120 A121 A122 A123 A124
+À 20 % de baryons au plus au bord, le contact mince exige 1,562 Mpc au moins contre 1,171 Mpc
+en sphère homogène.
+
+La sphère fermée
+A374 N375 A377 N378 A379 A380 A381 A382
+À 80 kpc, la boule homogène sur cercles dépasse de 55,2 % le plafond de ⟨j 2 ⟩. Sans flux ni choc,
+à cet invariant, l’accord à 5 % dure au plus 0,450 milliard d’années.
+
+Le cas ouvert
+A383 N384 A705 N706 A739 A740 A769 A770
+À masse et ⟨j 2 ⟩ égaux, un flux à 500 km/s portant 7,60 % de la masse intérieure et des cercles
+adaptés reproduisent la cible.
+
+Le retour au-delà de 80 kpc
+A403 C404
+Pour la pente de R184, tout ramener avant 300 kpc exige au moins 6,68 1011 M⊙ supplémentaires.
+Un exemple donne 1,35 milliard d’années.
+
+Les retours de 500 kpc
+N427 A428 A429 N430
+Le halo A de R206 donne 176 et 172 km/s à 300 et 500 kpc. À 300 kpc, 49,2 % du flux entrant
+revient d’au moins 500 kpc. La queue de A est incompatible avec les moments du Plummer initial.
+
+Le pas physique du réseau
+A477 A478 A519 A520 A543 A544 A563 C564 A591 N592 C681 A682
+R278 chiffre le coût du retour à 1 Mpc. Si les liaisons suivent l’expansion, la fraction de sites
+chargés varie avec le produit de la masse et du pas. Cette mesure ne fournit pas une horloge
+autonome.
+
+ Un bord progressif laisse un reste énergétique dans le test de R345.
+
+Sommaire | Repères     |   Le temps qui pèse                                                        17 /      17
+

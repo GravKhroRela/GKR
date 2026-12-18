@@ -1,0 +1,20 @@
+file ll_B.npz: 147 galaxies; grid eps [-0.2,0.3] step 0.01; a0 [0.714,1.794]e-10; sigma [0.03,0.08]
+FULL SAMPLE  a0 fixed (1.132e-10): eps_hat = +0.0536, sigma_int = 0.0650, lnL = 2701.92
+FULL SAMPLE  a0 free : eps_hat = +0.0508, a0 = 1.132e-10, sigma_int = 0.0650, lnL = 2701.48
+  naive profile 95% (points independent), a0 fixed: [+0.050, +0.060]   2*dlnL(eps=0) = 194.49
+  naive profile 95% (points independent), a0 free: [+0.040, +0.060]   2*dlnL(eps=0) = 50.25
+  ridge (a0 free): eps -> best a0 [1e-10], 2*dlnL
+     eps=-0.150: a0=0.714  2dlnL= 478.53   (a0 fixed: 2dlnL=2308.60)
+     eps=-0.100: a0=0.714  2dlnL= 291.38   (a0 fixed: 2dlnL=1365.88)
+     eps=-0.050: a0=0.820  2dlnL= 159.57   (a0 fixed: 2dlnL= 671.12)
+     eps=+0.000: a0=0.942  2dlnL=  50.25   (a0 fixed: 2dlnL= 194.49)
+     eps=+0.050: a0=1.132  2dlnL=   0.01   (a0 fixed: 2dlnL=   0.89)
+     eps=+0.100: a0=1.361  2dlnL=  58.86   (a0 fixed: 2dlnL= 133.77)
+     eps=+0.150: a0=1.636  2dlnL= 281.10   (a0 fixed: 2dlnL= 497.55)
+     eps=+0.200: a0=1.794  2dlnL= 664.78   (a0 fixed: 2dlnL= 966.53)
+     eps=+0.300: a0=1.794  2dlnL=1790.63   (a0 fixed: 2dlnL=2136.71)
+BOOTSTRAP over galaxies: 1000 draws; draws with eps at grid edge: 0
+  a0 fixed: mean +0.0534 sd 0.0195; 68% [+0.0337,+0.0724]; 95% two-sided [+0.0160,+0.0924]; one-sided 95%: eps > +0.0221, eps < +0.0851; frac(eps_hat<0) = 0.001
+  a0 free : mean +0.0521 sd 0.0273; 68% [+0.0253,+0.0800]; 95% two-sided [-0.0029,+0.1030]; one-sided 95%: eps > +0.0072, eps < +0.0958; frac(eps_hat<0) = 0.033
+  a0 free: log10(a0/1.132e-10) mean +0.0003 sd 0.0457;  corr(eps, log a0) = +0.697
+  sigma_int: fixed-a0 0.0642 +- 0.0058;  free 0.0639 +- 0.0058

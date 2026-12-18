@@ -1,0 +1,82 @@
+=== Q1: postulate <=> U1''(0)=1 <=> V''(0)=0 ===
+  U1''(0) one-sided FD h=0.01: 1.020266   (V''(0)=U1''(0)-1 = +2.03e-02)
+  U1''(0) one-sided FD h=0.001: 1.002003   (V''(0)=U1''(0)-1 = +2.00e-03)
+  U1''(0) one-sided FD h=0.0001: 1.000200   (V''(0)=U1''(0)-1 = +2.00e-04)
+  V(p)/(p^3/3): [1.000563 1.005663 1.060296]  -> 1 (V = p^3/(3a0)+..., tangent to 0 at 2nd order)
+  U_pol''(0)/(4piG) = 1.00020 (FD, O(h)) -> U_pol''(0)=4piG(1+eps) <=> U1''(0)=1+eps <=> V''(0)=eps
+
+=== Q1: rotor function, exchange weight chi = 1+eps_p ===
+  chi=1.0: F''(0) analytic +0.0000, FD -0.000000
+  chi=0.99: F''(0) analytic +0.0100, FD +0.010000
+  chi=1.01: F''(0) analytic -0.0100, FD -0.010000
+  effective eps of rotor rep: lim g_b/q (y->0) vs 2(1-chi)/chi:
+    chi=0.999: g_b/q = 2.002008e-03   2(1-chi)/chi = 2.002002e-03   g/g_b -> 500.4985
+    chi=0.99: g_b/q = 2.020203e-02   2(1-chi)/chi = 2.020202e-02   g/g_b -> 50.5000
+    chi=0.95: g_b/q = 1.052632e-01   2(1-chi)/chi = 1.052632e-01   g/g_b -> 10.5000
+  pepites p.13 check: chi=0.99 -> g/g_b -> (1+f2)/(2 f2) = 50.5 (pepites: 50.5)
+  chi=1: max |g_rotor - (g_b + x_v26)|/g = 3.482858280164657e-13
+  rotor-deformed (chi) vs minimal deformation (eps=2(1-chi)/chi): g ratio at given g_b
+    chi=0.999 g_b=1e-06: g_rot/g_min = 0.999562   g_min/g_(eps=0) = 0.4146
+    chi=0.999 g_b=0.0001: g_rot/g_min = 0.998660   g_min/g_(eps=0) = 0.9065
+    chi=0.999 g_b=0.01: g_rot/g_min = 0.998614   g_min/g_(eps=0) = 0.9916
+    chi=0.999 g_b=0.1: g_rot/g_min = 0.998773   g_min/g_(eps=0) = 0.9982
+    chi=0.999 g_b=1: g_rot/g_min = 0.999027   g_min/g_(eps=0) = 0.9998
+    chi=0.99 g_b=1e-06: g_rot/g_min = 0.999927   g_min/g_(eps=0) = 0.0503
+    chi=0.99 g_b=0.0001: g_rot/g_min = 0.995694   g_min/g_(eps=0) = 0.4185
+    chi=0.99 g_b=0.01: g_rot/g_min = 0.987476   g_min/g_(eps=0) = 0.9188
+    chi=0.99 g_b=0.1: g_rot/g_min = 0.988149   g_min/g_(eps=0) = 0.9819
+    chi=0.99 g_b=1: g_rot/g_min = 0.990440   g_min/g_(eps=0) = 0.9984
+    chi=0.999: rotor deformation = minimal deformation (eps=0.0020) with a0'=0.99685 a0 to max |dlog g| = 3.60e-05 dex for g_b in [1e-6,1] a0
+    chi=0.99: rotor deformation = minimal deformation (eps=0.0202) with a0'=0.96885 a0 to max |dlog g| = 3.28e-04 dex for g_b in [1e-6,1] a0
+    chi=0.95: rotor deformation = minimal deformation (eps=0.1053) with a0'=0.85209 a0 to max |dlog g| = 1.25e-03 dex for g_b in [1e-6,1] a0
+  Note: for chi>1 (eps_p>0) F''(0)<0 -> eps<0 (spontaneous branch); Ksat=72/chi>=72 implies chi<=1, i.e. eps>=0 only.
+
+=== Q1: genericity of eps p^2/2 (weak field) ===
+  c3=+0.05: g_b=1e-05: q(deformed)/q(v26 with a0'=0.8696) = 1.000310
+  c3=+0.05: g_b=0.001: q(deformed)/q(v26 with a0'=0.8696) = 1.003090
+  c3=-0.05: g_b=1e-05: q(deformed)/q(v26 with a0'=1.1765) = 0.999581
+  c3=-0.05: g_b=0.001: q(deformed)/q(v26 with a0'=1.1765) = 0.995861
+  Non-regular deformations (not covered): c1|p| -> dead zone q=0 for g_b<c1; p^2 ln p (decentred spheres, 1200) -> eps_eff runs with log field.
+
+=== Q2: regimes of the deformed law ===
+  eps=+0.01: g/g_b at small g_b vs 1+1/eps=101.000
+     g_b/(eps^2 a0)=    0.001: g/g_b=  100.900  g/g(eps=0)=0.0319
+     g_b/(eps^2 a0)=      0.1: g/g_b=   92.603  g/g(eps=0)=0.2923
+     g_b/(eps^2 a0)=        1: g/g_b=   62.724  g/g(eps=0)=0.6233
+     g_b/(eps^2 a0)=       10: g/g_b=   27.785  g/g(eps=0)=0.8616
+     g_b/(eps^2 a0)=      100: g/g_b=   10.192  g/g(eps=0)=0.9589
+  eps=+0.05: g/g_b at small g_b vs 1+1/eps=21.000
+     g_b/(eps^2 a0)=    0.001: g/g_b=   20.980  g/g(eps=0)=0.0331
+     g_b/(eps^2 a0)=      0.1: g/g_b=   19.317  g/g(eps=0)=0.3024
+     g_b/(eps^2 a0)=        1: g/g_b=   13.281  g/g(eps=0)=0.6439
+     g_b/(eps^2 a0)=       10: g/g_b=    6.172  g/g(eps=0)=0.8873
+     g_b/(eps^2 a0)=        4: g/g_b=    8.633  g/g(eps=0)=0.8123
+  M_b=6e10 Msun: r_M = 8.60 kpc; plateau ends near r_M/eps:
+   eps=+0.01: r_M/eps=  859.5 kpc; v/v(eps=0) at r=50,100,300,1000 kpc: [0.9893 0.9753 0.9207 0.7617]
+   eps=+0.05: r_M/eps=  171.9 kpc; v/v(eps=0) at r=50,100,300,1000 kpc: [0.9477 0.8838 0.6885 0.418 ]
+   eps=+0.2: r_M/eps=   43.0 kpc; v/v(eps=0) at r=50,100,300,1000 kpc: [0.8149 0.6574 0.4075 0.2263]
+  eps=-0.01: spontaneous |q*|/a0 = 0.009925 (approx |eps|=0.01); V_eps(q*) = -1.648e-07 a0^2 (approx -|eps|^3/6 = -1.667e-07)
+   v/v(eps=0) at 50,100,300,1000 kpc: [1.0108 1.0253 1.086  1.3128];  charge mass M_c(<r)=q r^2/G [Msun]: [3.353473e+11 7.134674e+11 2.454276e+12 1.203501e+13]
+  eps=-0.05: spontaneous |q*|/a0 = 0.048186 (approx |eps|=0.05); V_eps(q*) = -1.971e-05 a0^2 (approx -|eps|^3/6 = -2.083e-05)
+   v/v(eps=0) at 50,100,300,1000 kpc: [1.0547 1.1307 1.4516 2.3968];  charge mass M_c(<r)=q r^2/G [Msun]: [3.704705e+11 8.806412e+11 4.431929e+12 4.025678e+13]
+  Sensitivity, deep regime: q = sqrt(a0 g_b) - eps a0/2 + O(eps^2):  dg/g = -eps/(2 sqrt(y)) (y=g_b/a0, y>>eps^2)
+    y=0.0001 eps=+0.01: dg/g exact -0.3767  first-order -eps/(2 g0) = -0.4969
+    y=0.0001 eps=-0.01: dg/g exact +0.6039  first-order -eps/(2 g0) = +0.4969
+    y=0.0001 eps=+0.001: dg/g exact -0.0479  first-order -eps/(2 g0) = -0.0497
+    y=0.01 eps=+0.01: dg/g exact -0.0411  first-order -eps/(2 g0) = -0.0470
+    y=0.01 eps=-0.01: dg/g exact +0.0428  first-order -eps/(2 g0) = +0.0470
+    y=0.01 eps=+0.001: dg/g exact -0.0042  first-order -eps/(2 g0) = -0.0047
+  -> a point measured to fractional precision f at y bounds |eps| < ~ 2 f sqrt(y)/ (q/g)
+
+=== Q5: pepites numbers ===
+  eps=+0.01: y=0.01: g/g_law = 0.9589
+  eps=+0.01: y=0.0001: g/g_law = 0.6233
+  eps=+0.01: y=1e-06: g/g_law = 0.1000
+  eps=-0.01: y=0.01: g/g_law = 1.0428
+  eps=-0.01: y=0.0001: g/g_law = 1.6039
+  eps=-0.01: y=1e-06: g/g_law = 10.0185
+  R346: 'raideur trop forte de 1 pc' = eps=+0.01 (protocol eps) -> -38 pc at 1e-4: reproduced. In pepites notation: chi = 2/(2+eps) = 0.995025, eps_p = chi-1 = -0.00498
+  chi>=0.9999327 with eps=2(1-chi)/chi: eps_max=1.3461e-04; 99% of supplement holds down to y=4.440e-05 (r = 150.1 r_M for a point mass)
+  chi>=0.9999327 with eps=1-chi: eps_max=6.7300e-05; 99% of supplement holds down to y=1.115e-05 (r = 299.4 r_M for a point mass)
+  99% of deep supplement at y=0.0001: eps <= 2.0252e-04  -> chi >= 0.9998988
+  99% of deep supplement at y=1e-05: eps <= 6.3715e-05  -> chi >= 0.9999681
