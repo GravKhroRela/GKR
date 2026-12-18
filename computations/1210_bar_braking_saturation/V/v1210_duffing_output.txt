@@ -1,0 +1,131 @@
+===== perp: r_res=3.46 q0/a0=0.853 s=1567 w0(lin)=71.00 eps=9235 F_eq=901
+  U(xmax)=9235 (=eps_wall)  U(xmin)=9235  xmax=1.163 xmin=-1.163 kpc
+  backbone omega(E)/omega0 :
+     E/eps=0.001  omega/omega0=1.0009
+     E/eps=0.01  omega/omega0=1.0089
+     E/eps=0.03  omega/omega0=1.0268
+     E/eps=0.1  omega/omega0=1.0891
+     E/eps=0.3  omega/omega0=1.2731
+     E/eps=0.6  omega/omega0=1.5944
+     E/eps=0.9  omega/omega0=2.0331
+     E/eps=0.999  omega/omega0=2.2245
+  small-amplitude kappa = 17.33 (km/s/kpc)/kpc^2 -> STIFFENING
+  Duffing scale A_c=(F/(2 w0 |kappa|))^(1/3)=0.716 kpc, E_c=w0^2 A_c^2/2=1290 = 0.14 eps
+  |Omdot| at which E_LZ(F_eq)=E_c : 253 km/s/kpc/Gyr ; =eps : 35.3
+  --- sweeps, F = 1.0 x F_eq = 901
+     dir=down |Ωdot|=   0.3  E=      2515  E_LZ= 1.087e+06  r=E/E_LZ=0.00231  E/eps=  0.272  Emax/eps=  0.45 wall=no
+     dir=down |Ωdot|=   1.0  E=      2712  E_LZ= 3.262e+05  r=E/E_LZ=0.00831  E/eps=  0.294  Emax/eps= 0.463 wall=no
+     dir=down |Ωdot|=   3.0  E=      3684  E_LZ= 1.087e+05  r=E/E_LZ= 0.0339  E/eps=  0.399  Emax/eps= 0.551 wall=no
+     dir=down |Ωdot|=  10.0  E=      6099  E_LZ= 3.262e+04  r=E/E_LZ=  0.187  E/eps=   0.66  Emax/eps= 0.749 wall=no
+     dir=down |Ωdot|=  30.0  E=      9525  E_LZ= 1.087e+04  r=E/E_LZ=  0.876  E/eps=   1.03  Emax/eps=  1.03 wall=HIT
+     dir=down |Ωdot|= 100.0  E=      3210  E_LZ=      3262  r=E/E_LZ=  0.984  E/eps=  0.348  Emax/eps= 0.526 wall=no
+     dir=down |Ωdot|= 300.0  E=     450.7  E_LZ=      1087  r=E/E_LZ=  0.415  E/eps= 0.0488  Emax/eps=  0.18 wall=no
+     dir=up   |Ωdot|=   0.3  E=      2870  E_LZ= 1.087e+06  r=E/E_LZ=0.00264  E/eps=  0.311  Emax/eps= 0.668 wall=no
+     dir=up   |Ωdot|=   1.0  E=      3307  E_LZ= 3.262e+05  r=E/E_LZ= 0.0101  E/eps=  0.358  Emax/eps= 0.699 wall=no
+     dir=up   |Ωdot|=   3.0  E=      4611  E_LZ= 1.087e+05  r=E/E_LZ= 0.0424  E/eps=  0.499  Emax/eps= 0.761 wall=no
+     dir=up   |Ωdot|=  10.0  E=      4296  E_LZ= 3.262e+04  r=E/E_LZ=  0.132  E/eps=  0.465  Emax/eps= 0.694 wall=no
+     dir=up   |Ωdot|=  30.0  E=      3591  E_LZ= 1.087e+04  r=E/E_LZ=   0.33  E/eps=  0.389  Emax/eps= 0.589 wall=no
+     dir=up   |Ωdot|= 100.0  E=      1722  E_LZ=      3262  r=E/E_LZ=  0.528  E/eps=  0.186  Emax/eps= 0.352 wall=no
+     dir=up   |Ωdot|= 300.0  E=      6427  E_LZ=      1087  r=E/E_LZ=   5.91  E/eps=  0.696  Emax/eps= 0.751 wall=no
+     dir=down: local exponents d ln r/d ln|Ωdot| = 1.06, 1.28, 1.42, 0.72, -0.79
+     dir=up: local exponents d ln r/d ln|Ωdot| = 1.12, 1.30, 0.94, 0.84, 0.39, 2.20
+  --- sweeps, F = 0.3 x F_eq = 270
+     dir=down |Ωdot|=   0.3  E=      1881  E_LZ= 9.786e+04  r=E/E_LZ= 0.0192  E/eps=  0.204  Emax/eps= 0.262 wall=no
+     dir=down |Ωdot|=   1.0  E=      2163  E_LZ= 2.936e+04  r=E/E_LZ= 0.0737  E/eps=  0.234  Emax/eps= 0.283 wall=no
+     dir=down |Ωdot|=   3.0  E=      3374  E_LZ=      9786  r=E/E_LZ=  0.345  E/eps=  0.365  Emax/eps= 0.415 wall=no
+     dir=down |Ωdot|=  10.0  E=      5710  E_LZ=      2936  r=E/E_LZ=   1.95  E/eps=  0.618  Emax/eps= 0.642 wall=no
+     dir=down |Ωdot|=  30.0  E=      1737  E_LZ=     978.6  r=E/E_LZ=   1.78  E/eps=  0.188  Emax/eps= 0.256 wall=no
+     dir=down |Ωdot|= 100.0  E=       394  E_LZ=     293.6  r=E/E_LZ=   1.34  E/eps= 0.0427  Emax/eps=0.0603 wall=no
+     dir=down |Ωdot|= 300.0  E=       369  E_LZ=     97.86  r=E/E_LZ=   3.77  E/eps=   0.04  Emax/eps=0.0495 wall=no
+     dir=up   |Ωdot|=   0.3  E=      2327  E_LZ= 9.786e+04  r=E/E_LZ= 0.0238  E/eps=  0.252  Emax/eps= 0.374 wall=no
+     dir=up   |Ωdot|=   1.0  E=      1930  E_LZ= 2.936e+04  r=E/E_LZ= 0.0657  E/eps=  0.209  Emax/eps= 0.323 wall=no
+     dir=up   |Ωdot|=   3.0  E=      1713  E_LZ=      9786  r=E/E_LZ=  0.175  E/eps=  0.185  Emax/eps= 0.284 wall=no
+     dir=up   |Ωdot|=  10.0  E=      1316  E_LZ=      2936  r=E/E_LZ=  0.448  E/eps=  0.142  Emax/eps= 0.209 wall=no
+     dir=up   |Ωdot|=  30.0  E=     721.3  E_LZ=     978.6  r=E/E_LZ=  0.737  E/eps= 0.0781  Emax/eps= 0.114 wall=no
+     dir=up   |Ωdot|= 100.0  E=     371.2  E_LZ=     293.6  r=E/E_LZ=   1.26  E/eps= 0.0402  Emax/eps=0.0482 wall=no
+     dir=up   |Ωdot|= 300.0  E=     211.5  E_LZ=     97.86  r=E/E_LZ=   2.16  E/eps= 0.0229  Emax/eps=0.0289 wall=no
+     dir=down: local exponents d ln r/d ln|Ωdot| = 1.12, 1.40, 1.44, -0.08, -0.23, 0.94
+     dir=up: local exponents d ln r/d ln|Ωdot| = 0.84, 0.89, 0.78, 0.45, 0.45, 0.49
+  --- sweeps, F = 3.0 x F_eq = 2704
+     dir=down |Ωdot|=   0.3  E=      4802  E_LZ= 9.786e+06  r=E/E_LZ=0.000491  E/eps=   0.52  Emax/eps= 0.901 wall=no
+     dir=down |Ωdot|=   1.0  E=      4603  E_LZ= 2.936e+06  r=E/E_LZ=0.00157  E/eps=  0.498  Emax/eps= 0.846 wall=no
+     dir=down |Ωdot|=   3.0  E=      5640  E_LZ= 9.786e+05  r=E/E_LZ=0.00576  E/eps=  0.611  Emax/eps= 0.933 wall=no
+     dir=down |Ωdot|=  10.0  E=      9286  E_LZ= 2.936e+05  r=E/E_LZ= 0.0316  E/eps=   1.01  Emax/eps=  1.01 wall=HIT
+     dir=down |Ωdot|=  30.0  E=      9635  E_LZ= 9.786e+04  r=E/E_LZ= 0.0985  E/eps=   1.04  Emax/eps=  1.04 wall=HIT
+     dir=down |Ωdot|= 100.0  E= 1.094e+04  E_LZ= 2.936e+04  r=E/E_LZ=  0.373  E/eps=   1.19  Emax/eps=  1.19 wall=HIT
+     dir=down |Ωdot|= 300.0  E= 1.048e+04  E_LZ=      9786  r=E/E_LZ=   1.07  E/eps=   1.13  Emax/eps=  1.13 wall=HIT
+     dir=up   |Ωdot|=   0.3  E=      9488  E_LZ= 9.786e+06  r=E/E_LZ=0.00097  E/eps=   1.03  Emax/eps=  1.03 wall=HIT
+     dir=up   |Ωdot|=   1.0  E= 1.011e+04  E_LZ= 2.936e+06  r=E/E_LZ=0.00344  E/eps=   1.09  Emax/eps=  1.09 wall=HIT
+     dir=up   |Ωdot|=   3.0  E= 1.074e+04  E_LZ= 9.786e+05  r=E/E_LZ=  0.011  E/eps=   1.16  Emax/eps=  1.16 wall=HIT
+     dir=up   |Ωdot|=  10.0  E= 1.014e+04  E_LZ= 2.936e+05  r=E/E_LZ= 0.0346  E/eps=    1.1  Emax/eps=   1.1 wall=HIT
+     dir=up   |Ωdot|=  30.0  E= 1.329e+04  E_LZ= 9.786e+04  r=E/E_LZ=  0.136  E/eps=   1.44  Emax/eps=  1.44 wall=HIT
+     dir=up   |Ωdot|= 100.0  E= 1.195e+04  E_LZ= 2.936e+04  r=E/E_LZ=  0.407  E/eps=   1.29  Emax/eps=  1.29 wall=HIT
+     dir=up   |Ωdot|= 300.0  E=     397.2  E_LZ=      9786  r=E/E_LZ= 0.0406  E/eps=  0.043  Emax/eps= 0.951 wall=no
+     dir=down: local exponents d ln r/d ln|Ωdot| = 0.96, 1.18
+
+===== par: r_res=6.20 q0/a0=0.736 s=689 w0(lin)=71.00 eps=1.857e+04 F_eq=186
+  U(xmax)=1.857e+04 (=eps_wall)  U(xmin)=6.795e+04  xmax=1.339 xmin=-8.807 kpc
+  backbone omega(E)/omega0 :
+     E/eps=0.001  omega/omega0=0.9999
+     E/eps=0.01  omega/omega0=0.9986
+     E/eps=0.03  omega/omega0=0.9959
+     E/eps=0.1  omega/omega0=0.9863
+     E/eps=0.3  omega/omega0=0.9574
+     E/eps=0.6  omega/omega0=0.9103
+     E/eps=0.9  omega/omega0=0.8602
+     E/eps=0.999  omega/omega0=0.8477
+  small-amplitude kappa = -1.305 (km/s/kpc)/kpc^2 -> SOFTENING
+  Duffing scale A_c=(F/(2 w0 |kappa|))^(1/3)=1.001 kpc, E_c=w0^2 A_c^2/2=2527 = 0.136 eps
+  |Omdot| at which E_LZ(F_eq)=E_c : 5.5 km/s/kpc/Gyr ; =eps : 0.749
+  --- sweeps, F = 1.0 x F_eq = 186
+     dir=down |Ωdot|=   0.3  E=      7712  E_LZ= 4.635e+04  r=E/E_LZ=  0.166  E/eps=  0.415  Emax/eps= 0.595 wall=no
+     dir=down |Ωdot|=   1.0  E=      5696  E_LZ=  1.39e+04  r=E/E_LZ=   0.41  E/eps=  0.307  Emax/eps= 0.435 wall=no
+     dir=down |Ωdot|=   3.0  E=      3077  E_LZ=      4635  r=E/E_LZ=  0.664  E/eps=  0.166  Emax/eps= 0.236 wall=no
+     dir=down |Ωdot|=  10.0  E=      1182  E_LZ=      1390  r=E/E_LZ=   0.85  E/eps= 0.0636  Emax/eps=0.0909 wall=no
+     dir=down |Ωdot|=  30.0  E=     397.2  E_LZ=     463.5  r=E/E_LZ=  0.857  E/eps= 0.0214  Emax/eps=0.0325 wall=no
+     dir=down |Ωdot|= 100.0  E=     136.3  E_LZ=       139  r=E/E_LZ=   0.98  E/eps=0.00734  Emax/eps=0.0103 wall=no
+     dir=down |Ωdot|= 300.0  E=     176.7  E_LZ=     46.35  r=E/E_LZ=   3.81  E/eps=0.00952  Emax/eps=0.0119 wall=no
+     dir=up   |Ωdot|=   0.3  E= 1.856e+04  E_LZ= 4.635e+04  r=E/E_LZ=  0.401  E/eps=  0.999  Emax/eps=  1.03 wall=HIT
+     dir=up   |Ωdot|=   1.0  E= 1.892e+04  E_LZ=  1.39e+04  r=E/E_LZ=   1.36  E/eps=   1.02  Emax/eps=  1.04 wall=HIT
+     dir=up   |Ωdot|=   3.0  E= 1.039e+04  E_LZ=      4635  r=E/E_LZ=   2.24  E/eps=  0.559  Emax/eps= 0.706 wall=no
+     dir=up   |Ωdot|=  10.0  E=      1383  E_LZ=      1390  r=E/E_LZ=  0.995  E/eps= 0.0745  Emax/eps= 0.107 wall=no
+     dir=up   |Ωdot|=  30.0  E=       444  E_LZ=     463.5  r=E/E_LZ=  0.958  E/eps= 0.0239  Emax/eps=0.0342 wall=no
+     dir=up   |Ωdot|= 100.0  E=     186.8  E_LZ=       139  r=E/E_LZ=   1.34  E/eps= 0.0101  Emax/eps=0.0141 wall=no
+     dir=up   |Ωdot|= 300.0  E=     87.94  E_LZ=     46.35  r=E/E_LZ=    1.9  E/eps=0.00473  Emax/eps=0.00622 wall=no
+     dir=down: local exponents d ln r/d ln|Ωdot| = 0.75, 0.44, 0.20, 0.01, 0.11, 1.24
+     dir=up: local exponents d ln r/d ln|Ωdot| = -0.67, -0.03, 0.28, 0.31
+  --- sweeps, F = 0.3 x F_eq = 56
+     dir=down |Ωdot|=   0.3  E=      2348  E_LZ=      4171  r=E/E_LZ=  0.563  E/eps=  0.126  Emax/eps= 0.177 wall=no
+     dir=down |Ωdot|=   1.0  E=     977.5  E_LZ=      1251  r=E/E_LZ=  0.781  E/eps= 0.0526  Emax/eps=0.0743 wall=no
+     dir=down |Ωdot|=   3.0  E=     369.6  E_LZ=     417.1  r=E/E_LZ=  0.886  E/eps= 0.0199  Emax/eps=0.0279 wall=no
+     dir=down |Ωdot|=  10.0  E=     113.5  E_LZ=     125.1  r=E/E_LZ=  0.907  E/eps=0.00611  Emax/eps=0.00862 wall=no
+     dir=down |Ωdot|=  30.0  E=     35.86  E_LZ=     41.71  r=E/E_LZ=   0.86  E/eps=0.00193  Emax/eps=0.00285 wall=no
+     dir=down |Ωdot|= 100.0  E=     11.16  E_LZ=     12.51  r=E/E_LZ=  0.892  E/eps=0.000601  Emax/eps=0.000888 wall=no
+     dir=down |Ωdot|= 300.0  E=     16.41  E_LZ=     4.171  r=E/E_LZ=   3.94  E/eps=0.000884  Emax/eps=0.00109 wall=no
+     dir=up   |Ωdot|=   0.3  E= 1.865e+04  E_LZ=      4171  r=E/E_LZ=   4.47  E/eps=      1  Emax/eps=  1.01 wall=HIT
+     dir=up   |Ωdot|=   1.0  E=      1458  E_LZ=      1251  r=E/E_LZ=   1.16  E/eps= 0.0785  Emax/eps= 0.108 wall=no
+     dir=up   |Ωdot|=   3.0  E=     410.3  E_LZ=     417.1  r=E/E_LZ=  0.984  E/eps= 0.0221  Emax/eps=0.0305 wall=no
+     dir=up   |Ωdot|=  10.0  E=     119.6  E_LZ=     125.1  r=E/E_LZ=  0.956  E/eps=0.00644  Emax/eps=0.00901 wall=no
+     dir=up   |Ωdot|=  30.0  E=     39.93  E_LZ=     41.71  r=E/E_LZ=  0.957  E/eps=0.00215  Emax/eps=0.00308 wall=no
+     dir=up   |Ωdot|= 100.0  E=     16.43  E_LZ=     12.51  r=E/E_LZ=   1.31  E/eps=0.000884  Emax/eps=0.00131 wall=no
+     dir=up   |Ωdot|= 300.0  E=     7.684  E_LZ=     4.171  r=E/E_LZ=   1.84  E/eps=0.000414  Emax/eps=0.00055 wall=no
+     dir=down: local exponents d ln r/d ln|Ωdot| = 0.27, 0.11, 0.02, -0.05, 0.03, 1.35
+     dir=up: local exponents d ln r/d ln|Ωdot| = -0.15, -0.02, 0.00, 0.26, 0.31
+  --- sweeps, F = 3.0 x F_eq = 558
+     dir=down |Ωdot|=   0.3  E= 1.999e+04  E_LZ= 4.171e+05  r=E/E_LZ= 0.0479  E/eps=   1.08  Emax/eps=  1.08 wall=HIT
+     dir=down |Ωdot|=   1.0  E= 2.027e+04  E_LZ= 1.251e+05  r=E/E_LZ=  0.162  E/eps=   1.09  Emax/eps=  1.12 wall=HIT
+     dir=down |Ωdot|=   3.0  E=  1.35e+04  E_LZ= 4.171e+04  r=E/E_LZ=  0.324  E/eps=  0.727  Emax/eps=     1 wall=no
+     dir=down |Ωdot|=  10.0  E=      7319  E_LZ= 1.251e+04  r=E/E_LZ=  0.585  E/eps=  0.394  Emax/eps= 0.558 wall=no
+     dir=down |Ωdot|=  30.0  E=      3931  E_LZ=      4171  r=E/E_LZ=  0.943  E/eps=  0.212  Emax/eps= 0.292 wall=no
+     dir=down |Ωdot|= 100.0  E=      1366  E_LZ=      1251  r=E/E_LZ=   1.09  E/eps= 0.0736  Emax/eps=0.0961 wall=no
+     dir=down |Ωdot|= 300.0  E=      1479  E_LZ=     417.1  r=E/E_LZ=   3.55  E/eps= 0.0796  Emax/eps= 0.101 wall=no
+     dir=up   |Ωdot|=   0.3  E= 1.891e+04  E_LZ= 4.171e+05  r=E/E_LZ= 0.0453  E/eps=   1.02  Emax/eps=  1.09 wall=HIT
+     dir=up   |Ωdot|=   1.0  E=  1.95e+04  E_LZ= 1.251e+05  r=E/E_LZ=  0.156  E/eps=   1.05  Emax/eps=  1.12 wall=HIT
+     dir=up   |Ωdot|=   3.0  E= 1.931e+04  E_LZ= 4.171e+04  r=E/E_LZ=  0.463  E/eps=   1.04  Emax/eps=   1.1 wall=HIT
+     dir=up   |Ωdot|=  10.0  E= 1.865e+04  E_LZ= 1.251e+04  r=E/E_LZ=   1.49  E/eps=      1  Emax/eps=     1 wall=HIT
+     dir=up   |Ωdot|=  30.0  E=      4507  E_LZ=      4171  r=E/E_LZ=   1.08  E/eps=  0.243  Emax/eps= 0.344 wall=no
+     dir=up   |Ωdot|= 100.0  E=      1738  E_LZ=      1251  r=E/E_LZ=   1.39  E/eps= 0.0936  Emax/eps= 0.119 wall=no
+     dir=up   |Ωdot|= 300.0  E=     805.7  E_LZ=     417.1  r=E/E_LZ=   1.93  E/eps= 0.0434  Emax/eps=0.0567 wall=no
+     dir=down: local exponents d ln r/d ln|Ωdot| = 0.49, 0.43, 0.12, 1.07
+     dir=up: local exponents d ln r/d ln|Ωdot| = 0.21, 0.30
+

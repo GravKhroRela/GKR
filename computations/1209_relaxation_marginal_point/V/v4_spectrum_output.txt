@@ -1,0 +1,17 @@
+--- (A) global amplitude lambda of the rotor medium (rho -> lambda rho) ---
+lambda=0.5 (pred a0_eff=(2-l)^3/l=6.7500) F''(0)=+0.5000 eps_needed=-0.6667  slopes 1e-06:0.498, 1e-05:0.500, 1e-03:0.500, 1e-02:0.501  a0_eff(a=1e-6)=6.8113
+lambda=0.9 (pred a0_eff=(2-l)^3/l=1.4789) F''(0)=+0.1000 eps_needed=-0.1818  slopes 1e-06:0.498, 1e-05:0.500, 1e-03:0.500, 1e-02:0.502  a0_eff(a=1e-6)=1.4887
+lambda=1.0 (pred a0_eff=(2-l)^3/l=1.0000) F''(0)=+0.0000 eps_needed=-0.0000  slopes 1e-06:0.498, 1e-05:0.500, 1e-03:0.500, 1e-02:0.503  a0_eff(a=1e-6)=1.0060
+lambda=1.1 (pred a0_eff=(2-l)^3/l=0.6627) F''(0)=-0.1000 eps_needed=+0.2222  slopes 1e-06:0.499, 1e-05:0.500, 1e-03:0.500, 1e-02:0.504  a0_eff(a=1e-6)=0.6663
+lambda=1.5 (pred a0_eff=(2-l)^3/l=0.0833) F''(0)=-0.5000 eps_needed=+2.0000  slopes 1e-06:0.499, 1e-05:0.500, 1e-03:0.502, 1e-02:0.515  a0_eff(a=1e-6)=0.0836
+--- (B) gap in the spectrum (states Delta < Delta_g removed) ---
+gap Delta_g=0.0001 (a~6 Delta_g=6e-04) F''(0)=+0.0003 eps_needed=-0.0006  slopes 1e-06:0.333, 1e-05:0.333, 1e-03:0.398, 1e-02:0.488  a0_eff(a=1e-6)=1201.8885
+gap Delta_g=0.001 (a~6 Delta_g=6e-03)  F''(0)=+0.0030 eps_needed=-0.0060  slopes 1e-06:0.333, 1e-05:0.333, 1e-03:0.335, 1e-02:0.399  a0_eff(a=1e-6)=12182.0958
+gap Delta_g=0.01 (a~6 Delta_g=6e-02)   F''(0)=+0.0300 eps_needed=-0.0583  slopes 1e-06:0.333, 1e-05:0.333, 1e-03:0.333, 1e-02:0.335  a0_eff(a=1e-6)=139250.4567
+--- (C) low-Delta exponent rho ~ Delta^s (marginal normalisation kept) ---
+s=0.8 (pred slope 1/(1+s)=0.556)       F''(0)=+0.0000 eps_needed=-0.0000  slopes 1e-06:0.551, 1e-05:0.555, 1e-03:0.556, 1e-02:0.561  a0_eff(a=1e-6)=0.0622
+s=1.0 (pred slope 1/(1+s)=0.500)       F''(0)=+0.0000 eps_needed=-0.0000  slopes 1e-06:0.498, 1e-05:0.500, 1e-03:0.500, 1e-02:0.503  a0_eff(a=1e-6)=1.0060
+s=1.2 (pred slope 1/(1+s)=0.455)       F''(0)=+0.0000 eps_needed=-0.0000  slopes 1e-06:0.454, 1e-05:0.455, 1e-03:0.455, 1e-02:0.457  a0_eff(a=1e-6)=15.3246
+--- (D) thermal smearing T (spectrum effectively modified below T) ---
+T=0.0001 (a~6T=6e-04)                  F''(0)=+0.0002 eps_needed=-0.0004  slopes 1e-06:0.333, 1e-05:0.333, 1e-03:0.394, 1e-02:0.492  a0_eff(a=1e-6)=1201.4455
+T=0.001 (a~6T=6e-03)                   F''(0)=+0.0021 eps_needed=-0.0042  slopes 1e-06:0.333, 1e-05:0.333, 1e-03:0.334, 1e-02:0.396  a0_eff(a=1e-6)=12137.4218

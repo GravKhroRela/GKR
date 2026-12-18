@@ -1,0 +1,40 @@
+=== 0. Check closed form of G and series of W_t ===
+y=0.001: G quad=-4.990011249988e-07 closed=-4.990011250034e-07  dF num=2.995500010125e-06 closed=2.995500010125e-06
+y=0.05: G quad=-1.132005102815e-03 closed=-1.132005102815e-03  dF num=6.940628959608e-03 closed=6.940628959608e-03
+y=0.3: G quad=-2.615207231557e-02 closed=-2.615207231557e-02  dF num=1.663912785878e-01 closed=1.663912785878e-01
+y=2: G quad=-2.986005044827e-01 closed=-2.986005044827e-01  dF num=1.834474939404e+00 closed=1.834474939404e+00
+F''(0) numeric (dF(1e-7)/1e-7) = 2.999999548984827e-07  (closed form: 1 - 3c = 0)
+W'/z^2 : [2.99775202 2.99326817 2.97770049 2.93426927 2.79341177] -> 3
+(W'/z^2 - 3)/z : [-22.47977033 -22.43943257 -22.29951347 -21.91024413 -20.6588233 ] -> -45/2 = -22.5
+z=10: 12 W' - a = -1.000000  (asymptote -1 = -a0 ?)
+z=100: 12 W' - a = -1.000000  (asymptote -1 = -a0 ?)
+z=1000: 12 W' - a = -1.000000  (asymptote -1 = -a0 ?)
+
+=== 1. Spontaneous field for eps<0 (zeta<1) ===
+eps=-0.001: a_sp/a0=0.001001  |eps|=0.001000 ratio=1.0013  e_vac/a0^2=-1.6698e-10  -|eps|^3/6=-1.6667e-10 ratio=1.0019  slope dg/da at a_sp=0.00100
+eps=-0.010: a_sp/a0=0.010126  |eps|=0.010000 ratio=1.0126  e_vac/a0^2=-1.6983e-07  -|eps|^3/6=-1.6667e-07 ratio=1.0190  slope dg/da at a_sp=0.00988
+eps=-0.050: a_sp/a0=0.053289  |eps|=0.050000 ratio=1.0658  e_vac/a0^2=-2.2921e-05  -|eps|^3/6=-2.0833e-05 ratio=1.1002  slope dg/da at a_sp=0.04695
+eps=-0.100: a_sp/a0=0.113881  |eps|=0.100000 ratio=1.1388  e_vac/a0^2=-2.0249e-04  -|eps|^3/6=-1.6667e-04 ratio=1.2149  slope dg/da at a_sp=0.08808
+eps=-0.300: a_sp/a0=0.459713  |eps|=0.300000 ratio=1.5324  e_vac/a0^2=-8.5051e-03  -|eps|^3/6=-4.5000e-03 ratio=1.8900  slope dg/da at a_sp=0.20118
+eps=-0.600: a_sp/a0=1.683673  |eps|=0.600000 ratio=2.8061  e_vac/a0^2=-1.6399e-01  -|eps|^3/6=-3.6000e-02 ratio=4.5554  slope dg/da at a_sp=0.23632
+eps=-0.900: a_sp/a0=9.669421  |eps|=0.900000 ratio=10.7438  e_vac/a0^2=-3.1950e+00  -|eps|^3/6=-1.2150e-01 ratio=26.2960  slope dg/da at a_sp=0.09415
+
+=== 2. eps>0 (zeta>1): where Milgrom disappears (a_eps/a_Milgrom(eps=0) at same g_N) ===
+eps=0.0001: a/a_Milgrom=0.9 at gN=2.246e-07 a0 -> gN/eps^2=22.462; a=4.267e-04 a0 -> a/eps=4.267
+eps=0.0001: a/a_Milgrom=0.5 at gN=4.445e-09 a0 -> gN/eps^2=0.444; a=3.334e-05 a0 -> a/eps=0.333
+eps=0.001: a/a_Milgrom=0.9 at gN=2.269e-05 a0 -> gN/eps^2=22.686; a=4.299e-03 a0 -> a/eps=4.299
+eps=0.001: a/a_Milgrom=0.5 at gN=4.449e-07 a0 -> gN/eps^2=0.445; a=3.337e-04 a0 -> a/eps=0.334
+eps=0.01: a/a_Milgrom=0.9 at gN=2.513e-03 a0 -> gN/eps^2=25.135; a=4.654e-02 a0 -> a/eps=4.654
+eps=0.01: a/a_Milgrom=0.5 at gN=4.494e-05 a0 -> gN/eps^2=0.449; a=3.366e-03 a0 -> a/eps=0.337
+eps=0.05: a/a_Milgrom=0.9 at gN=1.098e-01 a0 -> gN/eps^2=43.901; a=3.613e-01 a0 -> a/eps=7.225
+eps=0.05: a/a_Milgrom=0.5 at gN=1.176e-03 a0 -> gN/eps^2=0.470; a=1.751e-02 a0 -> a/eps=0.350
+eps=0.1: ratio 0.9 not reached for gN<a0 (high-acc factor zeta)
+eps=0.1: a/a_Milgrom=0.5 at gN=4.989e-03 a0 -> gN/eps^2=0.499; a=3.688e-02 a0 -> a/eps=0.369
+leading-order analytic: ratio 0.9 at gN/eps^2 = 22.437673130193918
+leading-order analytic: ratio 0.5 at gN/eps^2 = 0.44444444444444464
+
+=== 3. Does the threshold depend on the rotors? add curvature f to F ===
+f=0.0: linear coeff at eps=0 = 0.000006 ; predicted 2f/(1+f) = 0.000000 -> threshold zeta_c = 0.999994
+f=0.05: linear coeff at eps=0 = 0.095243 ; predicted 2f/(1+f) = 0.095238 -> threshold zeta_c = 0.904757
+f=0.2: linear coeff at eps=0 = 0.333337 ; predicted 2f/(1+f) = 0.333333 -> threshold zeta_c = 0.666663
+f=0.5: linear coeff at eps=0 = 0.666668 ; predicted 2f/(1+f) = 0.666667 -> threshold zeta_c = 0.333332

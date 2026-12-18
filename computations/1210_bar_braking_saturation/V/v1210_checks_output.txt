@@ -1,0 +1,12 @@
+x=0.3: V closed=1.331043e+05 quad=1.331043e+05  Vpp closed=0.902698 num=0.902698
+x=0.6: V closed=1.392800e+06 quad=1.392800e+06  Vpp closed=3.533986 num=3.533986
+x=0.853: V closed=5.863605e+06 quad=5.863605e+06  Vpp closed=18.351078 num=18.351078
+x=0.99: V closed=1.571373e+07 quad=1.571373e+07  Vpp closed=1008.000000 num=1008.000001
+V(a0)/a0^2 = 1.666667 (expect 5/3)
+x=0.5: eps_perp*s/a0^2=1.6070  eps_par*s/a0^2=1.3999  ratio par/perp=0.871
+x=0.6: eps_perp*s/a0^2=1.5525  eps_par*s/a0^2=1.2736  ratio par/perp=0.820
+x=0.7: eps_perp*s/a0^2=1.4618  eps_par*s/a0^2=1.1150  ratio par/perp=0.763
+x=0.736: eps_perp*s/a0^2=1.4161  eps_par*s/a0^2=1.0484  ratio par/perp=0.740
+x=0.8: eps_perp*s/a0^2=1.3096  eps_par*s/a0^2=0.9141  ratio par/perp=0.698
+x=0.853: eps_perp*s/a0^2=1.1861  eps_par*s/a0^2=0.7828  ratio par/perp=0.660
+x=0.9: eps_perp*s/a0^2=1.0327  eps_par*s/a0^2=0.6435  ratio par/perp=0.623

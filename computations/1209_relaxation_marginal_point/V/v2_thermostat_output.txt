@@ -1,0 +1,47 @@
+=== F''(0;T): exact vs 3 ln2 T ===
+T= 0.01: exact=0.020794 numeric=0.020794 3ln2T=0.020794
+T= 0.03: exact=0.062383 numeric=0.062383 3ln2T=0.062383
+T= 0.05: exact=0.103972 numeric=0.103972 3ln2T=0.103972
+T=  0.1: exact=0.207563 numeric=0.207563 3ln2T=0.207944
+T=  0.2: exact=0.394857 numeric=0.394857 3ln2T=0.415888
+T=  0.5: exact=0.688777 numeric=0.688777 3ln2T=1.039721
+T=    1: exact=0.836331 numeric=0.836331 3ln2T=2.079442
+T=   10: exact=0.983336 numeric=0.983336 3ln2T=20.794415
+
+=== T* : linear coefficient of the law = -d + 2f/(1+f) ===
+ d     T*_protocol=d/(3ln2)   T*_true (2f/(1+f)=d)   ratio
+ 0.01  0.00481               0.00242                0.503
+ 0.05  0.02404               0.01233                0.513
+  0.1  0.04809               0.02531                0.526
+  0.2  0.09618               0.05343                0.556
+  0.3  0.14427               0.08491                0.589
+  0.5  0.24045               0.16437                0.684
+  0.8  0.38472               0.46180                1.200
+ 0.95  0.45685               1.73939                3.807
+sup_T 2f/(1+f) = 1 (T -> inf): thermostat impossible for d >= 1
+
+=== Law at T*_true and at T*_protocol ===
+d= 0.01 T=0.00242 [true T*]: g_N>0 everywhere; dln a/dln gN at a=1e-06:0.332, 1e-04:0.333, 1e-03:0.334, 1e-02:0.350, 1e-01:0.498
+d= 0.01 T=0.00481 [protocol T*]: g_N>0 everywhere; dln a/dln gN at a=1e-06:1.000, 1e-04:1.000, 1e-03:0.997, 1e-02:0.784, 1e-01:0.499
+d= 0.05 T=0.01233 [true T*]: g_N>0 everywhere; dln a/dln gN at a=1e-06:0.354, 1e-04:0.333, 1e-03:0.333, 1e-02:0.334, 1e-01:0.393
+d= 0.05 T=0.02404 [protocol T*]: g_N>0 everywhere; dln a/dln gN at a=1e-06:1.000, 1e-04:1.000, 1e-03:1.000, 1e-02:0.989, 1e-01:0.617
+d=  0.1 T=0.02531 [true T*]: g_N>0 everywhere; dln a/dln gN at a=1e-06:0.334, 1e-04:0.333, 1e-03:0.333, 1e-02:0.334, 1e-01:0.355
+d=  0.1 T=0.04809 [protocol T*]: g_N>0 everywhere; dln a/dln gN at a=1e-06:1.000, 1e-04:1.000, 1e-03:1.000, 1e-02:0.998, 1e-01:0.829
+d=  0.2 T=0.05343 [true T*]: g_N>0 everywhere; dln a/dln gN at a=1e-06:0.355, 1e-04:0.333, 1e-03:0.333, 1e-02:0.333, 1e-01:0.340
+d=  0.2 T=0.09618 [protocol T*]: g_N>0 everywhere; dln a/dln gN at a=1e-06:1.000, 1e-04:1.000, 1e-03:1.000, 1e-02:1.000, 1e-01:0.959
+d=  0.3 T=0.08491 [true T*]: g_N>0 everywhere; dln a/dln gN at a=1e-06:0.334, 1e-04:0.333, 1e-03:0.333, 1e-02:0.333, 1e-01:0.336
+d=  0.3 T=0.14427 [protocol T*]: g_N>0 everywhere; dln a/dln gN at a=1e-06:1.000, 1e-04:1.000, 1e-03:1.000, 1e-02:1.000, 1e-01:0.985
+d=  0.5 T=0.16437 [true T*]: g_N>0 everywhere; dln a/dln gN at a=1e-06:0.409, 1e-04:0.333, 1e-03:0.333, 1e-02:0.333, 1e-01:0.334
+d=  0.5 T=0.24045 [protocol T*]: g_N>0 everywhere; dln a/dln gN at a=1e-06:1.000, 1e-04:1.000, 1e-03:1.000, 1e-02:1.000, 1e-01:0.996
+
+=== Lowest temperature T_c with no spontaneous field (g_N > 0 for all a>0) ===
+d=0.01: T_c=0.00242 (T_c/T*_true=1.000); slopes at T_c: 1e-06:1.000, 1e-03:0.394, 1e-02:0.351, 1e-01:0.498; min slope over a<0.1 = 0.340, max = 1.000
+d=0.05: T_c=0.01233 (T_c/T*_true=1.000); slopes at T_c: 1e-06:1.000, 1e-03:0.823, 1e-02:0.352, 1e-01:0.393; min slope over a<0.1 = 0.341, max = 1.000
+d=0.1: T_c=0.02531 (T_c/T*_true=1.000); slopes at T_c: 1e-06:1.000, 1e-03:0.952, 1e-02:0.409, 1e-01:0.356; min slope over a<0.1 = 0.342, max = 1.000
+d=0.2: T_c=0.05343 (T_c/T*_true=1.000); slopes at T_c: 1e-06:1.000, 1e-03:0.991, 1e-02:0.608, 1e-01:0.345; min slope over a<0.1 = 0.344, max = 1.000
+d=0.3: T_c=0.08491 (T_c/T*_true=1.000); slopes at T_c: 1e-06:1.000, 1e-03:0.997, 1e-02:0.793, 1e-01:0.351; min slope over a<0.1 = 0.351, max = 1.000
+d=0.5: T_c=0.16437 (T_c/T*_true=1.000); slopes at T_c: 1e-06:1.000, 1e-03:1.000, 1e-02:0.954, 1e-01:0.413; min slope over a<0.1 = 0.413, max = 1.000
+
+=== Low-acceleration exponent at T>0 with linear term exactly cancelled ===
+T=0.01: d=0.0407; slopes at a=1e-06:0.334, 1e-05:0.333, 1e-04:0.333, 1e-03:0.333, 1e-02:0.335, 1e-01:0.409
+T=0.05: d=0.1884; slopes at a=1e-06:0.334, 1e-05:0.333, 1e-04:0.333, 1e-03:0.333, 1e-02:0.333, 1e-01:0.341
