@@ -1,0 +1,70 @@
+(A) Weinberg 1966, leading order (f = 92.4 MeV convention):
+   a_0^0 m = 7 m^2/(32 pi f^2) = 0.1589  (published soft-pion value 0.1588)
+   a_0^2 m = -m^2/(16 pi f^2) = -0.04539 (published -0.04537)
+   -> pi+ pi+ is pure I=2: |a| = m/(16 pi f^2), repulsive. I=0 (present in neutral mixtures) is attractive.
+
+(B) Son-Stephanov: P(mu) = (f^2 mu^2/2)(1 - m^2/mu^2)^2, n = f^2 mu (1 - m^4/mu^4), cos(alpha) = m^2/mu^2
+   mu-m = 1e-02: n/(dP/dmu) = 0.99999990 ; g_eff*4f^2 = 1.014975 ; a_eff/(m/16 pi f^2) = 1.014975 ; P/(g n^2/2) = 1.019999
+   mu-m = 1e-03: n/(dP/dmu) = 1.00000018 ; g_eff*4f^2 = 1.001500 ; a_eff/(m/16 pi f^2) = 1.001500 ; P/(g n^2/2) = 1.002000
+   mu-m = 1e-04: n/(dP/dmu) = 0.99999974 ; g_eff*4f^2 = 1.000150 ; a_eff/(m/16 pi f^2) = 1.000150 ; P/(g n^2/2) = 1.000200
+   mu-m = 1e-05: n/(dP/dmu) = 0.99990886 ; g_eff*4f^2 = 1.000015 ; a_eff/(m/16 pi f^2) = 1.000015 ; P/(g n^2/2) = 1.000020
+   -> near onset the pion condensate is a dilute repulsive Bose gas with g = 1/(4 f^2), i.e. a = m/(16 pi f^2) = |a_0^2| [D, N]
+
+(C) NJL (3-momentum cutoff, Nf = 2). Chiral-limit QCD-like set: N = 3, Lambda/M = 631.4/336:
+   f = 93.13 MeV ; |<uu>|^(1/3) = 246.9 MeV ; B0 = |<uu>|/f^2 = 1736 MeV = 5.17 M
+   GMOR with m0 = 5.5 MeV: m_pi = sqrt(2 m0 |<uu>|/f^2) = 138.2 MeV (QCD 138-140)
+   critical-coupling check: G Lambda^2 = 2.224 ; (G Lambda^2)_crit = 1.645 ; gap solution M = 336.00 MeV
+   -> the chiral channel is supercritical by 0.35 (relative) : f > 0 needs a FINITE distance to threshold
+   N =  3: f/M = 0.277 ; B0/M = 5.17
+   N = 20: f/M = 0.716 ; B0/M = 5.17
+   N = 64: f/M = 1.280 ; B0/M = 5.17
+
+(D) Lyman-alpha bound kappa_eq < 2e-9 kpc^2 -> a_pp < a_max(m) ; Weinberg a = m/(16 pi f^2) -> f_min
+   m_p =  6.0 meV: a_max = 1.40e-26 m ; f_min = 41.0 MeV
+   m_p =  9.0 meV: a_max = 4.72e-26 m ; f_min = 27.4 MeV
+   m_p = 12.0 meV: a_max = 1.12e-25 m ; f_min = 20.5 MeV
+
+   Parameter table (N = 3 QCD-like ratios ; N = 20 in brackets). m0 = m_p^2 f^2/(2|<psibar psi>|) [GMOR]
+   m_p= 6.0 meV f=     41.0 MeV: M=    148.1 [     57.3] MeV ; m0=2.4e-14 [6.1e-14] eV ; m0/M=1.6e-22 ; size 1/M=1.3e-15 m ; a=1.4e-26 m ; a/size = m M/(16 pi f^2) = 1.0e-11
+   m_p= 6.0 meV f=    100.0 MeV: M=    360.8 [    139.7] MeV ; m0=9.7e-15 [2.5e-14] eV ; m0/M=2.7e-23 ; size 1/M=5.5e-16 m ; a=2.4e-27 m ; a/size = m M/(16 pi f^2) = 4.3e-12
+   m_p= 6.0 meV f=   1000.0 MeV: M=   3607.9 [   1397.3] MeV ; m0=9.7e-16 [2.5e-15] eV ; m0/M=2.7e-25 ; size 1/M=5.5e-17 m ; a=2.4e-29 m ; a/size = m M/(16 pi f^2) = 4.3e-13
+   m_p= 6.0 meV f=1000000.0 MeV: M=3607926.3 [1397343.9] MeV ; m0=9.7e-19 [2.5e-18] eV ; m0/M=2.7e-31 ; size 1/M=5.5e-20 m ; a=2.4e-35 m ; a/size = m M/(16 pi f^2) = 4.3e-16
+   m_p=12.0 meV f=     20.5 MeV: M=     74.0 [     28.7] MeV ; m0=1.9e-13 [4.9e-13] eV ; m0/M=2.5e-21 ; size 1/M=2.7e-15 m ; a=1.1e-25 m ; a/size = m M/(16 pi f^2) = 4.2e-11
+   m_p=12.0 meV f=    100.0 MeV: M=    360.8 [    139.7] MeV ; m0=3.9e-14 [1.0e-13] eV ; m0/M=1.1e-22 ; size 1/M=5.5e-16 m ; a=4.7e-27 m ; a/size = m M/(16 pi f^2) = 8.6e-12
+   m_p=12.0 meV f=   1000.0 MeV: M=   3607.9 [   1397.3] MeV ; m0=3.9e-15 [1.0e-14] eV ; m0/M=1.1e-24 ; size 1/M=5.5e-17 m ; a=4.7e-29 m ; a/size = m M/(16 pi f^2) = 8.6e-13
+   m_p=12.0 meV f=1000000.0 MeV: M=3607926.3 [1397343.9] MeV ; m0=3.9e-18 [1.0e-17] eV ; m0/M=1.1e-30 ; size 1/M=5.5e-20 m ; a=4.7e-35 m ; a/size = m M/(16 pi f^2) = 8.6e-16
+
+(E) G0 criteria at the GKR densities (f = f_min ; constituent size r = 1/M, N = 3)
+   m_p = 6 meV, f = 41.0 MeV, M = 148 MeV, r = 1.3e-15 m, lambda_C(pair) = 32.9 um
+     cosmic mean today   : spacing 1.7e-04 m ; n r^3 = 4.9e-34 ; (mu-m)/m = 4.0e-23 ; w = 2.0e-23 ; tilt alpha = 1.3e-11 rad
+     Milky Way at r_ex   : spacing 2.1e-05 m ; n r^3 = 2.6e-31 ; (mu-m)/m = 2.1e-20 ; w = 1.0e-20 ; tilt alpha = 2.9e-10 rad
+     galactic 1e-22      : spacing 4.7e-06 m ; n r^3 = 2.2e-29 ; (mu-m)/m = 1.8e-18 ; w = 8.9e-19 ; tilt alpha = 2.7e-09 rad
+     dwarf centre 7e-21  : spacing 1.2e-06 m ; n r^3 = 1.5e-27 ; (mu-m)/m = 1.2e-16 ; w = 6.2e-17 ; tilt alpha = 2.2e-08 rad
+     background z=1100 (rho = 2.98e-18 kg/m^3): condensate w = 2.7e-14 ; n r^3 = 6.6e-25
+     contact: a = 1.40e-26 m ; kappa_eq = 2.00e-09 kpc^2 (bound 2e-9) ; sigma/m = 8 pi a^2/m = 4.6e-12 cm^2/g
+   m_p = 12 meV, f = 20.5 MeV, M = 74 MeV, r = 2.7e-15 m, lambda_C(pair) = 16.4 um
+     cosmic mean today   : spacing 2.1e-04 m ; n r^3 = 2.0e-33 ; (mu-m)/m = 4.0e-23 ; w = 2.0e-23 ; tilt alpha = 1.3e-11 rad
+     Milky Way at r_ex   : spacing 2.6e-05 m ; n r^3 = 1.0e-30 ; (mu-m)/m = 2.1e-20 ; w = 1.0e-20 ; tilt alpha = 2.9e-10 rad
+     galactic 1e-22      : spacing 6.0e-06 m ; n r^3 = 8.9e-29 ; (mu-m)/m = 1.8e-18 ; w = 8.9e-19 ; tilt alpha = 2.7e-09 rad
+     dwarf centre 7e-21  : spacing 1.5e-06 m ; n r^3 = 6.2e-27 ; (mu-m)/m = 1.2e-16 ; w = 6.2e-17 ; tilt alpha = 2.2e-08 rad
+     background z=1100 (rho = 2.98e-18 kg/m^3): condensate w = 2.7e-14 ; n r^3 = 2.6e-24
+     contact: a = 1.12e-25 m ; kappa_eq = 2.00e-09 kpc^2 (bound 2e-9) ; sigma/m = 8 pi a^2/m = 1.5e-10 cm^2/g
+
+   Crossover to the 'BCS side' (constituent Fermi sea) when mu ~ M: energy density ~ f^2 M^2
+   m_p = 6 meV: f^2 M^2 = 3.7e+31 eV^4 = 1.4e+42 eps_Lambda ; dwarf centre rho c^2 = 3.0e-05 eV^4 -> ratio 1.2e+36
+   m_p = 12 meV: f^2 M^2 = 2.3e+30 eV^4 = 8.7e+40 eps_Lambda ; dwarf centre rho c^2 = 3.0e-05 eV^4 -> ratio 7.6e+34
+
+(F) Hidden thermal sector at temperature T_h = r T_gamma (charged pair at mu = m, neutral Goldstones at mu = 0)
+   m_p= 6.0 meV N_s=3 r=1.0: z=1100 condensed fraction 0.999938, w(hidden incl. radiation) = 8.5e-02 ; Delta N_eff = 6.60 ; today condensed fraction >= 0.827
+   m_p= 6.0 meV N_s=3 r=0.4: z=1100 condensed fraction 0.999990, w(hidden incl. radiation) = 2.9e-03 ; Delta N_eff = 0.17 ; today condensed fraction >= 0.956
+   m_p= 6.0 meV N_s=3 r=0.1: z=1100 condensed fraction 0.999999, w(hidden incl. radiation) = 1.2e-05 ; Delta N_eff = 0.00 ; today condensed fraction >= 0.995
+   m_p= 6.0 meV N_s=5 r=1.0: z=1100 condensed fraction 0.999938, w(hidden incl. radiation) = 1.2e-01 ; Delta N_eff = 11.01 ; today condensed fraction >= 0.827
+   m_p= 6.0 meV N_s=5 r=0.4: z=1100 condensed fraction 0.999990, w(hidden incl. radiation) = 4.8e-03 ; Delta N_eff = 0.28 ; today condensed fraction >= 0.956
+   m_p= 6.0 meV N_s=5 r=0.1: z=1100 condensed fraction 0.999999, w(hidden incl. radiation) = 1.9e-05 ; Delta N_eff = 0.00 ; today condensed fraction >= 0.995
+   m_p=12.0 meV N_s=3 r=1.0: z=1100 condensed fraction 0.999750, w(hidden incl. radiation) = 8.5e-02 ; Delta N_eff = 6.60 ; today condensed fraction >= 0.023
+   m_p=12.0 meV N_s=3 r=0.4: z=1100 condensed fraction 0.999960, w(hidden incl. radiation) = 2.9e-03 ; Delta N_eff = 0.17 ; today condensed fraction >= 0.753
+   m_p=12.0 meV N_s=3 r=0.1: z=1100 condensed fraction 0.999997, w(hidden incl. radiation) = 1.2e-05 ; Delta N_eff = 0.00 ; today condensed fraction >= 0.969
+   m_p=12.0 meV N_s=5 r=1.0: z=1100 condensed fraction 0.999750, w(hidden incl. radiation) = 1.2e-01 ; Delta N_eff = 11.01 ; today condensed fraction >= 0.023
+   m_p=12.0 meV N_s=5 r=0.4: z=1100 condensed fraction 0.999960, w(hidden incl. radiation) = 4.8e-03 ; Delta N_eff = 0.28 ; today condensed fraction >= 0.753
+   m_p=12.0 meV N_s=5 r=0.1: z=1100 condensed fraction 0.999997, w(hidden incl. radiation) = 2.0e-05 ; Delta N_eff = 0.00 ; today condensed fraction >= 0.969
+   charge quanta per photon today: 6 meV: 509, 9 meV: 339, 12 meV: 254

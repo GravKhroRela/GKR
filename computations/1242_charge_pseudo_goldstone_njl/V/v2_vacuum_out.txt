@@ -1,0 +1,50 @@
+(A) Clifford check (5 anticommuting Gammas, chiral basis): max error = 0.0e+00
+   M = y.Gamma + Delta Gamma4 has lower block A = Delta - i y.tau (sigma-model form, sigma = Delta, pi = -y): max error 0.0e+00
+   spectrum +-sqrt(Delta^2 + y^2) (fermion of 'constituent mass' |Sigma| = |(Delta, y)|): max error 2.7e-15
+   Layer energy on S^3(Delta): E = const - (y, Delta).S  -> O(4) vector S in an external field h = (y, Delta):
+   sigma-direction explicit breaking h_sigma = Delta (the clock) and a 'pion source' y (the field).
+   tilt (pion-like) gap at y = 0, Delta = 0.2: spectrum [0.   0.   0.08 0.08] -> 2 Delta^2 = 0.080
+   in sigma-model terms m_tilt^2 f^2 = h f with h = f = Delta: no hierarchy (m_tilt ~ f): the tilt quanta are NOT light pseudo-Goldstones [D]
+
+(B) Critical point lambda = 1 with two densities of states, both normalised to int N/xi = 1 on [0, 1/3]:
+   checks: int 3xi/xi = 1.000000 ; int 18xi^2/xi = 1.000000
+     y        F(3xi)/y^3   F(18xi^2)/[(9/4)y^4(ln(2c/y)-1/4)]   slope dlnF/dlny (3xi, 18xi^2)   K(3xi)/(3y)   K(18xi^2)/[9y^2(ln(2c/y)-1/2)]
+   1e-02   0.988752     1.000057                       2.9886, 3.7469               0.98500     1.00009
+   1e-03   0.998875     1.000000                       2.9989, 3.8401               0.99850     1.00000
+   1e-04   0.999888     1.000000                       2.9999, 3.8831               0.99985     1.00000
+   1e-05   0.999989     1.000000                       3.0000, 3.9079               0.99999     1.00000
+   1e-06   0.999999     1.000000                       3.0000, 3.9240               1.00000     1.00000
+   -> N = 3xi gives the y^3 term (deep law g ~ sqrt(a0 g_b)) ; a 3+1 Dirac cone gives y^4 ln y: g_b/2B ~ y^3 ln, g ~ g_b^(1/3) [D, N]
+      i.e. V^2 = g r ~ r^(1/3) at large r: no flat curves, no V^4 ~ M_b. Trios moving in 3D space cannot carry the law's channel.
+
+(C) A chiral gap M_c in the layer spectrum, E = sqrt(xi^2 + M_c^2 + y^2), criticality retuned (lambda_c = 1/int N/sqrt(xi^2+M_c^2)):
+   reduced field at g_b = 4e-5 a0 (source g_b/2B = 3.33e-06): y_min = 1.055e-03
+   M_c = 0e+00: lambda_c - 1 = 0.00e+00 ; K(y_min)/K_0(y_min) = 1.0000 ; local exponent dlnK/dlny = 0.998 (1 = deep law, 2 = lost)
+   M_c = 1e-05: lambda_c - 1 = 3.00e-05 ; K(y_min)/K_0(y_min) = 0.9906 ; local exponent dlnK/dlny = 1.008 (1 = deep law, 2 = lost)
+   M_c = 3e-05: lambda_c - 1 = 9.00e-05 ; K(y_min)/K_0(y_min) = 0.9720 ; local exponent dlnK/dlny = 1.027 (1 = deep law, 2 = lost)
+   M_c = 1e-04: lambda_c - 1 = 3.00e-04 ; K(y_min)/K_0(y_min) = 0.9098 ; local exponent dlnK/dlny = 1.093 (1 = deep law, 2 = lost)
+   M_c = 3e-04: lambda_c - 1 = 9.00e-04 ; K(y_min)/K_0(y_min) = 0.7556 ; local exponent dlnK/dlny = 1.272 (1 = deep law, 2 = lost)
+   M_c = 1e-03: lambda_c - 1 = 3.00e-03 ; K(y_min)/K_0(y_min) = 0.4303 ; local exponent dlnK/dlny = 1.687 (1 = deep law, 2 = lost)
+   M_c = 1e-02: lambda_c - 1 = 3.04e-02 ; K(y_min)/K_0(y_min) = 0.0527 ; local exponent dlnK/dlny = 1.994 (1 = deep law, 2 = lost)
+   -> the deep law at g_b = 4e-5 a0 survives to 1 % only if M_c < ~1e-5 (10 %: 1e-4), i.e. 3e-5 (3e-4) of the layer bandwidth 1/3 [D, N]
+   if the layer bandwidth sits at the vacuum-energy scale eps_L^(1/4) = 2.27 meV, M_c < ~6.8e-05 meV (1 %),
+   against M ~ 74-148 MeV required by Lyman-alpha (Q1): 1e+15 too large [Ca, conditional on the energy scale]
+
+(D) Sp(4) ~ Spin(5) pseudo-reality
+   null space dimension = 1 ; ||J S + S* J|| max = 1.1e-16
+   J antisymmetric: ||J + J^T|| = 2.2e-16 ; J J^* = (-1+0j) x 1  (-1 => pseudoreal)
+   trio (64): J3 = JxJxJ ; ||J3 + J3^T|| = 6.7e-16 -> every trio irrep (20, 20', 4bar) is pseudoreal
+   Sym^3(4): dim 20 ; restricted invariant form antisymmetric: ||Js + Js^T|| = 6.7e-16, rank 20
+   -> the unique Sp(4) singlet in 20 x 20 is ANTISYMMETRIC in the internal indices (the v27 'etat neutre unique'),
+      the Pauli-Gursey premise: a trio-trio 'diquark' can sit in one multiplet with trio-antitrio mesons [D for the algebra; I for the use]
+   single rotor: J_L^2 eigen [0.   0.   0.75 0.75] ; J_R^2 [0.   0.   0.75 0.75] -> 4 = (2,1)+(1,2) (a Euclidean Dirac spinor)
+   Spin(4) content of Sym^3(4) = 20: (1,4)x1 + (2,3)x1 + (3,2)x1 + (4,1)x1
+   Spin(4) content of Lambda^3(4) = 4bar: (1,2) + (2,1)  -> the 4bar trio is again a Dirac-like spinor
+
+(E) If the protecting chiral symmetry were the rotor Spin(4): the clock term Delta*Gamma4 breaks it explicitly at the layer scale.
+   M = 74 MeV, explicit breaking per constituent 5.6e-04 eV -> m_pseudo = sqrt(2 m_br B0) = 6.53e+02 eV
+   M = 74 MeV, explicit breaking per constituent 1.0e-06 eV -> m_pseudo = sqrt(2 m_br B0) = 2.77e+01 eV
+   M = 148 MeV, explicit breaking per constituent 5.6e-04 eV -> m_pseudo = sqrt(2 m_br B0) = 9.23e+02 eV
+   M = 148 MeV, explicit breaking per constituent 1.0e-06 eV -> m_pseudo = sqrt(2 m_br B0) = 3.91e+01 eV
+   -> a 6-12 meV pseudo-Goldstone needs explicit breaking ~1e-14-1e-13 eV (Q1): the clock-locked Spin(4) (1238: L = R to 8e-3 rad)
+      cannot be the protecting symmetry. It must be a separate (flavour) chiral symmetry of the trios [D, conditional on the identification].

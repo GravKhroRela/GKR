@@ -1,0 +1,42 @@
+(A) Contact interaction of the condensate
+   m_p = 6 meV: kappa = 0.1 kpc^2 would need a = 7.0e-19 m, i.e. f = 5.8 keV ; that contact would act in both phases: kappa_eq/bound = 5e+07
+     f =    41.0 MeV: a(I=2) = 1.40e-26 m, kappa_eq = 2.0e-09 kpc^2 (repulsive) ; Thomas-Fermi radius pi sqrt(kappa_eq) = 1.41e-01 pc
+     f =   100.0 MeV: a(I=2) = 2.36e-27 m, kappa_eq = 3.4e-10 kpc^2 (repulsive) ; Thomas-Fermi radius pi sqrt(kappa_eq) = 5.77e-02 pc
+     f =  1000.0 MeV: a(I=2) = 2.36e-29 m, kappa_eq = 3.4e-12 kpc^2 (repulsive) ; Thomas-Fermi radius pi sqrt(kappa_eq) = 5.77e-03 pc
+     neutral (misalignment-like) condensate: attractive a = -m/(32 pi f^2) = -7.0e-27 m ; max soliton mass ~1.012 hbar/sqrt(G m |a|) = 1.5e+03 kg = 7.6e-28 Msun (collapse) [Ca, formula from memory]
+   m_p = 12 meV: kappa = 0.1 kpc^2 would need a = 5.6e-18 m, i.e. f = 2.9 keV ; that contact would act in both phases: kappa_eq/bound = 5e+07
+     f =    20.5 MeV: a(I=2) = 1.12e-25 m, kappa_eq = 2.0e-09 kpc^2 (repulsive) ; Thomas-Fermi radius pi sqrt(kappa_eq) = 1.41e-01 pc
+     f =   100.0 MeV: a(I=2) = 4.71e-27 m, kappa_eq = 8.4e-11 kpc^2 (repulsive) ; Thomas-Fermi radius pi sqrt(kappa_eq) = 2.88e-02 pc
+     f =  1000.0 MeV: a(I=2) = 4.71e-29 m, kappa_eq = 8.4e-13 kpc^2 (repulsive) ; Thomas-Fermi radius pi sqrt(kappa_eq) = 2.88e-03 pc
+     neutral (misalignment-like) condensate: attractive a = -m/(32 pi f^2) = -5.6e-26 m ; max soliton mass ~1.012 hbar/sqrt(G m |a|) = 3.8e+02 kg = 1.9e-28 Msun (collapse) [Ca, formula from memory]
+   -> only a CHARGED (isospin- or baryon-number-polarised) condensate is repulsive (pure I=2); neutral mixtures bring the I=0 attraction.
+
+(B) Cold dust
+   m_p=6 meV cosmic mean today   : c_s = 1.9e-03 m/s ; quantum Jeans length 6.9e-06 pc
+   m_p=6 meV Milky Way at r_ex   : c_s = 4.3e-02 m/s ; quantum Jeans length 1.4e-06 pc
+   m_p=6 meV galactic 1e-22      : c_s = 4.0e-01 m/s ; quantum Jeans length 4.7e-07 pc
+   m_p=6 meV dwarf centre 7e-21  : c_s = 3.3e+00 m/s ; quantum Jeans length 1.6e-07 pc
+   m_p=12 meV cosmic mean today   : c_s = 1.9e-03 m/s ; quantum Jeans length 4.9e-06 pc
+   m_p=12 meV Milky Way at r_ex   : c_s = 4.3e-02 m/s ; quantum Jeans length 1.0e-06 pc
+   m_p=12 meV galactic 1e-22      : c_s = 4.0e-01 m/s ; quantum Jeans length 3.4e-07 pc
+   m_p=12 meV dwarf centre 7e-21  : c_s = 3.3e+00 m/s ; quantum Jeans length 1.2e-07 pc
+
+(C) sigma_*^2 as a phase-dependent pion mass, delta m/m = sigma_*^2/c^2
+   sigma_*^2/c^2 = 6.84e-07 ; m_p sigma_*^2 = 4.1e-09-8.2e-09 eV per quantum
+   m_p=6 meV, f=41 MeV: vacuum shift 2 f^2 m^2 (dm/m) = 8.3e+04 eV^4 = 5.0e+20 Pi0 ; latent heat sigma_*^2 rho at 1e-22 kg/m^3 = 1.8e+03 Pi0
+   m_p=12 meV, f=20 MeV: vacuum shift 2 f^2 m^2 (dm/m) = 8.3e+04 eV^4 = 5.0e+20 Pi0 ; latent heat sigma_*^2 rho at 1e-22 kg/m^3 = 1.8e+03 Pi0
+   -> a lambda-dependent pion mass carries a density-independent vacuum term ~1e20 Pi0: sigma_*^2 cannot come from it [Ca]
+
+(D) K_u as a chiral stiffness f_u^2 (energy per length)
+   K_u = 4.0e+29 J/m -> f_u = sqrt(K_u hbar c) = 7.02e+20 eV = 7.0e+11 GeV
+   trio chiral stiffness f^2 at f = 41 MeV: 1.4e+03 J/m = 3.4e-27 K_u
+   trio chiral stiffness f^2 at f = 20 MeV: 3.4e+02 J/m = 8.5e-28 K_u
+   Planck energy 1.22e+19 GeV ; f_u/E_Planck = 5.7e-08
+
+(E) Condensation energy of the trio chiral vacuum (NJL mean field, N = 3, Lambda/M = 1.879) versus eps_Lambda, Pi0
+   epsilon_cond = -5.3159e-02 M^4 (negative: condensed vacuum lower)
+   M = 148 MeV: |eps_cond| = 2.6e+31 eV^4 = 9.7e+41 eps_Lambda = 1.5e+47 Pi0 ; f^2 m_p^2 (GMOR term) = 2.3e+21 eps_Lambda
+   M = 74 MeV: |eps_cond| = 1.6e+30 eV^4 = 6.0e+40 eps_Lambda = 9.6e+45 Pi0 ; f^2 m_p^2 (GMOR term) = 2.3e+21 eps_Lambda
+   eps_Lambda^(1/4) = 2.27 meV ; Pi0^(1/4) = 0.113 meV
+   -> the trio vacuum brings ~1e41-1e42 eps_Lambda of condensation energy and ~1e21 eps_Lambda in the GMOR term:
+      the usual cosmological-constant cancellation (as for QCD), not a gift ; any lambda-dependence must be < ~1e-46 relative.
