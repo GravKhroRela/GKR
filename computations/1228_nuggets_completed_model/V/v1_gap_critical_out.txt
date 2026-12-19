@@ -1,0 +1,73 @@
+=== 0. Sanity: closed forms ===
+y=  0.001  Gt closed=-4.990011249972e-07  quad=-4.989929573749e-07
+y=   0.05  Gt closed=-1.132005102815e-03  quad=-1.132005102815e-03
+y=    0.3  Gt closed=-2.615207231557e-02  quad=-2.615207231557e-02
+y=      2  Gt closed=-2.986005044827e-01  quad=-2.986005044827e-01
+y= 0.001  p=0.005982  g=6.017973e-03  U1'(p)=6.017973e-03  rational-law residual=-4.06e-20
+y=  0.02  p=0.113016  g=1.269842e-01  U1'(p)=1.269842e-01  rational-law residual=-1.73e-18
+y=   0.2  p=0.679428  g=1.720572e+00  U1'(p)=1.720572e+00  rational-law residual=8.88e-16
+y=     1  p=0.973666  g=1.102633e+01  U1'(p)=1.102633e+01  rational-law residual=2.84e-13
+y=     5  p=0.998891  g=5.900111e+01  U1'(p)=5.900111e+01  rational-law residual=-5.00e-12
+
+=== 1. The law is a gap equation with an external source ===
+claim: y = y_b + lam*y*int N/E,  y_b = g_b/(2B),  i.e. g_b = 2B y (1 - lam*int N/E)
+lam=1.0 y=0.01:  int N/E=0.970449898796  s(y)=0.970449898796  y_b + lam*y*kern - y = -6.07e-17
+lam=1.0 y=0.1:  int N/E=0.744030650891  s(y)=0.744030650891  y_b + lam*y*kern - y = -1.39e-17
+lam=1.0 y=0.7:  int N/E=0.225940669923  s(y)=0.225940669923  y_b + lam*y*kern - y = 0.00e+00
+lam=0.6 y=0.01:  int N/E=0.970449898796  s(y)=0.970449898796  y_b + lam*y*kern - y = -3.64e-17
+lam=0.6 y=0.1:  int N/E=0.744030650891  s(y)=0.744030650891  y_b + lam*y*kern - y = 0.00e+00
+lam=0.6 y=0.7:  int N/E=0.225940669923  s(y)=0.225940669923  y_b + lam*y*kern - y = 0.00e+00
+
+=== 2. Zero-source gap for lam>1 (P1) ===
+gap eq lam*s(y)=1  ->  y0 = (lam^2-1)/(6 lam) exactly; pair amplitude d0 = y0
+lam= 1.001  y0=0.0003331668  closed=0.0003331668  eps=-0.001998  q0/(|eps| a0)=1.000500  (exact (lam+1)/2 = 1.000500)
+lam= 1.010  y0=0.0033168317  closed=0.0033168317  eps=-0.019802  q0/(|eps| a0)=1.005000  (exact (lam+1)/2 = 1.005000)
+lam= 1.100  y0=0.0318181818  closed=0.0318181818  eps=-0.181818  q0/(|eps| a0)=1.050000  (exact (lam+1)/2 = 1.050000)
+lam= 1.500  y0=0.1388888889  closed=0.1388888889  eps=-0.666667  q0/(|eps| a0)=1.250000  (exact (lam+1)/2 = 1.250000)
+lam=0.5: U_lam''(0) numeric=3.00080   (2-lam)/lam=3.00000
+lam=1.0: U_lam''(0) numeric=1.00020   (2-lam)/lam=1.00000
+lam=1.2: U_lam''(0) numeric=0.66681   (2-lam)/lam=0.66667
+
+ additive deformation V_eps = eps q^2/2 + V(q), V = U1 - q^2/2 (article's eps_G):
+|eps|=1e-04:  q0/(|eps| a0) = 0.999925   (expected 1 - 3|eps|/4 = 0.999925)
+|eps|=1e-03:  q0/(|eps| a0) = 0.999250   (expected 1 - 3|eps|/4 = 0.999250)
+|eps|=1e-02:  q0/(|eps| a0) = 0.992550   (expected 1 - 3|eps|/4 = 0.992500)
+|eps|=5e-02:  q0/(|eps| a0) = 0.963712   (expected 1 - 3|eps|/4 = 0.962500)
+
+=== 3. Critical exponents of the Dirac point (Landau with |q|^3) ===
+eps=1e-03: chi = q/g_b at g_b->0 = 999.8667, 1/eps = 1000.0000  -> G_eff/G = 1+chi
+eps=1e-02: chi = q/g_b at g_b->0 = 99.9900, 1/eps = 100.0000  -> G_eff/G = 1+chi
+eps=1e-01: chi = q/g_b at g_b->0 = 9.9990, 1/eps = 10.0000  -> G_eff/G = 1+chi
+eps=0: d ln q / d ln g_b = [0.49993 0.49927]  (delta = 2 -> 0.5)
+eps=-1e-03: E_min = -1.664793e-10, -|eps|^3/6 = -1.666667e-10  (alpha = -1)
+eps=-1e-02: E_min = -1.648072e-07, -|eps|^3/6 = -1.666667e-07  (alpha = -1)
+scaling collapse (eps>0):  x=q/(eps a0) -> g_b/(eps^2 a0) vs x + x^2
+  eps=1e-04:  [ 0.39     2.00008 12.00203]  target [0.39, 2.0, 12.0]
+  eps=1e-02:  [ 0.3902   2.00756 12.2077 ]  target [0.39, 2.0, 12.0]
+  eps=1e-01:  [ 0.39208  2.08185 14.71372]  target [0.39, 2.0, 12.0]
+Widom gamma = beta(delta-1): 1 = 1*(2-1);  Rushbrooke alpha+2beta+gamma = -1+2+1 = 2
+crossover g_b* ~ eps^(beta*delta) a0 = eps^2 a0  ->  r* = r_M/eps (article's plateau end)
+
+=== 4. Thermal rotors (P3) ===
+C = int_0^inf (1 - tanh u^2) du = 0.758128
+theta=1.0e-06: 1-D'(lin)=2.0794e-06 (3 th ln2=2.0794e-06);  1-D'(4st)=2.2744e-03 (3C sqrt th=2.2744e-03)
+theta=1.0e-04: 1-D'(lin)=2.0794e-04 (3 th ln2=2.0794e-04);  1-D'(4st)=2.2744e-02 (3C sqrt th=2.2744e-02)
+theta=1.0e-03: 1-D'(lin)=2.0794e-03 (3 th ln2=2.0794e-03);  1-D'(4st)=7.1922e-02 (3C sqrt th=7.1922e-02)
+theta=2.4e-03: 1-D'(lin)=4.9907e-03 (3 th ln2=4.9907e-03);  1-D'(4st)=1.1142e-01 (3C sqrt th=1.1142e-01)
+thermal detuning  eps_th = 2[1 - D'(0,theta)]  (=6 th ln2 linear, 6 C sqrt(th) four states)
+eps_th <= 1.0e-01 (SPARC upper bound):  theta_lin <= 2.40e-02,  theta_4states <= 4.83e-04
+eps_th <= 1.0e-02 (article's thermal criterion g_wash=0.01a0):  theta_lin <= 2.40e-03,  theta_4states <= 4.83e-06
+eps_th <= 1.3e-04 (article's own criticality requirement):  theta_lin <= 3.13e-05,  theta_4states <= 8.17e-10
+
+ critical temperature for lam > 1 (linear spectrum, kernel tanh(E/theta), theta = 2 k_B T):
+lam= 1.001: theta_c=4.804179e-04 (approx (lam-1)/(3 lam ln2)=4.804179e-04);  Delta0/(k_B T_c) = 2 y0/theta_c = 1.38699  (2 ln2 = 1.38629, BCS 1.764)
+lam= 1.010: theta_c=4.761370e-03 (approx (lam-1)/(3 lam ln2)=4.761370e-03);  Delta0/(k_B T_c) = 2 y0/theta_c = 1.39323  (2 ln2 = 1.38629, BCS 1.764)
+lam= 1.100: theta_c=4.371805e-02 (approx (lam-1)/(3 lam ln2)=4.371803e-02);  Delta0/(k_B T_c) = 2 y0/theta_c = 1.45561  (2 ln2 = 1.38629, BCS 1.764)
+lam= 1.500: theta_c=1.643717e-01 (approx (lam-1)/(3 lam ln2)=1.602994e-01);  Delta0/(k_B T_c) = 2 y0/theta_c = 1.68994  (2 ln2 = 1.38629, BCS 1.764)
+ four-state realisation (kernel tanh(Delta^2/theta)):
+lam= 1.001: theta_c=1.9293e-07  y0/sqrt(theta_c)=0.75851  (C=0.75813)
+lam= 1.010: theta_c=1.8951e-05  y0/sqrt(theta_c)=0.76192  (C=0.75813)
+lam= 1.100: theta_c=1.5977e-03  y0/sqrt(theta_c)=0.79603  (C=0.75813)
+ lam = 1 (the GKR vacuum): theta_c = 0 exactly (quantum critical point).
+ strong-field side: d_sat at y >> theta unchanged up to exp(-y/theta): a0 does not depend on theta.
+ y=0.2, theta=0.05: d(T)/d(0) - 1 = -8.88e-05  (exp(-2y/theta) = 3.35e-04)

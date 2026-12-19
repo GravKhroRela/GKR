@@ -1,0 +1,40 @@
+=== P5: vacuum energy vs rotor energies ===
+eps_Lambda = B^2/4piG = 5.5005e-10 J/m^3 ; Lambda c^4/8piG with N=72: 5.5005e-10
+U1(a0)/4piG = (13/6) a0^2/4piG = 3.3105e-11 = 0.06019 eps_Lambda
+saturation energy 2<D^2> eps_Lambda = 0.07407 eps_Lambda ; condensation energy at lam=1: 0 (prop. |lam-1|^3)
+Pi0 = (3/2) alpha rho_crit c^2 = 3.447e-15 J/m^3 (article 3.45e-15);  Pi0/eps_Lambda = 6.27e-06
+
+=== P6: coherence length of the state field ===
+K_u from V_inf = (2 G K_u/pi sigma*^2)^1/2 : 3.941e+29 J/m (table: ~4e29)
+ell = sqrt(K_u/Pi0) = 349.0 kpc (K_u=4e29) ; 346.4 kpc (K_u from V_inf)
+rho_birth = Pi0/sigma*^2 = 5.609e-26 kg/m^3 = 6.5815 rho_crit (= 25.1 x 0.262 = 6.576)
+exact: ell^2 G rho_birth / V_inf^2 = 1.570796  (pi/2 = 1.570796)
+wall thickness sqrt(K_u/sigma^2 rho) in an isothermal halo rho = V^2/4piG r^2 :
+   = pi sqrt2 (V_inf/V) r ; pi sqrt2 = 4.4429 (article: 4.4)
+birth radius of an isothermal halo at the Hardy threshold V = V_inf: r_b = 78.0 kpc ; ell/r_b = 4.4429 (pi sqrt2)
+   V=50 km/s: r_b = 236 kpc ; wall thickness there = ell = 346 kpc
+   V=100 km/s: r_b = 472 kpc ; wall thickness there = ell = 346 kpc
+   V=200 km/s: r_b = 945 kpc ; wall thickness there = ell = 346 kpc
+minimal radius of a uniform domain at density rho: R_min = sqrt2 ell / sqrt(rho/rho_birth - 1)
+   rho = 2 rho_birth: R_min = 490 kpc
+   rho = 5 rho_birth: R_min = 245 kpc
+   rho = 25 rho_birth: R_min = 100 kpc
+   rho = 100 rho_birth: R_min = 49 kpc
+
+coincidence check: ell H0 / V_inf = 1.4140 (sqrt2 = 1.4142)
+  exact form: (ell H0/V_inf)^2 = (8 pi^2/9) sigma*^2/(alpha c^2) = 2.0012
+  equivalent to alpha = (2 pi sigma*/3c)^2 = 3.0018e-06 (adopted 3e-6)
+   sigma*=235, alpha=3e-06: ell H0/V_inf = 1.340
+   sigma*=235, alpha=5e-06: ell H0/V_inf = 1.038
+   sigma*=248, alpha=3e-06: ell H0/V_inf = 1.415
+   sigma*=248, alpha=5e-06: ell H0/V_inf = 1.096
+   sigma*=260, alpha=3e-06: ell H0/V_inf = 1.483
+   sigma*=260, alpha=5e-06: ell H0/V_inf = 1.149
+
+=== P7: a0 = c H_Lambda / sqrt24 against Planck 2018 ===
+H_Lambda = 55.74 km/s/Mpc ; via h^2 - omega_m: 55.74
+a0(Planck) = 1.1054e-10 m/s^2 ; sigma(H_L) = 0.54 (indep.) to 0.75 (anti-corr.) km/s/Mpc -> sigma(a0) = 1.06e-12 to 1.49e-12
+adopted a0 = 1.132e-10: offset = 2.4 % = 1.8-2.5 sigma (Planck only)
+H_Lambda implied by 1.132e-10: 57.08 km/s/Mpc
+z=1: H(z)/H0 = 1.791  (an a0 tied to H(z) would be 1.79 a0; GKR: a0 constant)
+z=2: H(z)/H0 = 3.033  (an a0 tied to H(z) would be 3.03 a0; GKR: a0 constant)

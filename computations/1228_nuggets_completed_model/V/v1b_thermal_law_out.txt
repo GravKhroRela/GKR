@@ -1,0 +1,24 @@
+theta=1e-04: eps_th = 6 theta ln2 = 4.1589e-04
+   y/theta=  0.001: q=5.999e-07 g_b/q=4.1598e-04  kept q/sqrt(g_b)=0.0380  eps_G-model kept=0.0379
+   y/theta=   0.01: q=5.999e-06 g_b/q=4.1600e-04  kept q/sqrt(g_b)=0.1201  eps_G-model kept=0.1184
+   y/theta=    0.1: q=5.999e-05 g_b/q=4.1896e-04  kept q/sqrt(g_b)=0.3784  eps_G-model kept=0.3377
+   y/theta=      1: q=5.998e-04 g_b/q=6.7507e-04  kept q/sqrt(g_b)=0.9426  eps_G-model kept=0.7253
+   y/theta=     10: q=5.982e-03 g_b/q=6.0090e-03  kept q/sqrt(g_b)=0.9978  eps_G-model kept=0.9659
+theta=1e-03: eps_th = 6 theta ln2 = 4.1589e-03
+   y/theta=  0.001: q=5.988e-06 g_b/q=4.1676e-03  kept q/sqrt(g_b)=0.0379  eps_G-model kept=0.0379
+   y/theta=   0.01: q=5.988e-05 g_b/q=4.1678e-03  kept q/sqrt(g_b)=0.1199  eps_G-model kept=0.1184
+   y/theta=    0.1: q=5.987e-04 g_b/q=4.1975e-03  kept q/sqrt(g_b)=0.3777  eps_G-model kept=0.3377
+   y/theta=      1: q=5.980e-03 g_b/q=6.7754e-03  kept q/sqrt(g_b)=0.9394  eps_G-model kept=0.7253
+   y/theta=     10: q=5.823e-02 g_b/q=6.0900e-02  kept q/sqrt(g_b)=0.9778  eps_G-model kept=0.9657
+ratio q(theta)/q(0) at fixed g_b, and g_b where it is 0.99:
+  theta=1e-05: thermal g_b(99%)=5.784e-09 a0 ; eps_G model with eps_th: 4.281e-06 a0 ; ratio 0.001
+  theta=1e-04: thermal g_b(99%)=9.680e-07 a0 ; eps_G model with eps_th: 4.281e-04 a0 ; ratio 0.002
+  theta=1e-03: thermal g_b(99%)=1.039e-04 a0 ; eps_G model with eps_th: 4.281e-02 a0 ; ratio 0.002
+theta_lin for 99% of the deep supplement at g_b = 4e-5 a0: 6.207e-04  (eps-mapping gives 3.13e-05)
+four states: susceptibility check and thresholds
+  theta=1e-6, y=1e-7: g_b/q=4.5591e-03  eps_th=6C sqrt(theta)=4.5488e-03
+  99% of the deep supplement kept at g_b=4e-05 a0: theta_lin <= 6.21e-04, theta_4states <= 2.62e-07
+  99% of the deep supplement kept at g_b=1e-03 a0: theta_lin <= 3.10e-03, theta_4states <= 6.52e-06
+  theta=1e-8, g_b=1e-04: 1 - q4/q0 = 2.674e-06
+  theta=1e-8, g_b=1e-03: 1 - q4/q0 = 2.705e-08
+  theta=1e-8, g_b=1e-02: 1 - q4/q0 = 2.572e-10
