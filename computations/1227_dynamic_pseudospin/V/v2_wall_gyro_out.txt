@@ -1,0 +1,25 @@
+A. s_B = 0 (current model: second-order dynamics only), I = 1, F = 0.05
+   t =  10.0  X - X0 =   -1.230   (rigid estimate -F t^2/(2 M_w), M_w = 2 I/w:   -1.250)
+   t =  20.0  X - X0 =   -4.717   (rigid estimate -F t^2/(2 M_w), M_w = 2 I/w:   -5.000)
+   t =  30.0  X - X0 =   -9.987   (rigid estimate -F t^2/(2 M_w), M_w = 2 I/w:  -11.250)
+   t =  39.5  X - X0 =  -16.190   (rigid estimate -F t^2/(2 M_w), M_w = 2 I/w:  -19.503)
+
+B. Berry term, Gamma = 0, I = 1 : X bounded?  predicted mean shift -F I_psi/(4 s_B^2), extremum -F I_psi/(2 s_B^2), I_psi = 2
+   s_B = 0.5: X in [-0.2000,  0.0000], mean -0.1011 (pred mean -0.1000, min -0.2000); |psi_dot| = 0.05019 (pred F/2s_B = 0.05000)
+   s_B = 1.0: X in [-0.0498,  0.0000], mean -0.0251 (pred mean -0.0250, min -0.0500); |psi_dot| = 0.02502 (pred F/2s_B = 0.02500)
+   s_B = 2.0: X in [-0.0125,  0.0000], mean -0.0062 (pred mean -0.0063, min -0.0125); |psi_dot| = 0.01250 (pred F/2s_B = 0.01250)
+
+C. Berry-dominated (I = 0.05, s_B = 1) with transverse field Gamma: Bloch oscillation, no drift
+   Gamma = 0.005: half amplitude of X = 0.315 (pred E_perp/F = Gamma*pi/F = 0.314); linear drift +2.21e-04 per unit time; psi turned 1.03 times
+   Gamma = 0.01: half amplitude of X = 0.629 (pred E_perp/F = Gamma*pi/F = 0.628); linear drift +4.43e-04 per unit time; psi turned 1.03 times
+
+D. damping alpha (s_B = 1, I = 1, Gamma = 0): drift
+   alpha = 0.02: X_dot = -0.00050   (pred -alpha*2*F/(2*s_B*(2+2alpha^2)) = -0.00050)
+   alpha = 0.05: X_dot = -0.00125   (pred -alpha*2*F/(2*s_B*(2+2alpha^2)) = -0.00125)
+   alpha = 0.1: X_dot = -0.00247   (pred -alpha*2*F/(2*s_B*(2+2alpha^2)) = -0.00248)
+
+E. uniform mode at an energy maximum (V = E' lam, E' < 0), single pseudo-spin, I = 1: max lam reached from lam0 = 1e-4
+   s_B^2/(2 I |E'|) = 0.640: max lam = 0.3602
+   s_B^2/(2 I |E'|) = 0.902: max lam = 0.0984
+   s_B^2/(2 I |E'|) = 1.103: max lam = 0.0011
+   s_B^2/(2 I |E'|) = 1.690: max lam = 0.0002

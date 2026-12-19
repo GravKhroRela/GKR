@@ -1,0 +1,3 @@
+after 1 turn(s) of psi (t ~ 252): X - X0 = -0.0024; X range so far [-1.258, +0.000]
+after 2 turn(s) of psi (t ~ 503): X - X0 = -0.0024; X range so far [-1.258, +0.000]
+mean of X - X0 over the run: -0.5858  (half amplitude predicted Gamma*pi/F = 0.628)

@@ -1,0 +1,27 @@
+(a) Clifford check (5 anticommuting hermitian 4x4): max error 0.0e+00
+    over 200 random (y, Delta):
+    ground energy = (sqrt(D^2+y^2)-D)^2/2, doubly degenerate     : max err 1.1e-14
+    P_- H P_- = y^2/2 P_- (blocked = compression on Gamma_4=-1): max err 1.1e-16
+    (Gamma_4, yhat.Gamma, -i Gamma_4 yhat.Gamma) is an su(2)      : max err 4.4e-16
+    ground Bloch vector = -(sin chi, 0, cos chi), tan chi = y/D   : max err 1.8e-14
+    weight of blocked subspace in free state = cos^2(chi/2)      : max err 4.6e-15
+    degeneracy su(2) (i G2G3, i G2G5, i G3G5) commutes with G1, G4: max err 0.0e+00
+(b) classical rotor energy vs tau-spin coherent-state energy at Bloch angle th: max diff 2.8e-17
+    => the Bloch angle of the rotor's own pseudo-spin is the rotor TILT (Stage II polarisation), not the activity u.
+(c) G~(y) vs int_0^{1/3} N(xi)(xi - sqrt(xi^2+y^2)) dxi, N = 3 xi : 1.6e-18 2.0e-18 1.4e-17 5.6e-17 3.0e-15
+    lam=0.5: dF/dy at y=0.001: numeric 5.014978e-04, gap-equation form 5.014978e-04
+    lam=0.5: dF/dy at y=0.1: numeric 6.279847e-02, gap-equation form 6.279847e-02
+    lam=1.0: dF/dy at y=0.001: numeric 2.995599e-06, gap-equation form 2.995500e-06
+    lam=1.0: dF/dy at y=0.1: numeric 2.559693e-02, gap-equation form 2.559693e-02
+    critical coupling: g_c^{-1} = int N(xi)/xi dxi = int_0^{1/3} 3 dxi = 1.0
+    Lam=0.333: [F_crit(y) ] / y^3 at y=0.01 -> 0.9888 (expected 1 - (3/8) y/Lam)
+    Lam=1.000: [F_crit(y) ] / y^3 at y=0.01 -> 0.9963 (expected 1 - (3/8) y/Lam)
+    Lam=5.000: [F_crit(y) ] / y^3 at y=0.01 -> 0.9993 (expected 1 - (3/8) y/Lam)
+(d) coherent switch vs mixture (y=0.5, D=0.2): lam, E_coherent, E_mixture(linear in lam):
+    0.00  0.12500  0.12500
+    0.25  0.11783  0.10807
+    0.50  0.10097  0.09115
+    0.75  0.08000  0.07422
+    1.00  0.05730  0.05730
+    => F = y^2/2 + lam G~ (linear in lam) is the mixture/occupation form; a coherent switch gives e(lam*y): the article's
+       activity is not a coherent superposition inside the four states.
