@@ -1,0 +1,48 @@
+/home/claude/gkr/dossier_1231/V/v1_mechanism.py:32: RuntimeWarning: overflow encountered in scalar power
+  def dlam(xx): return -0.5 / wth / np.cosh(xx / wth)**2
+=== A. stationary planar flux through lam(x) = (1 - tanh(x/w))/2  (inside x<0, lam=1) ===
+  w=  2.0 v0=    0.0: sig^2 int rho|lam'| =         0.00  d(rho v^2) =         0.00  rho0 F(v0) =         0.00  F/sig^2 = 0.000
+  w=  2.0 v0=   50.0: sig^2 int rho|lam'| =     15213.55  d(rho v^2) =     15213.55  rho0 F(v0) =     15213.55  F/sig^2 = 0.247
+  w=  2.0 v0=  150.0: sig^2 int rho|lam'| =     34718.27  d(rho v^2) =     34718.27  rho0 F(v0) =     34718.27  F/sig^2 = 0.564
+  w=  2.0 v0=  300.0: sig^2 int rho|lam'| =     48458.37  d(rho v^2) =     48458.37  rho0 F(v0) =     48458.37  F/sig^2 = 0.788
+  w=  2.0 v0= 1000.0: sig^2 int rho|lam'| =     59720.72  d(rho v^2) =     59720.72  rho0 F(v0) =     59720.72  F/sig^2 = 0.971
+  w= 20.0 v0=    0.0: sig^2 int rho|lam'| =         0.00  d(rho v^2) =         0.00  rho0 F(v0) =         0.00  F/sig^2 = 0.000
+  w= 20.0 v0=   50.0: sig^2 int rho|lam'| =     15213.55  d(rho v^2) =     15213.55  rho0 F(v0) =     15213.55  F/sig^2 = 0.247
+  w= 20.0 v0=  150.0: sig^2 int rho|lam'| =     34718.27  d(rho v^2) =     34718.27  rho0 F(v0) =     34718.27  F/sig^2 = 0.564
+  w= 20.0 v0=  300.0: sig^2 int rho|lam'| =     48458.37  d(rho v^2) =     48458.37  rho0 F(v0) =     48458.37  F/sig^2 = 0.788
+  w= 20.0 v0= 1000.0: sig^2 int rho|lam'| =     59720.72  d(rho v^2) =     59720.72  rho0 F(v0) =     59720.72  F/sig^2 = 0.971
+  w=100.0 v0=    0.0: sig^2 int rho|lam'| =         0.00  d(rho v^2) =         0.00  rho0 F(v0) =         0.00  F/sig^2 = 0.000
+  w=100.0 v0=   50.0: sig^2 int rho|lam'| =     15190.10  d(rho v^2) =     15190.10  rho0 F(v0) =     15213.55  F/sig^2 = 0.247
+  w=100.0 v0=  150.0: sig^2 int rho|lam'| =     34689.54  d(rho v^2) =     34689.54  rho0 F(v0) =     34718.27  F/sig^2 = 0.564
+  w=100.0 v0=  300.0: sig^2 int rho|lam'| =     48424.34  d(rho v^2) =     48424.34  rho0 F(v0) =     48458.37  F/sig^2 = 0.788
+  w=100.0 v0= 1000.0: sig^2 int rho|lam'| =     59680.63  d(rho v^2) =     59680.63  rho0 F(v0) =     59720.72  F/sig^2 = 0.971
+  F(v)/sig*^2 -> 1 for v >> sig*: the push is at most sig*^2 rho0 (E's estimate is this bound with rho0 = all the local density)
+
+=== B. energy bookkeeping, test particles in the LAB frame, wall moving at velocity +w (outward, towards the inflow) ===
+  w=   0.0 v0=  50.0: lab KE gain =   61504.0 (km/s)^2 ; sig^2 - w*dv' =   61504.0 ; fraction to wall = 0.000
+  w=   0.0 v0= 150.0: lab KE gain =   61504.0 (km/s)^2 ; sig^2 - w*dv' =   61504.0 ; fraction to wall = 0.000
+  w=  20.0 v0=  50.0: lab KE gain =   55751.2 (km/s)^2 ; sig^2 - w*dv' =   55751.2 ; fraction to wall = 0.094
+  w=  20.0 v0= 150.0: lab KE gain =   57108.9 (km/s)^2 ; sig^2 - w*dv' =   57108.9 ; fraction to wall = 0.071
+  w= 100.0 v0=  50.0: lab KE gain =   38358.5 (km/s)^2 ; sig^2 - w*dv' =   38358.5 ; fraction to wall = 0.376
+  w= 100.0 v0= 150.0: lab KE gain =   43433.4 (km/s)^2 ; sig^2 - w*dv' =   43433.4 ; fraction to wall = 0.294
+  w= 250.0 v0=  50.0: lab KE gain =   21122.0 (km/s)^2 ; sig^2 - w*dv' =   21122.0 ; fraction to wall = 0.657
+  w= 250.0 v0= 150.0: lab KE gain =   28507.8 (km/s)^2 ; sig^2 - w*dv' =   28507.8 ; fraction to wall = 0.536
+  -> a static wall (w=0) gives the WHOLE step sig*^2 to the charge; only an advancing wall takes w*dv'/sig*^2 of it
+
+=== C. exit crossing: particle from inside (lam=1) moving outward ===
+  v_in = 400 -> v_out = 192.3 km/s (expected sqrt(v^2-2s^2) = 192.3); impulse received = -207.7 km/s (inward): the wall is pushed OUT again
+  v_in = 360 -> v_out = 81.2 km/s (expected sqrt(v^2-2s^2) = 81.2); impulse received = -278.8 km/s (inward): the wall is pushed OUT again
+  in + out: push 2 j dv, net energy change of the charge 0 (it leaves with the step energy)
+
+=== D. heating power per unit push (static wall): H/P = sig*^2/dv = (v_in + v0)/2 ===
+  v0=   0.0: v_in= 350.7, H/P =  175.4 km/s (min sig*/sqrt2 = 175.4)
+  v0= 100.0: v_in= 364.7, H/P =  232.4 km/s (min sig*/sqrt2 = 175.4)
+  v0= 150.0: v_in= 381.5, H/P =  265.7 km/s (min sig*/sqrt2 = 175.4)
+  v0= 250.0: v_in= 430.7, H/P =  340.4 km/s (min sig*/sqrt2 = 175.4)
+  v0= 500.0: v_in= 610.7, H/P =  555.4 km/s (min sig*/sqrt2 = 175.4)
+
+=== E. where the momentum goes (planar slab fed from both sides, steady) ===
+  inside, the two streams (rho_in, v_in) meet; a steady interior must stop them: interior pressure P_int = j v_in.
+  v0=  100: push/j =  264.7, interior P/j =  364.7, stagnated 1D dispersion =  210.6 km/s  (a domain of V_c = 200 km/s tolerates sigma_p < 24)
+  v0=  150: push/j =  231.5, interior P/j =  381.5, stagnated 1D dispersion =  220.2 km/s  (a domain of V_c = 200 km/s tolerates sigma_p < 24)
+  v0=  200: push/j =  203.7, interior P/j =  403.7, stagnated 1D dispersion =  233.1 km/s  (a domain of V_c = 200 km/s tolerates sigma_p < 24)

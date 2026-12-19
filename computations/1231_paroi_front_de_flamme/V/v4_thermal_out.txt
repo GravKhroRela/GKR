@@ -1,0 +1,29 @@
+MW: M_b = 6.0e+10, V_f = 173.3 km/s, labelled inventory N(<r_ex=180) = 1.214e+12 Msun
+tolerated specific thermal energy (tau<0.03): 676 (km/s)^2 ; whole inventory: E_tol = 8.20e+14 Msun (km/s)^2
+
+(1) heat injected by a static wall that is HELD (push = deficit), per Gyr, vs E_tol
+  R=300 kpc, F= 3.99 PI0, v0=190.0, vbar=294.4: heat = 6.93e+16 /Gyr =     84 E_tol per Gyr (E_tol exceeded in  11.8 Myr)
+  R=300 kpc, F=12.20 PI0, v0=190.0, vbar=294.4: heat = 2.12e+17 /Gyr =    258 E_tol per Gyr (E_tol exceeded in   3.9 Myr)
+  R=400 kpc, F= 2.19 PI0, v0=158.8, vbar=271.9: heat = 6.24e+16 /Gyr =     76 E_tol per Gyr (E_tol exceeded in  13.1 Myr)
+  R=550 kpc, F= 1.32 PI0, v0=122.1, vbar=246.7: heat = 6.46e+16 /Gyr =     79 E_tol per Gyr (E_tol exceeded in  12.7 Myr)
+  R=480 kpc, F= 1.83 PI0, v0=138.2, vbar=257.6: heat = 7.12e+16 /Gyr =     87 E_tol per Gyr (E_tol exceeded in  11.5 Myr)
+
+(2) tau of the accreted charge, tau = 4 KE / (3 V^2), KE >= v0^2/2 + sig*^2 (static wall)
+  R=220: v0=222.6, KE=  86283, tau =  3.83 (only the step: 2.73); must remove 0.9922 of it
+  R=300: v0=190.0, KE=  79548, tau =  3.53 (only the step: 2.73); must remove 0.9915 of it
+  R=400: v0=158.8, KE=  74106, tau =  3.29 (only the step: 2.73); must remove 0.9909 of it
+  R=550: v0=122.1, KE=  68954, tau =  3.06 (only the step: 2.73); must remove 0.9902 of it
+  wall speed w (outward) for the charge to keep only e_tol after crossing  [KE_lab = v0^2/2 + sig*^2 - w dv(v0+w)]:
+  R=300: no solution; min KE_lab over w = 18278 (km/s)^2 (limit w -> inf: v0^2/2 + sig*^2 - sig*^2 = v0^2/2 = 18044) > e_tol = 676
+  R=400: no solution; min KE_lab over w = 12797 (km/s)^2 (limit w -> inf: v0^2/2 + sig*^2 - sig*^2 = v0^2/2 = 12602) > e_tol = 676
+  R=550: no solution; min KE_lab over w = 7600 (km/s)^2 (limit w -> inf: v0^2/2 + sig*^2 - sig*^2 = v0^2/2 = 7450) > e_tol = 676
+
+(3) fates of the accreted charge (real Mdot: Fakhouri mean/median, 1.2e12; upper values)
+  median: Mdot_c = 2.61e+10/Gyr ; (alpha) labelled and kept: heat 2.07e+15/Gyr -> inventory beyond tau=0.03 in 396 Myr
+         (beta) unlabelled and kept: 2.6e+11 Msun of unsupported hot dust in 10 Gyr = 4.3 M_b inside the domain
+         (gamma) sent back out: evaporated mass >= heat / sig*^2 = 3.37e+10/Gyr >= Mdot_c (1.29 x): net gain <= 0
+  mean: Mdot_c = 4.75e+10/Gyr ; (alpha) labelled and kept: heat 3.78e+15/Gyr -> inventory beyond tau=0.03 in 217 Myr
+         (beta) unlabelled and kept: 4.7e+11 Msun of unsupported hot dust in 10 Gyr = 7.9 M_b inside the domain
+         (gamma) sent back out: evaporated mass >= heat / sig*^2 = 6.14e+10/Gyr >= Mdot_c (1.29 x): net gain <= 0
+  inventory reduced to the birth charge (1%): flat-law charge M_c(<r) ~ V_f^2 r/G -> r_ex' ~ 2 kpc (vs 180)
+  inventory reduced to the birth charge (25%): flat-law charge M_c(<r) ~ V_f^2 r/G -> r_ex' ~ 45 kpc (vs 180)

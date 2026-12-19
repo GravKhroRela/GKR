@@ -1,0 +1,28 @@
+(a) dwarf M_b = 3e9 (r_ex = 107 kpc per v27), halo M200 ~ 1e11:
+   r0=107 w=25: R_h=120, F=117.45 PI0, push(one way) = 0.050-0.091 PI0, ratio <= 0.002 (two ways)
+   r0=107 w=100: R_h=157, F=22.99 PI0, push(one way) = 0.030-0.055 PI0, ratio <= 0.005 (two ways)
+   r0=107 w=300: R_h=257, F=5.18 PI0, push(one way) = 0.012-0.022 PI0, ratio <= 0.009 (two ways)
+   r0=107 w=600: R_h=407, F=2.01 PI0, push(one way) = 0.005-0.010 PI0, ratio <= 0.010 (two ways)
+
+(b) group M200 = 1.2e13 (wall at 0.24 R500 in the v27 selection):
+   R=  77.9 kpc: push (Fakhouri mean, stream continued inward, one way) = 10.69 PI0 ; sig*^2 rho_tot = 553.9 PI0
+   R= 324.8 kpc: push (Fakhouri mean, stream continued inward, one way) = 0.86 PI0 ; sig*^2 rho_tot = 19.4 PI0
+   R= 484.3 kpc: push (Fakhouri mean, stream continued inward, one way) = 0.44 PI0 ; sig*^2 rho_tot = 6.6 PI0
+
+(c) filaments: if a fraction f of Mdot arrives through a fraction Omega of the solid angle, local push x f/Omega.
+   R=300: generous isotropic push 0.430 PI0 vs F_min 3.99: enhancement f/Omega needed = 9
+   R=400: generous isotropic push 0.262 PI0 vs F_min 2.19: enhancement f/Omega needed = 8
+   R=550: generous isotropic push 0.153 PI0 vs F_min 1.32: enhancement f/Omega needed = 9
+
+(d) step acceleration inside the wall, sig*^2 max|lam'| (C^2 step: max|lam'| = (pi/2)(15/8)/w):
+   w=  25 kpc:    7246 (km/s)^2/kpc  ~ internal gravity of a system with V^2/r: V=20 km/s at r=0.06 kpc
+   w= 100 kpc:    1811 (km/s)^2/kpc  ~ internal gravity of a system with V^2/r: V=20 km/s at r=0.22 kpc
+   w= 300 kpc:     604 (km/s)^2/kpc  ~ internal gravity of a system with V^2/r: V=20 km/s at r=0.66 kpc
+   w= 600 kpc:     302 (km/s)^2/kpc  ~ internal gravity of a system with V^2/r: V=20 km/s at r=1.32 kpc
+
+(e) mass scaling of the one-way push at R = 1.5 R200c (Fakhouri mean):
+   M200=1e+10: R=   68.4 kpc, push = 0.025 PI0, sig*^2 rho_tot(R) = 1.57 PI0
+   M200=1e+11: R=  147.3 kpc, push = 0.061 PI0, sig*^2 rho_tot(R) = 1.73 PI0
+   M200=1e+12: R=  317.3 kpc, push = 0.130 PI0, sig*^2 rho_tot(R) = 1.92 PI0
+   M200=1e+13: R=  683.7 kpc, push = 0.224 PI0, sig*^2 rho_tot(R) = 2.13 PI0
+   M200=1e+14: R= 1472.9 kpc, push = 0.315 PI0, sig*^2 rho_tot(R) = 2.38 PI0
