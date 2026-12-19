@@ -1,0 +1,43 @@
+=== (0) penalty and birth density ===
+z=0: Pi0 = 3.451e-15 J/m3 ; Pi0/Pi0(0) = 1.000 ; E^2 = 1.000
+z=1: Pi0 = 1.106e-14 J/m3 ; Pi0/Pi0(0) = 3.205 ; E^2 = 3.205
+z=2: Pi0 = 3.172e-14 J/m3 ; Pi0/Pi0(0) = 9.190 ; E^2 = 9.190
+z=7: Pi0 = 5.590e-13 J/m3 ; Pi0/Pi0(0) = 161.965 ; E^2 = 161.965
+rho_nais/rho_crit(z) closed form 3 lam_kh c^2/(2 sig*^2) = 6.575869164365088
+numeric Pi0/(sig*^2 rho_crit) z=0,3 : 6.576002557741866 6.576002557741865
+  Omega_c=0.262: threshold/mean charge today = 25.10, high-z floor (Om/Oc)*ratio = 7.91
+  Omega_c=0.2642: threshold/mean charge today = 24.89, high-z floor (Om/Oc)*ratio = 7.84
+  min_z E^2/(1+z)^3 (with radiation) = 0.3164873827509744 at z = 11.257775210190472 -> floor 7.943433668483753
+
+=== (1) coherence length, birth radius (SIS, no field cost) ===
+ell0 = 348.9 kpc ; Vinf = 16.62 km/s
+z= 0: E= 1.000  ell= 348.9 kpc   r_nais(V=25)= 118.1 kpc   r_nais(V=200)=  944.8 kpc
+z= 1: E= 1.790  ell= 194.9 kpc   r_nais(V=25)=  66.0 kpc   r_nais(V=200)=  527.8 kpc
+z= 2: E= 3.032  ell= 115.1 kpc   r_nais(V=25)=  39.0 kpc   r_nais(V=200)=  311.7 kpc
+z= 3: E= 4.566  ell=  76.4 kpc   r_nais(V=25)=  25.9 kpc   r_nais(V=200)=  206.9 kpc
+z= 7: E=12.727  ell=  27.4 kpc   r_nais(V=25)=   9.3 kpc   r_nais(V=200)=   74.2 kpc
+z=10: E=20.493  ell=  17.0 kpc   r_nais(V=25)=   5.8 kpc   r_nais(V=200)=   46.1 kpc
+r_nais = k V/H with k = (2/3) sig*/(sqrt(lam_kh) c) = 0.3184 (1/pi = 0.3183); r_nais/R200 (SIS, V=V200) = 3.184
+  with charge only (f_c = 1-f_b = 0.843): 2.923
+  NFW c=4: r_nais/R200 (no field cost) = 2.030  (same at any z and M for fixed c)
+  NFW c=7: r_nais/R200 (no field cost) = 1.828  (same at any z and M for fixed c)
+  NFW c=10: r_nais/R200 (no field cost) = 1.724  (same at any z and M for fixed c)
+
+=== (2) group/galaxy switch versus z (coexistence, charge-field cost, NFW + DM14) ===
+z=0.0: r_coex/R500 -> 3.0e+12: 2.61  5.0e+12: 2.05  8.0e+12: 0.62  1.2e+13: 0.24  2.0e+13: 0.09  2.5e+13: 0.05
+z=0.5: r_coex/R500 -> 3.0e+12: 2.51  5.0e+12: 1.52  8.0e+12: 0.37  1.2e+13: 0.15  2.0e+13: 0.00  2.5e+13: 0.00
+z=1.0: r_coex/R500 -> 3.0e+12: 2.21  5.0e+12: 0.69  8.0e+12: 0.18  1.2e+13: 0.00  2.0e+13: 0.00  2.5e+13: 0.00
+z=2.0: r_coex/R500 -> 3.0e+12: 0.58  5.0e+12: 0.00  8.0e+12: 0.00  1.2e+13: 0.00  2.0e+13: 0.00  2.5e+13: 0.00
+z=3.0: r_coex/R500 -> 3.0e+12: 0.00  5.0e+12: 0.00  8.0e+12: 0.00  1.2e+13: 0.00  2.0e+13: 0.00  2.5e+13: 0.00
+ z   M500(r=1.9R500)  M500(r=0.24R500)  V200 at 0.24  E(z)*M(0.24)
+0.0   5.40e+12        1.19e+13         358.3      1.19e+13
+0.5   4.40e+12        9.73e+12         370.8      1.29e+13
+1.0   3.45e+12        7.24e+12         375.2      1.30e+13
+2.0   2.13e+12        3.26e+12         346.7      9.88e+12
+3.0   1.38e+12        1.65e+12         318.8      7.55e+12
+
+=== (3) when does the main progenitor cross the polarisation threshold? ===
+Vmax0= 30 km/s (M200=4.05e+09): V=23: z=6.8 (M/M0=0.084) ; V=25: z=4.7 (M/M0=0.168) ; V=27: z=2.6 (M/M0=0.362) ; V=31: z=0.0 (M/M0=1.000)
+Vmax0= 50 km/s (M200=2.13e+10): V=23: never ; V=25: never ; V=27: never ; V=31: z=9.5 (M/M0=0.021)
+Vmax0= 80 km/s (M200=9.71e+10): V=23: never ; V=25: never ; V=27: never ; V=31: never
+Vmax0=150 km/s (M200=7.31e+11): V=23: never ; V=25: never ; V=27: never ; V=31: never

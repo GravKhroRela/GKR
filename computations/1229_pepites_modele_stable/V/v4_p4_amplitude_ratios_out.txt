@@ -1,0 +1,18 @@
+(A) additive deformation
+   |eps|     chi+*eps    chi-*|eps|   chi+/chi-   q0/|eps|   E_min/(-|eps|^3/6)
+    1e-01     1.00000     0.92915     1.07625    0.92971     0.89623
+    3e-02     1.00000     0.97789     1.02261    0.97794     0.96708
+    1e-02     1.00000     0.99255     1.00751    0.99255     0.98884
+    3e-03     1.00000     0.99775     1.00225    0.99775     0.99663
+    1e-03     1.00000     0.99928     1.00072    0.99925     0.99888
+(B) rotor-activity family
+  eps=+- 1e-01: chi+*eps=1.00000  chi-*eps=0.92564  ratio=1.08033  q0/eps=1.02632 (exact (lam+1)/2=1.02632)  E/(-e^3/6)=1.0942
+  eps=+- 1e-02: chi+*eps=1.00000  chi-*eps=0.99250  ratio=1.00755  q0/eps=1.00251 (exact (lam+1)/2=1.00251)  E/(-e^3/6)=1.0088
+  eps=+- 1e-03: chi+*eps=1.00000  chi-*eps=0.99927  ratio=1.00073  q0/eps=1.00025 (exact (lam+1)/2=1.00025)  E/(-e^3/6)=1.0009
+Third-order transition: E(eps) = min_q V_eps(q); derivatives across eps = 0 (additive)
+  dE/de: at eps=-0.02 -> +0.0002   at eps=+0.02 -> +0.0000
+  d2E/de2: at eps=-0.02 -> -0.0191   at eps=+0.02 -> +0.0000
+  d3E/de3: at eps=-0.02 -> +0.9137   at eps=+0.02 -> +0.0000
+  mean-field cubic Landau: E = -|eps|^3/6 (eps<0) -> E''' jumps by 1 (units a0^2/4piG); E'' continuous (= -|eps| -> 0)
+Critical isotherm amplitude: g_b/q^2 at eps=0 for q=1e-4 -> 1.0000750062522101
+Transverse stiffness on the ordered side: V_eps'(q0)/q0 = 7.563051842419364e-05 (=0 at q0: infinite transverse susceptibility)

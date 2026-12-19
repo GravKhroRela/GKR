@@ -1,0 +1,32 @@
+Point masses (z = 0):
+  PM Mb=3.37e+10 a=0.0 z=0.0: Vf=150.0 rM=   6.4 kpc | return in [1418.2-3000.0] kpc | not preferred (no coexistence) in [907.2-3000.0] | no birth in [565.4-3000.0]
+  PM Mb=1.07e+11 a=0.0 z=0.0: Vf=200.0 rM=  11.5 kpc | return in [1889.8-3000.0] kpc | not preferred (no coexistence) in [1099.1-3000.0] | no birth in [563.6-3000.0]
+  PM Mb=2.60e+11 a=0.0 z=0.0: Vf=250.0 rM=  17.9 kpc | return in [2361.0-3000.0] kpc | not preferred (no coexistence) in [1172.3-3000.0] | no birth in [184.0-3000.0]
+  PM Mb=5.39e+11 a=0.0 z=0.0: Vf=300.0 rM=  25.8 kpc | return in [2830.0-3000.0] kpc | not preferred (no coexistence) in [1041.6-3000.0] | no birth in [28.2-3000.0]
+  PM Mb=9.99e+11 a=0.0 z=0.0: Vf=350.0 rM=  35.1 kpc | return in [none] kpc | not preferred (no coexistence) in [293.1-3000.0] | no birth in [20.0-3000.0]
+  PM Mb=1.70e+12 a=0.0 z=0.0: Vf=400.0 rM=  45.8 kpc | return in [none] kpc | not preferred (no coexistence) in [32.7-3000.0] | no birth in [17.1-3000.0]
+  PM Mb=2.73e+12 a=0.0 z=0.0: Vf=450.0 rM=  58.0 kpc | return in [none] kpc | not preferred (no coexistence) in [23.7-3000.0] | no birth in [15.5-3000.0]
+  PM Mb=4.16e+12 a=0.0 z=0.0: Vf=500.0 rM=  71.6 kpc | return in [none] kpc | not preferred (no coexistence) in [20.4-3000.0] | no birth in [14.7-3000.0]
+  PM Mb=7.03e+12 a=0.0 z=0.0: Vf=570.0 rM=  93.0 kpc | return in [32.4-85.9] kpc | not preferred (no coexistence) in [18.4-3000.0] | no birth in [14.1-3000.0]
+
+Hernquist spheres (a = 0.55 Re, Re from a rough size-mass relation Re = 4 (Mb/1e11)^0.3 kpc):
+  H(Re= 5.3) Mb=2.60e+11 a=2.9 z=0.0: Vf=250.0 rM=  17.9 kpc | return in [2361.0-3000.0] kpc | not preferred (no coexistence) in [1175.9-3000.0] | no birth in [233.1-3000.0]
+  H(Re= 6.6) Mb=5.39e+11 a=3.6 z=0.0: Vf=300.0 rM=  25.8 kpc | return in [2830.0-3000.0] kpc | not preferred (no coexistence) in [1051.3-3000.0] | no birth in [40.5-3000.0]
+  H(Re= 8.0) Mb=9.99e+11 a=4.4 z=0.0: Vf=350.0 rM=  35.1 kpc | return in [none] kpc | not preferred (no coexistence) in [415.9-3000.0] | no birth in [25.7-3000.0]
+  H(Re= 9.4) Mb=1.70e+12 a=5.2 z=0.0: Vf=400.0 rM=  45.8 kpc | return in [none] kpc | not preferred (no coexistence) in [52.5-3000.0] | no birth in [20.6-3000.0]
+  H(Re=10.8) Mb=2.73e+12 a=5.9 z=0.0: Vf=450.0 rM=  58.0 kpc | return in [none] kpc | not preferred (no coexistence) in [32.1-3000.0] | no birth in [18.1-3000.0]
+  H(Re=12.2) Mb=4.16e+12 a=6.7 z=0.0: Vf=500.0 rM=  71.6 kpc | return in [none] kpc | not preferred (no coexistence) in [25.5-3000.0] | no birth in [16.6-3000.0]
+  H(Re=14.3) Mb=7.03e+12 a=7.9 z=0.0: Vf=570.0 rM=  93.0 kpc | return in [none] kpc | not preferred (no coexistence) in [21.4-3000.0] | no birth in [15.4-3000.0]
+
+Analytic asymptotes (point mass), x = r/r_M:
+  deep (x>>1): return iff x < (Vf/sig*)^2/3 ; strong field (x<<1): return iff x > 1.2 (sig*/Vf)^2 ; r > 1.2 sig*^2/a0 = 21.1292693950929 kpc
+  minimal Vf with a returning shell (Hernquist a = 0.0 r_M): 329 km/s = 1.327 sig*
+  minimal Vf with a returning shell (Hernquist a = 0.1 r_M): 329 km/s = 1.327 sig*
+  minimal Vf with a returning shell (Hernquist a = 0.3 r_M): 329 km/s = 1.327 sig*
+
+RC100-like galaxies at their redshift (law state at R_e):
+  z=0.6 Mb=3e+10 Re=4.0: q/a0=0.66  gain/[Pi0(z)/4+V/4piG]=   28.3  gain/[Pi0(z)/2+U1/4piG]= 12.19  gain/[Pi0(z)+(U1+q^2/2)/4piG]= 7.76
+  z=1.0 Mb=1e+11 Re=5.0: q/a0=0.81  gain/[Pi0(z)/4+V/4piG]=   13.3  gain/[Pi0(z)/2+U1/4piG]=  7.05  gain/[Pi0(z)+(U1+q^2/2)/4piG]= 4.80
+  z=1.5 Mb=1e+11 Re=4.0: q/a0=0.88  gain/[Pi0(z)/4+V/4piG]=   12.7  gain/[Pi0(z)/2+U1/4piG]=  7.45  gain/[Pi0(z)+(U1+q^2/2)/4piG]= 5.27
+  z=2.0 Mb=2e+11 Re=4.0: q/a0=0.95  gain/[Pi0(z)/4+V/4piG]=    9.1  gain/[Pi0(z)/2+U1/4piG]=  6.00  gain/[Pi0(z)+(U1+q^2/2)/4piG]= 4.47
+  z=2.5 Mb=2e+11 Re=3.0: q/a0=0.98  gain/[Pi0(z)/4+V/4piG]=    9.9  gain/[Pi0(z)/2+U1/4piG]=  6.98  gain/[Pi0(z)+(U1+q^2/2)/4piG]= 5.37

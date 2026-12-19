@@ -1,0 +1,21 @@
+Planck18 TT,TE,EE+lowE+lensing: H_L = 55.74 km/s/Mpc, a0 = 1.1054e-10 +- 1.1e-12 m/s2, A_inf = 1/(G a0) = 68.2 +- 0.7 Msun km^-4 s^4
+Planck18 + BAO: H_L = 56.16 km/s/Mpc, a0 = 1.1137e-10 +- 1.1e-12 m/s2, A_inf = 1/(G a0) = 67.7 +- 0.6 Msun km^-4 s^4
+adopted a0 = 1.132e-10: A_inf = 66.6
+
+Finite radius, point mass (exact law):  x = r/r_M,  V^4/(G M a0)  vs (1+5/8x)^2 and (1+1/2x)^2 [simple MOND]
+  x=  1: 2.7938   (1+5/8x)^2=2.6406   (1+1/2x)^2=2.2500   chi=1/val=0.358
+  x=  2: 1.7510   (1+5/8x)^2=1.7227   (1+1/2x)^2=1.5625   chi=1/val=0.571
+  x=  3: 1.4713   (1+5/8x)^2=1.4601   (1+1/2x)^2=1.3611   chi=1/val=0.680
+  x=  5: 1.2693   (1+5/8x)^2=1.2656   (1+1/2x)^2=1.2100   chi=1/val=0.788
+  x=  8: 1.1637   (1+5/8x)^2=1.1624   (1+1/2x)^2=1.1289   chi=1/val=0.859
+  x= 10: 1.1298   (1+5/8x)^2=1.1289   (1+1/2x)^2=1.1025   chi=1/val=0.885
+  x= 20: 1.0637   (1+5/8x)^2=1.0635   (1+1/2x)^2=1.0506   chi=1/val=0.940
+
+SPARC galaxies used: 123
+  observed  A = median(Mb/Vflat^4) = 49.4 ; mean log -> 48.5
+  law, read like the data on the flat part: A = 42.5 ; mean log -> 43.2
+  A_inf = 66.6 ; law chi = A_flat/A_inf = 0.638
+  radius of the flat-part points in units of r_M: median 3.70, 16-84%: 2.29-5.65
+  point-mass prediction chi at median x: 0.732
+  OLS log Mb vs log V (observed Vflat): slope 3.48, intercept 2.76
+  OLS log Mb vs log V (law on flat part): slope 3.65, intercept 2.37
