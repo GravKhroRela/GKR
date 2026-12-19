@@ -1,0 +1,11 @@
+(a) CP1: max|lam - sin^2(pi u/2)| = 4.4e-16
+    max|FS - [chi'^2 + lam(1-lam)phi'^2]| / max FS = 9.2e-08
+    max|FS - |dn|^2/4| / max FS = 2.3e-07
+    lam = (1 - n_z)/2 : 3.3e-16 ; pair amplitude |z1 z2| = sqrt(lam(1-lam)) = sin(pi u)/2 : 1.7e-16
+    phase stiffness factor lam(1-lam): 0 at lam=0 and lam=1, max 1/4 at lam=1/2 (wall centre)
+(b) GKR, q = 0, fixed latent gain g = sigma*^2 rho: Pi0 at birth : coexistence : return = 1.0000 : 2.0000 : 4.0000
+    GKR, Pi = 0, linear support: field energy q^2/8piG at birth : coexistence = 0.5000 : 1.0000 -> q_birth/q_coex = 0.707107 (1/sqrt2 = 0.707107)
+    field-driven return needs E'(1) = [U1 - q^2/2]/4piG - g = V(q)/4piG - g = 0: only at the nonlinear scale (V ~ q^3/3a0)
+(c) BCS, T = 0, Zeeman h (Delta0 = 1): supercooling h_sc = 0.5000 ; Clogston h_P = 0.7071 ; gapped branch dOmega/dD at D = 1, h = 0.95: 6.0e-09 (stationary up to h = Delta0 = 1)
+    in h^2: supercooling : Clogston : superheating = 0.2500 : 0.5000 : 1.0000 -> ratios 1 : 2.000 : 4.000
+    GKR (q = 0, in Pi0):  1 : 2 : 4 ; GKR (Pi = 0, in q^2): 1 : 2 : (nonlinear)
