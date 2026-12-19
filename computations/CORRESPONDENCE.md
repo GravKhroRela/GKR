@@ -53,3 +53,4 @@
 | 1231 | computations/1231_paroi_front_de_flamme | Paroi : front de flamme (charge accrétée) — échoue (débit ×20–40 manquant ; poussée = échauffement) ; cahier des charges : contrainte statique, pression propre de la phase polarisée |
 | 1232 | computations/1232_paroi_ecole_supraconducteurs | Paroi à l'école des supraconducteurs/superfluides : gaz de Fermi polarisé (pressions), bon ensemble, Gor'kov, Pauli vide ; Kopnin–Sonin confirme le gap de Dirac |
 | 1233 | computations/1233_deriver_Ku_gorkov | Dériver K_u à la Gor'kov : non déductible (actif = bloqué à champ nul) ; hypothèse minimale : pseudo-spin d'activité ; 3π²/4 coïncidence |
+| 1234 | computations/1234_activite_etat_helium3 | Activité comme état (³He, aimants, gaz de Fermi) : voie D échoue ; voie C (activité conservée) tient au-delà de ~1,25 ℓ seulement ; ℓ sans liberté |

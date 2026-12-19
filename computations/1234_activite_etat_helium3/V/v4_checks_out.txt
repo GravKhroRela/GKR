@@ -1,0 +1,25 @@
+(a) singular-isothermal birth radius r_nais = 0.3184 V/H(z)  [v27]
+   z=0.0 : V=20: 94 kpc ; V=30: 142 kpc ; V=50: 236 kpc ; V=80: 378 kpc ; V=120: 567 kpc ; V=170: 803 kpc ; V=200: 945 kpc
+   z=0.5 : V=20: 71 kpc ; V=30: 107 kpc ; V=50: 179 kpc ; V=80: 286 kpc ; V=120: 429 kpc ; V=170: 607 kpc ; V=200: 715 kpc
+   z=1.0 : V=20: 53 kpc ; V=30: 79 kpc ; V=50: 132 kpc ; V=80: 211 kpc ; V=120: 317 kpc ; V=170: 449 kpc ; V=200: 528 kpc
+   NFW halos (charge = (1-f_b) rho_NFW >= PI0(z)/sig*^2, field cost ignored):
+   z=0.0 M200=1e+10 : R200 =   46 kpc, V200 =  31 km/s, r_birth =   75 kpc = 1.65 R200, Q_birth = 1.79e+06 kpc^3
+   z=0.0 M200=1e+11 : R200 =   98 kpc, V200 =  66 km/s, r_birth =  168 kpc = 1.71 R200, Q_birth = 1.98e+07 kpc^3
+   z=0.0 M200=1e+12 : R200 =  212 kpc, V200 = 143 km/s, r_birth =  375 kpc = 1.77 R200, Q_birth = 2.21e+08 kpc^3
+   z=0.0 M200=3e+12 : R200 =  305 kpc, V200 = 206 km/s, r_birth =  551 kpc = 1.81 R200, Q_birth = 7.02e+08 kpc^3
+   z=0.5 M200=1e+10 : R200 =   38 kpc, V200 =  34 km/s, r_birth =   65 kpc = 1.72 R200, Q_birth = 1.16e+06 kpc^3
+   z=0.5 M200=1e+11 : R200 =   82 kpc, V200 =  73 km/s, r_birth =  145 kpc = 1.78 R200, Q_birth = 1.27e+07 kpc^3
+   z=0.5 M200=1e+12 : R200 =  176 kpc, V200 = 156 km/s, r_birth =  323 kpc = 1.84 R200, Q_birth = 1.41e+08 kpc^3
+   z=0.5 M200=3e+12 : R200 =  253 kpc, V200 = 226 km/s, r_birth =  474 kpc = 1.87 R200, Q_birth = 4.45e+08 kpc^3
+   z=1.0 M200=1e+10 : R200 =   31 kpc, V200 =  37 km/s, r_birth =   56 kpc = 1.80 R200, Q_birth = 7.16e+05 kpc^3
+   z=1.0 M200=1e+11 : R200 =   67 kpc, V200 =  80 km/s, r_birth =  123 kpc = 1.85 R200, Q_birth = 7.83e+06 kpc^3
+   z=1.0 M200=1e+12 : R200 =  143 kpc, V200 = 173 km/s, r_birth =  274 kpc = 1.91 R200, Q_birth = 8.59e+07 kpc^3
+   z=1.0 M200=3e+12 : R200 =  207 kpc, V200 = 250 km/s, r_birth =  401 kpc = 1.94 R200, Q_birth = 2.70e+08 kpc^3
+(b) domain volume fraction f = n (4pi/3) R_eq^3 if every polarised galaxy needs R_eq >= R_min
+   R_min = 437 kpc : n = 0.01 Mpc^-3 -> f = 0.003 ; n = 0.03 Mpc^-3 -> f = 0.010 ; n = 0.10 Mpc^-3 -> f = 0.035 ; n = 0.30 Mpc^-3 -> f = 0.105
+   R_min = 600 kpc : n = 0.01 Mpc^-3 -> f = 0.009 ; n = 0.03 Mpc^-3 -> f = 0.027 ; n = 0.10 Mpc^-3 -> f = 0.090 ; n = 0.30 Mpc^-3 -> f = 0.271
+   R_min = 800 kpc : n = 0.01 Mpc^-3 -> f = 0.021 ; n = 0.03 Mpc^-3 -> f = 0.064 ; n = 0.10 Mpc^-3 -> f = 0.214 ; n = 0.30 Mpc^-3 -> f = 0.643
+   (number densities of galaxies hosting domains: assumptions, not measured here)
+(c) clock excess on the fond: K_fond/K0 - 1 = f/(2-f) : f=0.01: 0.005 ; f=0.05: 0.026 ; f=0.10: 0.053 ; f=0.20: 0.111
+(d) bounds: uniform gain on all activity < PI0 (1/2 - 1/25.1) = 0.460 PI0 ; label gain < PI0 (1 - 1/25.1) = 0.960 PI0
+   ell = 349 kpc ; Q_min(empty) = 3.49e8 kpc^3 = 8.22 ell^3 (R_eq = 1.25 ell)

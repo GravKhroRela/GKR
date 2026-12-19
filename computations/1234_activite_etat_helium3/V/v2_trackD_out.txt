@@ -1,0 +1,43 @@
+(a) symmetric anisotropy f = 2 K_a lam(1-lam)  [wall units]
+   K_a=0.25  sigma = 0.31831  (2/pi) sqrt(K_a) = 0.31831 ;  10-90% width = 1.3988 ; 0.699/sqrt(K_a) = 1.3988
+   K_a=1.00  sigma = 0.63662  (2/pi) sqrt(K_a) = 0.63662 ;  10-90% width = 0.6994 ; 0.699/sqrt(K_a) = 0.6994
+   K_a=4.00  sigma = 1.27324  (2/pi) sqrt(K_a) = 1.27324 ;  10-90% width = 0.3497 ; 0.699/sqrt(K_a) = 0.3497
+(b) relaxed penalty at coexistence: W = lam/(1+lam) - lam/2 = lam(1-lam)/(2(1+lam))
+   sigma_c = 0.2637 PI0 ell = 92.0 PI0 kpc ; 10-90% width = 1.707 ell = 595 kpc
+   Laplace pressure 2 sigma_c / R : R=250: 0.74 ; 300: 0.61 ; 400: 0.46 ; 500: 0.37 ; 700: 0.26 PI0
+(c) relativistic kink, empty fond (W = Pi(lam), bias h = W(1)-W(0) = 1/2), c = 1, K = 1
+   dP/dt = -0.5205 (expected -h = -0.5 ; momentum along +x)
+   wall centroid moves toward the active side (x<0): X(0)=0.01, X(4)=-0.25, X(8)=-1.05, X(16)=-3.63 ell
+   centroid |v|/c at t = 1, 2, 4, 8 ell/c : 0.029 0.067 0.138 0.256 ; rigid kink (M = sigma_c): 0.885 0.967 0.991 0.998
+   rigid kink reaches 0.9 c at t = 1.09 ell/c = 1.24 Myr (no charge in the wall)
+   ell/c = 1.138 Myr
+(c') symmetric anisotropy K_a = 1 + bias h lam, h = 0.5 (both poles stable): rigid kink expected, M = 2/pi
+   dP/dt = -0.4990 (expected -0.5) ; centroid |v|/c at t=0.5,1,2,4 : 0.303 0.617 0.838 0.954 ; rigid: 0.366 0.618 0.844 0.953
+(d) degeneracy at the wall (rho = 0, field of the MW charge) needs a uniform gain c(r) = PI0/2 + U1(q)/4piG
+   R= 200 kpc : c_deg = 3.671 PI0  (+ Laplace 2 sigma_c/R = 0.92)   fond bound 0.460 PI0
+   R= 250 kpc : c_deg = 1.787 PI0  (+ Laplace 2 sigma_c/R = 0.74)   fond bound 0.460 PI0
+   R= 300 kpc : c_deg = 1.118 PI0  (+ Laplace 2 sigma_c/R = 0.61)   fond bound 0.460 PI0
+   R= 400 kpc : c_deg = 0.694 PI0  (+ Laplace 2 sigma_c/R = 0.46)   fond bound 0.460 PI0
+   R= 500 kpc : c_deg = 0.579 PI0  (+ Laplace 2 sigma_c/R = 0.37)   fond bound 0.460 PI0
+   R= 700 kpc : c_deg = 0.521 PI0  (+ Laplace 2 sigma_c/R = 0.26)   fond bound 0.460 PI0
+   even far from any galaxy c_deg -> 0.5 PI0 > 0.46 PI0 : the fond (sigma*^2 rhobar = PI0/25.1) would polarise.
+(e) snowplow recoil sqrt(F/rho(r_ex)), rho(r_ex) = 1.732e+04 Msun/kpc^3
+   F =   1.6 PI0 -> v = 69 km/s
+   F =  13.0 PI0 -> v = 196 km/s
+   F =  55.0 PI0 -> v = 402 km/s
+   F =  76.0 PI0 -> v = 473 km/s
+   Peierls-Nabarro: exp(-pi^2 delta/d) with delta = ell/pi, d = sqrt(kappa) : exponent = -3.47e+03
+   Peierls-Nabarro: exp(-pi^2 delta/d) with delta = ell/pi, d = Planck (kpc) : exponent = -6.85e+40
+(f) Q4: symmetric anisotropy for a given width (K_u fixed)
+   w = 300 kpc : K_a = K_u/w^2 (Lilley width pi delta) = 1.35 PI0 ; 10-90% width -> K_a = 0.66 PI0
+   w = 400 kpc : K_a = K_u/w^2 (Lilley width pi delta) = 0.76 PI0 ; 10-90% width -> K_a = 0.37 PI0
+   w = 500 kpc : K_a = K_u/w^2 (Lilley width pi delta) = 0.49 PI0 ; 10-90% width -> K_a = 0.24 PI0
+   w = 600 kpc : K_a = K_u/w^2 (Lilley width pi delta) = 0.34 PI0 ; 10-90% width -> K_a = 0.17 PI0
+   triplet with barrier 2K_a lam(1-lam): birth 1+2k, coexistence 1/2, return 1/4-2k (k = K_a/PI0)
+   k=0.10 : 1.20 : 0.50 : 0.05
+   k=0.34 : 1.68 : 0.50 : -0.43
+   k=1.35 : 3.70 : 0.50 : -2.45
+   Hardy threshold V_crit of a cored (r_c = 0.3 kpc) isothermal halo truncated at R_t (V_inf = 16.62 km/s):
+   R_t=  2.0 kpc : V_crit(c0=PI0) = 30.530 ; V_crit(c0=PI0+2K_a, K_a=1.35 PI0) = 30.536 km/s ; shift 2.1e-04
+   R_t=  5.0 kpc : V_crit(c0=PI0) = 26.073 ; V_crit(c0=PI0+2K_a, K_a=1.35 PI0) = 26.101 km/s ; shift 1.1e-03
+   R_t= 20.0 kpc : V_crit(c0=PI0) = 22.740 ; V_crit(c0=PI0+2K_a, K_a=1.35 PI0) = 22.964 km/s ; shift 9.8e-03

@@ -1,0 +1,23 @@
+# 1234 — PROTOCOLE : une activité qui soit un état (à l'école de l'hélium 3, des aimants et des gaz de Fermi polarisés)
+
+Écrit le 19 décembre 2026, avant tout calcul. Accord de l'auteur : « ces modèles sont nos phares, ils vont nous indiquer la bonne direction ». Références : v27 (`V/gkr_v27_ref.tex`), rapports 1232 et 1233 (`V/ref_V_1232.md`, `V/ref_V_1233.md`). **Analytique d'abord.** Interdit : « poser la paroi » (fixer sa position à la main). Vocabulaire : « charge temporelle » / « la charge » ; jamais « matière noire/sombre », « énergie sombre », « écrantage ».
+
+## Constat (1232–1233)
+- Dans tous les systèmes mûrs, la raideur A (gradient) et l'« anisotropie » K (énergie locale qui distingue les phases) sont deux propriétés du **même** paramètre d'ordre (spin ; ψ de Ginzburg–Landau ; vecteur d de ³He-A, dont les solitons ont une largeur ξ_d = √(K/g_d) ~ 10 µm, mille fois la longueur de cohérence). Largeur de paroi ~ √(A/K), énergie ~ √(AK).
+- Dans la GKR, A = K_u appartient au champ d'état u, mais l'analogue de K est emprunté : chaleur latente (charge, qui se réarrange et s'élimine du bilan de paroi), pénalité (horloge), coût du champ (rotors, un coût dans le bon ensemble). À champ nul, rotor actif et rotor bloqué sont le même état : l'activité est une permission, pas un état (1233).
+- Deux sortes de parois statiques dans les systèmes mûrs : (D) entre états **dégénérés** (aimants, solitons de ³He) ; (C) entre états non dégénérés tenus à la **coexistence** par une grandeur qui ne se réarrange pas (aimant extérieur fixant H = H_c ; dans le gaz de Fermi polarisé, deux nombres conservés N↑, N↓ et leurs potentiels chimiques globaux). La paroi GKR n'est dans aucun des deux cas.
+- Cahier des charges (1230–1232) : poussée ≥ 0,9–1,3 Π₀ (paroi large) à ~15 Π₀ (paroi vers 250–300 kpc) ; présente sans accrétion ; absente du fond (toute énergie uniforme propre bornée à 0,46 Π₀), de la toile (non-percolation) ; tri des naines (V_∞) ; ne lit ni la charge étiquetée, ni l'horloge, ni les baryons (couplage minimal) ; pas de précession gyrotrope (1227) ; naissance et croissance des domaines possibles.
+
+## Questions
+1. **Le paramètre d'ordre minimal.** Écrire un pseudo-spin d'activité 𝐬 par site (états libre/bloqué distincts à champ nul), avec échange J (raideur ; 1233 : K = π²J/4d) et une anisotropie propre f(𝐬) portée par les rotors, et le couplage qui rend l'état « libre » capable de basculer dans le champ (la loi intérieure doit rester celle de la v27, λ = 1, criticité 4πG intacte). Dire ce qui est déduit des rotors et ce qui est posé.
+2. **Voie D : libre et bloqué dégénérés.** Si l'anisotropie propre rend les deux états dégénérés, une paroi entre domaines tient-elle d'elle-même ? Ou la non-dégénérescence apportée par la chaleur latente, la pénalité et le champ la fait-elle bouger de toute façon (vitesse, sens) ? Chiffrer.
+3. **Voie C : coexistence tenue par une grandeur conservée.** Comme N↑ − N↓ dans le gaz de Fermi polarisé (ou S_z dans un condensat spinoriel) : si l'activité totale d'un domaine (ou une charge associée au pseudo-spin, éventuellement l'étiquette) était **conservée**, avec un potentiel chimique global μ_s (multiplicateur), le domaine serait une goutte de volume tenu : la paroi se placerait en approximation de densité locale et ne pourrait pas s'effondrer. Écrire ce cas ; la « pression » μ_s couvre-t-elle le déficit (0,9–15 Π₀) ? Comment un domaine naît-il et grandit-il alors (création de la grandeur conservée par paires, échange avec le fond, accrétion) ? Comparer aux étiquettes N_k déjà conservées de la v27.
+4. **La structure à deux longueurs de ³He.** Une anisotropie faible donne des parois larges. Que doit valoir l'anisotropie de l'activité pour une paroi de 300–600 kpc avec K_u fixé ? Est-ce compatible avec la borne du fond (0,46 Π₀) et avec le tri des naines ?
+5. **Ce qui ne doit pas casser.** Fond et cosmologie linéaire ; non-percolation ; triplet de seuils 1 : ½ : ¼ ; bascule galaxies/groupes (σ*) ; V_∞ ; principe d'équivalence ; causalité, énergie positive ; théorème gyrotrope de 1227 (une paroi de pseudo-spin qui précesse au lieu de se déplacer).
+6. **Synthèse.** La voie (D ou C, ou une combinaison) qui satisfait le cahier des charges, s'il y en a une, sous forme LaTeX dans les notations de la v27, avec ses prédictions et ce qu'elle casse ; sinon, pourquoi, et ce que les phares disent encore.
+
+## Critères
+Verdict par question ; statuts [D]/[N]/[C]/[Ca]/[I]/[O]/[P] ; chiffres vérifiés numériquement ; références vérifiées en ligne (³He-A solitons, gaz de Fermi polarisés, condensats spinoriels). Ne rien forcer.
+
+## V
+Agent indépendant, code propre dans V/, ne lit jamais E/. Temps limité : le rapport de V tient lieu d'analyse, relu par E avant le bilan.
