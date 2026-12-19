@@ -1,0 +1,56 @@
+== Q1: constants (z = 0, H0 = 67.4 km/s/Mpc, alpha = 3e-6) ==
+P = c^4/8piG = 4.815e+42 N ; lambda_kh = 3.00002e-06
+Pi0 = (P/2) lkh 9H0^2/c^2 = 3.451e-15 J/m^3   (v27: 3.45e-15)
+Pi0 = (3/2) lkh c^2 rho_crit check: 3.451e-15
+rho_birth/rho_crit = 3 lkh c^2/(2 sigma*^2) = 6.576   (v27: ~6.6)
+K_u = 4e+29 J/m : V_inf = 16.62 km/s ; ell = 348.9 kpc ; N = sigma*^4/(4piG K_u) = 11.28
+K_u = 3.94e+29 J/m : V_inf = 16.50 km/s ; ell = 346.3 kpc ; N = sigma*^4/(4piG K_u) = 11.45
+
+== Q3: ell*H0/sigma_* (exact) ==
+K_u = 4e+29: ell*H0 = 23.52 km/s ; ell*H0/sigma* = 0.0948 ; sigma*/(ell*H0) = 10.55
+   identity ell*H = 2 pi V_inf / sqrt(3 f_birth) = 23.52 km/s ; sigma*/(ell H) = sqrt(3 f_birth/2) * sqrt(N) = 3.141 x 3.358 = 10.55
+   ell/(V_inf/H0) = 1.415 (= 2 pi/sqrt(3 f_birth))
+K_u = 3.94e+29: ell*H0 = 23.34 km/s ; ell*H0/sigma* = 0.0941 ; sigma*/(ell*H0) = 10.63
+   identity ell*H = 2 pi V_inf / sqrt(3 f_birth) = 23.34 km/s ; sigma*/(ell H) = sqrt(3 f_birth/2) * sqrt(N) = 3.141 x 3.383 = 10.63
+   ell/(V_inf/H0) = 1.415 (= 2 pi/sqrt(3 f_birth))
+sigma*/(10 H0) = 368 kpc
+Jeans rate at the birth density: omega_J = sqrt(4 pi G rho_birth) = sqrt(3 f_birth/2) H = 3.141 H
+Jeans length of a sigma*-fluid at rho_birth: sigma*/omega_J = 1172 kpc = sqrt(N) ell = 1172 kpc
+
+== z-dependence (v27: Pi0 ~ H^2, K_u const, so ell ~ 1/H, V_inf const) ==
+ z     H/H0    Pi0 (J/m^3)   ell (kpc)   ell*H (km/s)   sigma*/(ell H)  rho_birth/rho_crit
+ 0.0   1.000  3.451e-15      348.9      23.52       10.55        6.576
+ 0.5   1.322  6.033e-15      263.9      23.52       10.55        6.576
+ 1.0   1.790  1.106e-14      194.9      23.52       10.55        6.576
+ 2.0   3.032  3.171e-14      115.1      23.52       10.55        6.576
+ 5.0   8.290  2.372e-13       42.1      23.52       10.55        6.576
+10.0  20.493  1.449e-12       17.0      23.52       10.55        6.576
+
+== K_u is only bounded (dossier 1240): k = K_u/K_u,v27 ==
+ k      V_inf(km/s)  ell(kpc)  N=sig^4/4piGK  sigma*/(ell H0)
+ 0.07      4.40       92.3      161.1         39.9
+ 0.12      5.76      120.9       94.0         30.4
+ 0.20      7.43      156.0       56.4         23.6
+ 0.42     10.77      226.1       26.8         16.3
+ 1.00     16.62      348.9       11.3         10.5
+
+== Natural stiffness scales of each sector, against K_u ==
+clock: P*lambda_kh = 1.44e+37 N = 3.61e+07 K_u ; ell_clock = sqrt(P lkh/Pi0) = 2097 Mpc = (sqrt2/3) c/H0 = 2097 Mpc
+rotors: kappa*eps_L = 5.24e+28 N = 0.131 K_u ; (3 pi^2/4) kappa eps_L = 0.969 K_u
+charge latent heat: sigma*^4/(4 pi G) = 4.51e+30 N = 11.28 K_u
+sqrt(K_u/eps_L) = 0.874 kpc ; sqrt(kappa) = 0.316 kpc ; Pi0/eps_L = 6.27e-06
+
+== sigma_* against c sqrt(alpha) (look-elsewhere check) ==
+c sqrt(lambda_kh) = 519.3 km/s ; /sigma* = 2.094 ; c sqrt(alpha)/2 = 259.6 km/s
+   alpha = 3e-06: c sqrt(alpha)/2 = 260 km/s ; rho_birth/rho_crit = 6.58
+   alpha = 4e-06: c sqrt(alpha)/2 = 300 km/s ; rho_birth/rho_crit = 8.77
+   alpha = 5e-06: c sqrt(alpha)/2 = 335 km/s ; rho_birth/rho_crit = 10.96
+   (the lower end of the alpha window is computed from sigma_* (non-percolation: Pi0/(sigma*^2 rho) >= const),
+    so c sqrt(alpha_min) / sigma_* is fixed by construction: not a derivation of sigma_*)
+
+== BCS bookkeeping: K = N(0) hbar^2 v^2 / 2, Pi0 = N(0) Delta^2 / 2, ell = hbar v / Delta ==
+   v = sigma*: Delta = hbar v/ell = 1.52e-32 eV = hbar x 10.55 H0 ; N(0) = 2K_u/(hbar v)^2 = 1.17e+87 J^-1 m^-3 ; states within the gap N(0) Delta = 2.84e+36 m^-3
+   v = c: Delta = hbar v/ell = 1.83e-29 eV = hbar x 1.275e+04 H0 ; N(0) = 2K_u/(hbar v)^2 = 8e+80 J^-1 m^-3 ; states within the gap N(0) Delta = 2.35e+33 m^-3
+   compare: charge quanta of 10 meV at rho = 2.2e-27 kg/m^3: n = 1.25e+11 m^-3
+   compare: charge quanta of 10 meV at rho = 1e-22 kg/m^3: n = 5.61e+15 m^-3
+   (two unknowns N(0), v for one ratio: the BCS reading does not fix K_u without the band of the carriers)

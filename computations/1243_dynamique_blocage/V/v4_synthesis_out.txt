@@ -1,0 +1,28 @@
+== stiffness of each mechanism, K_eff in the v27 normalisation (K/2)(grad u)^2 ==
+   (a) clock (smoothing ell_Psi)        K/K_u at lambda = 1e-3, 1/2, 1-1e-3 : +3.73e-14  +9.32e-12  +3.73e-14
+   (b) cohesion, MW wall q=0.046 a0     K/K_u at lambda = 1e-3, 1/2, 1-1e-3 : +7.59e-11  +9.49e-06  +7.58e-08
+   (b) cohesion, dwarf q=0.13 a0        K/K_u at lambda = 1e-3, 1/2, 1-1e-3 : +6.06e-10  +7.58e-05  +6.05e-07
+   (d2) phonon, MW wall                 K/K_u at lambda = 1e-3, 1/2, 1-1e-3 : -1.15e+00  -2.87e+02  -1.15e+00
+   (d2) phonon, dwarf                   K/K_u at lambda = 1e-3, 1/2, 1-1e-3 : -3.65e-01  -9.14e+01  -3.65e-01
+
+== the BCS template K = E_cond xi^2, xi = v/Delta, applied to each sector ==
+   clock: E=Pi0, v=c, Delta=(3/sqrt2)H                        xi =    2.1e+06 kpc ; K =  3.61e+07 K_u ; E/Pi0 =         1 ; xi*H0/sigma* = 570
+   charge: E=sigma*^2 rho_b, v=sigma*, Delta=omega_J(rho_b)   xi =   1.17e+03 kpc ; K =      11.3 K_u ; E/Pi0 =         1 ; xi*H0/sigma* = 0.318
+   rotors: E=(3pi^2/4)eps_L, v=c, Delta=c/sqrt(kappa)         xi =      0.316 kpc ; K =     0.969 K_u ; E/Pi0 =  1.18e+06 ; xi*H0/sigma* = 8.59e-05
+   v27 target: K = K_u, E = Pi0, xi = ell = 349 kpc, ell*H0/sigma* = 0.0948
+
+== Hardy threshold and Large-Cloud bound with the stiffness at the pole ==
+   v27 (posited K_u)   : K(lambda=1e-6)/K_u = +1.00e+00 ; V_inf 16.6 km/s ; Large-Cloud bound k >= 0.12: OK
+   (a) clock           : K(lambda=1e-6)/K_u = +3.73e-17 ; V_inf -> 0 (K vanishes like lambda ~ u^2 at the pole: no barrier) ; Large-Cloud bound k >= 0.12: FAILS
+   (b) cohesion        : K(lambda=1e-6)/K_u = +6.07e-16 ; V_inf -> 0 (K vanishes like lambda ~ u^2 at the pole: no barrier) ; Large-Cloud bound k >= 0.12: FAILS
+   (d2) phonon         : K(lambda=1e-6)/K_u = -3.66e-04 ; V_inf -> 0 (K vanishes like lambda ~ u^2 at the pole: no barrier) ; Large-Cloud bound k >= 0.12: FAILS
+
+== exchange of an activity qubit (posited, 1233-1235): J/d = 4 K_u/pi^2 ==
+   pitch sqrt(kappa)         : J/d^3 = 1.7e-09 J/m^3 = 3.1 eps_L = 4.93e+05 Pi0 ; bias per site Pi0 d^3 / J = 2.03e-06 ; (ell/d)^2 = 1.22e+06
+   pitch 1 pc                : J/d^3 = 0.00017 J/m^3 = 3.1e+05 eps_L = 4.93e+10 Pi0 ; bias per site Pi0 d^3 / J = 2.03e-11 ; (ell/d)^2 = 1.22e+11
+   pitch Planck sqrt(pi) l_P : J/d^3 = 1.98e+98 J/m^3 = 3.59e+107 eps_L = 5.73e+112 Pi0 ; bias per site Pi0 d^3 / J = 1.75e-113 ; (ell/d)^2 = 1.41e+113
+   -> a wall of width ell needs an exchange (ell/d)^2 larger than the on-site bias, and an exactly isotropic one
+
+== z-scaling of each candidate stiffness (Pi0 ~ H^2 in the v27) ==
+   clock P lkh: const ; cohesion kappa q^2: const at fixed q ; phonon sigma*^4/(G V''): const ; kappa eps_L: const
+   -> every z-independent microscopic stiffness gives ell ~ 1/H: the z-law of the v27 does not single out a mechanism

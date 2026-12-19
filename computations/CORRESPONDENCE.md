@@ -62,3 +62,4 @@
 | 1240 | computations/1240_combinaison_paroi | Combinaison K_u réduit + activité conservée + source : tient les galaxies massives, casse les naines ; k ≳ 0,12 (Grand Nuage recalculé) |
 | 1241 | computations/1241_charge_condensat_trios | Charge = condensat des paires de trios : deux appariements nécessaires ; côté BEC exclu pour des trios de quelques meV (Compton, Tremaine–Gunn) ; piste Nambu–Jona-Lasinio [I] |
 | 1242 | computations/1242_charge_pseudo_goldstone_njl | Charge = condensat de pseudo-Goldstone de trios lourds (NJL) : porte G0 franchie (f ≈ 20–41 MeV, Weinberg) ; le vide de la loi n'est pas le condensat chiral ; couche = cercle chiral O(4) ; trios pseudo-réels sous Sp(4) |
+| 1243 | computations/1243_dynamique_blocage | Dynamique microscopique du blocage : aucun mécanisme ne donne σ*, Π₀, K_u ensemble ; quatre verrous (actif = bloqué, lemme de Schur, pôle, pas de réservoir) ; ℓ ≈ σ*/(10H) = K_u réécrit |

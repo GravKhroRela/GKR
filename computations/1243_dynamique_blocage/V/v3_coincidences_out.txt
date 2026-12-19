@@ -1,0 +1,57 @@
+target ell = 348.9 kpc ; omega0 at MW r_ex = 9.76e-18 s^-1 = 4.5 H0 (V''=0.097)
+6 velocities x 12 rates x 9 prefactors = 648 combinations
+
+lengths span 10^11.1 .. 10^27.7 m (16.6 decades)
+within a factor 2 of ell : 48 combinations (22 distinct velocity/rate pairs)
+within 10 %             : 5
+fraction within factor 2 = 0.074 ; naive log-uniform expectation 2*log10(2)/span = 0.036
+
+within 10 % (sorted):
+   sqrt2 * V_inf / H0                            =   348.8 kpc  (+0.0%)
+   sqrt2 * a0/H0 / a0/V_inf                      =   348.8 kpc  (+0.0%)
+   2pi * V_inf / omega0(MW, r_ex)                =   346.7 kpc  (+0.6%)
+   2 * V_inf / sqrt(Lambda) c                    =   336.2 kpc  (+3.8%)
+   1/pi * sigma* / sqrt(4piG rho_birth)          =   372.9 kpc  (+6.9%)
+
+within a factor 2, distinct velocity/rate pairs:
+   V_inf          / H0                     best prefactor sqrt2    (1.00x)
+   V_inf          / H_L                    best prefactor sqrt2    (1.18x)
+   V_inf          / a0/c                   best prefactor 1/pi     (1.30x)
+   V_inf          / omega0(MW, r_ex)       best prefactor 2pi      (1.01x)
+   V_inf          / sqrt(4piG rho_bar)     best prefactor 1        (1.13x)
+   V_inf          / sqrt(4piG rho_birth)   best prefactor pi       (1.41x)
+   V_inf          / sqrt(4piG rho_crit)    best prefactor 2        (1.15x)
+   V_inf          / sqrt(Lambda) c         best prefactor 2        (1.04x)
+   a0/H0          / a0/V_inf               best prefactor sqrt2    (1.00x)
+   a0/H0          / a0/sigma*              best prefactor 1/(2pi)  (1.68x)
+   a0/H_L         / a0/V_inf               best prefactor sqrt2    (1.18x)
+   a0/H_L         / a0/sigma*              best prefactor 1/(2pi)  (1.98x)
+   c              / a0/V_inf               best prefactor 1/pi     (1.30x)
+   c*sqrt(alpha)  / a0/sigma*              best prefactor 2pi      (1.51x)
+   c*sqrt(alpha)  / omega0(MW, r_ex)       best prefactor 1/(2pi)  (1.27x)
+   c*sqrt(alpha)  / sqrt(4piG rho_birth)   best prefactor 1/(2pi)  (1.12x)
+   sigma*         / H0                     best prefactor 1/(2pi)  (1.68x)
+   sigma*         / H_L                    best prefactor 1/(2pi)  (1.98x)
+   sigma*         / omega0(MW, r_ex)       best prefactor 1/2      (1.18x)
+   sigma*         / sqrt(4piG rho_birth)   best prefactor 1/pi     (1.07x)
+   sigma*         / sqrt(4piG rho_crit)    best prefactor 1/(2pi)  (1.37x)
+   sigma*         / sqrt(Lambda) c         best prefactor 1/(2pi)  (1.14x)
+
+control: random targets within +-3 decades of ell: mean number of 10 % hits = 5.1, P(>=1 hit) = 0.96
+
+== the near-identity rho_birth/rho_crit = 2 pi^2/3 (found in v1) ==
+f_birth = 3 lkh c^2/(2 sigma*^2) = 6.57587 ; 2 pi^2/3 = 6.57974 ; ratio 0.99941
+equivalently sigma* = (3/2pi) c sqrt(lambda_kh) = 247.93 km/s vs 248 [A]
+   and omega_J(rho_birth) = pi H, sigma*/(ell H) = pi sqrt(N) = 10.55
+   sigma* is fitted in 235-260 km/s and alpha is a round value at the bottom of [3,5]e-6;
+   over that box f_birth ranges as follows:
+      alpha=3e-06 sigma*=235: f_birth = 7.32
+      alpha=3e-06 sigma*=248: f_birth = 6.58
+      alpha=3e-06 sigma*=260: f_birth = 5.98
+      alpha=4e-06 sigma*=235: f_birth = 9.76
+      alpha=4e-06 sigma*=248: f_birth = 8.77
+      alpha=4e-06 sigma*=260: f_birth = 7.98
+      alpha=5e-06 sigma*=235: f_birth = 12.21
+      alpha=5e-06 sigma*=248: f_birth = 10.96
+      alpha=5e-06 sigma*=260: f_birth = 9.97
+   fraction of the (alpha, sigma*) box where f_birth is within 1 % of one of 54 simple numbers: 0.20
