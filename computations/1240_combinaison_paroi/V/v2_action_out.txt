@@ -1,0 +1,34 @@
+=== (a) Berry term must dominate the Noether density ===
+  k=1.00 ell=349 kpc mu=0.70 Pi0: s_hold = 1.65e-02 J s/m^3 = hbar x 1.56e+32 m^-3 ; Pi0 ell/c = 1.24e-01 ; with s_B = 10 s_hold: omega = mu/2s_B = 7.32e-15 /s, 2pi/omega = 2.72e+07 yr, omega ell/c = 0.263
+  k=1.00 ell=349 kpc mu=0.84 Pi0: s_hold = 1.81e-02 J s/m^3 = hbar x 1.71e+32 m^-3 ; Pi0 ell/c = 1.24e-01 ; with s_B = 10 s_hold: omega = mu/2s_B = 8.02e-15 /s, 2pi/omega = 2.48e+07 yr, omega ell/c = 0.288
+  k=0.20 ell=156 kpc mu=0.70 Pi0: s_hold = 7.38e-03 J s/m^3 = hbar x 7.00e+31 m^-3 ; Pi0 ell/c = 5.54e-02 ; with s_B = 10 s_hold: omega = mu/2s_B = 1.64e-14 /s, 2pi/omega = 1.22e+07 yr, omega ell/c = 0.263
+  k=0.20 ell=156 kpc mu=0.84 Pi0: s_hold = 8.08e-03 J s/m^3 = hbar x 7.67e+31 m^-3 ; Pi0 ell/c = 5.54e-02 ; with s_B = 10 s_hold: omega = mu/2s_B = 1.79e-14 /s, 2pi/omega = 1.11e+07 yr, omega ell/c = 0.288
+  k=0.12 ell=121 kpc mu=0.70 Pi0: s_hold = 5.72e-03 J s/m^3 = hbar x 5.42e+31 m^-3 ; Pi0 ell/c = 4.29e-02 ; with s_B = 10 s_hold: omega = mu/2s_B = 2.11e-14 /s, 2pi/omega = 9.42e+06 yr, omega ell/c = 0.263
+  k=0.12 ell=121 kpc mu=0.84 Pi0: s_hold = 6.26e-03 J s/m^3 = hbar x 5.94e+31 m^-3 ; Pi0 ell/c = 4.29e-02 ; with s_B = 10 s_hold: omega = mu/2s_B = 2.31e-14 /s, 2pi/omega = 8.60e+06 yr, omega ell/c = 0.288
+
+=== (b) Hamiltonian birth vs Berry-dominated holding ===
+  s_B^2/(2 I D) = 0.50 : max Re(eigenvalue) = +0.5000
+  s_B^2/(2 I D) = 0.99 : max Re(eigenvalue) = +0.0707
+  s_B^2/(2 I D) = 1.01 : max Re(eigenvalue) = +0.0000
+  s_B^2/(2 I D) = 2.00 : max Re(eigenvalue) = +0.0000
+  => birth by instability needs eps_KG > mu/(8D): for eps_KG < 0.01 the birth site needs D > 12.5 mu ~ 10 Pi0, i.e. sig*^2 rho > ~11 Pi0 (rho > 11 rho_nais ~ 280 rhobar): possible only deep in the charge.
+  but with an exact U(1) the instability conserves Q (= 0 from lam = 0): the KG part carries -Q ; no net domain without a U(1)-breaking channel (Gamma_t) [1234].
+
+=== (c) activity tied to the label at one hbar per quantum ===
+  k=0.20 m=0.006 eV: activity per quantum <= 6.52e-34 m^3 -> n_* >= 2.42e+23 Msun/kpc^3 ; need 3.56e+03 ; Q(labels)/Q_need <= 1.5e-20
+  k=0.20 m=0.012 eV: activity per quantum <= 6.52e-34 m^3 -> n_* >= 4.85e+23 Msun/kpc^3 ; need 3.56e+03 ; Q(labels)/Q_need <= 7.3e-21
+  k=0.20 m=1 eV: activity per quantum <= 6.52e-34 m^3 -> n_* >= 4.04e+25 Msun/kpc^3 ; need 3.56e+03 ; Q(labels)/Q_need <= 8.8e-23
+  k=0.20 m=4.5 eV: activity per quantum <= 6.52e-34 m^3 -> n_* >= 1.82e+26 Msun/kpc^3 ; need 3.56e+03 ; Q(labels)/Q_need <= 2.0e-23
+  needed exchange rate n_* = N/Q = 3.56e+03 Msun/kpc^3 = 4.29 rho_nais ; energy per mass mu/n_* = 1.20e+04 (km/s)^2 = 0.20 sig*^2
+  k=0.12 m=0.006 eV: activity per quantum <= 8.42e-34 m^3 -> n_* >= 1.88e+23 Msun/kpc^3 ; need 4.84e+03 ; Q(labels)/Q_need <= 2.6e-20
+  k=0.12 m=0.012 eV: activity per quantum <= 8.42e-34 m^3 -> n_* >= 3.75e+23 Msun/kpc^3 ; need 4.84e+03 ; Q(labels)/Q_need <= 1.3e-20
+  k=0.12 m=1 eV: activity per quantum <= 8.42e-34 m^3 -> n_* >= 3.13e+25 Msun/kpc^3 ; need 4.84e+03 ; Q(labels)/Q_need <= 1.5e-22
+  k=0.12 m=4.5 eV: activity per quantum <= 8.42e-34 m^3 -> n_* >= 1.41e+26 Msun/kpc^3 ; need 4.84e+03 ; Q(labels)/Q_need <= 3.4e-23
+  needed exchange rate n_* = N/Q = 4.84e+03 Msun/kpc^3 = 5.84 rho_nais ; energy per mass mu/n_* = 8.85e+03 (km/s)^2 = 0.14 sig*^2
+
+=== (d) catalysis by unlabelled charge, Gamma_t ~ rho_0^n ===
+  births where rho_0 >= rho_b ~ 25 rhobar (far) ; the wall sits in unlabelled dust rho_w ; leak/birth rate ratio (rho_w/rho_b)^n
+  rho_w =  1.0 rhobar : n >=   1.4 (ratio 1e2) ;   2.1 (1e3) ;   2.9 (1e4)
+  rho_w =  5.0 rhobar : n >=   2.9 (ratio 1e2) ;   4.3 (1e3) ;   5.7 (1e4)
+  rho_w = 10.0 rhobar : n >=   5.0 (ratio 1e2) ;   7.5 (1e3) ;  10.1 (1e4)
+  rho_w = 20.0 rhobar : n >=  20.6 (ratio 1e2) ;  31.0 (1e3) ;  41.3 (1e4)

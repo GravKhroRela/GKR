@@ -1,0 +1,37 @@
+=== (a) leak threshold of a held domain (MW charge field q = G N/r^2), rho_leak / rhobar(z) ===
+  web percolation threshold (Einasto+2018, quoted by v27): 5-8 rhobar (z <= 1)
+  z = 0.0 (Pi/sig*^2 rhobar = 25.1, N = 1.21e+12):
+    mu = 0.70 Pi : r = 300/400/550/700/1000 kpc/far : 38.2 / 17.2 / 10.2 / 8.6 / 7.8 / 7.5
+    mu = 0.80 Pi : r = 300/400/550/700/1000 kpc/far : 35.6 / 14.7 / 7.7 / 6.0 / 5.3 / 5.0
+    mu = 0.84 Pi : r = 300/400/550/700/1000 kpc/far : 34.6 / 13.7 / 6.7 / 5.0 / 4.3 / 4.0
+    mu = 0.88 Pi : r = 300/400/550/700/1000 kpc/far : 33.6 / 12.7 / 5.7 / 4.0 / 3.3 / 3.0
+  z = 1.0 (Pi/sig*^2 rhobar = 10.1, N = 6.05e+11):
+    mu = 0.70 Pi : r = 300/400/550/700/1000 kpc/far : 4.0 / 3.3 / 3.1 / 3.0 / 3.0 / 3.0
+    mu = 0.80 Pi : r = 300/400/550/700/1000 kpc/far : 3.0 / 2.3 / 2.1 / 2.0 / 2.0 / 2.0
+    mu = 0.84 Pi : r = 300/400/550/700/1000 kpc/far : 2.6 / 1.9 / 1.7 / 1.6 / 1.6 / 1.6
+    mu = 0.88 Pi : r = 300/400/550/700/1000 kpc/far : 2.2 / 1.5 / 1.3 / 1.2 / 1.2 / 1.2
+  smallest filament radius whose activation by a held domain grows (far field, z = 0 and 1):
+    k=0.20 z=0 ell(z)=156 kpc mu=0.80 Pi: rho_f=5: stable ; rho_f=8: R_f > 490 kpc
+    k=0.20 z=0 ell(z)=156 kpc mu=0.84 Pi: rho_f=5: R_f > 853 kpc ; rho_f=8: R_f > 424 kpc
+    k=0.20 z=1 ell(z)=87 kpc mu=0.80 Pi: rho_f=5: R_f > 173 kpc ; rho_f=8: R_f > 122 kpc
+    k=0.20 z=1 ell(z)=87 kpc mu=0.84 Pi: rho_f=5: R_f > 162 kpc ; rho_f=8: R_f > 118 kpc
+    k=0.12 z=0 ell(z)=121 kpc mu=0.80 Pi: rho_f=5: stable ; rho_f=8: R_f > 380 kpc
+    k=0.12 z=0 ell(z)=121 kpc mu=0.84 Pi: rho_f=5: R_f > 661 kpc ; rho_f=8: R_f > 328 kpc
+    k=0.12 z=1 ell(z)=68 kpc mu=0.80 Pi: rho_f=5: R_f > 134 kpc ; rho_f=8: R_f > 95 kpc
+    k=0.12 z=1 ell(z)=68 kpc mu=0.84 Pi: rho_f=5: R_f > 126 kpc ; rho_f=8: R_f > 92 kpc
+
+=== (b) quantities that scale with K_u ===
+  k=1.00: V_inf=16.62 km/s ell=349 kpc ; nugget number sig*^4/4piGK = 11.3 ; phonon coupling 43-270 ; layer pi sqrt2 (V_inf/V) r: V=60 -> 1.23 r, V=120 -> 0.62 r ; small-halo polarisation speed ~23-27 km/s
+  k=0.20: V_inf=7.43 km/s ell=156 kpc ; nugget number sig*^4/4piGK = 56.4 ; phonon coupling 215-1350 ; layer pi sqrt2 (V_inf/V) r: V=60 -> 0.55 r, V=120 -> 0.28 r ; small-halo polarisation speed ~10-12 km/s
+  k=0.12: V_inf=5.76 km/s ell=121 kpc ; nugget number sig*^4/4piGK = 94.0 ; phonon coupling 358-2250 ; layer pi sqrt2 (V_inf/V) r: V=60 -> 0.43 r, V=120 -> 0.21 r ; small-halo polarisation speed ~8-9 km/s
+
+=== (c) Aquarius and CVnIdwA ===
+  Aquarius  V_inf,sp = 10.8 km/s (1237) -> polarisable for k < 0.42 ; M200 = 6.80e+08 : Q_birth = 1.09e+05 kpc^3 ; Q_min = 3.12e+07 (k=0.2), 1.45e+07 (k=0.12) -> ratio 0.0035 / 0.0075
+  CVnIdwA   V_inf,sp = 14.4 km/s (1237) -> polarisable for k < 0.75 ; M200 = 1.70e+09 : Q_birth = 2.83e+05 kpc^3 ; Q_min = 3.12e+07 (k=0.2), 1.45e+07 (k=0.12) -> ratio 0.0091 / 0.0195
+  WLM       V_inf,sp = 24.4 km/s (1237) -> polarisable for k < 2.15 ; M200 = 8.30e+09 : Q_birth = 1.48e+06 kpc^3 ; Q_min = 3.12e+07 (k=0.2), 1.45e+07 (k=0.12) -> ratio 0.0472 / 0.1016
+  DDO 154   V_inf,sp = 28.3 km/s (1237) -> polarisable for k < 2.90 ; M200 = 1.26e+10 : Q_birth = 2.28e+06 kpc^3 ; Q_min = 3.12e+07 (k=0.2), 1.45e+07 (k=0.12) -> ratio 0.0730 / 0.1571
+
+=== (d) volume fraction f = n (4 pi/3) R_eq^3 and clock excess f/(2-f) (densities assumed) ===
+  R_eq = 420 kpc: n=0.01/Mpc^3: f=0.003 (excess 0.002) ; n=0.03/Mpc^3: f=0.009 (excess 0.005) ; n=0.10/Mpc^3: f=0.031 (excess 0.016) ; n=0.30/Mpc^3: f=0.093 (excess 0.049)
+  R_eq = 460 kpc: n=0.01/Mpc^3: f=0.004 (excess 0.002) ; n=0.03/Mpc^3: f=0.012 (excess 0.006) ; n=0.10/Mpc^3: f=0.041 (excess 0.021) ; n=0.30/Mpc^3: f=0.122 (excess 0.065)
+  R_eq = 560 kpc: n=0.01/Mpc^3: f=0.007 (excess 0.004) ; n=0.03/Mpc^3: f=0.022 (excess 0.011) ; n=0.10/Mpc^3: f=0.074 (excess 0.038) ; n=0.30/Mpc^3: f=0.221 (excess 0.124)

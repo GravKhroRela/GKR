@@ -1,0 +1,14 @@
+# 1240 — BILAN : la combinaison K_u réduit + activité conservée + source d'activité
+
+19 décembre 2026. Protocole écrit avant calcul ; V indépendant (`V/V_1240.md`, scripts v1–v4, lib1240.py), relu par E. Aucun dossier E/ lu par V. Données vérifiées en ligne : Erkal et al. 2019 (Voie lactée 3,8×10¹¹ M☉ sous 50 kpc ; Grand Nuage 1,38×10¹¹ M☉), van der Marel & Kallivayalil 2014 (V_c = 91,7 ± 18,8 km/s), Pietrzyński et al. 2019 (49,6 kpc).
+
+## Verdict : tient la paroi des galaxies massives, casse les naines [N, D, Ca, C]
+1. **Grand Nuage recalculé** : marges de 1106 retrouvées (4,84–5,44) avec l'ancien hôte (isotherme à 200 km/s, trop fort) ; avec les données vérifiées, marge ~8 et **k = K_u/K_u,v27 ≳ 0,12** (0,07–0,20 selon la vitesse du Grand Nuage ; ℓ ≈ 120 kpc, V_∞ ≈ 5,8 km/s) ; bord à 2 r_J : k ≳ 0,38–0,46.
+2. **Leo I et Leo II** (211–262 kpc) restent des poussières seulement si l'hôte y est presque saturé (λ_h ≥ 0,95), donc paroi de la Voie lactée au-delà de 410–460 kpc.
+3. **Action** : forme locale de l'activité conservée (phase de Berry, inertie de Klein–Gordon, catalyse par la charge sans étiquette) ; causale si s_B ≫ 8×10⁻³ J·s/m³ ; le théorème gyrotrope en est la forme locale ; tout canal non conservatif détruit l'activité d'un domaine tenu (catalyse très non linéaire, exposant ≥ 3–40 ; cliquet de création posé). Lier l'activité à l'étiquette (un ħ par quantum) : 10⁻²⁰ du besoin.
+4. **Sources** : activité gelée à la naissance insuffisante (besoin ×1 250 de z = 7 à 0). Voie lactée : à k = 0,12 la naissance couvre la loi intacte (manque ×1,2 avec la contrainte de Leo, comblé par 2–3 % de la chaleur d'accrétion) ; à k = 0,2 manque ×1,3–1,8, comblé par 3–10 %. **Naines** : aucune graine ne tient sous M₂₀₀ ≈ 7×10¹⁰ M☉ (k = 0,12) ou 1,6×10¹¹ M☉ (k = 0,2) ; à 10¹⁰ M☉ il manque ×8–17 pour exister et ×50–140 pour garder la loi ; ni fusions ni chaleur d'accrétion ne comblent ; il faudrait k ≲ 0,03, interdit par le Grand Nuage.
+5. **Cohérence** : rien d'observé ne casse pour les galaxies massives ; les irrégulières de Read (Aquarius, CVnIdwA comprises) naissent polarisées mais ne tiennent pas leur domaine ; risques : vers z ≈ 1 un domaine tenu se vide dans un filament dès ~2 ρ̄ (α au-delà des pulsars) ; bascule galaxies/groupes perdue sans règle de destruction de l'activité ; pépite σ*⁴/4πGK_u : 11 → 56 (k = 0,2) ou 94 (k = 0,12).
+6. **Prédictions** : domaines de 300–500 kpc presque indépendants de la masse ; coupure en masse de la loi (~1,6×10¹¹ M☉ aujourd'hui, 5×10¹⁰ à z = 2 pour k = 0,2), **contredite par les naines isolées, qui suivent la loi**.
+
+## Conclusion
+Solution partielle : les galaxies massives tiennent leur paroi ; les naines isolées, qui suivent la loi dans les données, ne le peuvent pas. Rien n'est prêt pour la v27 comme solution. Phrases LaTeX en attente : nouvelle borne de K_u (k ≳ 0,12) ; voie (x) enregistrant le résultat partiel.

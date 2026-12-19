@@ -1,0 +1,4 @@
+iso V=92 rc=1        R = 1 r_J = 18.0 kpc : V_inf,sp = 59.2 km/s (polarisable on free rotors for k < 13)
+iso V=92 rc=1        R = 2 r_J = 36.0 kpc : V_inf,sp = 64.2 km/s (polarisable on free rotors for k < 15)
+Hern 1.38e11 a=16.1  R = 1 r_J = 18.8 kpc : V_inf,sp = 51.4 km/s (polarisable on free rotors for k < 10)
+Hern 1.38e11 a=16.1  R = 2 r_J = 37.6 kpc : V_inf,sp = 58.6 km/s (polarisable on free rotors for k < 12)
