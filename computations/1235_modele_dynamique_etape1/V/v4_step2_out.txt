@@ -1,0 +1,28 @@
+== (i) principal symbol, 1D, fields (u, P), background P_c, a = lambda'(u) P_c ==
+spatial matrix  M_x = [[K_u + k lam a^2, k lam a], [k lam a, k lam]]   (k = 4 pi G kappa)
+non-covariant inertia M_t = diag(K_u, k lam J_b/kappa)/c^2 ; covariant M_t = M_x/c^2
+eps = k lam a^2/K_u =  1.4e-06, J_b = 1 kappa : v_max/c = 1.0006002   (analytic J_b=kappa: 1.0006002)
+eps = k lam a^2/K_u =  1.4e-06, J_b = 2 kappa : v_max/c = 1.0000014   (analytic J_b=kappa: 1.0006002)
+eps = k lam a^2/K_u =  1.4e-06, J_b = 100 kappa : v_max/c = 1.0000007   (analytic J_b=kappa: 1.0006002)
+                covariant cohesion: v_max/c = 1.0000000
+eps = k lam a^2/K_u =   0.0001, J_b = 1 kappa : v_max/c = 1.0050125   (analytic J_b=kappa: 1.0050125)
+eps = k lam a^2/K_u =   0.0001, J_b = 2 kappa : v_max/c = 1.0001000   (analytic J_b=kappa: 1.0050125)
+eps = k lam a^2/K_u =   0.0001, J_b = 100 kappa : v_max/c = 1.0000505   (analytic J_b=kappa: 1.0050125)
+                covariant cohesion: v_max/c = 1.0000000
+eps = k lam a^2/K_u =     0.01, J_b = 1 kappa : v_max/c = 1.0512492   (analytic J_b=kappa: 1.0512492)
+eps = k lam a^2/K_u =     0.01, J_b = 2 kappa : v_max/c = 1.0097635   (analytic J_b=kappa: 1.0512492)
+eps = k lam a^2/K_u =     0.01, J_b = 100 kappa : v_max/c = 1.0050373   (analytic J_b=kappa: 1.0512492)
+                covariant cohesion: v_max/c = 1.0000000
+eps = k lam a^2/K_u =      0.3, J_b = 1 kappa : v_max/c = 1.3106833   (analytic J_b=kappa: 1.3106833)
+eps = k lam a^2/K_u =      0.3, J_b = 2 kappa : v_max/c = 1.2069699   (analytic J_b=kappa: 1.3106833)
+eps = k lam a^2/K_u =      0.3, J_b = 100 kappa : v_max/c = 1.1411930   (analytic J_b=kappa: 1.3106833)
+                covariant cohesion: v_max/c = 1.0000000
+-> v27 1.0006 corresponds to eps ~ 1.4e-6 (v-1 ~ sqrt(eps)/2) ; for any J_b the max speed exceeds c (-> c sqrt(1+eps) as J_b grows) unless the inertia is carried by dX/dt itself ; the covariant form gives c exactly [D, N]
+
+== (ii) covariant cohesion and the charge current ==
+Gauss: div P_c = -(rho - rho_bar) and continuity => dP_c/dt = j_L (longitudinal momentum density)
+temporal part (4piG kappa lam/2c^2)|dP_v/dt + lam j_L + P_c lam' du/dt|^2 -> charge inertia rho(1 + 4 pi G kappa lam^3 rho / c^2)
+rho = 1.17e-24 (MW r_ex): c_s = 306 m/s ; extra inertia c_s^2/c^2 = 1.04e-12
+rho = 1e-22 (1e-22): c_s = 2.83e+03 m/s ; extra inertia c_s^2/c^2 = 8.89e-11
+rho = 6.77e-21 (dwarf centre): c_s = 2.33e+04 m/s ; extra inertia c_s^2/c^2 = 6.02e-09
+-> the coupling to the charge current (requirement (c) of v27) appears by itself, with weight c_s^2/c^2 ~ 1e-12..1e-8 [D form, Ca numbers]

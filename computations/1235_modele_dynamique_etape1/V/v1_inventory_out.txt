@@ -1,0 +1,36 @@
+== Q1: time scales (SI) ==
+ell = sqrt(K_u/Pi0) = 349.0 kpc ; ell/c = 1.14 Myr   (state field u, c_u = c)
+sqrt(kappa)/c = 1031 yr   (cohesion length; inertial rotor links with J_b = kappa)
+ell_Psi/c = 1.63 yr   (smoothing W, clock completion C-hat: instantaneous non-local on slices)
+dynamical time r/V for V=20 km/s, r=1 kpc : 48.9 Myr
+dynamical time r/V for V=200 km/s, r=10 kpc : 48.9 Myr
+dynamical time r/V for V=200 km/s, r=200 kpc : 978 Myr
+Hubble time 1/H0 = 14.51 Gyr
+Domain growth speed needed (310 kpc in 13 Gyr): 23.3 km/s
+
+== Dynamic rotors: adiabaticity of stage II ==
+q =   1.0 a0 : field energy density q^2/8piG = 7.64e-12 J/m^3
+q =   0.1 a0 : field energy density q^2/8piG = 7.64e-14 J/m^3
+q =  0.01 a0 : field energy density q^2/8piG = 7.64e-16 J/m^3
+q = 0.002 a0 : field energy density q^2/8piG = 3.06e-17 J/m^3
+
+(a) gyroscopic spin-1/2 sites of pitch d: precession omega = 2 U d^3 / hbar
+  d = Planck pitch sqrt(pi) l_P  = 2.86e-35 m : omega = 3.41e-83 s^-1, omega*t_dyn/2pi = 1.71e-68
+  d = 1e-15 m                    = 1e-15 m : omega = 1.45e-24 s^-1, omega*t_dyn/2pi = 7.28e-10
+  d = 1e-12 m                    = 1e-12 m : omega = 1.45e-15 s^-1, omega*t_dyn/2pi = 0.728
+  d = lambda_C(1e-2 eV)          = 1.97e-05 m : omega = 1.11e+07 s^-1, omega*t_dyn/2pi = 5.59e+21
+  adiabatic (omega > 2pi/1e8 yr) needs d > 2.4e-13 m at q = 1.0 a0  (= 1.48e+22 l_P)
+  adiabatic (omega > 2pi/1e8 yr) needs d > 1.11e-12 m at q = 0.1 a0  (= 6.88e+22 l_P)
+  adiabatic (omega > 2pi/1e8 yr) needs d > 5.16e-12 m at q = 0.01 a0  (= 3.19e+23 l_P)
+  Berry coefficient of spin-1/2 Planck sites s_B = hbar n/2 = 2.24e+69 J s m^-3 (1227: 1.3e70)
+
+(b) inertial links (second order), L = (4piG J_b/2c^2)|dX/dt|^2 - (4piG kappa/2)|DX|^2 - U(X):
+    omega^2 = c^2 (U1'' + kappa k^2)/J_b ; front speed c sqrt(kappa/J_b) <= c iff J_b >= kappa
+  J_b = 1 kappa : gap omega >= c/sqrt(J_b) = 3.07e-11 s^-1 ; period 6.48e+03 yr ; adiabatic: 1.54e+04
+  J_b = 10 kappa : gap omega >= c/sqrt(J_b) = 9.72e-12 s^-1 ; period 2.05e+04 yr ; adiabatic: 4.88e+03
+  J_b = 10000 kappa : gap omega >= c/sqrt(J_b) = 3.07e-13 s^-1 ; period 6.48e+05 yr ; adiabatic: 154
+  quasi-static stage II valid as long as J_b << 2.38e+08 kappa
+
+== Equivalence of the u inertia with the Berry term of 1227 (b parameter) ==
+I = K_u/(pi^2 c^2) = 4.51e+11 J s^2 m^-3 ; s_B* = sqrt(2 I Pi0) = 0.0558 J s m^-3 (1227: 0.056)
+spin-1/2 site density giving s_B*: n = 1.06e+33 m^-3, pitch 9.81e-12 m (1227: 1e33, 1e-11 m)

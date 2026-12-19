@@ -1,0 +1,54 @@
+== (a) |dPsi|^2 = (d sqrt rho)^2 + rho (dS)^2 + rho (pi^2/4)(du)^2 for a real unit spinor ==
+max relative error (interior): 1.00e-05
+amplitude version (single component, lambda=|f|^2): K(1-lambda) form, max rel err 2.78e-06
+Fisher-Rao (dlam)^2/(lam(1-lam)) / (pi^2 du^2) - 1 : max 2.98e-06
+
+== (b) K_A = (pi^2/4) hbar^2 rho / m^2 = (pi^2/4) rho c^2 lambda_C^2 ==
+rho (kg/m^3)                           m=2e-20   eV  m=0.006   eV  m=0.012   eV  m=1.8     eV  m=4.5     eV   m needed for K_u (eV)
+cosmic mean charge 0.262 rho_crit         1.21e-13      1.34e-48      3.35e-49      1.49e-53      2.38e-54   6.95e-27   (rho=2.24e-27)
+birth density 25 rho_bar                  3.02e-12      3.35e-47      8.38e-48      3.72e-52      5.96e-53   3.47e-26   (rho=5.59e-26)
+MW charge at r_ex (1.73e4 Msun/kpc3)      6.32e-11      7.02e-46      1.76e-46       7.8e-51      1.25e-51   1.59e-25   (rho=1.17e-24)
+1e-22 kg/m3                                5.4e-09         6e-44       1.5e-44      6.66e-49      1.07e-49   1.47e-24   (rho=1e-22)
+dwarf centre 1e8 Msun/kpc3                3.65e-07      4.06e-42      1.01e-42      4.51e-47      7.22e-48   1.21e-23   (rho=6.77e-21)
+1e-20 kg/m3                                5.4e-07         6e-42       1.5e-42      6.66e-47      1.07e-47   1.47e-23   (rho=1e-20)
+(entries: K_A/K_u with K_u = 4e29 J/m)
+E's estimate check: rho = 1e-22..1e-20 -> m = 1.5e-24 .. 1.5e-23 eV ; without the pi^2/4 (K = hbar^2 n/4m): 4.7e-25 .. 4.7e-24 eV
+Lyman-alpha bound (Rogers & Peiris 2021): m > 2e-20 eV -> needed m is 1.4e+03..1.4e+04 times too small
+reduced Compton length needed at rho = 1e-22: 4.35 pc
+
+-- if m were tuned to give K_u (dwarf centre density) --
+m = 1.21e-23 eV : quantum Jeans length 2pi/k_J = 6.53 kpc ; de Broglie at 20 km/s = 49.8 kpc
+(m = 1e-2 eV for comparison: Jeans 0.0468 AU, de Broglie(200 km/s) = 0.186 m)
+
+== (c) Hardy threshold, cored isothermal halo rho = V^2/(4 pi G (r^2 + rc^2)), truncated at R ==
+second variation near u = 0: E2 = int [ (K/2)(u')^2 - (pi^2/4) sigma*^2 rho u^2 ] dV  (penalty and field cost dropped)
+v27: V_inf = (2GK_u/pi sigma*^2)^1/2 = 16.50 km/s for K_u = 3.94e29 J/m (16.62 for 4e29)
+constant K: R/rc =    10: V_crit =  35.42 km/s ; v27 formula  32.50 km/s
+constant K: R/rc =   100: V_crit =  24.16 km/s ; v27 formula  23.88 km/s
+constant K: R/rc =  1000: V_crit =  20.68 km/s ; v27 formula  20.69 km/s
+constant K: the threshold is a velocity, independent of the halo size up to the log correction [N]
+
+K = k rho (candidate A): predicted R_crit = sqrt(k/2)/sigma* = pi hbar/(2 sqrt2 m sigma*), independent of V
+m = 0.01 eV: R_pred = 0.0265 m = 8.59e-22 kpc ; numerical R_crit/R_pred over V=10,30,100 km/s, rc/R=1e-3,1e-2: 1.002, 1.015, 1.002, 1.015, 1.002, 1.015
+m = 1e-23 eV: R_pred = 2.65e+19 m = 0.859 kpc ; numerical R_crit/R_pred over V=10,30,100 km/s, rc/R=1e-3,1e-2: 1.002, 1.015, 1.002, 1.015, 1.002, 1.015
+-> with K proportional to rho the threshold is a size of order a quarter de Broglie wavelength at sigma*: the velocity sorting of the dwarfs disappears [D, N]
+
+== (d) local coherence length sqrt(K_A/(sigma*^2 rho)) = (pi/2) hbar/(m sigma*) (independent of rho) ==
+m = 0.006 eV: xi_A = 0.0624 m = 2.02e-21 kpc
+m = 0.012 eV: xi_A = 0.0312 m = 1.01e-21 kpc
+m = 2e-20 eV: xi_A = 1.87e+16 m = 0.000607 kpc
+v27 value at r_ex of the MW, sqrt(K_u/(sigma*^2 rho)) = 76.4 kpc
+K_A = 0 where rho = 0 : beyond r_ex the state field has neither stiffness nor inertia ; the wall sits inside the charge, thin.
+
+== (e) latent heat read as the internal splitting of the quantum: m sigma*^2 ==
+m = 0.006 eV: m sigma*^2 = 4.11e-09 eV  (sigma*^2/c^2 = 6.84e-07) ; eps_p = 5.6e-4 eV
+m = 0.012 eV: m sigma*^2 = 8.21e-09 eV  (sigma*^2/c^2 = 6.84e-07) ; eps_p = 5.6e-4 eV
+
+== (f) NR dynamics of the internal state: Berry term hbar n lam dphi/dt vs inertia (hbar^2 n/(m c^2)) (du/dt)^2 ==
+ratio inertia/Berry ~ hbar omega/(m c^2) << 1 : first-order (magnon-like) dynamics, omega = hbar k^2/2m ; front speed c via the full KG term
+m = 0.01 eV, rho = 1e-22: s_B = hbar n/2 = 2.96e-19 J s m^-3 ; I_A = K_A/(pi^2 c^2) = 9.73e-33 ; b = s_B^2/(2 I_A Pi0) = rho c^2/(2 Pi0) = 1.3e+09 (check 1.3e+09)
+   gyroscopic stabilisation of the pole lambda=0 while the gain |E'| < s_B^2/(2 I_A) = rho c^2/2 ; latent-heat gain sigma*^2 rho / (rho c^2/2) = 1.37e-06 -> pole never destabilised (1227 criterion) [D]
+m = 0.01 eV, rho = 1.17e-24: s_B = hbar n/2 = 3.46e-21 J s m^-3 ; I_A = K_A/(pi^2 c^2) = 1.14e-34 ; b = s_B^2/(2 I_A Pi0) = rho c^2/(2 Pi0) = 1.53e+07 (check 1.53e+07)
+   gyroscopic stabilisation of the pole lambda=0 while the gain |E'| < s_B^2/(2 I_A) = rho c^2/2 ; latent-heat gain sigma*^2 rho / (rho c^2/2) = 1.37e-06 -> pole never destabilised (1227 criterion) [D]
+m = 0.01 eV, rho = 6.77e-21: s_B = hbar n/2 = 2e-17 J s m^-3 ; I_A = K_A/(pi^2 c^2) = 6.59e-31 ; b = s_B^2/(2 I_A Pi0) = rho c^2/(2 Pi0) = 8.82e+10 (check 8.82e+10)
+   gyroscopic stabilisation of the pole lambda=0 while the gain |E'| < s_B^2/(2 I_A) = rho c^2/2 ; latent-heat gain sigma*^2 rho / (rho c^2/2) = 1.37e-06 -> pole never destabilised (1227 criterion) [D]

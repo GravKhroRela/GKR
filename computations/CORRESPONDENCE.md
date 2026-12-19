@@ -54,3 +54,4 @@
 | 1232 | computations/1232_paroi_ecole_supraconducteurs | Paroi à l'école des supraconducteurs/superfluides : gaz de Fermi polarisé (pressions), bon ensemble, Gor'kov, Pauli vide ; Kopnin–Sonin confirme le gap de Dirac |
 | 1233 | computations/1233_deriver_Ku_gorkov | Dériver K_u à la Gor'kov : non déductible (actif = bloqué à champ nul) ; hypothèse minimale : pseudo-spin d'activité ; 3π²/4 coïncidence |
 | 1234 | computations/1234_activite_etat_helium3 | Activité comme état (³He, aimants, gaz de Fermi) : voie D échoue ; voie C (activité conservée) tient au-delà de ~1,25 ℓ seulement ; ℓ sans liberté |
+| 1235 | computations/1235_modele_dynamique_etape1 | Modèle dynamique, étape 1 : inventaire du statique ; raideur cinétique (charge, trios) ne dérive pas K_u ; cohésion covariante = front à c |

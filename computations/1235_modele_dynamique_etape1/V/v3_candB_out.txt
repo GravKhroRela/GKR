@@ -1,0 +1,46 @@
+== (a) cubic lattice, uniform s-wave pairing Delta, pair twist Q along x (t = d = hbar = 1) ==
+ mu     Delta   n/site   D_s(twist)   (1/4)<-K_x>   n/(4m*) [m*=1/2t]   D_s/(n/4m*)
+ -5.5   0.30   0.0183      0.00760       0.00760          0.00913          0.832
+ -5.0   0.30   0.0424      0.01771       0.01771          0.02120          0.835
+ -4.0   0.50   0.1291      0.04657       0.04657          0.06457          0.721
+ -2.0   0.50   0.4497      0.11761       0.11761          0.22483          0.523
+  0.0   0.50   1.0000      0.16088       0.16088          0.50000          0.322
+  0.0   1.50   1.0000      0.13871       0.13871          0.50000          0.277
+-> D_s = (1/4) x-bond kinetic energy exactly (BCS mean field, no paramagnetic term) ; -> n hbar^2/(4 m*) at low filling [D, N]
+
+== (b) honeycomb lattice at the Dirac point (mu = 0), on-site pairing Delta, twist Q along x ==
+ Delta/t    D_s (per cell)   D_s/Delta
+  0.020    4.82285e-03      0.2411
+  0.050    1.20064e-02      0.2401
+  0.100    2.37398e-02      0.2374
+  0.200    4.62693e-02      0.2313
+  0.400    8.76592e-02      0.2191
+(doped, mu = 0.5 t, for comparison)
+  0.050    1.04624e-01      2.0925
+  0.100    1.07078e-01      1.0708
+  0.200    1.14095e-01      0.5705
+-> at the Dirac point the stiffness is proportional to the gap (Kopnin-Sonin) ; away from it, it tends to the Drude (kinetic) value [N]
+
+== (c) hard-core pairs on a ring, H = -t_b sum (b+_i b_j + h.c.) + V sum n_i n_j : ground energy vs filling ==
+V = -2.0 t_b : max |E0(N) - linear| = 3.553e-14 t_b ; at half filling -0.0000 t_b (per bond -0.0000) ; mean-field -(2t_b+V) lam(1-lam) per bond = -0.0000
+V = -1.0 t_b : max |E0(N) - linear| = 3.645e+00 t_b ; at half filling -3.6454 t_b (per bond -0.3038) ; mean-field -(2t_b+V) lam(1-lam) per bond = -0.2500
+V = +0.0 t_b : max |E0(N) - linear| = 7.727e+00 t_b ; at half filling -7.7274 t_b (per bond -0.6440) ; mean-field -(2t_b+V) lam(1-lam) per bond = -0.5000
+V = +2.0 t_b : max |E0(N) - linear| = 1.677e+01 t_b ; at half filling -16.7748 t_b (per bond -1.3979) ; mean-field -(2t_b+V) lam(1-lam) per bond = -1.0000
+-> the empty and full lattices (the two GKR phases) are joined without any volume term only at V = -2 t_b, the ferromagnetic SU(2) point (attraction, edge of phase separation) [D, N]
+
+== (d) scales for a stiffness carried by lattice carriers ==
+spin-1/2 ferromagnetic exchange J at pitch d: K = pi^2 J/(4 d) (1233) ; magnon max group velocity v = J d/hbar
+=> v = (4/pi^2) K d^2 / hbar  ;  K_u fixes d once v is fixed
+  v = domain growth 23 km/s : d = 3.89e-30 m = 2.41e+05 l_P ; J = 0.631 J = 3.94e+18 eV ; energy density J/d^3 = 1.07e+88 J/m^3 = 1.94e+97 eps_L
+  v = c                     : d = 4.42e-28 m = 2.73e+07 l_P ; J = 71.6 J = 4.47e+20 eV ; energy density J/d^3 = 8.31e+83 J/m^3 = 1.51e+93 eps_L
+  Planck pitch d = sqrt(pi) l_P (kappa_l = 1) = 2.86e-35 m : J needed = 4.64e-06 J = 2.9e+13 eV ; v = 1.26e-06 m/s ; time to sweep 300 kpc = 2.33e+20 yr
+  meV trios at the Planck pitch: J = eps_p = 0.56 meV -> K = 7.73e+12 J/m = 1.93e-17 K_u ; pitch needed with J = eps_p: 5.53e-52 m = 3.42e-17 l_P
+  K_u in Planck units: K_u G/c^4 = 3.31e-15 ; sqrt(hbar c/K_u) = 2.81e-28 m = 1.74e+07 l_P
+
+carriers = the charge itself (B1): K <= (pi^2/4) hbar^2 n/m_I with m_I the inertial mass of the charge quantum (f-sum / Leggett)
+  -> identical to candidate A (K_A/K_u ~ 1e-44 for m = 1e-2 eV, rho = 1e-22)
+
+relativistic carriers of density n and energy mu per carrier: K = (pi^2/4) hbar^2 c^2 n/mu
+  K_u needs n/mu = 1.62e+80 J^-1 m^-3 ; charge (rho=1e-22, m=1e-2 eV): 3.5e+36
+  medium of energy density eps_L = 5.5e-10 J/m^3: needs lambda_* = sqrt(4K_u/(pi^2 eps_L)) = 0.5522 kpc (K_u=3.94e29) ; sqrt(3 kappa) = 0.5477 kpc ; ratio 1.0081
+  i.e. quanta of mass hbar/(lambda_* c) = 1.16e-26 eV, density eps_L/mu = 2.96e+35 m^-3
