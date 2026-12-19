@@ -1,0 +1,24 @@
+== (a) even phonon: E_eff(u) = E0(lam) - g^2 f(lam)^2 / 2K
+max |dE_eff/du| at the poles over 200 random even couplings: 0.00e+00  (poles stationary)
+f = lam: -(g^2/2K) lam^2 = -(g^2/2K) lam + (g^2/2K) A^2   max diff 5.6e-17  -> pair coefficient += g^2/2K (repulsive)
+A^2 = (1 - n_z^2)/4: max diff 4.2e-17
+pair channel coefficient = (J_z - J_perp)/2 * |n_perp|^2 : check 5.6e-17  (attraction iff J_perp > J_z)
+
+== (b) odd phonon coupled to signed A, local: E = E0 - (g^2/2K) A^2 ; single-mode gap equation
+U0=0.3, c=-1.0: theta*=1.266104 predicted 1.266104; gap eq 1 = |c|/sqrt(xi^2+Delta^2) -> 1.000000
+U0=0.9, c=-1.0: theta*=0.451027 predicted 0.451027; gap eq 1 = |c|/sqrt(xi^2+Delta^2) -> 1.000000
+U0=1.2, c=-1.0: theta*=0.000000 predicted 0.000000; gap eq 1 = |c|/sqrt(xi^2+Delta^2) -> nan
+Cooper criterion: pole lam=0 unstable iff |c| > U0 (finite threshold: no Fermi surface, no log)
+
+== (c) Froehlich mirror
+omega/omega_res =  0.00: jellium V/V_TF =   -0.000 (rep ),  GKR V/(4piG/k^2) =   -0.000 (rep )
+omega/omega_res =  0.30: jellium V/V_TF =   -0.099 (attr),  GKR V/(4piG/k^2) =   +0.099 (rep )
+omega/omega_res =  0.70: jellium V/V_TF =   -0.961 (attr),  GKR V/(4piG/k^2) =   +0.961 (rep )
+omega/omega_res =  0.95: jellium V/V_TF =   -9.256 (attr),  GKR V/(4piG/k^2) =   +9.256 (rep )
+omega/omega_res =  1.05: jellium V/V_TF =  +10.756 (rep ),  GKR V/(4piG/k^2) =  -10.756 (attr)
+omega/omega_res =  1.50: jellium V/V_TF =   +1.800 (rep ),  GKR V/(4piG/k^2) =   -1.800 (attr)
+omega/omega_res =  3.00: jellium V/V_TF =   +1.125 (rep ),  GKR V/(4piG/k^2) =   -1.125 (attr)
+omega/omega_res = 10.00: jellium V/V_TF =   +1.010 (rep ),  GKR V/(4piG/k^2) =   -1.010 (attr)
+static: both exactly 0 (jellium: ions neutralize; GKR: critical stiffness U''_pol(0)=4piG).
+passive response (Im chi >= 0 on [1,5]): Re chi(omega) > chi(0) for omega below band in all 150 cases: True
+=> with chi(0) = 1 (critical stiffness), the retarded window below the rotor band is REPULSIVE between charge quanta.

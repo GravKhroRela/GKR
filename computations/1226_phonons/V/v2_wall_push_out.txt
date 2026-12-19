@@ -1,0 +1,26 @@
+kernel check, Y_L*1 at r=1500 for L=100: 1.0000
+
+(i) odd phonon, uniform coupling: Delta F / j   (positive = inward)
+    min 0.0000  max 0.0286   (analytic bound on outward push: 0.25)
+(ii) phonon only in the active phase (g ~ lam): Delta F / j
+    min 0.0003  max 0.0836
+    r0=  180 w=  50 L=    5 : (i) +0.0034  (ii) +0.0707
+    r0=  180 w= 200 L=    5 : (i) +0.0012  (ii) +0.0827
+    r0=  180 w= 600 L=    5 : (i) +0.0003  (ii) +0.0836
+    r0=  250 w=  50 L=    5 : (i) +0.0026  (ii) +0.0705
+    r0=  250 w= 200 L=    5 : (i) +0.0010  (ii) +0.0826
+    r0=  250 w= 600 L=    5 : (i) +0.0002  (ii) +0.0836
+    r0=  350 w=  50 L=    5 : (i) +0.0019  (ii) +0.0703
+    r0=  350 w= 200 L=    5 : (i) +0.0007  (ii) +0.0826
+    r0=  350 w= 600 L=    5 : (i) +0.0002  (ii) +0.0835
+
+(iii) local -(j(r)/2)A^2, j rising outward from 0 to j_max across the wall (best case: step at mid-wall)
+    w=  50: best outward push = 0.1230 j_max  (bound 0.125) -> with j_max = 1.92 Pi0: 0.236 Pi0
+    w= 200: best outward push = 0.1249 j_max  (bound 0.125) -> with j_max = 1.92 Pi0: 0.240 Pi0
+    w= 600: best outward push = 0.1250 j_max  (bound 0.125) -> with j_max = 1.92 Pi0: 0.240 Pi0
+
+Deficit (article): >= 1.6 Pi0 (broad wall), 13-17 Pi0 (R_h 230-300 kpc), 55-76 Pi0 (thin, r_ex).
+Max outward push of any background-compatible pair-channel term: j/4 <= 0.48 Pi0 (A-linear), j/8 <= 0.24 Pi0 (A^2 local).
+
+(iv) phonon living in the blocked phase only (g ~ 1 - lam, background bound applies): Delta F / j
+    min -0.0834  max -0.0003  -> best outward push with j = 1.92 Pi0: 0.160 Pi0

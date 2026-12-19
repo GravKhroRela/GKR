@@ -1,0 +1,38 @@
+== thresholds (density in units of the mean charge density), E = Pi(lam) - S lam - (j/2) lam(1-lam)
+j=0.00: birth  25.10, coexistence  12.55, return   6.28; ratios 1 : 0.500 : 0.250
+j=0.25: birth  21.96, coexistence  12.55, return   9.41; ratios 1 : 0.571 : 0.429
+j=0.50: birth  18.83, coexistence  12.55, return  12.55; ratios 1 : 0.667 : 0.667  <- return above coexistence: lam=1 unstable at coexistence, intermediate (paired) state
+j=1.00: birth  12.55, coexistence  12.55, return  18.83; ratios 1 : 1.000 : 1.500  <- return above coexistence: lam=1 unstable at coexistence, intermediate (paired) state
+j=1.92: birth   1.00, coexistence  12.55, return  30.37; ratios 1 : 12.500 : 30.250  <- return above coexistence: lam=1 unstable at coexistence, intermediate (paired) state
+background continuity needs E''(lam) >= 0 on [0,1]: min_lam [-2 Pi0/(1+lam)^3] + j >= 0  <=>  j >= 2 Pi0 (> bound 1.92 Pi0)
+  at coexistence density, j=0.5: global min lam* = 1.000, E = +0.0000 Pi0 (E(0)=0, E(1)=+0.0000)
+  at coexistence density, j=1.0: global min lam* = 0.618, E = -0.0451 Pi0 (E(0)=0, E(1)=+0.0000)
+  at coexistence density, j=1.92: global min lam* = 0.541, E = -0.1578 Pi0 (E(0)=0, E(1)=+0.0000)
+
+== dwarfs: uniform -(j/2)A^2 vs latent heat sig*^2 rho of an isothermal halo rho = V^2/(4 pi G r^2)
+V=  10 km/s, r=0.5 kpc: sig*^2 rho =    8926.9 Pi0 ; (j/2)/(sig*^2 rho) for j=1.92 Pi0: 1.1e-04
+V=  10 km/s, r=1.0 kpc: sig*^2 rho =    2231.7 Pi0 ; (j/2)/(sig*^2 rho) for j=1.92 Pi0: 4.3e-04
+V=  10 km/s, r=3.0 kpc: sig*^2 rho =     248.0 Pi0 ; (j/2)/(sig*^2 rho) for j=1.92 Pi0: 3.9e-03
+V=  15 km/s, r=0.5 kpc: sig*^2 rho =   20085.5 Pi0 ; (j/2)/(sig*^2 rho) for j=1.92 Pi0: 4.8e-05
+V=  15 km/s, r=1.0 kpc: sig*^2 rho =    5021.4 Pi0 ; (j/2)/(sig*^2 rho) for j=1.92 Pi0: 1.9e-04
+V=  15 km/s, r=3.0 kpc: sig*^2 rho =     557.9 Pi0 ; (j/2)/(sig*^2 rho) for j=1.92 Pi0: 1.7e-03
+V=  20 km/s, r=0.5 kpc: sig*^2 rho =   35707.5 Pi0 ; (j/2)/(sig*^2 rho) for j=1.92 Pi0: 2.7e-05
+V=  20 km/s, r=1.0 kpc: sig*^2 rho =    8926.9 Pi0 ; (j/2)/(sig*^2 rho) for j=1.92 Pi0: 1.1e-04
+V=  20 km/s, r=3.0 kpc: sig*^2 rho =     991.9 Pi0 ; (j/2)/(sig*^2 rho) for j=1.92 Pi0: 9.7e-04
+
+== interior law: E'(1) = Pi0/4 - sig*^2 rho + V(q)/4piG + j/2 must stay < 0 (MW, inside r_ex)
+r=  60 kpc: E'(1) at j=0 =   -181.00 Pi0  -> lam=1 survives any j < 362.0 Pi0
+r= 100 kpc: E'(1) at j=0 =    -65.74 Pi0  -> lam=1 survives any j < 131.5 Pi0
+r= 140 kpc: E'(1) at j=0 =    -33.57 Pi0  -> lam=1 survives any j < 67.1 Pi0
+r= 170 kpc: E'(1) at j=0 =    -22.73 Pi0  -> lam=1 survives any j < 45.5 Pi0
+
+== infalling (unlabelled) NFW tail beyond the wall, M200 = 1.2e12, c = 10: where can the pole lam=0 pair?
+r200 = 225 kpc
+r= 300: sig*^2 rho =  2.48 Pi0, U0+q^2/8piG = -0.251 Pi0 -> Cooper needs j > -0.50 Pi0 (bound 1.92)
+r= 400: sig*^2 rho =  1.08 Pi0, U0+q^2/8piG = +0.304 Pi0 -> Cooper needs j >  0.61 Pi0 (bound 1.92)
+r= 500: sig*^2 rho =  0.57 Pi0, U0+q^2/8piG = +0.592 Pi0 -> Cooper needs j >  1.18 Pi0 (bound 1.92)
+r= 600: sig*^2 rho =  0.33 Pi0, U0+q^2/8piG = +0.744 Pi0 -> Cooper needs j >  1.49 Pi0 (bound 1.92)
+r= 800: sig*^2 rho =  0.14 Pi0, U0+q^2/8piG = +0.881 Pi0 -> Cooper needs j >  1.76 Pi0 (bound 1.92)
+
+== Goldstone of the azimuth (if posed): stiffness 4 K_u A^2/pi^2 <= K_u/pi^2, only where 0 < lam < 1 (walls)
+K_u/pi^2 = 6.289e+11 Msun (km/s)^2/kpc ; speed c (L_u Lorentzian); no coupling to metric or baryons

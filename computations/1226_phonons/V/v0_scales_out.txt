@@ -1,0 +1,47 @@
+== constants
+Pi0 = 5.0991e+07 Msun(km/s)^2/kpc^3, ell = sqrt(K_u/Pi0) = 348.9 kpc, V_inf = 16.62 km/s
+sigma*^2/(2 pi^2 V_inf^2) = 11.28  ;  sigma*^4/(4 pi G K_u) = 11.28
+background longitudinal field U_bg(0) = Pi0 - sig*^2 rhobar = 0.9602 Pi0 ; Cooper bound j < 2U_bg = 1.920 Pi0
+M_c(r_ex) = 1.214e+12 Msun
+
+== pair repulsion q^2/8piG of the MW labelled charge (Pi0 units)
+r =   30 kpc  q/a0 = 0.2357  q^2/8piG =  123.026 Pi0   U1/4piG =  145.414 Pi0
+r =  100 kpc  q/a0 = 0.0809  q^2/8piG =   14.474 Pi0   U1/4piG =   15.291 Pi0
+r =  180 kpc  q/a0 = 0.0461  q^2/8piG =    4.714 Pi0   U1/4piG =    4.863 Pi0
+r =  230 kpc  q/a0 = 0.0283  q^2/8piG =    1.768 Pi0   U1/4piG =    1.802 Pi0
+r =  300 kpc  q/a0 = 0.0166  q^2/8piG =    0.611 Pi0   U1/4piG =    0.618 Pi0
+r =  400 kpc  q/a0 = 0.0093  q^2/8piG =    0.193 Pi0   U1/4piG =    0.194 Pi0
+r =  500 kpc  q/a0 = 0.0060  q^2/8piG =    0.079 Pi0   U1/4piG =    0.079 Pi0
+r =  600 kpc  q/a0 = 0.0042  q^2/8piG =    0.038 Pi0   U1/4piG =    0.038 Pi0
+r =  800 kpc  q/a0 = 0.0023  q^2/8piG =    0.012 Pi0   U1/4piG =    0.012 Pi0
+radius beyond which the pair channel can turn attractive, q^2/4piG < j  (MW):
+  j = 0.25 Pi0 -> r > 446 kpc
+  j = 0.50 Pi0 -> r > 375 kpc
+  j = 1.00 Pi0 -> r > 315 kpc
+  j = 1.92 Pi0 -> r > 268 kpc
+radius beyond which the pole lam=0 can pair (Cooper): j/2 > Pi0 - sig*^2 rho + (U1+q^2/2)/4piG, rho ~ 0 beyond r_ex:
+  j = 1.0 Pi0 -> never (Pi0 alone exceeds j/2 = 0.5)
+  j = 1.92 Pi0 -> never (Pi0 alone exceeds j/2 = 0.96)
+
+== charge phonon Ph1: omega^2 = omega0^2 + c_s^2 k^2, omega0^2 = 4piG rho V''(q), c_s^2 = 4piG kappa rho
+H0 = 0.0674 km/s/kpc
+r=  10 rho=4.738e+06 q/a0=0.5100 V''=2.3440 omega0=24.4997 (sqrt(2GMb/r^3)=22.7180) km/s/kpc, 1/omega0= 0.04 Gyr, omega0/H0=363.50, c_s=5060.326 m/s, c_s/omega0=0.207 kpc, lam_ph(1/2)=   11.9
+r=  30 rho=6.010e+05 q/a0=0.2357 V''=0.6406 omega0=4.5615 (sqrt(2GMb/r^3)=4.3721) km/s/kpc, 1/omega0= 0.21 Gyr, omega0/H0=67.68, c_s=1802.206 m/s, c_s/omega0=0.395 kpc, lam_ph(1/2)=   43.4
+r=  60 rho=1.531e+05 q/a0=0.1296 V''=0.3032 omega0=1.5842 (sqrt(2GMb/r^3)=1.5458) km/s/kpc, 1/omega0= 0.62 Gyr, omega0/H0=23.50, c_s=909.775 m/s, c_s/omega0=0.574 kpc, lam_ph(1/2)=   91.8
+r= 100 rho=5.539e+04 q/a0=0.0809 V''=0.1779 omega0=0.7297 (sqrt(2GMb/r^3)=0.7184) km/s/kpc, 1/omega0= 1.34 Gyr, omega0/H0=10.83, c_s=547.147 m/s, c_s/omega0=0.750 kpc, lam_ph(1/2)=  156.4
+r= 140 rho=2.830e+04 q/a0=0.0588 V''=0.1258 omega0=0.4387 (sqrt(2GMb/r^3)=0.4337) km/s/kpc, 1/omega0= 2.23 Gyr, omega0/H0= 6.51, c_s=391.088 m/s, c_s/omega0=0.891 kpc, lam_ph(1/2)=  221.1
+r= 180 rho=8.565e+03 q/a0=0.0461 V''=0.0973 omega0=0.2123 (sqrt(2GMb/r^3)=0.2975) km/s/kpc, 1/omega0= 4.61 Gyr, omega0/H0= 3.15, c_s=215.150 m/s, c_s/omega0=1.014 kpc, lam_ph(1/2)=  285.8
+retardation: the charge phonon follows a wall of width w moving at v only if v < omega0 w
+  w = 50 kpc: v* = omega0(170 kpc) w =   16.4 km/s
+  w = 100 kpc: v* = omega0(170 kpc) w =   32.7 km/s
+  w = 300 kpc: v* = omega0(170 kpc) w =   98.2 km/s
+  w = 600 kpc: v* = omega0(170 kpc) w =  196.3 km/s
+
+== link phonon Ph2 (posed inertia J_b, same deformation as cohesion):
+   L = 4piG[(J_b/2c^2)|dX/dt|^2 - (kappa lam/2)|DX|^2] - U_u(X): omega_X^2 = c^2(U1'' + kappa lam k^2)/J_b
+  J_b =        0.1 kpc^2: omega_X =  9.480e+05 km/s/kpc (1/omega_X =  1.031e+03 yr), c_ph = 2.998e+05 km/s, static range sqrt(kappa/U1'') <= 0.316 kpc
+  J_b =          1 kpc^2: omega_X =  2.998e+05 km/s/kpc (1/omega_X =  3.262e+03 yr), c_ph = 9.480e+04 km/s, static range sqrt(kappa/U1'') <= 0.316 kpc
+  J_b =        100 kpc^2: omega_X =  2.998e+04 km/s/kpc (1/omega_X =  3.262e+04 yr), c_ph = 9.480e+03 km/s, static range sqrt(kappa/U1'') <= 0.316 kpc
+  J_b =   1.22e+05 kpc^2: omega_X =  8.593e+02 km/s/kpc (1/omega_X =  1.138e+06 yr), c_ph = 2.717e+02 km/s, static range sqrt(kappa/U1'') <= 0.316 kpc
+  state-field mode: c/ell = 859.3 km/s/kpc ; causality J_b >= kappa (article) <=> c_ph <= c
+  microscopic lattice: kappa_l d^2 = pi l_P^2, kappa_l = 1.0: d = 2.865e-35 m, Debye omega_D ~ c sqrt(kappa_l)/d = 1.046e+43 s^-1

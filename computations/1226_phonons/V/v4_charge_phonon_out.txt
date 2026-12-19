@@ -1,0 +1,6 @@
+r=  30: b/a =    43.4 (lam_ph =    43.4), l_c = 0.395 kpc, k* = 5.984 (analytic 5.984) /kpc, period 2pi/k* = 1.05 kpc, gradient gain at k* = -9.876e+06 Pi0 per unit dlam^2
+r=  60: b/a =    91.8 (lam_ph =    91.8), l_c = 0.574 kpc, k* = 5.100 (analytic 5.100) /kpc, period 2pi/k* = 1.23 kpc, gradient gain at k* = -1.101e+07 Pi0 per unit dlam^2
+r= 100: b/a =   156.4 (lam_ph =   156.4), l_c = 0.750 kpc, k* = 4.524 (analytic 4.524) /kpc, period 2pi/k* = 1.39 kpc, gradient gain at k* = -1.162e+07 Pi0 per unit dlam^2
+r= 140: b/a =   221.1 (lam_ph =   221.1), l_c = 0.891 kpc, k* = 4.178 (analytic 4.178) /kpc, period 2pi/k* = 1.50 kpc, gradient gain at k* = -1.194e+07 Pi0 per unit dlam^2
+r= 170: b/a =   269.6 (lam_ph =   269.6), l_c = 0.984 kpc, k* = 3.989 (analytic 3.989) /kpc, period 2pi/k* = 1.58 kpc, gradient gain at k* = -1.211e+07 Pi0 per unit dlam^2
+1223 found periods of 1.6-4.6 kpc under thick walls (with E'' and the full wall); same order.
