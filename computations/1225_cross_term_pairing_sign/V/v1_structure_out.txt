@@ -1,0 +1,43 @@
+(1) rotor potential at activity lam
+    max rel. dev. (perspective, polynomial, Legendre of F_lam vs lam U1 + lam(1-lam)q^2/2): 9.39e-10
+    small-field stiffness in X: U_lam(X) ~ (2-lam) X^2/(2 lam); linear support per unit mass = lam(2-lam) q
+    lam=0.25: 2U/X^2 = 7.000267  vs (2-lam)/lam = 7.000000
+    lam=0.5: 2U/X^2 = 3.000133  vs (2-lam)/lam = 3.000000
+    lam=0.75: 2U/X^2 = 1.666756  vs (2-lam)/lam = 1.666667
+(2) e(lam) = -(g_b+q)^2/2 + U_lam(lam q)  vs  1216: lam V - (1-lam)^2 q^2/2 - g_b q - g_b^2/2
+    max rel. dev. over 200 random (lam, q, g_b): 8.27e-16
+    d e/d lam at fixed q contains no gravitational term: d/dlam[-(g_b+q)^2/2] = 0 (q fixed by Gauss at given rho)
+(3) quadratic bookkeeping with S = X = lam q (supported field) and D = q - X
+    lam=0.3: gravity (S^2, SD, D^2) = (-0.5, -1.0, -0.5); rotors = (0.5, 1.0, 0.0); total = (0.0, 0.0, -0.5)
+    lam=0.6: gravity (S^2, SD, D^2) = (-0.5, -1.0, -0.5); rotors = (0.5, 1.0, 0.0); total = (0.0, 0.0, -0.5)
+    -> net quadratic = -D^2/2 = -(1-lam)^2 q^2/2 = -|q - X|^2/2 ; the S.D term is -1 in gravity and +1 in the rotors
+(4) mutual (bilinear) coefficient between two charge distributions A and B, quadratic order
+    lam=0.0: same label -1.0000 (= -(1-lam)^2 = -1.0000) ; host vs dust of other label -1.0000
+    lam=0.3: same label -0.4900 (= -(1-lam)^2 = -0.4900) ; host vs dust of other label -1.0000
+    lam=0.7: same label -0.0900 (= -(1-lam)^2 = -0.0900) ; host vs dust of other label -1.0000
+    lam=1.0: same label +0.0000 (= -(1-lam)^2 = -0.0000) ; host vs dust of other label -1.0000
+    finite field (lam=0.6, q_k=0.2, q_d=0.1, g_b=0.3): d2e/dq_k dq_d = -1.000000 (Newton: -1)
+(5) L2 of the protocol: quadratic part -(q^2/2)[1 + lam(1-lam)] on top of lam U1(q)
+    f=0.3: 2E/q^2: L2 -0.90980, two-label mixture -0.90998, action (activity) -0.48980
+    f=0.6: 2E/q^2: L2 -0.63960, two-label mixture -0.63986, action (activity) -0.15960
+    f=0.9: 2E/q^2: L2 -0.18940, two-label mixture -0.18951, action (activity) -0.00940
+    -> L2 = energy of a two-label mixture (supported fraction f at lam=1 + dust of another label), not of activity f.
+       mixture - activity = -f(1-f) q^2 - ... : the difference is exactly the S.D term (2 f(1-f) q^2/2).
+(6) selection with E(lam) = Pi0 lam/(1+lam) + lam (P - S) + s*Bq*lam(1-lam)   [s=+1 action, s=-1 counterfactual L2]
+    s=+1, Bq/Pi0= 0.0: birth +1.000, coex +0.500, return +0.250; geometric-mean test 1.0000; hysteresis width +0.750; beta/2 = -1.000
+    s=+1, Bq/Pi0= 0.1: birth +1.100, coex +0.500, return +0.150; geometric-mean test 0.8124; hysteresis width +0.950; beta/2 = -1.100
+    s=+1, Bq/Pi0= 0.3: birth +1.300, coex +0.500, return -0.050; geometric-mean test nan; hysteresis width +1.350; beta/2 = -1.300
+    s=+1, Bq/Pi0= 0.5: birth +1.500, coex +0.500, return -0.250; geometric-mean test nan; hysteresis width +1.750; beta/2 = -1.500
+    s=+1, Bq/Pi0= 1.0: birth +2.000, coex +0.500, return -0.750; geometric-mean test nan; hysteresis width +2.750; beta/2 = -2.000
+    s=+1, Bq/Pi0= 5.0: birth +6.000, coex +0.500, return -4.750; geometric-mean test nan; hysteresis width +10.750; beta/2 = -6.000
+    s=-1, Bq/Pi0= 0.0: birth +1.000, coex +0.500, return +0.250; geometric-mean test 1.0000; hysteresis width +0.750; beta/2 = -1.000
+    s=-1, Bq/Pi0= 0.1: birth +0.900, coex +0.500, return +0.350; geometric-mean test 1.1225; hysteresis width +0.550; beta/2 = -0.900
+    s=-1, Bq/Pi0= 0.3: birth +0.700, coex +0.500, return +0.550; geometric-mean test 1.2410; hysteresis width +0.150; beta/2 = -0.700
+    s=-1, Bq/Pi0= 0.5: birth +0.500, coex +0.500, return +0.750; geometric-mean test 1.2247; hysteresis width -0.250; beta/2 = -0.500
+    s=-1, Bq/Pi0= 1.0: birth +0.000, coex +0.500, return +1.250; geometric-mean test nan; hysteresis width -1.250; beta/2 = -0.000
+    s=-1, Bq/Pi0= 5.0: birth -4.000, coex +0.500, return +5.250; geometric-mean test nan; hysteresis width -9.250; beta/2 = +4.000
+    Bq = Pi0 at q = sqrt(8 pi G Pi0) = 2.406e-12 m/s^2 = 0.0213 a0 ; Bq = 3 Pi0/8 at q = 0.0130 a0
+    isothermal halo V= 16.5 km/s: (U1/4piG + Bq)/(sigma*^2 rho) ~ V^2/sigma*^2 = 0.0044
+    isothermal halo V= 30.0 km/s: (U1/4piG + Bq)/(sigma*^2 rho) ~ V^2/sigma*^2 = 0.0146
+    isothermal halo V=200.0 km/s: (U1/4piG + Bq)/(sigma*^2 rho) ~ V^2/sigma*^2 = 0.6504
+    isothermal halo V=350.0 km/s: (U1/4piG + Bq)/(sigma*^2 rho) ~ V^2/sigma*^2 = 1.9917

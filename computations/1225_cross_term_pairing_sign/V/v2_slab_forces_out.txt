@@ -1,0 +1,35 @@
+== lam profile (wall): max|q_k| = 0.134, max|q_tot| = 0.205
+   (a) dust    : dE/dm (FD) = -0.03173434 ; mu_i - mu_j (analytic) = -0.03173434
+   (a) host    : dE/dm (FD) = -0.00111457 ; mu_i - mu_j (analytic) = -0.00111457
+   (a) baryons : dE/dm (FD) = -0.03173434 ; mu_i - mu_j (analytic) = -0.03173434
+   (b) mu_dust = Phi(b+d) + c * Phi(host), c = 1.0000000000
+   (c) host<-dust +1.185317e-02, dust<-host -1.185317e-02, sum +1.7e-18
+       host<-bar  +1.255221e-02, bar<-host  -1.255221e-02, sum -1.7e-18
+       host self-gravity -3.9e-18 ; support force on host +6.605239e-06
+   (d) total force on matter -1.440291e-03 ; -int W_lam lam' dx = -1.440291e-03
+       translation: -dE/ds = -1.440291e-03
+== uniform lam = 0.6: max|q_k| = 0.134, max|q_tot| = 0.205
+   (a) dust    : dE/dm (FD) = -0.03173434 ; mu_i - mu_j (analytic) = -0.03173434
+   (a) host    : dE/dm (FD) = -0.00513427 ; mu_i - mu_j (analytic) = -0.00513427
+   (a) baryons : dE/dm (FD) = -0.03173434 ; mu_i - mu_j (analytic) = -0.03173434
+   (b) mu_dust = Phi(b+d) + c * Phi(host), c = 1.0000000000
+   (c) host<-dust +1.185317e-02, dust<-host -1.185317e-02, sum +1.7e-18
+       host<-bar  +1.255221e-02, bar<-host  -1.255221e-02, sum -1.7e-18
+       host self-gravity -3.9e-18 ; support force on host -1.008993e-10
+   (d) total force on matter -8.615011e-11 ; -int W_lam lam' dx = -0.000000e+00
+       translation: -dE/ds = -8.239069e-11
+== uniform lam = 1: max|q_k| = 0.134, max|q_tot| = 0.205
+   (a) dust    : dE/dm (FD) = -0.03173434 ; mu_i - mu_j (analytic) = -0.03173434
+   (a) host    : dE/dm (FD) = +0.00095833 ; mu_i - mu_j (analytic) = +0.00095833
+   (a) baryons : dE/dm (FD) = -0.03173434 ; mu_i - mu_j (analytic) = -0.03173434
+   (b) mu_dust = Phi(b+d) + c * Phi(host), c = 1.0000000000
+   (c) host<-dust +1.185317e-02, dust<-host -1.185317e-02, sum +1.7e-18
+       host<-bar  +1.255221e-02, bar<-host  -1.255221e-02, sum -1.7e-18
+       host self-gravity -3.9e-18 ; support force on host -1.681654e-10
+   (d) total force on matter -1.435835e-10 ; -int W_lam lam' dx = -0.000000e+00
+       translation: -dE/ds = -1.373164e-10
+(e) linear self-force per unit mass on the host label: q - W_q -> (1-lam)^2 q at small q
+    lam=0.2: (q - W_q)/q = 0.639998 ; (1-lam)^2 = 0.640000
+    lam=0.5: (q - W_q)/q = 0.249995 ; (1-lam)^2 = 0.250000
+    lam=0.8: (q - W_q)/q = 0.039992 ; (1-lam)^2 = 0.040000
+    lam=1.0: (q - W_q)/q = -0.000010 ; (1-lam)^2 = 0.000000
