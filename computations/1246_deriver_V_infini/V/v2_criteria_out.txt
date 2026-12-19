@@ -1,0 +1,89 @@
+== constants (z = 0) ==
+rho_birth = Pi0/sigma*^2 = 5.611e-26 kg/m^3 = 829 Msun/kpc^3 = 6.576 rho_crit
+omega_J = sqrt(4 pi G rho_birth) = 6.8601e-18 s^-1 = 3.1407 H0 ; 1/omega_J = 4.62 Gyr
+
+== (a) Jeans of the charge at the birth density ==
+A Jeans criterion compares a speed with omega_J x length. Without K_u the action offers these speeds/lengths:
+  cohesion sound speed at rho_birth: c_s = sqrt(4 pi G kappa rho_birth) = sqrt(kappa) omega_J = 0.0669 km/s
+  Jeans length of the cohesion: c_s sqrt(pi/G rho) = 2 pi sqrt(kappa) = 1.987 kpc (independent of rho: c_s^2 ~ rho)
+  quantum Jeans scale for mc^2 = 6.0e-03 eV: 2pi/k_J = 1.13 AU ; speed hbar k_J/m = 3.68e-07 m/s
+  quantum Jeans scale for mc^2 = 1.2e-02 eV: 2pi/k_J = 0.80 AU ; speed hbar k_J/m = 2.60e-07 m/s
+  Jeans length of a sigma*-fluid at rho_birth: 2 pi sigma*/omega_J = 7361 kpc (no speed comes out: sigma* goes in)
+  a0/omega_J = 16501.3 km/s  (acceleration / rate)
+  omega_J x c/H0 exceeds c: not a physical speed, excluded
+
+== (b) deep-law radius r_M = sqrt(G M_b/a0) = V^2/a0 against the birth radius r_birth = V/omega_J ==
+isothermal law halo: rho(r) = V^2/(4 pi G r^2)  =>  rho(r_M) = a0^2/(4 pi G V^2) ;  rho(r_M) > rho_birth  <=>  V < a0/omega_J
+  r_birth/r_M = a0/(omega_J V) ; = 1 at V = a0/omega_J = 16501 km/s (z = 0)
+  z =  0: a0/omega_J(z) =    16501 km/s
+  z =  1: a0/omega_J(z) =     9217 km/s
+  z =  3: a0/omega_J(z) =     3614 km/s
+  z = 10: a0/omega_J(z) =      805 km/s
+  -> an UPPER bound, satisfied by every galaxy: all domains reach the deep-law radius at birth. No lower threshold [D].
+  (the charge field at r_M is q = V^2/r_M = a0: inside r_M the halo is in strong field, area law; still no V scale)
+
+== (c) time: formation before the penalty ~ H^2(z) closes ==
+  birth density = 6.58 rho_crit(z) at every z (autosimilar) ; mean density inside R200 = 200 rho_crit(z_f)
+  ratio 200/f_n = 30.4 at any formation redshift: every collapsed halo exceeds the birth density when it forms
+  r_birth = (2 sigma*/(3 sqrt(lkh) c)) V/H = V/omega_J ; V200 = 10 H R200, so r_birth/R200 = 10/sqrt(3 f_n/2) = 3.18 (V = V200)
+  EdS turnaround density = (3 pi/4)^2 rho_m = 5.55 rho_m ; rho_birth/rho_turnaround (high z, rho_m ~ rho_crit) = 1.18
+  -> domains are born around turnaround, whatever V; the penalty never 'closes' on a bound object (it decreases with H).
+     No velocity threshold comes from time [D]; the coincidence f_n ~ turnaround is [I].
+
+== (d1) no clumping under walls (phonon of the charge, v27 'Un seul nombre pour deux phenomenes') ==
+v27: clumps form when lambda(1-lambda) sigma*^2/(2 V_inf^2 V'') > 1. Demanding NO clumping at lambda = 1/2:
+     V_inf >= sigma*/sqrt(8 V'')   (a genuine stability criterion of the action, with its coefficient)
+  q = 0.010 a0 : V'' = 0.0202 -> V_inf >=    616.5 km/s
+  q = 0.046 a0 : V'' = 0.0970 -> V_inf >=    281.5 km/s
+  q = 0.130 a0 : V'' = 0.3044 -> V_inf >=    158.9 km/s
+  q = 0.300 a0 : V'' = 0.9027 -> V_inf >=     92.3 km/s
+  q = 0.600 a0 : V'' = 3.5340 -> V_inf >=     46.6 km/s
+  V'' -> 0 as q -> 0 (V = O(q^3) at criticality): no finite K_u removes clumping in weak field.
+  At the MW wall (q = 0.046 a0) it asks V_inf >~ 280 km/s: every galaxy would be non-polarisable. Excluded by the law itself [D, N].
+
+== (d2) cohesion core: deep-law radius inside one cohesion length ==
+  r_M = V^2/a0 < sqrt(kappa)  <=>  V < (a0^2 kappa)^(1/4) = 33.24 km/s ; half of it: 16.62 km/s
+  dimensional, not a term of the action with a coefficient; and the cohesion term is ~ lambda^3 at the pole (1233):
+  it adds nothing to the Hardy barrier. Status [I]; with kappa in 0.05-0.3 kpc^2 the speed spans a factor 1.6.
+    kappa = 0.05 kpc^2 : (a0^2 kappa)^1/4 = 27.9 km/s
+    kappa = 0.1 kpc^2 : (a0^2 kappa)^1/4 = 33.2 km/s
+    kappa = 0.3 kpc^2 : (a0^2 kappa)^1/4 = 43.7 km/s
+
+== (d3) uniform bubble (no halo profile): smallest unstable region ==
+  in a uniform medium at rho > rho_birth the pole is unstable for k^2 < (pi^2/2)(sigma*^2 rho - Pi0)/K_u ;
+  a halo whose birth region r_birth = V/omega_J exceeds ~ ell polarises: V > ell omega_J = sigma*/sqrt(N) = pi sqrt2 V_inf
+  = 73.3 km/s : contains K_u (rewriting), and the isothermal Hardy bound is sharper [D].
+
+== (d4) field cost of the charge: R = cost/gain ~ V^2/sigma*^2 (pole) ==
+  gain sigma*^2 rho against cost q^2/4piG = rho V^2 in an isothermal halo: the pole stays unstable for V < sigma*
+  -> gives an UPPER threshold ~ sigma* (the galaxies/groups bascule), no lower one [D].
+
+== (d5) autosimilarity ==
+  Every speed built with omega_J(z), H(z) scales as H(z)^n; the v27 V_inf is z-independent (K_u, sigma* const).
+  A z-independent V_inf without K_u must be built from (G, a0, sigma*, c, lambda_kh, kappa) only.
+  c sqrt(lambda_kh) = 519.3 km/s ; /(10 pi) = 16.53 km/s  (factor 10 pi: no origin, [I])
+  sqrt(27 kappa/2) a0/sigma* (1233) = 16.36 km/s  ([I], 1233)
+  (a0/omega_J)/1000 = 16.501 km/s : decimal accident (1000 is not a number of the theory), and z-dependent
+
+== (d6) ratio V_inf/sigma* = 1/(pi sqrt(2N)) ==
+  N = sigma*^4/(4 pi G K_u) IS K_u in units of sigma*^4/G. No term of the action fixes N; the only places it
+  appears (dwarf sorting, phonon coupling) both contain K_u. Choosing N is choosing K_u [D].
+
+== (e) baryonic thresholds (outside the action, for the record) ==
+  atomic-cooling threshold T_vir = mu m_p V_c^2/(2 k_B) = 1e4 K, mu = 0.59: V_c = 17 km/s (rounded)
+  atomic-cooling threshold T_vir = mu m_p V_c^2/(2 k_B) = 1e4 K, mu = 1.22: V_c = 12 km/s (rounded)
+
+== summary table (speed, ratio to 16.5 km/s and to the LMC floor 5.76 km/s) ==
+tag      speed (km/s)     /16.5     /5.76  z-scaling  formula ; note
+a1            0.06694    0.0041    0.0116  H(z)       sqrt(kappa) omega_J (son de cohesion a rho_nais) ; c_s de la charge
+a2           1.65e+04     1e+03  2.86e+03  1/H(z)     a0/omega_J ; 
+a3                248        15      43.1  const      sigma* (Jeans d'un fluide a sigma*) ; entre en donnee
+a4          2.849e-10   1.7e-11  4.95e-11  H(z)^1/2   hbar k_J/m (Jeans quantique, m = 1e-2 eV) ; 
+a5          0.0001058   6.4e-06  1.84e-05  H(z)       omega_J ell_Psi ; regulateur
+b1           1.65e+04     1e+03  2.86e+03  1/H(z)     a0/omega_J (borne SUPERIEURE) ; toujours satisfaite
+d1              281.5        17      48.9  const      sigma*/sqrt(8 V''), V'' a la paroi VL ; exclu (aucune galaxie polarisee)
+d2              33.24         2      5.77  const      (a0^2 kappa)^(1/4) [dimensionnel] ; kappa [A]
+d5a             16.53         1      2.87  const      c sqrt(lambda_kh)/(10 pi) ; facteur 10 pi pose
+d5b             16.36      0.99      2.84  const      sqrt(27 kappa/2) a0/sigma* (1233) ; coincidence 1233
+e0.59              17         1       2.9  const      refroidissement atomique T_vir = 1e4 K, mu = 0.59 ; hors action (baryons)
+e1.22              12      0.71      2.02  const      refroidissement atomique T_vir = 1e4 K, mu = 1.22 ; hors action (baryons)

@@ -1,0 +1,38 @@
+== data window on V_inf (dossiers 1237, 1240; Read et al. 2017, 2019 checked online) ==
+  k = K_u/K_v27 = 0.07: V_inf =  4.37 km/s ; ell =    92 kpc ; N =  163.5
+  k = K_u/K_v27 = 0.12: V_inf =  5.72 km/s ; ell =   120 kpc ; N =   95.4
+  k = K_u/K_v27 = 0.20: V_inf =  7.38 km/s ; ell =   155 kpc ; N =   57.2
+  k = K_u/K_v27 = 0.42: V_inf = 10.69 km/s ; ell =   224 kpc ; N =   27.3
+  k = K_u/K_v27 = 1.00: V_inf = 16.50 km/s ; ell =   346 kpc ; N =   11.4
+  floor  : LMC dust in the MW domain, edge at r_J: k >= 0.12 (0.07-0.20) -> V_inf >= 5.8 (4.4-7.4) km/s [N, C; edge P]
+  ceiling: Aquarius (DDO 210) polarised as Read et al. class it: V_inf < V_inf,sp(Aqr) = 10.8 km/s [C], optional
+  Read et al. 2017 (MNRAS 467, 2019), table 2: lowest clean Vmax DDO 210 = 17.8 +- 9.5 km/s, CVnIdwA 22.4 +- 3.9 ;
+  rogue DDO 216 13.8 +- 5.0. The Hardy threshold of a cored halo is 1.3-1.6 V_inf (v1), so a polarised
+  DDO 210 needs V_inf <~ Vmax/1.3-1.6 ~ 11-14 km/s with Vmax central, unconstrained within its error.
+
+== candidates against the targets ==
+candidate                                    V (km/s)    /16.5  in [5.8, 10.8]?  >= 5.8?   z-law
+a1 son de cohesion a rho_nais                 0.06694  0.00406  no               no       ~ H(z)
+a2/b1 a0/omega_J (borne superieure)          1.65e+04    1e+03  no               yes      ~ 1/H(z)
+a3 sigma*                                         248       15  no               yes      const
+d1 pas de grumeaux (paroi VL)                   281.5     17.1  no               yes      const
+d1 pas de grumeaux (naine, q = 0.13 a0)         158.9     9.63  no               yes      const
+d2 (a0^2 kappa)^1/4 [dim.]                      33.24     2.01  no               yes      const
+d2/2 [coincidence]                              16.62     1.01  no               yes      const
+d5a c sqrt(lkh)/(10 pi) [coincidence]           16.53        1  no               yes      const
+d5b sqrt(27 kappa/2) a0/sigma* [1233]           16.36    0.992  no               yes      const
+  -> no candidate DERIVED from the action falls within a factor 2 of 16.5 km/s or in the data window;
+     the three that hit 16.5 km/s to 1 % are posed combinations (coincidences, Q4).
+
+== z-dependence ==
+  z    E(z)   v27 V_inf   a0/omega_J (km/s)   sqrt(kappa) omega_J (km/s)   ell (kpc, v27)   r_birth(V_inf) (kpc)
+  0.0   1.00    16.50          16501             0.0669               346.3            77.9
+  0.5   1.32    16.50          12480             0.0885               261.9            58.9
+  1.0   1.79    16.50           9217             0.1198               193.4            43.5
+  2.0   3.03    16.50           5443             0.2029               114.2            25.7
+  3.0   4.57    16.50           3614             0.3056                75.8            17.1
+  6.0  10.43    16.50           1582             0.6980                33.2             7.5
+  v27: V_inf constant; its effective threshold rises only through ln(r_birth/r_c) (v1: +4 % at z = 1, +11 % at z = 3
+  at fixed r_c = 0.3 kpc), i.e. through halo concentration for autosimilar halos.
+  Any criterion built on rho_birth(z) with a fixed length scales as H(z): x1.8 at z = 1, x3.0 at z = 2, x10 at z = 6.
+  Observable in principle (fraction of law-following dwarfs vs z); no data today at V ~ 10-20 km/s beyond z ~ 0.

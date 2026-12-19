@@ -1,0 +1,63 @@
+== (1) identity chain at K_u = 3.94e29 J/m (z = 0) ==
+V_inf = (2GK_u/pi sigma*^2)^1/2 = 16.498 km/s ; inverse K_u = pi sigma*^2 V_inf^2/(2G) = 3.9400e+29 J/m
+f_n = rho_birth/rho_crit = 3 lkh c^2/(2 sigma*^2) = 6.5759 ; omega_J = sqrt(4 pi G rho_birth) = 3.1407 H0 (sqrt(3 f_n/2) = 3.1407)
+ell = sqrt(K_u/Pi0) = 346.3 kpc ; ell*H0 = 23.34 km/s = 2 pi V_inf/sqrt(3 f_n) = 23.34
+Jeans length at rho_birth with sound speed V_inf: lambda_J = 489.7 kpc ; ell^2/lambda_J^2 = 0.500000 (identity 1/2)
+birth radius of the threshold halo r_birth(V_inf) = V_inf/omega_J = 77.9 kpc ; ell/r_birth = 4.44288 = pi sqrt2 = 4.44288
+N = sigma*^4/(4 pi G K_u) = 11.447 = sigma*^2/(2 pi^2 V_inf^2) = 11.447 ; V_inf/sigma* = 0.06653 = 1/(pi sqrt(2N)) = 0.06653
+K_u = (pi/2) sigma*^2 x (V_inf^2/G) : V_inf^2/G = mass per unit radius of the threshold isothermal halo = 6.327e+07 Msun/kpc
+  -> every one of these relations contains K_u exactly once: eliminating K_u between any two gives an identity, never a value [D].
+
+== (2a) singular isothermal sphere, hard Dirichlet edges r_in, R (no penalty, no field cost) ==
+   ln(R/r_in)   V_thr/V_inf (numeric)   sqrt(1 + 4 pi^2/ln^2)  
+       4        1.8617                  1.8621
+       8        1.2714                  1.2716
+      16        1.0743                  1.0743
+      32        1.0191                  1.0191
+   -> Hardy constant 1/4 recovered: the threshold is scale free, V_thr -> V_inf as the box grows [D, N].
+
+== (2b) pseudo-isothermal core r_c, hard edge R (no penalty, no cost): effective log length ==
+   R/r_c     V_thr/V_inf    L_eff = 2 pi/sqrt((V/V_inf)^2-1)    L_eff - ln(R/r_c)
+      10     2.1461         3.309                             1.006
+      30     1.7048         4.551                             1.150
+     100     1.4643         5.874                             1.269
+     300     1.3394         7.051                             1.348
+    1000     1.2532         8.319                             1.411
+   v27 formula: factor [1 + 4 pi^2/(ln(R/r_c) + 1.4)^2]^1/2  (offset 1.4)
+
+== (2c) full pole problem: Pi0 (z) + exact field cost (U1 + q^2/2)/4piG, no hard edge ==
+   (the penalty closes the gain at the birth radius r_birth = V/omega_J; it acts as a soft outer edge)
+   K/K_v27   z    r_c(kpc)  V_thr(km/s)  V_thr/V_inf  r_birth(V_thr)/r_c   formula with R = r_birth   no-cost V_thr
+    1.00   0.0    0.30       21.23      1.287          334.2            21.88               21.17
+    1.00   0.0    1.00       22.90      1.388          108.2            23.72               22.84
+    1.00   1.0    0.30       21.94      1.330          193.0            22.68               21.88
+    1.00   1.0    1.00       24.05      1.458           63.5            24.92               23.99
+    1.00   3.0    0.30       23.49      1.424           81.0            24.34               23.43
+    1.00   3.0    1.00       26.68      1.617           27.6            27.48               26.60
+    0.12   0.0    0.30        7.83      1.370          123.3             8.13                7.83
+    0.12   0.0    1.00        8.72      1.527           41.2             9.05                8.72
+    0.12   1.0    0.30        8.20      1.436           72.2             8.52                8.20
+    0.12   1.0    1.00        9.37      1.640           24.7             9.66                9.37
+    0.12   3.0    0.30        9.05      1.584           31.2             9.36                9.05
+    0.12   3.0    1.00       10.94      1.914           11.3            10.99               10.93
+   -> Pi0 and H(z) enter only through ln(r_birth/r_c) (a soft edge); the field cost shifts V_thr by < 1 % for dwarfs.
+      For autosimilar halos (r_c and r_birth both ~ R200) the threshold depends on z only through concentration [D, N].
+
+== (2d) K_u -> 0: threshold of the same problem ==
+   K/K_v27 =       1: V_thr =  21.846 km/s ; V_thr/V_inf = 1.324
+   K/K_v27 =     0.1: V_thr =   7.503 km/s ; V_thr/V_inf = 1.438
+   K/K_v27 =    0.01: V_thr =   2.692 km/s ; V_thr/V_inf = 1.632
+   K/K_v27 =   0.001: V_thr =   1.036 km/s ; V_thr/V_inf = 1.986
+   -> V_thr ~ sqrt(K_u): without K_u every halo with sigma*^2 rho > Pi0 somewhere polarises; no other scale sorts [D, N].
+
+== (2e) is the linear (Hardy) threshold also the global one?  ==
+Full energy: E = int (K/2)|grad u|^2 + Pi(lambda) + lambda[(U1+q^2/2)/4piG - sigma*^2 rho] - lambda^2 q^2/8piG.
+Bounds valid for all 0 <= u <= 1: Pi(lambda) >= Pi0 lambda/2 ; (lambda - lambda^2) q^2/8piG >= 0 ;
+where the bracket is negative, lambda <= (pi u/2)^2 ; where it is positive, lambda >= u^2 (sin(pi u/2) >= u on [0,1]).
+Hence E >= E2' (Pi0 -> Pi0/2, cost -> U1/4piG, positive part x 4/pi^2), a quadratic form in u.
+Below the threshold of E2' no polarised configuration has lower energy than u = 0 (global) [D].
+   r_c(kpc)  V_lin (km/s)  V_glob,min (km/s)   ratio
+    0.30        21.23          20.74          0.977
+    1.00        22.90          22.16          0.968
+   -> the window of metastability between the global floor and the linear threshold is a few per cent:
+      the sorting is a sharp V threshold, not an hysteresis effect; Pi0 only moves the soft edge (r_birth -> sqrt2 r_birth).
