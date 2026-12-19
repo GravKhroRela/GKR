@@ -1,0 +1,71 @@
+==============================================================================
+v1_kernel : Q1, fixed charge, exact kernel of an activity modulation
+==============================================================================
+
+A. Identities of the common potential (finite differences, reduced units)
+  lam=0.30 q=0.010  f''/(-q^2) = 1.00000   g'/(-q) = 1.00000
+  lam=0.30 q=0.046  f''/(-q^2) = 1.00000   g'/(-q) = 1.00000
+  lam=0.30 q=0.300  f''/(-q^2) = 1.00000   g'/(-q) = 1.00000
+  lam=0.30 q=0.800  f''/(-q^2) = 1.00000   g'/(-q) = 1.00000
+  lam=0.50 q=0.010  f''/(-q^2) = 1.00000   g'/(-q) = 1.00000
+  lam=0.50 q=0.046  f''/(-q^2) = 1.00000   g'/(-q) = 1.00000
+  lam=0.50 q=0.300  f''/(-q^2) = 1.00000   g'/(-q) = 1.00000
+  lam=0.50 q=0.800  f''/(-q^2) = 1.00000   g'/(-q) = 1.00000
+  lam=0.90 q=0.010  f''/(-q^2) = 1.00000   g'/(-q) = 1.00000
+  lam=0.90 q=0.046  f''/(-q^2) = 1.00000   g'/(-q) = 1.00000
+  lam=0.90 q=0.300  f''/(-q^2) = 1.00000   g'/(-q) = 1.00000
+  lam=0.90 q=0.800  f''/(-q^2) = 1.00000   g'/(-q) = 1.00000
+  lam=1.00 q=0.010  f''/(-q^2) = 1.00000   g'/(-q) = 1.00000
+  lam=1.00 q=0.046  f''/(-q^2) = 1.00000   g'/(-q) = 1.00000
+  lam=1.00 q=0.300  f''/(-q^2) = 1.00000   g'/(-q) = 1.00000
+  lam=1.00 q=0.800  f''/(-q^2) = 1.00000   g'/(-q) = 1.00000
+  => f(lam) = U_lam(lam q) has f'' = -q^2 exactly (concave), and g = U_lam'(lam q) has g' = -q exactly [D, N].
+
+B. Closed form versus explicit Schur complement (3x3), kappa = 0.1 kpc^2
+   lam    q     k[1/kpc] theta  | pointwise(v=0)   closed form    Schur matrix   rel.err
+  0.50  0.046     0.30  0.00  | -2.106478e-03  -2.106478e-03  -2.106478e-03  0.0e+00
+  0.50  0.046     0.30  1.57  | -2.106478e-03  -2.762090e-03  -2.762090e-03  1.6e-16
+  0.50  0.046     3.00  1.05  | -1.163800e-03  -1.296439e-03  -1.296439e-03  0.0e+00
+  0.90  0.300     1.00  1.00  | -8.190000e-02  -1.064558e-01  -1.064558e-01  2.6e-16
+  0.20  0.800    10.00  0.40  |  6.400000e-01   6.367802e-01   6.367802e-01  1.0e-14
+  1.00  0.046     0.01  1.57  | -2.115979e-03  -4.044789e-03  -4.044789e-03  4.3e-16
+
+   Without cohesion (kappa = 0): kernel / q^2 at lam=0.5, q=0.046, for |k| over 6 decades
+   theta=0.00: -1.000000  -1.000000  -1.000000  -1.000000   (independent of |k|: no length)
+   theta=0.79: -1.158999  -1.158999  -1.158999  -1.158999   (independent of |k|: no length)
+   theta=1.57: -1.313084  -1.313084  -1.313084  -1.313084   (independent of |k|: no length)
+
+C. Real-space check: 2D periodic box, nonlinear U_lam, minimize over transverse v = curl(psi)
+   lam0   q0   delta  theta  k[1/kpc] kappa | E(v=0)-E_min(v)   predicted -reduction   ratio
+  0.50  0.046  0.02  0.00    1.000 0.10 |  0.000000e+00   -0.000000e+00   nan
+  0.50  0.046  0.02  1.57    1.000 0.10 |  5.880694e-08    5.886775e-08   0.9990
+  0.50  0.046  0.02  0.79    1.414 0.10 |  2.638114e-08    2.641195e-08   0.9988
+  0.50  0.300  0.02  1.57    2.000 0.00 |  1.871341e-06    1.872895e-06   0.9992
+  0.70  0.300  0.05  0.79    7.071 0.10 |  2.798975e-05    2.798697e-05   1.0001
+  0.50  0.046  0.20  1.57    1.000 0.00 |  6.053525e-06    6.624850e-06   0.9138
+   (theta = 0: k // q, planar/radial wall: lam q is curl-free, v = 0 is optimal: no non-local term at all.)
+   E_min <= E(v=0) always (v = 0 admissible): the non-local part from the vacuum is <= 0 [D, N].
+
+D. Gradient expansion at fixed theta: coefficient of t = kappa lam k^2 (in units of q^2)
+  lam=0.50 q=0.046  th=0.00: 1.00000 (pred 1.00000) | th=0.79: 1.36856 (pred 1.36856) | th=1.57: 1.72419 (pred 1.72419)
+  lam=0.50 q=0.300  th=0.00: 1.00000 (pred 1.00000) | th=0.79: 1.26006 (pred 1.26006) | th=1.57: 1.45950 (pred 1.45950)
+  lam=0.90 q=0.046  th=0.00: 1.00000 (pred 1.00000) | th=0.79: 2.06238 (pred 2.06238) | th=1.57: 3.06904 (pred 3.06904)
+  lam=0.67 q=0.900  th=0.00: 1.00000 (pred 1.00000) | th=0.79: 1.03408 (pred 1.03408) | th=1.57: 1.03946 (pred 1.03946)
+  => k^2 coefficient >= kappa lam q^2 (bare cohesion on lam P_c) ; the vacuum adds a POSITIVE slaving part
+     sin^2(theta)(2m+1)/m^2 although its full kernel is negative: a locally-coupled minimized field with its
+     own stiffness gives a positive k^2 term (K_field (d field_eq/d lam)^2), bounded and here proportional to q^2.
+
+E. Electrostatic analogue: D0 uniform, eps = eps0 + d_eps cos(k.r), min over transverse D of int D^2/(2 eps)
+   second order (per |d_eps|^2/2): pointwise part D0^2/eps0^3 (>0), non-local part -D0^2 sin^2(theta)/eps0^3 (<=0)
+   theta=0.00: pointwise 0.1250  non-local -0.0000  total 0.1250 = D0^2 cos^2/eps0^3 = 0.1250
+   theta=0.79: pointwise 0.1250  non-local -0.0625  total 0.0625 = D0^2 cos^2/eps0^3 = 0.0625
+   theta=1.57: pointwise 0.1250  non-local -0.1250  total 0.0000 = D0^2 cos^2/eps0^3 = 0.0000
+   => same structure: the constrained piece is pointwise; the only non-local piece is the Schur reduction of
+      the minimized transverse part, homogeneous of degree 0 in k (no 1/k^2, no k^2, no length).
+
+F. Length of the vacuum channel l_v = sqrt(kappa lam / m(theta)) [kpc]
+   lam=1.00 q=0.046: m_par=1.097 m_perp=1.048  l_v(par)=0.302  l_v(perp)=0.309
+   lam=0.50 q=0.046: m_par=3.194 m_perp=3.095  l_v(par)=0.125  l_v(perp)=0.127
+   lam=0.50 q=0.500: m_par=7.485 m_perp=4.657  l_v(par)=0.082  l_v(perp)=0.104
+   lam=0.10 q=0.046: m_par=19.970 m_perp=19.477  l_v(par)=0.022  l_v(perp)=0.023
+   => at most sqrt(kappa) = 0.316 kpc ; ~ 1e-3 of l = 349 kpc.

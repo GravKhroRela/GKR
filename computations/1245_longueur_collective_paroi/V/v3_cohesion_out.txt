@@ -1,0 +1,75 @@
+==============================================================================
+v3_cohesion : Q3
+==============================================================================
+
+A. Required coefficient
+  K_u=4e+29: K_u/(kappa eps_L) = 7.6379   K_u/(kappa u_sat) = 103.111   L = sqrt(K_u/eps_L) = 0.8739 kpc = 2.764 sqrt(kappa)
+  K_u=3.94e+29: K_u/(kappa eps_L) = 7.5233   K_u/(kappa u_sat) = 101.565   L = sqrt(K_u/eps_L) = 0.8674 kpc = 2.743 sqrt(kappa)
+  3 pi^2/4 = 7.4022 ; (27/2)(3pi^2/4) = 81 pi^2/8 = 99.930 ; u_sat/eps_L = 0.07407 = 2/27
+
+B. Direct term (fixed charge, planar/radial wall): cohesion on lam P_c, |grad(lam P_c)|^2 > P_c^2 |grad lam|^2
+   K_u,eff = pi^2 kappa lam^2 (1-lam) q^2 / 4piG = c kappa eps_L,  c = (pi^2/36) lam^2 (1-lam) (q/a0)^2
+   MW wall (r_ex)     q=0.046 lam=0.500: c = 7.251e-05  c' (u_sat) = 9.789e-04  K/K_u = 9.49e-06
+   dwarf              q=0.130 lam=0.500: c = 5.792e-04  c' (u_sat) = 7.819e-03  K/K_u = 7.58e-05
+   max at q=0.046     q=0.046 lam=0.667: c = 8.594e-05  c' (u_sat) = 1.160e-03  K/K_u = 1.13e-05
+   saturation q=a0    q=1.000 lam=0.667: c = 4.062e-02  c' (u_sat) = 5.483e-01  K/K_u = 5.32e-03
+   background         q=0.000 lam=0.500: c = 0.000e+00  c' (u_sat) = 0.000e+00  K/K_u = 0.00e+00
+   pole lam->0        q=0.500 lam=0.001: c = 6.847e-08  c' (u_sat) = 9.244e-07  K/K_u = 8.96e-09
+   max over lam: (pi^2/243)(q/a0)^2 = 0.0406 (q/a0)^2  ; required 7.4 -> missing x182 even at q = a0
+
+C. Full kernel (dlam; charge sigma; vacuum v1, v2), x 4piG, energy/vol = K(k)|dlam|^2/4
+   lam  q      theta  k     | fixed charge, v=0 | fixed charge + vac | free charge + vac (stable?)
+   1.00 0.046  0.00  0.01 | -2.1160e-03       | -2.1160e-03        | -3.2170e-01 (True)
+   1.00 0.046  0.00  0.30 | -2.0970e-03       | -2.0970e-03        | -2.6319e+02 (True)
+   1.00 0.046  0.00  3.00 | -2.1160e-04       | -2.1160e-04        | -2.7986e+03 (True)
+   1.00 0.046  1.57  0.01 | -2.1160e-03       | -4.0448e-03        | -6.5455e-01 (True)
+   1.00 0.046  1.57  0.30 | -2.0970e-03       | -3.9758e-03        | -4.9255e+02 (True)
+   1.00 0.046  1.57  3.00 | -2.1160e-04       | -2.2220e-04        | -2.9444e+03 (True)
+   0.90 0.046  0.00  0.01 | -2.1160e-03       | -2.1160e-03        | -4.0475e-01 (True)
+   0.90 0.046  0.00  0.30 | -2.0989e-03       | -2.0989e-03        | -3.3267e+02 (True)
+   0.90 0.046  0.00  3.00 | -4.0204e-04       | -4.0204e-04        | -3.8045e+03 (True)
+   0.90 0.046  1.57  0.01 | -2.1160e-03       | -3.7069e-03        | -9.4626e-01 (True)
+   0.90 0.046  1.57  0.30 | -2.0989e-03       | -3.6547e-03        | -7.0737e+02 (True)
+   0.90 0.046  1.57  3.00 | -4.0204e-04       | -4.3773e-04        | -4.0499e+03 (True)
+   0.50 0.300  0.00  0.01 | -9.0000e-02       | -9.0000e-02        | -1.1082e+00 (True)
+   0.50 0.300  0.00  0.30 | -8.9595e-02       | -8.9595e-02        | -1.3876e+02 (True)
+   0.50 0.300  0.00  3.00 | -4.9500e-02       | -4.9500e-02        | -8.8913e+03 (True)
+   0.50 0.300  1.57  0.01 | -9.0000e-02       | -1.0873e-01        |  4.5733e-01 (False)
+   0.50 0.300  1.57  0.30 | -8.9595e-02       | -1.0814e-01        |  5.2002e+02 (False)
+   0.50 0.300  1.57  3.00 | -4.9500e-02       | -5.4680e-02        | -4.8335e+04 (True)
+   0.90 0.300  0.00  0.01 | -8.9999e-02       | -8.9999e-02        | -1.6774e-01 (True)
+   0.90 0.300  0.00  0.30 | -8.9271e-02       | -8.9271e-02        | -3.4620e+01 (True)
+   0.90 0.300  0.00  3.00 | -1.7100e-02       | -1.7100e-02        | -1.9132e+03 (True)
+   0.90 0.300  1.57  0.01 | -8.9999e-02       | -1.3044e-01        | -2.2125e-01 (True)
+   0.90 0.300  1.57  0.30 | -8.9271e-02       | -1.2892e-01        | -8.0316e+01 (True)
+   0.90 0.300  1.57  3.00 | -1.7100e-02       | -1.8170e-02        | -2.7973e+03 (True)
+
+   Gradient coefficient K_grad = (1/2) d K/d(k^2) at k -> 0, in units of K_u/(2 pi^2 lam(1-lam)) [= K_lam of the v27]
+   lam=0.95 q=0.046: th=0.00: fixed  3.427e-06  free -5.895e+01 | th=1.57: fixed  1.146e-05  free -1.236e+02
+   lam=0.90 q=0.046: th=0.00: fixed  6.152e-06  free -1.295e+02 | th=1.57: fixed  1.888e-05  free -3.046e+02
+   lam=0.90 q=0.100: th=0.00: fixed  2.907e-05  free -5.195e+01 | th=1.57: fixed  8.197e-05  free -1.146e+02
+   lam=0.50 q=0.300: th=0.00: fixed  4.038e-04  free -1.382e+02 | th=1.57: fixed  5.894e-04  free  5.079e+02 (charge mode Jeans-unstable: meaningless)
+   lam=0.75 q=0.600: th=0.00: fixed  1.817e-03  free -8.062e+00 | th=1.57: fixed  2.432e-03  free -2.578e+01
+   fixed charge: positive (cohesion on lam P_c, + vacuum slaving), ~1e-5..1e-3 of K_lam ;
+   free charge: negative and ~1e2 K_lam (latent heat moves the charge: 1243 d2), when the charge mode is stable.
+
+D. Dependence on kappa of the charge-channel gradient term (lam = 0.95, q = 0.046, theta = 0)
+   kappa=  0.01: K_grad(free) = -1.72881e+03   K_grad(fixed) =  1.00510e-05   -s*^2/(2Q_ss) = -1.72881e+03
+   kappa=  0.10: K_grad(free) = -1.72881e+03   K_grad(fixed) =  1.00510e-04   -s*^2/(2Q_ss) = -1.72881e+03
+   kappa=  1.00: K_grad(free) = -1.72881e+03   K_grad(fixed) =  1.00510e-03   -s*^2/(2Q_ss) = -1.72881e+03
+   kappa= 10.00: K_grad(free) = -1.72878e+03   K_grad(fixed) =  1.00510e-02   -s*^2/(2Q_ss) = -1.72881e+03
+   => the leading charge-channel stiffness, -sigma*^4/(8 pi G Q_ss), does not contain kappa: the cohesion is NOT
+      transmitted ; it only sets where the negative kernel saturates (k ~ 1/l_c), to the LOCAL value -s*^2/(2 kappa lam^3).
+
+E. Maximum, over lam, q <= a0, theta, of the positive fixed-charge gradient coefficient, as c kappa eps_L (u-language)
+   max c = 0.0391 at lam=0.65, q=0.98 a0, theta=1.57  (required ~7.4 ; x189 short)
+   and only near q ~ a0, i.e. cluster cores ; at the Milky Way wall c ~ 1e-4 ; on the background (q = 0) c = 0 ; at the pole c -> 0.
+
+F. eps_L in the action: L_I contains -eps_L, independent of lam (d eps_L/d lam = 0): no channel to a lam-gradient.
+   The natural unit of any cohesive stiffness is kappa q^2/4piG <= kappa a0^2/4piG = kappa eps_L/36 (q <= a0).
+   To reach 7.4 kappa eps_L one would need an effective field q_eff = sqrt(36*7.4/(pi^2/36*4/27))... = 13.5 a0 > a0 : outside the domain of the potential.
+
+G. Look-elsewhere check: L = sqrt(K_u/eps_L) = 0.873 kpc against the healing length l_c(q) = sqrt(kappa/V''(q))
+   l_c = L at q = 0.0610 a0 ; at the MW wall (0.046 a0) l_c = 1.015 kpc ; l_c spans 0.055 - 7.07 kpc over q = 0.9 - 0.001 a0.
+   l_c depends on q, L does not: any equality is a choice of q, not a derivation [I].
+   Same for K_u/(kappa u_sat) = 103.1 ~ 100 : a round number obtained by a choice of units, not derived [I].
