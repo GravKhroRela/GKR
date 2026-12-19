@@ -1,0 +1,8 @@
+(1) Heisenberg chain: wall energy per column = 1.370775e-03 ; continuum (K/2)int(du)^2 d^2 with K = pi^2 J/4d: 1.370774e-03
+(2) J_xy = 1, J_z = 1.0: bulk energy per bond at lam = 1/2 (rel. to poles) = +0.0000 ; -(J_xy-J_z) lam(1-lam) = -0.0000
+(2) J_xy = 1, J_z = 0.9: bulk energy per bond at lam = 1/2 (rel. to poles) = -0.0250 ; -(J_xy-J_z) lam(1-lam) = -0.0250
+(2) J_xy = 1, J_z = 0.0: bulk energy per bond at lam = 1/2 (rel. to poles) = -0.2500 ; -(J_xy-J_z) lam(1-lam) = -0.2500
+(3) d = sqrt(kappa)               : |J_xy - J_z|/J < 6.76e-07
+(3) d = 1 pc                      : |J_xy - J_z|/J < 6.76e-12
+(3) d ~ Planck length (1.6e-35 m) : |J_xy - J_z|/J < 1.83e-114
+(4) 1173 in spin-1/2 normalisation: J/d = 3 kappa eps_L = 2.4381e+12 Msun(km/s)^2/kpc ; natural rotor-norm coupling J/d = 4<D^2> kappa eps_L = (4/27) kappa eps_L -> ratio 81/4 = 20.25

@@ -52,3 +52,4 @@
 | 1230 | computations/1230_paroi_penalite_expansion_locale | Paroi : pénalité lue sur l'expansion locale (piste A) — échoue ; lemme de signe (seul un gain d'activation pousse une paroi) ; exigences des lentilles |
 | 1231 | computations/1231_paroi_front_de_flamme | Paroi : front de flamme (charge accrétée) — échoue (débit ×20–40 manquant ; poussée = échauffement) ; cahier des charges : contrainte statique, pression propre de la phase polarisée |
 | 1232 | computations/1232_paroi_ecole_supraconducteurs | Paroi à l'école des supraconducteurs/superfluides : gaz de Fermi polarisé (pressions), bon ensemble, Gor'kov, Pauli vide ; Kopnin–Sonin confirme le gap de Dirac |
+| 1233 | computations/1233_deriver_Ku_gorkov | Dériver K_u à la Gor'kov : non déductible (actif = bloqué à champ nul) ; hypothèse minimale : pseudo-spin d'activité ; 3π²/4 coïncidence |

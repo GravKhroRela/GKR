@@ -1,0 +1,25 @@
+=== Gor'kov coefficients ===
+K = 7 zeta(3) N(0) v_F^2/(48 pi^2 T_c^2): 8.998132e+02 vs 8.998132e+02
+tau = 0.01: xi_GL = 1.3327e+03 ; xi_GL sqrt(tau)/xi0 = 0.7385 (0.74) ; K|D_inf|^2 = 8.4434e-05 ; 2 xi^2 eps_c = 8.4434e-05 ; tau n/(4m) = 8.4434e-05
+tau = 0.1: xi_GL = 4.2145e+02 ; xi_GL sqrt(tau)/xi0 = 0.7385 (0.74) ; K|D_inf|^2 = 8.4434e-04 ; 2 xi^2 eps_c = 8.4434e-04 ; tau n/(4m) = 8.4434e-04
+Delta(0)/T_c = pi e^-gamma = 1.7639 ; xi0 = 1.8046e+02 = 0.1805 v_F/T_c
+
+=== GL N/S tension, kappa_GL << 1 ===
+sigma_ns / (xi H_c^2/8pi) = 1.8856  (4 sqrt2/3 = 1.8856)
+
+=== GKR in Gor'kov variables ===
+(a) 'condensation' reading, eps_c = Pi0 (birth density x sigma*^2): xi = sqrt(K_u/pi^2 Pi0) = ell/pi = 111.1 kpc
+(b) 1173 reading: K_u = pi^2 (3 kappa/4) eps_L : xi^2 eps_c = (3/4) kappa eps_L ; with xi^2 = kappa: eps_c = 0.75 eps_L = 1.195e+05 Pi0
+(c) 'kinetic' (T = 0 Gor'kov) reading: K = (energy density present in both phases) x (microscopic length)^2, here eps_L x kappa x 3pi^2/4 ; scale ratio (ell/sqrt kappa)^2 = 1.217e+06 vs eps_L/Pi0 = 1.594e+05
+    analogue of Delta/E_F: sqrt(Pi0/eps_L) = 2.505e-03
+ell^2 from 1173: (pi^2/2) kappa Omega_L/alpha = 1.1263e+05 kpc^2 -> ell = 335.6 kpc (with K_u = 4e29: 348.9)
+
+=== Q4 predictions if K_u = (3 pi^2/4) kappa eps_L ===
+kappa = 0.05 kpc^2: K = 0.485 K_u ; V_inf =  11.57 km/s ; ell =  242.9 kpc
+kappa = 0.10 kpc^2: K = 0.969 K_u ; V_inf =  16.36 km/s ; ell =  343.5 kpc
+kappa = 0.20 kpc^2: K = 1.938 K_u ; V_inf =  23.14 km/s ; ell =  485.7 kpc
+kappa = 0.30 kpc^2: K = 2.908 K_u ; V_inf =  28.34 km/s ; ell =  594.9 kpc
+identity V_inf^2 sigma*^2 = (3/16) kappa Lambda c^4 = (27/2) kappa a0^2: V_inf = 16.365 km/s
+   a0 = 1.105e-10: V_inf = 15.975 km/s
+   a0 = 1.114e-10: V_inf = 16.105 km/s
+   a0 = 1.132e-10: V_inf = 16.365 km/s

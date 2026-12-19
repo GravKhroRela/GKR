@@ -1,0 +1,62 @@
+=== A. 4piG X = B <d> (lam = 1) ===
+  y =  0.01: p/B = y s = 0.00970450 ; <d_Delta> = 0.00970450
+  y =  0.10: p/B = y s = 0.07440307 ; <d_Delta> = 0.07440307
+  y =  1.00: p/B = y s = 0.16227766 ; <d_Delta> = 0.16227766
+  => cohesion energy density (kappa/2) lam eps_L |grad <d>|^2 : stiffness unit kappa*eps_L = 8.1270e+11 Msun(km/s)^2/kpc = 0.1309 K_u
+
+=== B. sharp frontier, cohesion on each layer (H_S) ===
+  layer Delta   y      sigma_lattice   sigma_analytic   half-angle depth / sqrt(kappa)   healing sqrt(Delta/2E)
+    0.050   0.00    0.000000e+00    0.000000e+00      0.000      0.707
+    0.050   0.01    6.852011e-05    6.950332e-05      0.480      0.700
+    0.050   0.10    3.096953e-03    3.158351e-03      0.320      0.473
+    0.050   1.00    1.648954e-02    1.743204e-02      0.100      0.158
+    0.200   0.00    0.000000e+00    0.000000e+00      0.000      0.707
+    0.200   0.01    6.964115e-05    7.063346e-05      0.480      0.707
+    0.200   0.10    6.306566e-03    6.400335e-03      0.460      0.669
+    0.200   1.00    1.125535e-01    1.158108e-01      0.220      0.313
+    0.333   0.00    0.000000e+00    0.000000e+00      0.000      0.707
+    0.333   0.01    6.969015e-05    7.068285e-05      0.480      0.707
+    0.333   0.10    6.710203e-03    6.807361e-03      0.480      0.692
+    0.333   1.00    2.062044e-01    2.109781e-01      0.280      0.398
+  h-convergence (Delta = 0.2, y = 0.1):  h=0.04: 6.214115e-03, h=0.02: 6.306566e-03, h=0.01: 6.353286e-03, h=0.005: 6.376769e-03 ; analytic 6.400335e-03
+  layer-averaged tension sigma(y) = <sigma_Delta> (units eps_L sqrt(kappa)); small-y law y^2/sqrt2:
+   y =  0.0000: sigma = 0.00000e+00 ; y^2/sqrt(2) = 0.00000e+00
+   y =  0.0010: sigma = 7.05067e-07 ; y^2/sqrt(2) = 7.07107e-07
+   y =  0.0100: sigma = 6.86964e-05 ; y^2/sqrt(2) = 7.07107e-05
+   y =  0.0174: sigma = 2.03581e-04 ; y^2/sqrt(2) = 2.14084e-04
+   y =  0.1000: sigma = 5.30240e-03 ; y^2/sqrt(2) = 7.07107e-03
+   y =  1.0000: sigma = 9.54147e-02 ; y^2/sqrt(2) = 7.07107e-01
+   y = 10.0000: sigma = 3.91878e-01 ; y^2/sqrt(2) = 7.07107e+01
+  physical units: eps_L sqrt(kappa) = 2.5700e+12 Msun(km/s)^2/kpc^2 = 5.040e+04 Pi0 kpc
+
+=== C. written cohesion (layer mean <d> only), sharp frontier, lam = 1 on the active side ===
+   y =  0.00: sigma_written = 2.06657e-40 ; sigma(H_S, per layer) = 0.00000e+00 ; ratio = nan
+   y =  0.01: sigma_written = 6.85714e-05 ; sigma(H_S, per layer) = 6.86964e-05 ; ratio = 0.998
+   y =  0.10: sigma_written = 4.81564e-03 ; sigma(H_S, per layer) = 5.30240e-03 ; ratio = 0.908
+   y =  1.00: sigma_written = 7.26110e-02 ; sigma(H_S, per layer) = 9.54147e-02 ; ratio = 0.761
+
+=== D. effective stiffness of the activity, K = c kappa eps_L ===
+   reading                                                    c          c/(3pi^2/4)    V_inf(kappa=0.1) [km/s]
+   written cohesion, max over lam and y (saturation)          4.0616e-02    5.487e-03      1.212
+   written cohesion, lam = 2/3, q = 0.1 a0 (y = 0.0176)       4.0616e-04    5.487e-05      0.121
+   written cohesion, lam = 2/3, q = 0.16 a0 (y = 0.0291)      1.0398e-03    1.405e-04      0.194
+   written cohesion, lam = 2/3, q = 0.3 a0 (y = 0.0598)       3.6554e-03    4.938e-04      0.364
+   written cohesion, lam = 2/3, q = 0.9 a0 (y = 0.4743)       3.2899e-02    4.444e-03      1.091
+   H_S tilt, q = 0.0 a0 (y = 0.0000)                          0.0000e+00    0.000e+00      0.000
+   H_S tilt, q = 0.1 a0 (y = 0.0176)                          2.8889e-04    3.903e-05      0.102
+   H_S tilt, q = 0.16 a0 (y = 0.0291)                         7.5852e-04    1.025e-04      0.166
+   H_S tilt, q = 0.3 a0 (y = 0.0598)                          2.8473e-03    3.847e-04      0.321
+   H_S tilt, q = 0.9 a0 (y = 0.4743)                          4.4583e-02    6.023e-03      1.270
+   H_S tilt, strong-field limit pi^2/108                      9.1385e-02    1.235e-02      1.818
+   register of norm Delta, antipodal (Bloch): pi^2 <D^2> = pi^2/27 3.6554e-01    4.938e-02      3.637
+   register of norm Delta, orthogonal: pi^2 <D^2>/4           9.1385e-02    1.235e-02      1.818
+   relation of 1173: 3 pi^2/4                                 7.4022e+00    1.000e+00     16.365
+
+   needed register weight for 3pi^2/4 with K = kappa eps_L Delta_eff^2 pi^2: Delta_eff^2 = 3/4 -> Delta_eff = 0.8660 B = 2.60 Delta_max ; ratio (3/4)/<D^2> = 20.25 = 81/4
+   kappa required by the natural model (c = pi^2/27) to give V_inf = 16.5 km/s: kappa = (3/2) sigma*^2 V_inf^2/a0^2 = 2.059 kpc^2 (1173: (2/27) -> 0.1017)
+
+   Other 'natural' normalisations (to show the spread; none is derived):
+   quantum <S^2> = 4 Delta^2, antipodal: 4 pi^2/27               1.462      0.198
+   sum over the 6 rotors of a pair of trios x pi^2/27            2.193      0.296
+   6 rotors x quantum 4 Delta^2: 24 pi^2/27                      8.773      1.185
+   6 rotors x tangent zero point 3 Delta^2: 18 pi^2/27           6.580      0.889
