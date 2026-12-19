@@ -51,3 +51,4 @@
 | 1229 | computations/1229_pepites_modele_stable | Passe pépites sur le modèle stabilisé : σ* dispersion de bascule, bascule ∝ 1/E(z), Tully–Fisher depuis Λ, autosimilarité, protection du point critique |
 | 1230 | computations/1230_paroi_penalite_expansion_locale | Paroi : pénalité lue sur l'expansion locale (piste A) — échoue ; lemme de signe (seul un gain d'activation pousse une paroi) ; exigences des lentilles |
 | 1231 | computations/1231_paroi_front_de_flamme | Paroi : front de flamme (charge accrétée) — échoue (débit ×20–40 manquant ; poussée = échauffement) ; cahier des charges : contrainte statique, pression propre de la phase polarisée |
+| 1232 | computations/1232_paroi_ecole_supraconducteurs | Paroi à l'école des supraconducteurs/superfluides : gaz de Fermi polarisé (pressions), bon ensemble, Gor'kov, Pauli vide ; Kopnin–Sonin confirme le gap de Dirac |

@@ -1,0 +1,63 @@
+=== A. the 1173 relation ===
+V_inf = (2 G K_u / pi sig*^2)^1/2 = 16.623 km/s  (K_u = 6.2072e+12 Msun (km/s)^2/kpc = 4e29 J/m)
+kappa_1173 = (2/27) sig*^2 V_inf^2 / a0^2 = 0.1032 kpc^2   (article kappa = 0.1 kpc^2)
+equivalent: K_u = 27 pi kappa a0^2/(4G) -> with kappa = 0.1: 6.0158e+12  ratio to K_u 0.9692
+equivalent: K_u = (3 pi^2/4) kappa eps_L, eps_L = B^2/4piG, B = 6 a0: 6.2072e+12 (with kappa_1173) vs K_u 6.2072e+12
+2<Delta^2> (uniform on [0,1/3]) = 0.074074   2/27 = 0.074074 ;  <Delta>^2/<Delta^2> = 0.7500
+   y =   0.00: <|S_a-S_b|^2> = 0.00000  (-> 2/27 = 0.07407 in strong field, 0 at y = 0)
+   y =   0.01: <|S_a-S_b|^2> = 0.00010  (-> 2/27 = 0.07407 in strong field, 0 at y = 0)
+   y =   0.10: <|S_a-S_b|^2> = 0.00666  (-> 2/27 = 0.07407 in strong field, 0 at y = 0)
+   y =   1.00: <|S_a-S_b|^2> = 0.05620  (-> 2/27 = 0.07407 in strong field, 0 at y = 0)
+   y =  10.00: <|S_a-S_b|^2> = 0.07222  (-> 2/27 = 0.07407 in strong field, 0 at y = 0)
+
+=== B. cohesion-induced stiffness ===
+check (dlam/du)^2 = pi^2 lam(1-lam): 1.438067020980815e-15
+max lam^2(1-lam) = 0.148148 at lam = 0.6667 (4/27 = 0.148148)
+K_eff,max / K_u = (4/729) (kappa/kappa_1173) (q/a0)^2 ; prefactor (4/729)(0.1/kappa_1173) = 5.318e-03
+   q = 1.000 a0 : K_eff,max/K_u = 5.318e-03
+   q = 0.300 a0 : K_eff,max/K_u = 4.786e-04
+   q = 0.100 a0 : K_eff,max/K_u = 5.318e-05
+   q = 0.050 a0 : K_eff,max/K_u = 1.329e-05
+   q = 0.030 a0 : K_eff,max/K_u = 4.786e-06
+   q = 0.016 a0 : K_eff,max/K_u = 1.361e-06
+GL form: in psi = sqrt(lam), K_u (du)^2 -> (4K_u/pi^2)(dpsi)^2 near lam=0 (constant GL coefficient);
+         cohesion -> kappa q^2 lam (dlam)^2/8piG = kappa q^2 psi^4 (dpsi)^2/2piG : a psi^4|grad psi|^2 term, not GL.
+   kappa needed for K_eff,max = K_u at q = 0.3 a0 : 209 kpc^2
+   kappa needed for K_eff,max = K_u at q = 0.15 a0 : 836 kpc^2
+   kappa needed for K_eff,max = K_u at q = 0.1 a0 : 1880 kpc^2
+
+=== C. field q where K_u is calibrated (dwarfs) and at the Milky-Way wall ===
+   isothermal V =  10.0 km/s, r =  0.3 kpc: q = V^2/r = 0.095 a0 ; K_eff,max/K_u = 4.84e-05
+   isothermal V =  15.0 km/s, r =  0.5 kpc: q = V^2/r = 0.129 a0 ; K_eff,max/K_u = 8.83e-05
+   isothermal V =  20.0 km/s, r =  1.0 kpc: q = V^2/r = 0.115 a0 ; K_eff,max/K_u = 6.97e-05
+   isothermal V =  25.0 km/s, r =  1.5 kpc: q = V^2/r = 0.119 a0 ; K_eff,max/K_u = 7.57e-05
+   isothermal V =  16.5 km/s, r =  0.5 kpc: q = V^2/r = 0.156 a0 ; K_eff,max/K_u = 1.29e-04
+   isothermal V =  16.5 km/s, r =  2.0 kpc: q = V^2/r = 0.039 a0 ; K_eff,max/K_u = 8.08e-06
+   (q = V^2/r is the charge field of an isothermal charge halo; cored halos: same order at r ~ r_core)
+   MW wall r0=180, w=25: q/a0 in wall 0.0359-0.0456; max K_eff/K_u = 8.94e-06; energy ratio = 4.45e-06; B(K_u) = 72.30 PI0; charge edge r_c = 180 kpc
+   MW wall r0=180, w=100: q/a0 in wall 0.0196-0.0441; max K_eff/K_u = 4.78e-06; energy ratio = 2.25e-06; B(K_u) = 15.19 PI0; charge edge r_c = 180 kpc
+   MW wall r0=250, w=100: q/a0 in wall 0.0125-0.0232; max K_eff/K_u = 1.60e-06; energy ratio = 7.69e-07; B(K_u) = 11.62 PI0; charge edge r_c = 180 kpc
+   MW wall r0=180, w=600: q/a0 in wall 0.0026-0.0358; max K_eff/K_u = 3.56e-07; energy ratio = 1.28e-07; B(K_u) = 1.25 PI0; charge edge r_c = 180 kpc
+   MW wall r0=250, w=600: q/a0 in wall 0.0022-0.0198; max K_eff/K_u = 1.90e-07; energy ratio = 7.32e-08; B(K_u) = 1.08 PI0; charge edge r_c = 180 kpc
+
+=== D. generalised wall identity for K(r,u) (ODE check) ===
+   [K u'^2/2 - phi] = -7.6732625871e-03 ; -int(d_rK u'^2/2 + d_r phi + 2K u'^2/r) = -7.6732625871e-03
+   => stiffness term in the balance: 2 int K u'^2/r + int (d_rK|_u) u'^2/2.
+   For K = K0 (q/q_d)^2 with q = GN/r^2 (no charge in the wall): d_rK = -4K/r  -> term = 0 exactly.
+   With charge: d_rK = 2K q'/q = 2K(-2/r + 4piG rho/q) -> term = int K u'^2 (4piG rho/q) dr >= 0.
+
+=== E. Hardy threshold with K = K_u (q/q_d)^2 in an isothermal halo ===
+   q_d = 0.1 a0, V =  10.0: R_crit = pi V V_inf/q_d = 1.50 kpc ; lowest eigenvalue at 0.9 R_crit: + ; at 1.1 R_crit: -
+   q_d = 0.1 a0, V =  16.5: R_crit = pi V V_inf/q_d = 2.47 kpc ; lowest eigenvalue at 0.9 R_crit: + ; at 1.1 R_crit: -
+   q_d = 0.1 a0, V =  30.0: R_crit = pi V V_inf/q_d = 4.49 kpc ; lowest eigenvalue at 0.9 R_crit: + ; at 1.1 R_crit: -
+   q_d = 0.3 a0, V =  10.0: R_crit = pi V V_inf/q_d = 0.50 kpc ; lowest eigenvalue at 0.9 R_crit: + ; at 1.1 R_crit: -
+   q_d = 0.3 a0, V =  16.5: R_crit = pi V V_inf/q_d = 0.82 kpc ; lowest eigenvalue at 0.9 R_crit: + ; at 1.1 R_crit: -
+   q_d = 0.3 a0, V =  30.0: R_crit = pi V V_inf/q_d = 1.50 kpc ; lowest eigenvalue at 0.9 R_crit: + ; at 1.1 R_crit: -
+   constant K_u (article): threshold V > V_inf for any size (Hardy).  K ~ q^2: threshold R > pi V V_inf/q_d,
+   which DEcreases with V: small, slow halos are no longer protected -> the sorting by V is lost.
+   pure cohesion stiffness (K ~ lam^2(1-lam)): K ~ u^4 at the pole -> no gradient barrier at all: V_inf -> 0.
+
+=== F. cohesion cross term at the wall ===
+   r = 180 kpc: q = 0.0461 a0 ; |d phi_x/d lam| (lam=1) = 6 kappa q^2/(4piG r^2) = 1.75e-04 PI0 ; q^2/8piG = 4.714 PI0
+   r = 300 kpc: q = 0.0166 a0 ; |d phi_x/d lam| (lam=1) = 6 kappa q^2/(4piG r^2) = 8.14e-06 PI0 ; q^2/8piG = 0.611 PI0
+   r = 500 kpc: q = 0.0060 a0 ; |d phi_x/d lam| (lam=1) = 6 kappa q^2/(4piG r^2) = 3.80e-07 PI0 ; q^2/8piG = 0.079 PI0

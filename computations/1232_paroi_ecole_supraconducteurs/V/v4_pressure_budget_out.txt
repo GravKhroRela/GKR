@@ -1,0 +1,15 @@
+=== A. law charge at radius r (MW): latent heat sig*^2 rho, cold-charge pressure ceiling tau rho V^2/2 (tau < 0.03) ===
+   r =   100 kpc: V_c = 175.1 km/s, rho = 5.539e+04 Msun/kpc^3, sig*^2 rho =  66.81 PI0, max cold pressure (tau=0.03) = 0.500 PI0
+        pressure   1.6 PI0 needs sigma_p =   38.4 km/s = 0.22 V_c  (allowed: < 0.12 V_c)
+        pressure  15.0 PI0 needs sigma_p =  117.5 km/s = 0.67 V_c  (allowed: < 0.12 V_c)
+   r =   150 kpc: V_c = 174.6 km/s, rho = 2.466e+04 Msun/kpc^3, sig*^2 rho =  29.74 PI0, max cold pressure (tau=0.03) = 0.221 PI0
+        pressure   1.6 PI0 needs sigma_p =   57.5 km/s = 0.33 V_c  (allowed: < 0.12 V_c)
+        pressure  15.0 PI0 needs sigma_p =  176.1 km/s = 1.01 V_c  (allowed: < 0.12 V_c)
+   r =   180 kpc: V_c = 174.4 km/s, rho = 1.713e+04 Msun/kpc^3, sig*^2 rho =  20.66 PI0, max cold pressure (tau=0.03) = 0.153 PI0
+        pressure   1.6 PI0 needs sigma_p =   69.0 km/s = 0.40 V_c  (allowed: < 0.12 V_c)
+        pressure  15.0 PI0 needs sigma_p =  211.3 km/s = 1.21 V_c  (allowed: < 0.12 V_c)
+
+=== B. uniform zero-field gain -eps_c lam (a 'condensation energy' of the rotors themselves) ===
+   background stability (coexistence, relaxed clock): eps_c < (1/2 - 1/25.1) PI0 = 0.460 PI0 ; no spontaneous birth: eps_c < (1 - 1/25.1) PI0 = 0.960 PI0
+   push on the wall from a uniform gain = int eps_c |lam'| dr = eps_c  -> at most 0.46 PI0, vs >= 1.6 PI0 needed (wide wall)
+   (same bound as dossier 1227 for the imposed Berry rotation, 0.46 PI0)

@@ -1,0 +1,22 @@
+# 1232 — PROTOCOLE : la paroi à l'école des supraconducteurs et des superfluides
+
+Écrit le 19 décembre 2026, avant tout calcul. Demande de l'auteur : « nous devons nous inspirer de ces modèles [superfluides/supraconducteurs], ils vont nous apprendre beaucoup ». Référence : v27 du 19 déc. (`V/gkr_v27_ref.tex`). **Analytique d'abord.** Interdit : « poser la paroi » (fixer sa position à la main). Vocabulaire : « charge temporelle » / « la charge » ; jamais « matière noire/sombre », « énergie sombre », « écrantage ».
+
+## Constat de départ
+- Dans un supraconducteur, les coefficients que la GKR pose sont **déduits** : le terme de gradient de Ginzburg–Landau par Gor'kov (1959) depuis BCS (ξ₀ ≈ ħv_F/πΔ) ; le terme de Pauli–Clogston (χ_n h²/2) depuis le couplage μ_B·H. Dans la GKR, K_u est ajusté [A] et la pénalité Π est posée [P].
+- La tension d'une interface normale/supraconductrice, ~(H_c²/8π)ξ, s'annule quand les deux phases deviennent indiscernables (T → T_c). Dans la GKR, près de λ = 0, K_u(∂u)² = (K_u/π²)(∂λ)²/[λ(1−λ)] ≈ (K_u/π²)(∂√λ)²·4 : c'est le |∇ψ|² de Ginzburg–Landau avec λ = |ψ|².
+- Une interface de type I tient au champ critique par l'équilibre de **deux gains** portés par des milieux qui ne se réarrangent pas (énergie de condensation des électrons ; pression magnétique tenue par un aimant). Dans la GKR, le gain de la phase polarisée (chaleur latente σ*²ρ) est porté par la charge, mobile, et s'élimine du bilan (« Résultat de structure ») ; la phase non polarisée (poussière froide) n'a pas de pression propre.
+- Cahier des charges (1230–1231) : une contrainte statique de 0,9–15 Π₀ sur la paroi, équilibrée par une pression stationnaire, portée ni par la charge ni par l'horloge, présente sans accrétion, absente du fond, de la toile et des petits domaines.
+
+## Questions
+1. **Programme de Gor'kov pour K_u.** La cohésion κ|D𝐗|² (désaccord entre rotors voisins) existe déjà dans l'action. Une paroi entre rotors libres et bloqués impose un saut de la polarisation 𝐗 : son coût de cohésion donne-t-il une raideur effective de l'activité, K_eff(q) ∝ κ × (contraste de polarisation)², nulle en champ nul ? Dériver K_eff(q) depuis l'action (ou la réalisation des rotors) ; comparer au K_u ajusté là où il est calibré (petits sphéroïdes, q ~ 0,1–0,3 a₀ ; vérifier) et à la paroi de la Voie lactée (q ~ 0,03 a₀ vers 300 kpc). La relation de 1173, κ = (2/27)σ*²V_∞²/a₀², est-elle la trace de ce lien ? Conséquences : tri des naines (V_∞) conservé ? déficit de paroi (part K_u) réduit de combien ?
+2. **Énergie de condensation propre aux rotors, dans le bon ensemble.** Comme pour H_c (champ H fixé ou flux B fixé), dire dans quel ensemble la paroi doit être jugée (charge fixée par la loi de Gauss, analogue de D fixé dans un diélectrique ?). Dans cet ensemble, la différence d'énergie libre entre rotors actifs et bloqués, à champ donné, est-elle un gain ou un coût, et de quelle taille par rapport au déficit ? Retrouver et contrôler la phrase de la v27 : « le gain manquant serait de signe opposé à la réaction de champ des rotors et dépasserait de 8 à 20 fois leur co-énergie locale ».
+3. **Gaz de Fermi polarisé en piège (Zwierlein et al. 2006, Shin et al. 2006, Partridge et al. 2006 ; vérifier).** Un cœur superfluide entouré d'une coquille normale, avec une interface nette tenue à l'équilibre par le piège et la pression de la phase normale. Traduire : qu'est-ce qui tient l'interface (approximation de densité locale, potentiels chimiques globaux, pression de Fermi de la phase normale) ? Quel serait l'équivalent dans la GKR, et qu'est-ce qui y manque (pression de la phase non polarisée ?) ?
+4. **Pénalité comme terme de Pauli.** Pourrait-on écrire Π comme le couplage d'un « moment » des rotors à l'expansion, à la manière de μ_B·H, plutôt que comme un postulat ? Ce que cela changerait (relaxation, triplet, fond). Réponse courte acceptée si la piste est vide.
+5. **Synthèse.** Classer les leçons par utilité pour la paroi, avec chiffres. Si une combinaison (raideur qui s'éteint avec le champ, gain propre aux rotors, pression de la phase non polarisée) satisfait le cahier des charges, l'écrire précisément et dire ce qu'elle casse.
+
+## Critères
+Verdict par question ; statuts [D]/[N]/[C]/[Ca]/[I]/[O]/[P] ; chiffres vérifiés numériquement ; références de la littérature vérifiées en ligne. Ne rien forcer : une leçon peut être négative.
+
+## V
+Agent indépendant, code propre dans V/, ne lit jamais E/. Temps limité : le rapport de V tient lieu d'analyse, relu par E avant le bilan.

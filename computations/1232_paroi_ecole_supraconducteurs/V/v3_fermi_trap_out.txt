@@ -1,0 +1,28 @@
+=== homogeneous first-order point (mu = 1) ===
+h_c/mu = 1.174  (Shin et al. 2008: ~0.95) ; normal-phase polarisation at coexistence (n_up-n_dn)/(n_up+n_dn) = 0.438 (measured ~0.36)
+density jump: n_SF = 0.1501, n_N = 0.0991  ratio 1.514 ;  pressures equal: 0.06003 = 0.06003
+(without minority polarons: h_c/mu = 1.396 - the normal phase pressure sets the interface)
+sensitivity to the superfluid equation of state (xi_B):
+   xi_B = 0.37: h_c/mu = 1.174, normal polarisation at the boundary = 0.438, x = n_dn/n_up = 0.391
+   xi_B = 0.40: h_c/mu = 1.008, normal polarisation at the boundary = 0.377, x = n_dn/n_up = 0.453
+   xi_B = 0.42: h_c/mu = 0.898, normal polarisation at the boundary = 0.335, x = n_dn/n_up = 0.499
+   xi_B = 0.44: h_c/mu = 0.785, normal polarisation at the boundary = 0.291, x = n_dn/n_up = 0.549
+
+=== trapped cloud (LDA): mu(r) = mu0 - r^2/2, h fixed ===
+mu0 = 1.0, h = 0.4: interface at R_c = 1.1483 (where h/mu = h_c)
+P just inside = 0.004067, just outside = 0.004067  (continuous) ; n inside = 0.02984, outside = 0.01971 (jump)
+hydrostatic balance dP/dr = -n dV/dr in both phases: max residual 7.50e-07 (pressure scale 0.060)
+N_up = 0.2882, N_dn = 0.2387, global polarisation 0.094
+pressure carried across the interface: P(R_c) = 0.00407 = 0.068 P(0)
+
+=== the GKR-like limit: a normal phase WITHOUT pressure ===
+P_N = 0 (cold dust) -> coexistence would need P_SF(mu) = 0, i.e. mu = 0: the superfluid fills the trap, no interface
+inside the cloud. If in addition the superfluid had no pressure, any interface position is indifferent (no restoring force)
+and any extra inward stress (tension, a cost of the paired phase) makes it shrink: the GKR situation.
+
+=== interface tension (De Silva & Mueller 2006, verified): sigma = (hbar^2/2m) n_s^{4/3} eta, eta ~ 1e-3 ===
+   k_F R =    30: Laplace 2 sigma/R / P(R_c) = 1.46e-04
+   k_F R =   100: Laplace 2 sigma/R / P(R_c) = 4.37e-05
+   k_F R =   300: Laplace 2 sigma/R / P(R_c) = 1.46e-05
+   k_F R =  1000: Laplace 2 sigma/R / P(R_c) = 4.37e-06
+GKR: wall width ~ ell = sqrt(K_u/PI0) ~ 350 kpc ~ domain radius; Laplace term B = 1.1-72 PI0 against a bulk pressure 0.

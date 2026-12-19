@@ -1,0 +1,42 @@
+=== A. activation energy of the rotors at fixed charge (Gauss) vs fixed field ===
+ fixed charge: e(lam) - e(0) = [lam V(q) + lam(2-lam) q^2/2]/4piG  (no latent heat, no penalty)
+   q = 0.003 a0: e(1)-e(0) = U1(q)/4piG =    0.0200 PI0 (q^2/8piG =    0.0199); min d e/d lam = 0.0020 PI0 > 0 : COST ;  fixed field g = q: -U1*(g)/4piG =   -0.0199 PI0 : GAIN
+   q = 0.016 a0: e(1)-e(0) = U1(q)/4piG =    0.5728 PI0 (q^2/8piG =    0.5667); min d e/d lam = 0.0628 PI0 > 0 : COST ;  fixed field g = q: -U1*(g)/4piG =   -0.5607 PI0 : GAIN
+   q = 0.046 a0: e(1)-e(0) = U1(q)/4piG =    4.8314 PI0 (q^2/8piG =    4.6839); min d e/d lam = 0.6159 PI0 > 0 : COST ;  fixed field g = q: -U1*(g)/4piG =   -4.5462 PI0 : GAIN
+   q = 0.100 a0: e(1)-e(0) = U1(q)/4piG =   23.7004 PI0 (q^2/8piG =   22.1357); min d e/d lam = 3.7783 PI0 > 0 : COST ;  fixed field g = q: -U1*(g)/4piG =  -20.7838 PI0 : GAIN
+   q = 0.500 a0: e(1)-e(0) = U1(q)/4piG =  817.4463 PI0 (q^2/8piG =  553.3933); min d e/d lam = 319.3923 PI0 > 0 : COST ;  fixed field g = q: -U1*(g)/4piG = -424.2775 PI0 : GAIN
+ zero field: F(0,u) = 0 -> no condensation energy of the rotors at all (BCS: N(0)Delta^2/2 > 0 at H = 0).
+ linear dielectric at fixed free charge D: u = D^2/(2 eps) decreases with eps (gain); GKR at fixed charge: cost.
+   reason: the medium cancels an ATTRACTION (the charge's own gravity, binding -q^2/8piG) instead of a repulsion.
+
+=== B. the v27 sentence: required gain vs local rotor field energies (MW, 1216/1230 family) ===
+ r0   w   R_h | F_v27 | J(mid) | U1*(g)/4piG(mid) | ratio mid | <J>/<U1*> (|lam'| weights) | P_q(mid) | F check
+ 180 100  230 |  17.31 |  14.88 |    1.905 |    7.8 |    8.8 |  1.802 (cost) | J>0 everywhere? False
+ 250 100  300 |  12.69 |  10.76 |    0.664 |   16.2 |   18.8 |  0.618 (cost) | J>0 everywhere? False
+ 180 300  330 |   4.44 |   3.80 |    0.454 |    8.4 |    8.4 |  0.421 (cost) | J>0 everywhere? False
+ 180 600  480 |   1.83 |   1.55 |    0.102 |   15.2 |   13.3 |  0.094 (cost) | J>0 everywhere? False
+ 250 600  550 |   1.63 |   1.38 |    0.059 |   23.3 |   22.0 |  0.054 (cost) | J>0 everywhere? False
+ (J > 0 = a GAIN of activation needed; P_q = [U1 + (1-2lam)q^2/2]/4piG >= 0 = the rotors' own-field reaction, a COST)
+
+=== C. wall family with a field-dependent stiffness K(q) = K_u (q/q_d)^2 (diagnostic) ===
+ F_K = Pi(lam_c) + B_K + C - J_c, B_K = int K u'^2 (4piG rho/q) dr (0 where no charge in the wall); charge force from dK/dq neglected [Ca]
+   q_d=0.1 a0  r0=180 w=25: F_v27 =  76.37, B(K_u) =  72.30, B_K = 0.00e+00 -> F_K =   4.07 PI0
+   q_d=0.1 a0  r0=180 w=100: F_v27 =  17.31, B(K_u) =  15.19, B_K = 0.00e+00 -> F_K =   2.13 PI0
+   q_d=0.1 a0  r0=250 w=100: F_v27 =  12.69, B(K_u) =  11.62, B_K = 0.00e+00 -> F_K =   1.07 PI0
+   q_d=0.1 a0  r0=180 w=600: F_v27 =   1.83, B(K_u) =   1.25, B_K = 0.00e+00 -> F_K =   0.58 PI0
+   q_d=0.1 a0  r0=250 w=600: F_v27 =   1.63, B(K_u) =   1.08, B_K = 0.00e+00 -> F_K =   0.55 PI0
+   q_d=0.3 a0  r0=180 w=25: F_v27 =  76.37, B(K_u) =  72.30, B_K = 0.00e+00 -> F_K =   4.07 PI0
+   q_d=0.3 a0  r0=180 w=100: F_v27 =  17.31, B(K_u) =  15.19, B_K = 0.00e+00 -> F_K =   2.13 PI0
+   q_d=0.3 a0  r0=250 w=100: F_v27 =  12.69, B(K_u) =  11.62, B_K = 0.00e+00 -> F_K =   1.07 PI0
+   q_d=0.3 a0  r0=180 w=600: F_v27 =   1.83, B(K_u) =   1.25, B_K = 0.00e+00 -> F_K =   0.58 PI0
+   q_d=0.3 a0  r0=250 w=600: F_v27 =   1.63, B(K_u) =   1.08, B_K = 0.00e+00 -> F_K =   0.55 PI0
+
+=== D. variational theorem for any rotor-level coupling (four-state realisation) ===
+   min over 20000 random (y, Delta, W): E_blocked - E_free = 8.863e-04  (>= 0: activation never costs at rotor level)
+   zero field, W = 0: E_free = 0.00e+00, E_blocked = 0.00e+00 -> active and blocked rotors are the same state at zero field
+   'Zeeman' h*J_y, h = 0.0: E_free = +0.03056, E_blocked = +0.08000, difference = 0.04944
+   'Zeeman' h*J_y, h = 0.1: E_free = -0.01944, E_blocked = +0.03000, difference = 0.04944
+   'Zeeman' h*J_y, h = 0.3: E_free = -0.11944, E_blocked = -0.07000, difference = 0.04944
+   off-diagonal coupling h*Gamma5 at zero field, h = 0.0: E_free = +0.00000, E_blocked = +0.00000  (Van Vleck gain of the ACTIVE rotor)
+   off-diagonal coupling h*Gamma5 at zero field, h = 0.1: E_free = -0.06770, E_blocked = +0.00000  (Van Vleck gain of the ACTIVE rotor)
+   off-diagonal coupling h*Gamma5 at zero field, h = 0.3: E_free = -0.26265, E_blocked = +0.00000  (Van Vleck gain of the ACTIVE rotor)
