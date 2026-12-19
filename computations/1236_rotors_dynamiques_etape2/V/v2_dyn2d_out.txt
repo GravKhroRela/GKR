@@ -1,0 +1,14 @@
+== (a) Q2: static limit. Charge = three anisotropic blobs, max|P_c| (units a0/4piG) shown ==
+max |P_c| = 0.279 a0/4piG ; grid 96^2, L = 30.0 sqrt(kappa)
+Etage-II static solution (transverse P_v): residual 1.00e-11 after 8013 iterations ; rms P_v,T = 1.2841e-03 vs rms P_c = 1.0741e-01  (P_v,T != 0 : non-spherical source)
+dynamic equation at rest, kappa d2P_v/dt2 = Proj_T[force] : rms = 1.00e-11 (fixed point)
+free motion from P_v = 0, t = 0..150 sqrt(kappa)/c, dt = 0.05: energy drift 8.02e-07
+time average of P_v (t > 30) vs static solution: rms difference / rms static = 0.007  (residual oscillation with omega >= 1; finite averaging window)
+dominant angular frequency of the probe oscillation: 1.508 c/sqrt(kappa)  (gap >= 1 expected; U1'/p >= 1 and U1'' >= 1)
+
+== (b) Q4: moving charge (blobs on circular orbits, angular frequency Om), branch n_vac = 0 ==
+linear compensation residual on the branch: own gravity (+P_c in these units) + linear support (-(P_c + P_v,L)) = -P_v,L = 0 identically (P_v transverse) ; checked numerically below
+Om =  0.01 c/sqrt(kappa): |P_v - P_v,static(t)| / |P_v,static| = 4.006e-04 ; lag/Om^2 = 4.006 ; rms P_v,L / rms P_c = 6.7e-08
+Om =  0.02 c/sqrt(kappa): |P_v - P_v,static(t)| / |P_v,static| = 1.484e-03 ; lag/Om^2 = 3.711 ; rms P_v,L / rms P_c = 1.4e-07
+Om =  0.04 c/sqrt(kappa): |P_v - P_v,static(t)| / |P_v,static| = 6.312e-03 ; lag/Om^2 = 3.945 ; rms P_v,L / rms P_c = 1.1e-07
+Om =  0.08 c/sqrt(kappa): |P_v - P_v,static(t)| / |P_v,static| = 2.712e-02 ; lag/Om^2 = 4.238 ; rms P_v,L / rms P_c = 7.0e-08

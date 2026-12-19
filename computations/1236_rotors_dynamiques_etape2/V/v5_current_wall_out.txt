@@ -1,0 +1,25 @@
+== (1) charge-current inertia and equivalence principle ==
+MW law charge inside r_ex = 180 kpc: M_c = 1.21e+12 Msun ; M_rot = 2.27e+01 Msun ; eta = M_rot/M_c = 1.87e-11  (inertial > gravitational, translation of the whole cloud)
+  r =     1 kpc: rho = 1.15e+08 Msun/kpc^3, c_s =  24.97 km/s, c_s^2/c^2 = 6.9e-09
+  r =     8 kpc: rho = 6.98e+06 Msun/kpc^3, c_s =   6.14 km/s, c_s^2/c^2 = 4.2e-10
+  r =    50 kpc: rho = 2.20e+05 Msun/kpc^3, c_s =   1.09 km/s, c_s^2/c^2 = 1.3e-11
+  r =   180 kpc: rho = 1.71e+04 Msun/kpc^3, c_s =   0.30 km/s, c_s^2/c^2 = 1.0e-12
+only longitudinal (compressive) currents j_L = dP_c/dt carry it; incompressible flows, dust charge of satellites (lam_s = 0) and stars carry none [D]
+
+== (2) rotor gap and galactic frequencies ==
+gap omega_r = c/sqrt(kappa) = 3.07e-11 s^-1 (period 6481 yr)
+  bar pattern (~2pi/(40 km/s/kpc))  : omega/omega_r = 4.2e-05, forced rotor response ~ (omega/omega_r)^2 = 1.8e-09
+  satellite orbit 1 Gyr             : omega/omega_r = 6.5e-06, forced rotor response ~ (omega/omega_r)^2 = 4.2e-11
+  10^8 yr                           : omega/omega_r = 6.5e-05, forced rotor response ~ (omega/omega_r)^2 = 4.2e-09
+rotor waves: omega^2 = c^2 k^2 + omega_r^2 (>= ...), phase velocity > c: a perturber with v < c cannot emit them (Cherenkov condition v > v_phase never met) -> no new friction channel [D]
+
+== (3) wall ==
+wall mince a r_ex  : int(Hodge - Bochner) dV = -4.95419e+18 ; wall term int(-2 lam' X^2/r) dV + boundary 4pi[2 r lam X^2] = -4.95419e+18
+wall mince a r_ex  : max |Hodge - Bochner| energy density in the wall = 8.1e-04 Pi0 ; full cohesion 0.5 C lam |dX|^2 max = 6.6e-03 Pi0 (deficit 1.6-76 Pi0)
+    moving wall (peak of cohesion, r = 179 kpc): rotor/u-field momentum = 1.3e-05 ; rotor momentum/(rho_ref V_w) = 4.4e-10
+wall ~230 kpc      : int(Hodge - Bochner) dV = -5.39532e+18 ; wall term int(-2 lam' X^2/r) dV + boundary 4pi[2 r lam X^2] = -5.39532e+18
+wall ~230 kpc      : max |Hodge - Bochner| energy density in the wall = 7.4e-05 Pi0 ; full cohesion 0.5 C lam |dX|^2 max = 1.5e-04 Pi0 (deficit 1.6-76 Pi0)
+    moving wall (peak of cohesion, r = 221 kpc): rotor/u-field momentum = 7.9e-06 ; rotor momentum/(rho_ref V_w) = 1.0e-11
+wall large ~500 kpc: int(Hodge - Bochner) dV = -5.56553e+18 ; wall term int(-2 lam' X^2/r) dV + boundary 4pi[2 r lam X^2] = -5.56553e+18
+wall large ~500 kpc: max |Hodge - Bochner| energy density in the wall = 6.0e-06 Pi0 ; full cohesion 0.5 C lam |dX|^2 max = 6.0e-06 Pi0 (deficit 1.6-76 Pi0)
+    moving wall (peak of cohesion, r = 281 kpc): rotor/u-field momentum = 2.1e-04 ; rotor momentum/(rho_ref V_w) = 4.0e-13

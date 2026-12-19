@@ -1,0 +1,29 @@
+== Q7: dispersion of the homogeneous coupled medium (charge + transverse rotors), lam = 1 ==
+scan s in [1e-12, 1e-1], q0/a0 in [1e-4, 0.999], theta in [0, pi/2], k in [1e-6, 1e3]: all omega^2 > 0 (3 branches per k: 1 charge + 2 transverse rotors) [N]
+stiffness matrix positive definite because a, d >= 0 and a d - b^2 = V'' V'/q >= 0 (convexity of V, V'(0) = 0) [D]
+
+-- low (charge) branch vs the static v27 law omega^2 = omega0^2 + c_s^2 k^2, and the retarded correction --
+q0/a0 = 0.01, theta = 0.00: omega^2 = 2.022853e-11 ; adiabatic static = 2.022853e-11 ; v27 (theta = 0 or pi/2) = 2.022853e-11 ; dynamic/static - 1 = -1.00e-09  (= -s - O(omega^2 kappa/c^2))
+q0/a0 = 0.01, theta = 0.79: omega^2 = 1.512720e-11 ; adiabatic static = 1.512720e-11 ; v27 (theta = 0 or pi/2) = nan ; dynamic/static - 1 = -1.00e-09  (= -s - O(omega^2 kappa/c^2))
+q0/a0 = 0.01, theta = 1.57: omega^2 = 1.007663e-11 ; adiabatic static = 1.007663e-11 ; v27 (theta = 0 or pi/2) = 1.007663e-11 ; dynamic/static - 1 = -1.00e-09  (= -s - O(omega^2 kappa/c^2))
+q0/a0 = 0.30, theta = 0.00: omega^2 = 9.026991e-10 ; adiabatic static = 9.026991e-10 ; v27 (theta = 0 or pi/2) = 9.026991e-10 ; dynamic/static - 1 = -1.00e-09  (= -s - O(omega^2 kappa/c^2))
+q0/a0 = 0.30, theta = 0.79: omega^2 = 6.067399e-10 ; adiabatic static = 6.067399e-10 ; v27 (theta = 0 or pi/2) = nan ; dynamic/static - 1 = -1.02e-09  (= -s - O(omega^2 kappa/c^2))
+q0/a0 = 0.30, theta = 1.57: omega^2 = 3.904582e-10 ; adiabatic static = 3.904582e-10 ; v27 (theta = 0 or pi/2) = 3.904582e-10 ; dynamic/static - 1 = -1.00e-09  (= -s - O(omega^2 kappa/c^2))
+q0/a0 = 0.90, theta = 0.00: omega^2 = 3.278506e-08 ; adiabatic static = 3.278506e-08 ; v27 (theta = 0 or pi/2) = 3.278506e-08 ; dynamic/static - 1 = -1.00e-09  (= -s - O(omega^2 kappa/c^2))
+q0/a0 = 0.90, theta = 0.79: omega^2 = 8.199295e-09 ; adiabatic static = 8.199295e-09 ; v27 (theta = 0 or pi/2) = nan ; dynamic/static - 1 = -1.53e-09  (= -s - O(omega^2 kappa/c^2))
+q0/a0 = 0.90, theta = 1.57: omega^2 = 4.324556e-09 ; adiabatic static = 4.324556e-09 ; v27 (theta = 0 or pi/2) = 4.324556e-09 ; dynamic/static - 1 = -1.00e-09  (= -s - O(omega^2 kappa/c^2))
+
+== Q4: compensation of self-gravity at all frequencies ==
+charge row: own gravity +4piG rho0 x and linear support -4piG rho0 (x + P_v,L) ; on the branch P_v,L = 0 -> exact cancellation, independent of omega (P_c is slaved to rho by the Gauss constraint, an instantaneous constraint like the Newtonian potential)
+=> eps_G(omega) = 0 identically on the n_vac = 0 branch [D]. The dynamical corrections are of another kind:
+  (i) adiabatic lag of the transverse (nonlinear) response: (omega sqrt(kappa)/c)^2 = 4.20e-09 for 2pi/1e8 yr (prefactor ~4 in v2_dyn2d) -> 1.7e-08, a change of the non-linear support V, not of U''(0)
+  (ii) charge-current inertia c_s^2/c^2 at MW at r_ex (1.73e4 Msun/kpc3): 1.04e-12
+  (ii) charge-current inertia c_s^2/c^2 at 1e-22 kg/m3: 8.89e-11
+  (ii) charge-current inertia c_s^2/c^2 at dwarf centre (1e8 Msun/kpc3): 6.02e-09
+  (ii) charge-current inertia c_s^2/c^2 at MW at 8 kpc (law charge ~1e7 Msun/kpc3): 6.02e-10
+  (iii) geometric terms of the covariant time part (kappa K^2, kappa a^2): kappa (3H0/c)^2 = 4.5e-14 ; none in the one-form (Maxwell) form, where only PN terms ~ Phi/c^2 ~ 1e-6 enter the contact
+  tolerance on eps_G: 1.3e-4 (v27) -> satisfied by many orders
+
+== Q4: energy, contrast model where the longitudinal vacuum polarization is left free (no obstacle) ==
+potential depends on X_L = x + z only (linear parts and own gravity cancel for charge AND vacuum charge):
+free vacuum longitudinal mode: omega^2 = [1.05879118e-22 9.12698051e-01] -> a zero mode: the vacuum charge follows the charge and the support (omega0^2 = 4piG rho V'' = 9.03e-07 in these units) disappears; no negative energy, but no attachment either. With n_vac >= 0 (identically 0 in a bounded domain) this zero mode is absent [D, N]

@@ -1,0 +1,10 @@
+max over 302 directions of v/c - 1 (TT graviton + rotor), r = C|X0|^2/A
+b = -1.0: r=1e-06: +1.25e-04 (+125.0078 r; +0.125 sqrt r), min -1.2e-04 | r=1e-04: +1.25e-03 (+12.5078 r; +0.125 sqrt r), min -1.2e-03 | r=1e-02: +1.26e-02 (+1.2578 r; +0.126 sqrt r), min -1.2e-02
+b = -0.5: r=1e-06: +6.25e-05 (+62.5137 r; +0.063 sqrt r), min -6.2e-05 | r=1e-04: +6.26e-04 (+6.2637 r; +0.063 sqrt r), min -6.2e-04 | r=1e-02: +6.39e-03 (+0.6388 r; +0.064 sqrt r), min -6.1e-03
+b = +0.0: r=1e-06: +6.25e-08 (+0.0625 r; +0.000 sqrt r), min -4.4e-16 | r=1e-04: +6.25e-06 (+0.0625 r; +0.001 sqrt r), min -5.6e-16 | r=1e-02: +6.25e-04 (+0.0625 r; +0.006 sqrt r), min -5.6e-16
+b = +0.5: r=1e-06: +6.25e-05 (+62.5137 r; +0.063 sqrt r), min -6.2e-05 | r=1e-04: +6.26e-04 (+6.2637 r; +0.063 sqrt r), min -6.2e-04 | r=1e-02: +6.39e-03 (+0.6388 r; +0.064 sqrt r), min -6.1e-03
+b = +1.0: r=1e-06: +1.25e-04 (+125.0078 r; +0.125 sqrt r), min -1.2e-04 | r=1e-04: +1.25e-03 (+12.5078 r; +0.125 sqrt r), min -1.2e-03 | r=1e-02: +1.26e-02 (+1.2578 r; +0.126 sqrt r), min -1.2e-02
+
+b = 0 (fully covariant): excess = r/16 exactly (linear in r, no degenerate splitting); b != 0: sqrt(r) splitting.
+Check X0 along k (Gamma_0 coupling vanishes for TT): b = 0 gives speed^2 = 1 + r/8 :
+  r = 1e-4, X0 // k : max v^2 - 1 = 1.2500e-05  (r/8 = 1.2500e-05)

@@ -1,0 +1,14 @@
+grid 48^2, L = 30.0, max|P_c| = 0.285, int|rho - rhobar| = 18.349
+
+-- static obstacle problem (gradient flow on the full P_v with the one-sided penalty) --
+M =       10: max n_vac = 7.105e-03, min n_vac = -4.909e-02, int|n_vac|/int|rho-rhobar| = 2.827e-01, residual 4.8e-12
+M =      100: max n_vac = 3.884e-03, min n_vac = -6.813e-03, int|n_vac|/int|rho-rhobar| = 5.481e-02, residual 4.1e-11
+M =     1000: max n_vac = 1.392e-03, min n_vac = -7.231e-04, int|n_vac|/int|rho-rhobar| = 6.501e-03, residual 9.2e-11
+M =    10000: max n_vac = 4.062e-04, min n_vac = -7.288e-05, int|n_vac|/int|rho-rhobar| = 6.711e-04, residual 4.0e-05
+
+-- dynamics (covariant inertia), start P_v = 0, V = 0, t in [0, 30] sqrt(kappa)/c, leapfrog --
+M =      0 (dt = 3.0e-02, 1010 steps): max_t max n_vac = 1.578e-01, max_t min n_vac = -4.967e-01, max_t int|n_vac|/int|rho-rhobar| = 2.039e+00, int n_vac(t_end) = 0.0e+00, max energy error / |E0| = 1.1e-04
+M =     30 (dt = 7.0e-03, 4257 steps): max_t max n_vac = 4.448e-02, max_t min n_vac = -3.039e-02, max_t int|n_vac|/int|rho-rhobar| = 2.538e-01, int n_vac(t_end) = 0.0e+00, max energy error / |E0| = 1.6e-03
+M =    300 (dt = 2.4e-03, 12632 steps): max_t max n_vac = 9.957e-03, max_t min n_vac = -3.659e-03, max_t int|n_vac|/int|rho-rhobar| = 3.225e-02, int n_vac(t_end) = 5.4e-18, max energy error / |E0| = 1.1e-04
+M =   3000 (dt = 7.6e-04, 39241 steps): max_t max n_vac = 1.205e-03, max_t min n_vac = -3.811e-04, max_t int|n_vac|/int|rho-rhobar| = 3.329e-03, int n_vac(t_end) = 0.0e+00, max energy error / |E0| = 3.8e-06
+-> M = 0: no obstacle, the vacuum charge grows (both signs) to cancel the nonlinear support energy. With the one-sided obstacle only, n_vac -> 0 as M grows, in statics and in dynamics, with conserved energy [N]. Reason [D]: int n_vac = 0 on a compact slice (or a bounded domain with P_v = 0 outside), so n_vac >= 0 forces n_vac = 0: the contact set is the whole domain at all times; no release, no impact, no dissipation.
