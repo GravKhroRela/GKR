@@ -1,0 +1,117 @@
+(A) scale of the trio pair (pepites p.3, as extracted): E0 = (a0^2 hbar^3 c^3 / 96 G)^(1/4)
+   E0 = 0.5565 meV ; same as (pi/864)^(1/4) (eps_L (hbar c)^3)^(1/4) = 0.5565 meV
+   (eps_L (hbar c)^3)^(1/4) = 2.266 meV (vacuum-energy scale) ; sqrt(24) E0 = 2.7263 meV (carrier threshold)
+
+(B) Leggett mean-field crossover, T = 0: mu/E_F, Delta/E_F, condensed fraction of pairs
+   1/(kF a)=-1.50  mu= 0.9877  Delta=0.1001  n0/(n/2)=0.1173   BEC limits: mu->-1/(kFa)^2=-2.250, Delta->sqrt(16/(3pi kFa))=nan
+   1/(kF a)=-1.00  mu= 0.9540  Delta=0.2084  n0/(n/2)=0.2412   BEC limits: mu->-1/(kFa)^2=-1.000, Delta->sqrt(16/(3pi kFa))=nan
+   1/(kF a)=-0.50  mu= 0.8495  Delta=0.4021  n0/(n/2)=0.4481   BEC limits: mu->-1/(kFa)^2=-0.250, Delta->sqrt(16/(3pi kFa))=nan
+   1/(kF a)= 0.00  mu= 0.5906  Delta=0.6864  n0/(n/2)=0.6994   BEC limits: mu->-1/(kFa)^2=-0.000, Delta->sqrt(16/(3pi kFa))=nan
+   1/(kF a)= 0.50  mu= 0.0743  Delta=1.0168  n0/(n/2)=0.8858   BEC limits: mu->-1/(kFa)^2=-0.250, Delta->sqrt(16/(3pi kFa))=0.921
+   1/(kF a)= 1.00  mu=-0.8010  Delta=1.3319  n0/(n/2)=0.9629   BEC limits: mu->-1/(kFa)^2=-1.000, Delta->sqrt(16/(3pi kFa))=1.303
+   1/(kF a)= 2.00  mu=-3.8949  Delta=1.8486  n0/(n/2)=0.9937   BEC limits: mu->-1/(kFa)^2=-4.000, Delta->sqrt(16/(3pi kFa))=1.843
+   1/(kF a)= 3.00  mu=-8.9295  Delta=2.2590  n0/(n/2)=0.9981   BEC limits: mu->-1/(kFa)^2=-9.000, Delta->sqrt(16/(3pi kFa))=2.257
+   check at unitarity (literature, MF): mu = 0.59 E_F, Delta = 0.68 E_F ; measured Bertsch xi = 0.37
+
+(C) trio pairs at GKR charge densities (a_s from E_b = hbar^2/(m_t a_s^2), zero range)
+    columns: n_p [m^-3], spacing n_p^-1/3 [um], a_s [um], n_p a_s^3, 1/(kF a_s) (g=2 | g=20), hbar c kF/(m_t c^2) (g=2), E_F^NR/eps_b (g=2)
+  m_p =  6.0 meV, eps_b = 0.56 meV, m_t =  3.28 meV, a_s =   145.6 um, hbar/(m_t c) =  60.2 um
+     cosmic mean today                      n_p= 2.09e+11 d=  168.50 n a^3= 6.45e-01 1/kFa=2.97e-01 | 6.40e-01  pF c/m_t c^2=1.39e+00  E_F/eps_b=5.67e+00
+     Milky Way at r_ex (1234)               n_p= 1.09e+14 d=   20.90 n a^3= 3.38e+02 1/kFa=3.68e-02 | 7.94e-02  pF c/m_t c^2=1.12e+01  E_F/eps_b=3.69e+02
+     galactic 1e-22                         n_p= 9.35e+15 d=    4.75 n a^3= 2.89e+04 1/kFa=8.36e-03 | 1.80e-02  pF c/m_t c^2=4.94e+01  E_F/eps_b=7.15e+03
+     solar neighbourhood ~0.01 Msun/pc^3    n_p= 6.33e+16 d=    2.51 n a^3= 1.95e+05 1/kFa=4.42e-03 | 9.53e-03  pF c/m_t c^2=9.34e+01  E_F/eps_b=2.56e+04
+     dwarf centre 1e8 Msun/kpc^3            n_p= 6.33e+17 d=    1.16 n a^3= 1.95e+06 1/kFa=2.05e-03 | 4.42e-03  pF c/m_t c^2=2.01e+02  E_F/eps_b=1.19e+05
+  m_p =  6.0 meV, eps_b = 2.70 meV, m_t =  4.35 meV, a_s =    57.6 um, hbar/(m_t c) =  45.4 um
+     cosmic mean today                      n_p= 2.09e+11 d=  168.50 n a^3= 3.99e-02 1/kFa=7.51e-01 | 1.62e+00  pF c/m_t c^2=1.05e+00  E_F/eps_b=8.87e-01
+     Milky Way at r_ex (1234)               n_p= 1.09e+14 d=   20.90 n a^3= 2.09e+01 1/kFa=9.31e-02 | 2.01e-01  pF c/m_t c^2=8.46e+00  E_F/eps_b=5.76e+01
+     galactic 1e-22                         n_p= 9.35e+15 d=    4.75 n a^3= 1.78e+03 1/kFa=2.12e-02 | 4.56e-02  pF c/m_t c^2=3.72e+01  E_F/eps_b=1.12e+03
+     solar neighbourhood ~0.01 Msun/pc^3    n_p= 6.33e+16 d=    2.51 n a^3= 1.21e+04 1/kFa=1.12e-02 | 2.41e-02  pF c/m_t c^2=7.05e+01  E_F/eps_b=4.00e+03
+     dwarf centre 1e8 Msun/kpc^3            n_p= 6.33e+17 d=    1.16 n a^3= 1.21e+05 1/kFa=5.19e-03 | 1.12e-02  pF c/m_t c^2=1.52e+02  E_F/eps_b=1.86e+04
+  m_p =  9.0 meV, eps_b = 0.56 meV, m_t =  4.78 meV, a_s =   120.6 um, hbar/(m_t c) =  41.3 um
+     cosmic mean today                      n_p= 1.39e+11 d=  192.89 n a^3= 2.44e-01 1/kFa=4.10e-01 | 8.84e-01  pF c/m_t c^2=8.34e-01  E_F/eps_b=2.97e+00
+     Milky Way at r_ex (1234)               n_p= 7.30e+13 d=   23.93 n a^3= 1.28e+02 1/kFa=5.09e-02 | 1.10e-01  pF c/m_t c^2=6.72e+00  E_F/eps_b=1.93e+02
+     galactic 1e-22                         n_p= 6.23e+15 d=    5.43 n a^3= 1.09e+04 1/kFa=1.16e-02 | 2.49e-02  pF c/m_t c^2=2.96e+01  E_F/eps_b=3.74e+03
+     solar neighbourhood ~0.01 Msun/pc^3    n_p= 4.22e+16 d=    2.87 n a^3= 7.40e+04 1/kFa=6.11e-03 | 1.32e-02  pF c/m_t c^2=5.60e+01  E_F/eps_b=1.34e+04
+     dwarf centre 1e8 Msun/kpc^3            n_p= 4.22e+17 d=    1.33 n a^3= 7.40e+05 1/kFa=2.84e-03 | 6.11e-03  pF c/m_t c^2=1.21e+02  E_F/eps_b=6.22e+04
+  m_p =  9.0 meV, eps_b = 2.70 meV, m_t =  5.85 meV, a_s =    49.7 um, hbar/(m_t c) =  33.7 um
+     cosmic mean today                      n_p= 1.39e+11 d=  192.89 n a^3= 1.71e-02 1/kFa=9.97e-01 | 2.15e+00  pF c/m_t c^2=6.82e-01  E_F/eps_b=5.03e-01
+     Milky Way at r_ex (1234)               n_p= 7.30e+13 d=   23.93 n a^3= 8.93e+00 1/kFa=1.24e-01 | 2.66e-01  pF c/m_t c^2=5.49e+00  E_F/eps_b=3.27e+01
+     galactic 1e-22                         n_p= 6.23e+15 d=    5.43 n a^3= 7.63e+02 1/kFa=2.81e-02 | 6.05e-02  pF c/m_t c^2=2.42e+01  E_F/eps_b=6.34e+02
+     solar neighbourhood ~0.01 Msun/pc^3    n_p= 4.22e+16 d=    2.87 n a^3= 5.16e+03 1/kFa=1.48e-02 | 3.20e-02  pF c/m_t c^2=4.58e+01  E_F/eps_b=2.27e+03
+     dwarf centre 1e8 Msun/kpc^3            n_p= 4.22e+17 d=    1.33 n a^3= 5.16e+04 1/kFa=6.89e-03 | 1.48e-02  pF c/m_t c^2=9.86e+01  E_F/eps_b=1.05e+04
+  m_p = 12.0 meV, eps_b = 0.56 meV, m_t =  6.28 meV, a_s =   105.2 um, hbar/(m_t c) =  31.4 um
+     cosmic mean today                      n_p= 1.05e+11 d=  212.30 n a^3= 1.22e-01 1/kFa=5.18e-01 | 1.12e+00  pF c/m_t c^2=5.77e-01  E_F/eps_b=1.87e+00
+     Milky Way at r_ex (1234)               n_p= 5.47e+13 d=   26.34 n a^3= 6.38e+01 1/kFa=6.42e-02 | 1.38e-01  pF c/m_t c^2=4.65e+00  E_F/eps_b=1.21e+02
+     galactic 1e-22                         n_p= 4.67e+15 d=    5.98 n a^3= 5.45e+03 1/kFa=1.46e-02 | 3.14e-02  pF c/m_t c^2=2.05e+01  E_F/eps_b=2.35e+03
+     solar neighbourhood ~0.01 Msun/pc^3    n_p= 3.16e+16 d=    3.16 n a^3= 3.69e+04 1/kFa=7.71e-03 | 1.66e-02  pF c/m_t c^2=3.87e+01  E_F/eps_b=8.41e+03
+     dwarf centre 1e8 Msun/kpc^3            n_p= 3.16e+17 d=    1.47 n a^3= 3.69e+05 1/kFa=3.58e-03 | 7.71e-03  pF c/m_t c^2=8.35e+01  E_F/eps_b=3.91e+04
+  m_p = 12.0 meV, eps_b = 2.70 meV, m_t =  7.35 meV, a_s =    44.3 um, hbar/(m_t c) =  26.8 um
+     cosmic mean today                      n_p= 1.05e+11 d=  212.30 n a^3= 9.08e-03 1/kFa=1.23e+00 | 2.65e+00  pF c/m_t c^2=4.93e-01  E_F/eps_b=3.31e-01
+     Milky Way at r_ex (1234)               n_p= 5.47e+13 d=   26.34 n a^3= 4.76e+00 1/kFa=1.53e-01 | 3.29e-01  pF c/m_t c^2=3.97e+00  E_F/eps_b=2.15e+01
+     galactic 1e-22                         n_p= 4.67e+15 d=    5.98 n a^3= 4.06e+02 1/kFa=3.46e-02 | 7.46e-02  pF c/m_t c^2=1.75e+01  E_F/eps_b=4.17e+02
+     solar neighbourhood ~0.01 Msun/pc^3    n_p= 3.16e+16 d=    3.16 n a^3= 2.75e+03 1/kFa=1.83e-02 | 3.95e-02  pF c/m_t c^2=3.31e+01  E_F/eps_b=1.49e+03
+     dwarf centre 1e8 Msun/kpc^3            n_p= 3.16e+17 d=    1.47 n a^3= 2.75e+04 1/kFa=8.50e-03 | 1.83e-02  pF c/m_t c^2=7.13e+01  E_F/eps_b=6.92e+03
+
+(D) Compton bound: a_s >= hbar/(m_t c) (binding <= rest energy). Largest pair density with 1/(kF a_s) >= 1 (or >= 0.3)
+   m_p= 6.0 meV (m_t = m_p/2): rho_max(1/kFa >= 1.0) = 6.35e-28 kg/m^3 ; cosmic mean 2.24e-27 ; MW r_ex 1.17e-24 ; dwarf centre 6.77e-21
+   m_p= 6.0 meV (m_t = m_p/2): rho_max(1/kFa >= 0.3) = 2.35e-26 kg/m^3 ; cosmic mean 2.24e-27 ; MW r_ex 1.17e-24 ; dwarf centre 6.77e-21
+   m_p= 9.0 meV (m_t = m_p/2): rho_max(1/kFa >= 1.0) = 3.21e-27 kg/m^3 ; cosmic mean 2.24e-27 ; MW r_ex 1.17e-24 ; dwarf centre 6.77e-21
+   m_p= 9.0 meV (m_t = m_p/2): rho_max(1/kFa >= 0.3) = 1.19e-25 kg/m^3 ; cosmic mean 2.24e-27 ; MW r_ex 1.17e-24 ; dwarf centre 6.77e-21
+   m_p=12.0 meV (m_t = m_p/2): rho_max(1/kFa >= 1.0) = 1.02e-26 kg/m^3 ; cosmic mean 2.24e-27 ; MW r_ex 1.17e-24 ; dwarf centre 6.77e-21
+   m_p=12.0 meV (m_t = m_p/2): rho_max(1/kFa >= 0.3) = 3.76e-25 kg/m^3 ; cosmic mean 2.24e-27 ; MW r_ex 1.17e-24 ; dwarf centre 6.77e-21
+   -> even with a binding equal to the rest energy, tight molecules are impossible above ~1e-26 kg/m^3
+
+(E) Pauli pressure of the trio gas (ideal, T = 0, relativistic) compared with rho sigma^2; and phase-space maximum
+   m_p= 6.0 meV g= 2 Milky Way at r_ex (1234)               P_F/(rho sigma^2) =  1.22e+07   rho_max(Pauli, v<2sigma)/rho =  7.10e-13
+   m_p= 6.0 meV g= 2 galactic 1e-22                         P_F/(rho sigma^2) =  5.39e+07   rho_max(Pauli, v<2sigma)/rho =  8.31e-15
+   m_p= 6.0 meV g= 2 solar neighbourhood ~0.01 Msun/pc^3    P_F/(rho sigma^2) =  1.02e+08   rho_max(Pauli, v<2sigma)/rho =  1.23e-15
+   m_p= 6.0 meV g= 2 dwarf centre 1e8 Msun/kpc^3            P_F/(rho sigma^2) =  4.95e+10   rho_max(Pauli, v<2sigma)/rho =  3.64e-20
+   m_p= 6.0 meV g=20 Milky Way at r_ex (1234)               P_F/(rho sigma^2) =  5.50e+06   rho_max(Pauli, v<2sigma)/rho =  7.10e-12
+   m_p= 6.0 meV g=20 galactic 1e-22                         P_F/(rho sigma^2) =  2.50e+07   rho_max(Pauli, v<2sigma)/rho =  8.31e-14
+   m_p= 6.0 meV g=20 solar neighbourhood ~0.01 Msun/pc^3    P_F/(rho sigma^2) =  4.73e+07   rho_max(Pauli, v<2sigma)/rho =  1.23e-14
+   m_p= 6.0 meV g=20 dwarf centre 1e8 Msun/kpc^3            P_F/(rho sigma^2) =  2.30e+10   rho_max(Pauli, v<2sigma)/rho =  3.64e-19
+   m_p= 6.0 meV g=64 Milky Way at r_ex (1234)               P_F/(rho sigma^2) =  3.60e+06   rho_max(Pauli, v<2sigma)/rho =  2.27e-11
+   m_p= 6.0 meV g=64 galactic 1e-22                         P_F/(rho sigma^2) =  1.69e+07   rho_max(Pauli, v<2sigma)/rho =  2.66e-13
+   m_p= 6.0 meV g=64 solar neighbourhood ~0.01 Msun/pc^3    P_F/(rho sigma^2) =  3.21e+07   rho_max(Pauli, v<2sigma)/rho =  3.93e-14
+   m_p= 6.0 meV g=64 dwarf centre 1e8 Msun/kpc^3            P_F/(rho sigma^2) =  1.56e+10   rho_max(Pauli, v<2sigma)/rho =  1.16e-18
+   m_p=12.0 meV g= 2 Milky Way at r_ex (1234)               P_F/(rho sigma^2) =  4.66e+06   rho_max(Pauli, v<2sigma)/rho =  9.96e-12
+   m_p=12.0 meV g= 2 galactic 1e-22                         P_F/(rho sigma^2) =  2.14e+07   rho_max(Pauli, v<2sigma)/rho =  1.17e-13
+   m_p=12.0 meV g= 2 solar neighbourhood ~0.01 Msun/pc^3    P_F/(rho sigma^2) =  4.05e+07   rho_max(Pauli, v<2sigma)/rho =  1.72e-14
+   m_p=12.0 meV g= 2 dwarf centre 1e8 Msun/kpc^3            P_F/(rho sigma^2) =  1.96e+10   rho_max(Pauli, v<2sigma)/rho =  5.11e-19
+   m_p=12.0 meV g=20 Milky Way at r_ex (1234)               P_F/(rho sigma^2) =  1.92e+06   rho_max(Pauli, v<2sigma)/rho =  9.96e-11
+   m_p=12.0 meV g=20 galactic 1e-22                         P_F/(rho sigma^2) =  9.83e+06   rho_max(Pauli, v<2sigma)/rho =  1.17e-12
+   m_p=12.0 meV g=20 solar neighbourhood ~0.01 Msun/pc^3    P_F/(rho sigma^2) =  1.87e+07   rho_max(Pauli, v<2sigma)/rho =  1.72e-13
+   m_p=12.0 meV g=20 dwarf centre 1e8 Msun/kpc^3            P_F/(rho sigma^2) =  9.10e+09   rho_max(Pauli, v<2sigma)/rho =  5.11e-18
+   m_p=12.0 meV g=64 Milky Way at r_ex (1234)               P_F/(rho sigma^2) =  1.14e+06   rho_max(Pauli, v<2sigma)/rho =  3.19e-10
+   m_p=12.0 meV g=64 galactic 1e-22                         P_F/(rho sigma^2) =  6.59e+06   rho_max(Pauli, v<2sigma)/rho =  3.73e-12
+   m_p=12.0 meV g=64 solar neighbourhood ~0.01 Msun/pc^3    P_F/(rho sigma^2) =  1.27e+07   rho_max(Pauli, v<2sigma)/rho =  5.52e-13
+   m_p=12.0 meV g=64 dwarf centre 1e8 Msun/kpc^3            P_F/(rho sigma^2) =  6.17e+09   rho_max(Pauli, v<2sigma)/rho =  1.63e-17
+
+(F) trio mass needed for tight molecules (1/(kF a_s) >= 1, a_s >= hbar/(m_t c)) at given density, pair mass free
+   Milky Way at r_ex (1234)               m_t >= 0.020 eV with eps_b ~ m_t c^2 (relativistic binding) ; pair mass then ~ m_t, not 6-12 meV
+                                          m_t >= 0.047 eV with eps_b = 0.1 m_t c^2
+   solar neighbourhood ~0.01 Msun/pc^3    m_t >= 0.096 eV with eps_b ~ m_t c^2 (relativistic binding) ; pair mass then ~ m_t, not 6-12 meV
+                                          m_t >= 0.229 eV with eps_b = 0.1 m_t c^2
+   dwarf centre 1e8 Msun/kpc^3            m_t >= 0.171 eV with eps_b ~ m_t c^2 (relativistic binding) ; pair mass then ~ m_t, not 6-12 meV
+                                          m_t >= 0.407 eV with eps_b = 0.1 m_t c^2
+   For a 6-12 meV pair built of heavier trios: eps_b = 2 m_t c^2 - m_p c^2 ~ 2 m_t c^2 (99 %): a relativistic bound state
+
+(G) condensation temperature (ideal BEC of pairs) vs the 'temperature' m sigma^2 of the charge; trio Fermi velocity in the background
+   m= 6.0 meV Milky Way at r_ex (1234)               T_BEC= 5.71e+02 K  m sigma^2/k_B= 1.74e-05 K  n lambda_dB^3= 7.71e+12
+   m= 6.0 meV galactic 1e-22                         T_BEC= 1.11e+04 K  m sigma^2/k_B= 1.74e-05 K  n lambda_dB^3= 6.59e+14
+   m= 6.0 meV solar neighbourhood ~0.01 Msun/pc^3    T_BEC= 3.96e+04 K  m sigma^2/k_B= 1.74e-05 K  n lambda_dB^3= 4.46e+15
+   m= 6.0 meV dwarf centre 1e8 Msun/kpc^3            T_BEC= 1.84e+05 K  m sigma^2/k_B= 7.75e-08 K  n lambda_dB^3= 1.50e+20
+   m= 6.0 meV cosmic mean today: n_p = 2.09e+11 m^-3 ; unpaired trio Fermi velocity v_F/c = 0.812 (g=2)
+   m=12.0 meV Milky Way at r_ex (1234)               T_BEC= 1.80e+02 K  m sigma^2/k_B= 3.49e-05 K  n lambda_dB^3= 4.82e+11
+   m=12.0 meV galactic 1e-22                         T_BEC= 3.49e+03 K  m sigma^2/k_B= 3.49e-05 K  n lambda_dB^3= 4.12e+13
+   m=12.0 meV solar neighbourhood ~0.01 Msun/pc^3    T_BEC= 1.25e+04 K  m sigma^2/k_B= 3.49e-05 K  n lambda_dB^3= 2.79e+14
+   m=12.0 meV dwarf centre 1e8 Msun/kpc^3            T_BEC= 5.79e+04 K  m sigma^2/k_B= 1.55e-07 K  n lambda_dB^3= 9.40e+18
+   m=12.0 meV cosmic mean today: n_p = 1.05e+11 m^-3 ; unpaired trio Fermi velocity v_F/c = 0.500 (g=2)
+   equation of state of the trio Fermi sea (ideal lower bound on kinetic pressure) in the background (unpaired or overlapping trios)
+   m= 6.0 meV  z=    0  E_kin/(rho c^2) =    0.502   w = P/(rho c^2 + E_kin) = 0.185   (cold dust: w ~ 0 ; radiation 1/3)
+   m= 6.0 meV  z=   10  E_kin/(rho c^2) =   11.512   w = P/(rho c^2 + E_kin) = 0.333   (cold dust: w ~ 0 ; radiation 1/3)
+   m= 6.0 meV  z= 1100  E_kin/(rho c^2) = 1255.286   w = P/(rho c^2 + E_kin) = 0.333   (cold dust: w ~ 0 ; radiation 1/3)
+   m=12.0 meV  z=    0  E_kin/(rho c^2) =    0.099   w = P/(rho c^2 + E_kin) = 0.057   (cold dust: w ~ 0 ; radiation 1/3)
+   m=12.0 meV  z=   10  E_kin/(rho c^2) =    4.055   w = P/(rho c^2 + E_kin) = 0.321   (cold dust: w ~ 0 ; radiation 1/3)
+   m=12.0 meV  z= 1100  E_kin/(rho c^2) =  497.549   w = P/(rho c^2 + E_kin) = 0.333   (cold dust: w ~ 0 ; radiation 1/3)
+   pair dissociation temperature eps_p/k_B = 6.50 K

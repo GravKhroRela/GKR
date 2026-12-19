@@ -60,3 +60,4 @@
 | 1238 | computations/1238_chiralites_spin4 | Chiralités SU(2)_L×SU(2)_R : n'ouvrent pas la porte D ; mesure mieux motivée, non dérivée |
 | 1239 | computations/1239_andreev_deux_fluides | Andreev et deux fluides : pas de source d'activité ; effet fontaine à l'ordre de grandeur mais budget de chaleur et d'inventaire non fermé |
 | 1240 | computations/1240_combinaison_paroi | Combinaison K_u réduit + activité conservée + source : tient les galaxies massives, casse les naines ; k ≳ 0,12 (Grand Nuage recalculé) |
+| 1241 | computations/1241_charge_condensat_trios | Charge = condensat des paires de trios : deux appariements nécessaires ; côté BEC exclu pour des trios de quelques meV (Compton, Tremaine–Gunn) ; piste Nambu–Jona-Lasinio [I] |

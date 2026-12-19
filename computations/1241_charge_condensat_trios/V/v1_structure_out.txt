@@ -1,0 +1,36 @@
+(a) layer gap function, closed form vs integral
+   y=  0.001  closed=-4.990011249972e-07  integral=-4.990011249988e-07
+   y=   0.01  closed=-4.901124831306e-05  integral=-4.901124831307e-05
+   y=    0.1  closed=-4.110867017454e-03  integral=-4.110867017454e-03
+   y=    0.5  closed=-5.496373417144e-02  integral=-5.496373417144e-02
+   y=      2  closed=-2.986005044827e-01  integral=-2.986005044827e-01
+   int_0^1/3 N(xi)/xi dxi = 1.000000000000  (critical coupling at lambda = 1)
+
+(b) layer-channel 'number' n_lay(y) = int N (1 - xi/E) dxi  vs  (3/2) y^2 ln(1/(3y))
+   y=1.0e-04  n_lay=1.245731e-07  (3/2)y^2 ln(1/3y)=1.216759e-07  ratio=1.0238  (n_lay - asym)/y^2=0.2897
+   y=1.0e-03  n_lay=9.003440e-06  (3/2)y^2 ln(1/3y)=8.713714e-06  ratio=1.0332  (n_lay - asym)/y^2=0.2897
+   y=1.0e-02  n_lay=5.550064e-04  (3/2)y^2 ln(1/3y)=5.259837e-04  ratio=1.0552  (n_lay - asym)/y^2=0.2902
+   y=5.0e-02  n_lay=7.869850e-03  (3/2)y^2 ln(1/3y)=7.114200e-03  ratio=1.1062  (n_lay - asym)/y^2=0.3023
+   -> a local function of the field y: it cannot be the charge density, which Gauss's law ties to the divergence of P_c
+
+(c) four-state rotor H = (y^2+2D^2)/2 + D (y Gamma_1 + D Gamma_4); azimuth generator of the layer pseudo-spin = Gamma_4/2
+   y=     0  ||[H, Gamma_4]|| = 0.000000  (expected 2 D y = 0.000000)   E0=0.0000000000  exact=0.0000000000
+   y= 0.001  ||[H, Gamma_4]|| = 0.000400  (expected 2 D y = 0.000400)   E0=0.0000000000  exact=0.0000000000
+   y=  0.05  ||[H, Gamma_4]|| = 0.020000  (expected 2 D y = 0.020000)   E0=0.0000189437  exact=0.0000189437
+   y=   0.3  ||[H, Gamma_4]|| = 0.120000  (expected 2 D y = 0.120000)   E0=0.0128889745  exact=0.0128889745
+   -> the source y acts as a real external pair field: it breaks the pseudo-spin U(1) explicitly; no conserved pair number
+
+(d) point masses with the law: charge density at equal local support field q
+   q = 0.30 a0 : M=1e9 at r=   3.24 kpc rho=4.591e-22 ; M=1e11 at r=  32.40 kpc rho=4.600e-23 ; ratio=9.98  (deep limit sqrt(M2/M1) = 10)
+   q = 0.10 a0 : M=1e9 at r=  10.67 kpc rho=4.265e-23 ; M=1e11 at r= 106.75 kpc rho=4.258e-24 ; ratio=10.02  (deep limit sqrt(M2/M1) = 10)
+   q = 0.03 a0 : M=1e9 at r=  36.60 kpc rho=3.624e-24 ; M=1e11 at r= 365.63 kpc rho=3.631e-25 ; ratio=9.98  (deep limit sqrt(M2/M1) = 10)
+   -> same local field, densities differ by ~sqrt(M2/M1): no local 'number equation' rho = f(y) exists
+
+(e) energy density of the law's rotors vs rest-energy density of the charge
+   eps_L = B^2/4piG = 5.500e-10 J/m^3
+   cosmic mean today                      rho=2.236e-27 kg/m^3  rho c^2/eps_L = 3.653e-01   a0 if B^2 = 4piG rho c^2 x const would scale as sqrt(rho): 0.0437 x (r_ex value)
+   Milky Way at r_ex (1234)               rho=1.171e-24 kg/m^3  rho c^2/eps_L = 1.914e+02   a0 if B^2 = 4piG rho c^2 x const would scale as sqrt(rho): 1 x (r_ex value)
+   galactic 1e-22                         rho=1.000e-22 kg/m^3  rho c^2/eps_L = 1.634e+04   a0 if B^2 = 4piG rho c^2 x const would scale as sqrt(rho): 9.24 x (r_ex value)
+   solar neighbourhood ~0.01 Msun/pc^3    rho=6.769e-22 kg/m^3  rho c^2/eps_L = 1.106e+05   a0 if B^2 = 4piG rho c^2 x const would scale as sqrt(rho): 24 x (r_ex value)
+   dwarf centre 1e8 Msun/kpc^3            rho=6.769e-21 kg/m^3  rho c^2/eps_L = 1.106e+06   a0 if B^2 = 4piG rho c^2 x const would scale as sqrt(rho): 76 x (r_ex value)
+   -> a0 is universal while the charge density spans ~6 decades: the rotors of the law must be a vacuum population
