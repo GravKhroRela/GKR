@@ -1,0 +1,65 @@
+(a) Background (theta = 3H on the comoving background):
+   z= 0.0: v27 birth/coex/return =  25.06 /  12.53 /   6.27 ;  A:  25.06 /  25.06 /  25.06  (no zero-field hysteresis)
+   z= 1.0: v27 birth/coex/return =  10.04 /   5.02 /   2.51 ;  A:  10.04 /  10.04 /  10.04  (no zero-field hysteresis)
+   z= 1.5: v27 birth/coex/return =   8.99 /   4.50 /   2.25 ;  A:   8.99 /   8.99 /   8.99  (no zero-field hysteresis)
+   z= 3.0: v27 birth/coex/return =   8.16 /   4.08 /   2.04 ;  A:   8.16 /   8.16 /   8.16  (no zero-field hysteresis)
+   z=10.0: v27 birth/coex/return =   7.91 /   3.95 /   1.98 ;  A:   7.91 /   7.91 /   7.91  (no zero-field hysteresis)
+   big-bubble stability (net cost / latent heat, min over z): v27 = 3.95,  A = 7.90  -> alpha bound 7.6e-7 -> 3.8e-07
+
+(b) Non-percolation (Einasto+18 percolation threshold 5-8 mean density, measured to z ~ 1):
+   z = 0.0: v27 coexistence threshold = 12.53  -> alpha_min(5..8) = 1.20e-06..1.92e-06
+      A, background-like (theta=3H)                : threshold =  25.06  -> alpha_min(5..8) = 5.98e-07..9.58e-07
+      A, sheet after 1-axis collapse (theta~2H)    : threshold =  11.14  -> alpha_min(5..8) = 1.35e-06..2.15e-06
+      A, filament after 2-axis collapse (theta~H)  : threshold =   2.78  -> alpha_min(5..8) = 5.39e-06..8.62e-06
+      A, turnaround shell / node (theta~0)         : threshold = field cost only -> no alpha works
+   z = 1.0: v27 coexistence threshold = 5.02  -> alpha_min(5..8) = 2.99e-06..4.78e-06
+      A, background-like (theta=3H)                : threshold =  10.04  -> alpha_min(5..8) = 1.49e-06..2.39e-06
+      A, sheet after 1-axis collapse (theta~2H)    : threshold =   4.46  -> alpha_min(5..8) = 3.36e-06..5.38e-06
+      A, filament after 2-axis collapse (theta~H)  : threshold =   1.12  -> alpha_min(5..8) = 1.34e-05..2.15e-05
+      A, turnaround shell / node (theta~0)         : threshold = field cost only -> no alpha works
+   z = 1.5: v27 coexistence threshold = 4.50  -> alpha_min(5..8) = 3.34e-06..5.34e-06
+      A, background-like (theta=3H)                : threshold =   8.99  -> alpha_min(5..8) = 1.67e-06..2.67e-06
+      A, sheet after 1-axis collapse (theta~2H)    : threshold =   4.00  -> alpha_min(5..8) = 3.75e-06..6.00e-06
+      A, filament after 2-axis collapse (theta~H)  : threshold =   1.00  -> alpha_min(5..8) = 1.50e-05..2.40e-05
+      A, turnaround shell / node (theta~0)         : threshold = field cost only -> no alpha works
+   pulsar bound: alpha < 5e-6 (Liu+20), 6e-6 (Gupta+21)
+
+   With the K_u gradient cost (slab of thickness d, Dirichlet walls): polarisation grows if sig*^2 rho - Pi > 2 K_u / d^2.
+   sqrt(K_u/PI0) = 349 kpc ; filament diameters ~ 2-5 h^-1 Mpc = 3.0-7.4 Mpc (Cautun+14)
+   z=0.0 rho=3 rho_bar: v27 birth    sig*^2 rho =  0.120, Pi =  1.000 PI0(0)  -> d_min =    inf Mpc
+   z=0.0 rho=3 rho_bar: A filament   sig*^2 rho =  0.120, Pi =  0.111 PI0(0)  -> d_min =   5.38 Mpc
+   z=0.0 rho=3 rho_bar: A sheet      sig*^2 rho =  0.120, Pi =  0.444 PI0(0)  -> d_min =    inf Mpc
+   z=0.0 rho=5 rho_bar: v27 birth    sig*^2 rho =  0.199, Pi =  1.000 PI0(0)  -> d_min =    inf Mpc
+   z=0.0 rho=5 rho_bar: A filament   sig*^2 rho =  0.199, Pi =  0.111 PI0(0)  -> d_min =   1.66 Mpc
+   z=0.0 rho=5 rho_bar: A sheet      sig*^2 rho =  0.199, Pi =  0.444 PI0(0)  -> d_min =    inf Mpc
+   z=0.0 rho=8 rho_bar: v27 birth    sig*^2 rho =  0.319, Pi =  1.000 PI0(0)  -> d_min =    inf Mpc
+   z=0.0 rho=8 rho_bar: A filament   sig*^2 rho =  0.319, Pi =  0.111 PI0(0)  -> d_min =   1.08 Mpc
+   z=0.0 rho=8 rho_bar: A sheet      sig*^2 rho =  0.319, Pi =  0.444 PI0(0)  -> d_min =    inf Mpc
+   z=1.0 rho=3 rho_bar: v27 birth    sig*^2 rho =  0.956, Pi =  3.205 PI0(0)  -> d_min =    inf Mpc
+   z=1.0 rho=3 rho_bar: A filament   sig*^2 rho =  0.956, Pi =  0.356 PI0(0)  -> d_min =   0.64 Mpc
+   z=1.0 rho=3 rho_bar: A sheet      sig*^2 rho =  0.956, Pi =  1.424 PI0(0)  -> d_min =    inf Mpc
+   z=1.0 rho=5 rho_bar: v27 birth    sig*^2 rho =  1.594, Pi =  3.205 PI0(0)  -> d_min =    inf Mpc
+   z=1.0 rho=5 rho_bar: A filament   sig*^2 rho =  1.594, Pi =  0.356 PI0(0)  -> d_min =   0.44 Mpc
+   z=1.0 rho=5 rho_bar: A sheet      sig*^2 rho =  1.594, Pi =  1.424 PI0(0)  -> d_min =   1.20 Mpc
+   z=1.0 rho=8 rho_bar: v27 birth    sig*^2 rho =  2.550, Pi =  3.205 PI0(0)  -> d_min =    inf Mpc
+   z=1.0 rho=8 rho_bar: A filament   sig*^2 rho =  2.550, Pi =  0.356 PI0(0)  -> d_min =   0.33 Mpc
+   z=1.0 rho=8 rho_bar: A sheet      sig*^2 rho =  2.550, Pi =  1.424 PI0(0)  -> d_min =   0.47 Mpc
+
+(c) LCDM spherical infall: local density and theta along the shells (local density = (1/3r^2) d(r^3 Delta)/dr):
+   eps=0.5: local density  3.02 rho_m at r/R_ta = 1.02: theta/3H = +0.581, (theta/3H)^2 = 0.337
+   eps=0.5: local density  5.04 rho_m at r/R_ta = 0.63: theta/3H = +0.039, (theta/3H)^2 = 0.002
+   eps=0.5: local density  7.76 rho_m at r/R_ta = 0.44: theta/3H = -0.795, (theta/3H)^2 = 0.632
+   eps=0.5: local density 15.63 rho_m at r/R_ta = 0.26: theta/3H = -3.277, (theta/3H)^2 = 10.740
+   eps=1.0: local density  3.02 rho_m at r/R_ta = 0.60: theta/3H = -0.054, (theta/3H)^2 = 0.003
+   eps=1.0: local density  5.00 rho_m at r/R_ta = 0.39: theta/3H = -1.332, (theta/3H)^2 = 1.774
+   eps=1.0: local density  7.96 rho_m at r/R_ta = 0.28: theta/3H = -3.165, (theta/3H)^2 = 10.018
+   eps=1.0: local density  7.96 rho_m at r/R_ta = 0.28: theta/3H = -3.165, (theta/3H)^2 = 10.018
+
+(d) Galaxy/group switch in inherited NFW halos (coexistence: sig*^2 rho_c > Pi + U1(q)/4piG):
+   M500 = 5.0e+12: r_coex/R500  v27 (Pi0/2) = 2.05 ;  A, bound region (Pi=0) = 8.92 ;  A unrelaxed (Pi0) = 1.57   [R500 = 267 kpc, R200 = 396 kpc]
+   M500 = 1.2e+13: r_coex/R500  v27 (Pi0/2) = 0.24 ;  A, bound region (Pi=0) = 8.96 ;  A unrelaxed (Pi0) = 0.24   [R500 = 357 kpc, R200 = 533 kpc]
+   M500 = 2.5e+13: r_coex/R500  v27 (Pi0/2) = 0.05 ;  A, bound region (Pi=0) = 0.05 ;  A unrelaxed (Pi0) = 0.05   [R500 = 456 kpc, R200 = 683 kpc]
+   M500 where r_coex = 0.24 R500: v27 = 1.19e+13 ; A (Pi=0) = 1.21e+13
+   M500 where r_coex = 1.9 R500:  v27 = 5.39e+12 ; A (Pi=0) = 1.20e+13
+
+(e) V_inf = sqrt(2 G K_u / pi sig*^2) = 16.62 km/s : contains no penalty -> unchanged by A.

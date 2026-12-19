@@ -1,0 +1,8 @@
+growth D(1) = 0.7878 (LCDM, Om=0.315)
+dL0 = 0.50: Delta =    1.818, v/(H0 r) = +0.8727
+dL0 = 1.00: Delta =    4.706, v/(H0 r) = +0.5456
+dL0 = 1.30: Delta =   13.167, v/(H0 r) = -0.0885
+dL0 = 1.50: Delta =   51.277, v/(H0 r) = -1.7492
+dL0 = 1.60: Delta =  235.709, v/(H0 r) = -5.8573
+turnaround today: dL0 = 1.2754, Delta_ta = 11.77 x mean matter density = 3.71 x rho_crit
+LG check (Karachentsev+09): M = 1.9e12 inside R0 = 0.96 Mpc -> Delta = 12.9
