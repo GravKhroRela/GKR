@@ -1,0 +1,16 @@
+# part mw, K_u = 0.422 K_u,v27 = 1.688e+29 J/m ; V_inf = 10.80 km/s ; ell = 227 kpc
+--- Milky Way (fixed law charge) ---
+  mu/PI0   R_h   R(0.9)  R(0.1)  R_eq   Q[kpc^3]   lam_centre lam(r_c) lam(233) lam(254)  B/PI0  latent/PI0  mu-latent
+  0.550    2412    2204    2589    2412  5.879e+10  1.0000  1.0000  1.000  1.000  0.050  -0.000  0.550
+  0.600    1224    1013    1403    1234  7.877e+09  1.0000  1.0000  1.000  1.000  0.098  -0.000  0.600
+  0.650     840     622    1022     860  2.660e+09  1.0000  0.9997  0.998  0.997  0.148  -0.007  0.657
+  0.700     656     427     843     684  1.343e+09  1.0000  0.9984  0.987  0.982  0.212  -0.039  0.739
+  0.750     546     314     744     586  8.450e+08  1.0000  0.9954  0.965  0.950  0.296  -0.109  0.859
+  0.800     469     253     682     525  6.073e+08  1.0000  0.9904  0.927  0.898  0.406  -0.229  1.029
+  0.850     407     222     645     485  4.783e+08  1.0000  0.9821  0.870  0.821  0.554  -0.424  1.274
+  0.900  no stationary monotone domain found
+  0.950  no stationary monotone domain found
+  dQ/dmu signs: - - - - - -
+  Q_min over the scan: 4.783e+08 kpc^3 at mu = 0.850 PI0 (R_eq = 485 kpc = 2.14 ell, R_h = 407 kpc)
+  smallest domain with lam(r_c) >= 0.99 AND mu - latent <= 0.96: mu = 0.750, R_h = 546 kpc, Q = 8.45e+08 kpc^3
+  smallest domain with mu - latent <= 0.96 only: mu = 0.750, R_h = 546 kpc, lam(r_c) = 0.9954, Q = 8.45e+08

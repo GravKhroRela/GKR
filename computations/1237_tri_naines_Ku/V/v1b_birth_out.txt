@@ -1,0 +1,16 @@
+UMi       q12/a0=0.170 rho_birth(q12)=1.136e+05  rho150/rho_birth=1.35e+03  <rho>_edge/rho_birth(q_edge)=214
+Draco     q12/a0=0.274 rho_birth(q12)=3.074e+05  rho150/rho_birth=768  <rho>_edge/rho_birth(q_edge)=255
+Sculptor  q12/a0=0.172 rho_birth(q12)=1.159e+05  rho150/rho_birth=1.29e+03  <rho>_edge/rho_birth(q_edge)=160
+Sextans   q12/a0=0.118 rho_birth(q12)=5.423e+04  rho150/rho_birth=2.36e+03  <rho>_edge/rho_birth(q_edge)=243
+LeoI      q12/a0=0.205 rho_birth(q12)=1.662e+05  rho150/rho_birth=1.06e+03  <rho>_edge/rho_birth(q_edge)=182
+LeoII     q12/a0=0.267 rho_birth(q12)=2.906e+05  rho150/rho_birth=633  <rho>_edge/rho_birth(q_edge)=332
+Carina    q12/a0=0.134 rho_birth(q12)=7.035e+04  rho150/rho_birth=1.65e+03  <rho>_edge/rho_birth(q_edge)=374
+Fornax    q12/a0=0.151 rho_birth(q12)=8.935e+04  rho150/rho_birth=884  <rho>_edge/rho_birth(q_edge)=66.7
+WLM       q12/a0=0.097 rho_birth(q12)=3.686e+04  rho150/rho_birth=1.41e+03  <rho>_edge/rho_birth(q_edge)=3.71
+DDO52     q12/a0=0.099 rho_birth(q12)=3.803e+04  rho150/rho_birth=999  <rho>_edge/rho_birth(q_edge)=3.68
+DDO87     q12/a0=0.082 rho_birth(q12)=2.634e+04  rho150/rho_birth=1.18e+03  <rho>_edge/rho_birth(q_edge)=3.56
+DDO154    q12/a0=0.103 rho_birth(q12)=4.142e+04  rho150/rho_birth=1.11e+03  <rho>_edge/rho_birth(q_edge)=3.75
+Aquarius  q12/a0=0.045 rho_birth(q12)=8.291e+03  rho150/rho_birth=4.34e+03  <rho>_edge/rho_birth(q_edge)=3.78
+NGC2366   q12/a0=0.070 rho_birth(q12)=1.933e+04  rho150/rho_birth=931  <rho>_edge/rho_birth(q_edge)=3.37
+CVnIdwA   q12/a0=0.053 rho_birth(q12)=1.127e+04  rho150/rho_birth=2.93e+03  <rho>_edge/rho_birth(q_edge)=3.73
+DDO168    q12/a0=0.097 rho_birth(q12)=3.621e+04  rho150/rho_birth=856  <rho>_edge/rho_birth(q_edge)=3.58

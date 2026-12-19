@@ -1,0 +1,37 @@
+=== (1) energy harvested at the wall since polarization vs energy needed to create the activity ===
+ median z_pol=  2 M200(z_pol)=4.77e+11  charge accreted 6.10e+11  R=300: Q<= 9.80e+08 (step only, mu=0.75) | 1.27e+09 (step+fall) | 1.90e+09 (floor mu=PI0/2)  need 1.9e+09-2.1e+09
+ median z_pol=  2 M200(z_pol)=4.77e+11  charge accreted 6.10e+11  R=550: Q<= 9.80e+08 (step only, mu=0.75) | 1.10e+09 (step+fall) | 1.65e+09 (floor mu=PI0/2)  need 1.9e+09-2.1e+09
+ median z_pol=  4 M200(z_pol)=1.82e+11  charge accreted 8.58e+11  R=300: Q<= 1.38e+09 (step only, mu=0.75) | 1.79e+09 (step+fall) | 2.68e+09 (floor mu=PI0/2)  need 1.9e+09-2.1e+09
+ median z_pol=  4 M200(z_pol)=1.82e+11  charge accreted 8.58e+11  R=550: Q<= 1.38e+09 (step only, mu=0.75) | 1.55e+09 (step+fall) | 2.32e+09 (floor mu=PI0/2)  need 1.9e+09-2.1e+09
+ median z_pol=  7 M200(z_pol)=4.75e+10  charge accreted 9.72e+11  R=300: Q<= 1.56e+09 (step only, mu=0.75) | 2.02e+09 (step+fall) | 3.03e+09 (floor mu=PI0/2)  need 1.9e+09-2.1e+09
+ median z_pol=  7 M200(z_pol)=4.75e+10  charge accreted 9.72e+11  R=550: Q<= 1.56e+09 (step only, mu=0.75) | 1.75e+09 (step+fall) | 2.63e+09 (floor mu=PI0/2)  need 1.9e+09-2.1e+09
+ mean   z_pol=  2 M200(z_pol)=3.15e+11  charge accreted 7.46e+11  R=300: Q<= 1.20e+09 (step only, mu=0.75) | 1.55e+09 (step+fall) | 2.33e+09 (floor mu=PI0/2)  need 1.9e+09-2.1e+09
+ mean   z_pol=  2 M200(z_pol)=3.15e+11  charge accreted 7.46e+11  R=550: Q<= 1.20e+09 (step only, mu=0.75) | 1.34e+09 (step+fall) | 2.02e+09 (floor mu=PI0/2)  need 1.9e+09-2.1e+09
+ mean   z_pol=  4 M200(z_pol)=9.38e+10  charge accreted 9.33e+11  R=300: Q<= 1.50e+09 (step only, mu=0.75) | 1.94e+09 (step+fall) | 2.91e+09 (floor mu=PI0/2)  need 1.9e+09-2.1e+09
+ mean   z_pol=  4 M200(z_pol)=9.38e+10  charge accreted 9.33e+11  R=550: Q<= 1.50e+09 (step only, mu=0.75) | 1.68e+09 (step+fall) | 2.52e+09 (floor mu=PI0/2)  need 1.9e+09-2.1e+09
+ mean   z_pol=  7 M200(z_pol)=1.90e+10  charge accreted 9.96e+11  R=300: Q<= 1.60e+09 (step only, mu=0.75) | 2.07e+09 (step+fall) | 3.11e+09 (floor mu=PI0/2)  need 1.9e+09-2.1e+09
+ mean   z_pol=  7 M200(z_pol)=1.90e+10  charge accreted 9.96e+11  R=550: Q<= 1.60e+09 (step only, mu=0.75) | 1.79e+09 (step+fall) | 2.69e+09 (floor mu=PI0/2)  need 1.9e+09-2.1e+09
+ v27 inventory fraction: accreted 9.11e+11: Q <= 1.89e+09 (step+fall, 100 % efficiency)
+ v27 inventory fraction: accreted 1.20e+12: Q <= 2.50e+09 (step+fall, 100 % efficiency)
+
+ dwarf (M_b = 1e9, V_f = 62, N = 7.1e10, need Q ~ 3e9 at mu ~ 0.71):
+  accreted 5.32e+10: Q <= 9.61e+07 ; need 3e9 : short by x31
+  accreted 7.03e+10: Q <= 1.27e+08 ; need 3e9 : short by x24
+
+ halos (charge accreted = whole charge of the halo, step + V200^2, mu = PI0/2 floor) vs Q_min = 3.49e8:
+  M200 = 1e+10: V200 =  30.7  Q_max = 2.06e+07  (Q_max/Q_min = 0.06)
+  M200 = 1e+11: V200 =  66.2  Q_max = 2.18e+08  (Q_max/Q_min = 0.62)
+  M200 = 1e+12: V200 = 142.6  Q_max = 2.71e+09  (Q_max/Q_min = 7.75)
+  M200 = 3e+12: V200 = 205.6  Q_max = 1.03e+10  (Q_max/Q_min = 29.50)
+
+=== (2) establishment time vs dissolution time of a sub-critical domain ===
+ ell/c = 1.14 Myr ; a domain with Q < Q_min has no stationary state: it spreads in a few ell/c (1234)
+  M200=1e+12: Q_birth=2.2e+08, Qdot <= 1.09e+08 kpc^3/Gyr -> time to Q_min >=   1.18 Gyr =     1037 ell/c ; to 2e9:   16.3 Gyr
+  M200=3e+12: Q_birth=7.0e+08, Qdot <= 4.22e+08 kpc^3/Gyr -> time to Q_min >=   0.00 Gyr =        0 ell/c ; to 2e9:    3.1 Gyr
+  M200=1e+11: Q_birth=2.0e+07, Qdot <= 7.71e+06 kpc^3/Gyr -> time to Q_min >=  42.66 Gyr =    37479 ell/c ; to 2e9:  256.8 Gyr
+  M200=1e+10: Q_birth=1.8e+06, Qdot <= 5.96e+05 kpc^3/Gyr -> time to Q_min >= 582.51 Gyr =   511739 ell/c ; to 2e9: 3352.5 Gyr
+
+=== (3) heating that a 100 %-efficient conversion would still leave: fall energy alone ===
+  R=300: if only the step were removed, the charge keeps v0^2/2 = 18044 (km/s)^2 -> tau = 0.80 (limit 0.03)
+  R=400: if only the step were removed, the charge keeps v0^2/2 = 12602 (km/s)^2 -> tau = 0.56 (limit 0.03)
+  R=550: if only the step were removed, the charge keeps v0^2/2 = 7450 (km/s)^2 -> tau = 0.33 (limit 0.03)

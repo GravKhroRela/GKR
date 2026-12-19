@@ -1,0 +1,43 @@
+(1) oriented unit 2-planes of R^4 (axis 4 = clock axis)
+    |n| = |m| = 1 : max err 4.4e-16
+    n.m = 2|P_plane e4|^2 - 1 = cos(2 theta) : max err 5.3e-15
+    left multiplication x -> g x : n fixed, m rotated (err 4.4e-16) ; right multiplication x -> x g : m fixed, n rotated (err 4.4e-16)
+    => G~(2,4) = S^2 x S^2 with SU(2)_L x SU(2)_R acting factor by factor; the diagonal (rotations fixing e4) rotates both
+    Haar planes (N=400000): KS distance of n.m to U(-1,1) = 0.0021 (sqrt(N) D = 1.33; 5% critical 1.36)
+    corr(n_i, m_j) max |.| = 0.0035 ; z = 6 Delta = 2|n.m| : <z> = 1.0018 (1), 2<z^2> = 2.6749 (8/3 = 2.6667)
+    diagonal-SO(3) orbits on S^2 x S^2 are labelled by n.m only: any slice-isotropic Delta(n, m) is a function of n.m
+(2) spinor of the rotor, Haar on CP^3 (Spin(5)-invariant): n, m = Bloch vectors of the L and R halves
+    KS of n.m to U(-1,1): sqrt(N) D = 0.73 ; max |corr(n_i, m_j)| = 0.0030 ; chi2 independence (n_z, m_z), 81 dof: 86.5
+    only-L-invariant ensemble (R half frozen): KS sqrt(N) D = 0.85 -> n.m uniform: ONE chiral group suffices
+    diagonal-only ensemble with n.m = +1.0: n.m in [+1.0000, +1.0000] (no spread);  max|rho - I/4| = 0.0023 (MC noise ~0.004)
+    diagonal-only ensemble with n.m = +0.3: n.m in [+0.3000, +0.3000] (no spread);  max|rho - I/4| = 0.0022 (MC noise ~0.004)
+    diagonal-only ensemble with n.m = -0.6: n.m in [-0.6000, -0.6000] (no spread);  max|rho - I/4| = 0.0018 (MC noise ~0.004)
+    => n.m uniform needs invariance under a CHIRAL SU(2); the diagonal (ordinary rotations) leaves n.m arbitrary;
+       and the one-rotor density matrix cannot tell the difference (rho = I/4 in both cases, up to MC noise).
+(3) Sym^3(4): dim 20, Spin(5) Casimir = [10.5 10.5] (irreducible: single value)
+    20 x 20 : number of Spin(5) singlets = 1  (lowest Casimir eigenvalues [0. 4. 4.])
+    singlet invariance: max ||Sum_k Sigma^(k) Psi|| = 1.7e-15
+    one-rotor marginal rho_1 = I/4 : max err 4.4e-16  (Schur: the 4 is irreducible under Spin(5))
+    local SU(2)_L rotation of rotor 1 by 1 pi : |<Psi|U|Psi>| = 0.5000  (=|Tr rho_1 U| ; 1 would mean local invariance)
+    local SU(2)_L rotation of rotor 1 by 2 pi : |<Psi|U|Psi>| = 0.0000  (=|Tr rho_1 U| ; 1 would mean local invariance)
+    two-rotor correlations in the singlet (rotors 1,2 = same trio ; 1,4 = different trios):
+      (1,2): <J_L.J_L> = +0.0750  <J_R.J_R> = +0.0750  <J_L.J_R> = +0.0000  <Sigma.Sigma>(10 gens) = +0.5000
+      (1,4): <J_L.J_L> = -0.1750  <J_R.J_R> = -0.1750  <J_L.J_R> = -0.0000  <Sigma.Sigma>(10 gens) = -1.1667
+      (product state would give 0) -> registers taken on two different rotors of the singlet are NOT independent
+    same rotor: max |Tr(rho_1 J_L^a J_R^b)| = 0.0e+00
+(4) freezing the register by a Spin(5)-covariant measurement (density 4<psi|rho|psi> on CP^3)
+    rho_1 = I/4 (singlet marginal)                         : <n.m> = +0.0001 ; density of n.m on 8 bins (uniform = 0.5): [0.501 0.499 0.497 0.5   0.502 0.502 0.499 0.499]
+                                                             <n> = [ 0.    -0.001  0.001], <m> = [ 0.001 -0.    -0.001] (n, m need not be isotropic), KS(weighted, 8 bins) max dev 0.003
+    rho_1 = P_-/2 (blocked, mixed in its doublet)          : <n.m> = -0.0004 ; density of n.m on 8 bins (uniform = 0.5): [0.502 0.5   0.498 0.499 0.502 0.502 0.498 0.499]
+                                                             <n> = [-0.    -0.001  0.001], <m> = [ 0.001 -0.001 -0.001] (n, m need not be isotropic), KS(weighted, 8 bins) max dev 0.002
+    rho_1 = free ground doublet / 2, y = 0.3, Delta = 0.2  : <n.m> = +0.0002 ; density of n.m on 8 bins (uniform = 0.5): [0.5   0.5   0.498 0.499 0.503 0.501 0.5   0.499]
+                                                             <n> = [-0.    -0.001  0.001], <m> = [ 0.001 -0.    -0.002] (n, m need not be isotropic), KS(weighted, 8 bins) max dev 0.003
+    rho_1 = chirality-polarised (3/4 L, 1/4 R)             : <n.m> = -0.0003 ; density of n.m on 8 bins (uniform = 0.5): [0.502 0.499 0.498 0.5   0.502 0.503 0.499 0.498]
+                                                             <n> = [ 0.    -0.001  0.001], <m> = [ 0.001 -0.    -0.001] (n, m need not be isotropic), KS(weighted, 8 bins) max dev 0.003
+    pure blocked state (its own n.m = +1)                  : <n.m> = +0.0000 ; density of n.m on 8 bins (uniform = 0.5): [0.5   0.498 0.501 0.502 0.498 0.503 0.5   0.499]
+                                                             <n> = [0.068 0.111 0.104], <m> = [0.069 0.111 0.101] (n, m need not be isotropic), KS(weighted, 8 bins) max dev 0.003
+    random pure state                                      : <n.m> = +0.0020 ; density of n.m on 8 bins (uniform = 0.5): [0.503 0.493 0.495 0.502 0.502 0.501 0.498 0.506]
+                                                             <n> = [ 0.069  0.032 -0.059], <m> = [-0.183  0.13   0.067] (n, m need not be isotropic), KS(weighted, 8 bins) max dev 0.007
+    => under a covariant readout n.m is uniform for EVERY one-rotor state (pure or mixed, blocked or free):
+       the weight 4<psi|rho|psi> is a + b.n + c.m after the free relative phase is averaged, and E[n | n.m] averages to 0.
+       The singlet is therefore neither needed nor sufficient: what fixes the measure is the covariance of the readout.

@@ -1,0 +1,50 @@
+=== (A) planar identity with a conversion vertex in the wall ===
+ v0   kA   carrier      A(cold)  F(wall)   Pi_in-Pi_out  rel.err   push+j v0   sqrt2*H_in/sig*
+  120  0.0  charge@300    0.000     250.69     250.69  3.5e-10     370.69     391.78
+  120  0.0  light-like    0.000     250.69     250.69  3.5e-10     370.69     391.78
+  120  0.5  charge@300    0.393     -75.39     -75.39  1.5e-09      44.61     237.63
+  120  0.5  light-like    0.393     104.74     104.74  1.1e-09     224.74     237.63
+  120  2.0  charge@300    0.865    -465.87    -465.87  6.9e-12    -345.87      53.02
+  120  2.0  light-like    0.865     -70.03     -70.03  2.3e-09      49.97      53.02
+  120  8.0  charge@300    1.000    -577.75    -577.75  2.7e-09    -457.75       0.13
+  120  8.0  light-like    1.000    -120.10    -120.10  1.8e-09      -0.10       0.13
+  200  0.0  charge@300    0.000     203.74     203.74  1.5e-10     403.74     464.77
+  200  0.0  light-like    0.000     203.74     203.74  1.5e-10     403.74     464.77
+  200  0.5  charge@300    0.393    -168.91    -168.91  2.8e-10      31.09     281.90
+  200  0.5  light-like    0.393      44.78      44.78  1.2e-09     244.78     281.90
+  200  2.0  charge@300    0.865    -615.18    -615.18  2.2e-10    -415.18      62.90
+  200  2.0  light-like    0.865    -145.59    -145.59  3.9e-10      54.41      62.90
+  200  8.0  charge@300    1.000    -743.04    -743.04  2.8e-09    -543.04       0.16
+  200  8.0  light-like    1.000    -200.14    -200.14  2.5e-09      -0.14       0.16
+ (units: j0 = 1 Msun/kpc^2/(kpc/(km/s)), forces in j0 km/s ; push>0 = outward)
+ check: flame limit kA=0 gives F = j(v_in - v0) = 203.74 for v0=200
+
+=== (B) the 'gap' of a GKR domain ===
+ r = 180.0 kpc: q = 161.2 (km/s)^2/kpc, V''(q) = 0.097, omega_0 = 3.017e-01 km/s/kpc = 9.78e-18 1/s
+ hbar omega_0 = 6.44e-33 eV
+ m c^2 =   0.006 eV : m sig*^2 = 4.11e-09 eV ; Delta/E = 1.6e-24 ; BTK Andreev probability (Z=0) = 6.1e-49
+ m c^2 =   0.010 eV : m sig*^2 = 6.84e-09 eV ; Delta/E = 9.4e-25 ; BTK Andreev probability (Z=0) = 2.2e-49
+ m c^2 =   0.300 eV : m sig*^2 = 2.05e-07 eV ; Delta/E = 3.1e-26 ; BTK Andreev probability (Z=0) = 2.5e-52
+ m c^2 =   1.800 eV : m sig*^2 = 1.23e-06 eV ; Delta/E = 5.2e-27 ; BTK Andreev probability (Z=0) = 6.8e-54
+
+=== (C) Andreev 'hole' = charge sent back out: mass to eject per unit mass entering cold ===
+ R=  220  r_ta=  1000: v0= 222.6  v_esc= 278.8  m_eject/m_cold >=  6.13  -> kept fraction <= 0.140
+ R=  220  r_ta=  2000: v0= 247.0  v_esc= 278.8  m_eject/m_cold >= 11.01  -> kept fraction <= 0.083
+ R=  300  r_ta=  1000: v0= 190.0  v_esc= 253.5  m_eject/m_cold >=  5.65  -> kept fraction <= 0.150
+ R=  300  r_ta=  2000: v0= 218.0  v_esc= 253.5  m_eject/m_cold >= 10.20  -> kept fraction <= 0.089
+ R=  400  r_ta=  1000: v0= 158.8  v_esc= 231.0  m_eject/m_cold >=  5.26  -> kept fraction <= 0.160
+ R=  400  r_ta=  2000: v0= 191.4  v_esc= 231.0  m_eject/m_cold >=  9.55  -> kept fraction <= 0.095
+ R=  550  r_ta=  1000: v0= 122.1  v_esc= 207.5  m_eject/m_cold >=  4.90  -> kept fraction <= 0.170
+ R=  550  r_ta=  2000: v0= 162.3  v_esc= 207.5  m_eject/m_cold >=  8.93  -> kept fraction <= 0.101
+ (partner reflected at the wall leaves with v_e >= v_esc ; energy: m_c (v0^2/2 + sig*^2) = m_e (v_e^2 - v0^2)/2)
+
+=== (D) force on the wall when the accreted charge enters cold (MW, Fakhouri 2010) ===
+ R    Mdot_c(1e10/Gyr)  flame push (PI0)  cold entry, absorbed fall (PI0)  + ejecta recoil (PI0)   deficit F (PI0)
+ 220   2.61-4.75        0.158-0.289            -0.183 / -0.333             -0.380 / -0.692         6.25
+ 300   2.61-4.75        0.092-0.168            -0.084 / -0.153             -0.179 / -0.326         3.99
+ 400   2.61-4.75        0.056-0.102            -0.039 / -0.072             -0.088 / -0.160         2.19
+ 550   2.61-4.75        0.033-0.060            -0.016 / -0.029             -0.039 / -0.071         1.32
+
+=== (E) energy handed to carriers moving at c (state-field waves, clock fronts) ===
+ R=300: whole energy flux to inward c-carriers -> push <= H/c = 2.14e-04 PI0 (flame: 0.168 PI0) ; absorbed fall still -0.153 PI0
+ R=550: whole energy flux to inward c-carriers -> push <= H/c = 5.51e-05 PI0 (flame: 0.060 PI0) ; absorbed fall still -0.029 PI0

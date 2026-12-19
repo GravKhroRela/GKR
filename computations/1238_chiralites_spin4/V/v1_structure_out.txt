@@ -1,0 +1,45 @@
+(a) Cl5 check: max error 0.0e+00
+    G1 G2 G3 G4 G5 = (-1+0j) x I  (deviation 0.0e+00)
+    chirality -G1G2G3G4: hermitian err 0.0e+00, square-1 err 0.0e+00, equals +G5
+    Spin(5) Casimir on the 4 = 2.5 x I (so(5) spinor: 5/2)  dev 0.0e+00
+(b) su(2)_L, su(2)_R algebra err 0.0e+00; [J_L, J_R] = 0 err 0.0e+00; [J, chirality] = 0 err 0.0e+00
+    J_L^2 = 3/4 P(chi=+1) err 0.0e+00 ;  J_R^2 = 3/4 P(chi=-1) err 0.0e+00
+    => 4 = (2,1) [chirality +1] + (1,2) [chirality -1]
+    in the chiral basis, Gamma_4 = [[0,1],[1,0]] err 0.0e+00; chirality = diag(1,1,-1,-1) err 0.0e+00
+    tau_i = i<L|G4 G_i|L> is a right-handed Pauli triple: err 0.0e+00
+    M = S.Gamma is chirality-odd, M = [[0, A^+],[A, 0]], A = Delta - i y.tau (quaternion), A^+A = |S|^2: max err 1.8e-15
+    => the rotor S=(d,z) in R^4 is the quaternion z - i d.tau ; S^3(Delta) = Delta.SU(2); L x R act by q -> gL q gR^+
+(c) blocked subspace Gamma_4=-1: P_- chi P_- = 0 err 0.0e+00  -> every blocked state has <chirality> = 0 (half L, half R)
+    Gamma_4 anticommutes with chirality: err 0.0e+00  -> Gamma_4 swaps the two sectors
+    [J_L+J_R, Gamma_4] err 0.0e+00 ; [J_L, Gamma_4] size 0.50 ; [J_R, Gamma_4] size 0.50
+    => blocking axis e4 is fixed only by the diagonal SU(2)_D (ordinary rotations of d); not a chiral sector, not L nor R
+    over 300 random (y, Delta):
+    free ground doublet: P_g chi P_g = 0                                  max err 1.8e-14
+    chirality maps ground doublet onto excited doublet (chi P_g chi = P_e)  max err 3.6e-14
+    blocked state: L and R Bloch vectors equal (n = m, 'locked')            max err 0.0e+00
+    free ground state: n.yhat = m.yhat                                     max err 6.6e-14
+    free ground state: n is m rotated about yhat by 2 chi, tan chi = y/Delta max err 1.1e-13
+    weight on Gamma_4=+1 = v^2 = (1 - Delta/E)/2                           max err 1.6e-14
+    => free and blocked are not two chiralities: both are chirality-neutral; blocking LOCKS the R half to the L half,
+       the field TWISTS one against the other by 2 chi (the polarisation). At y = 0 the twist vanishes: same state.
+(d) Stab(e_a) in Spin(5): chirality = product of the four other gammas
+    a=1: product = -1 x Gamma_1 (err 0.0e+00)
+    a=2: product = +1 x Gamma_2 (err 0.0e+00)
+    a=3: product = -1 x Gamma_3 (err 0.0e+00)
+    a=4: product = +1 x Gamma_4 (err 0.0e+00)
+    a=5: product = -1 x Gamma_5 (err 0.0e+00)
+    Stab(e4): J'^2 Casimirs on Gamma_4=-1 (blocked): 0.75, 0.0 ; on Gamma_4=+1: 0.0, 0.75
+    => for the Spin(4) that fixes the blocking axis, 'blocked' IS one chiral sector (Gamma_4 = -1); the other sector
+       (Gamma_4=+1, z = -Delta, 'anti-home') costs 2 Delta^2 more: the two chiralities are split by the home term.
+       The field y.Gamma flips this chirality: the free ground state carries weight v^2 on the other sector.
+    Stab(S-hat) commutes with H and its ground doublet is one chiral sector (Casimirs 3/4, 0): max err 1.3e-15
+       (the degeneracy su(2) of 1227 is one chiral SU(2) of the stabiliser of the rotor's own direction)
+(e) parity L <-> R
+    Gamma_4 J_L Gamma_4 = J_R: err 0.0e+00
+    Gamma_4 H(y) Gamma_4 = H(-y): err 0.0e+00  -> parity maps each phase to itself (law depends on |y|)
+    chirality commutes with Spin(4)_(5) but anticommutes with M: chi H(y) chi = const - D M ; spectrum check 4.4e-16
+    no internal unitary maps the free rotor onto the blocked one in the same field: ground energies
+      y= 0.01, Delta=0.2: free 3.121100e-08  blocked 5.000000e-05  (difference Delta(Delta-E) = -4.997e-05)
+      y= 0.10, Delta=0.2: free 2.786405e-04  blocked 5.000000e-03  (difference Delta(Delta-E) = -4.721e-03)
+      y= 1.00, Delta=0.2: free 3.360392e-01  blocked 5.000000e-01  (difference Delta(Delta-E) = -1.640e-01)
+      and for the bundle F_1 - F_0 = Gtilde(y) < 0 for every y > 0: spectra differ -> no symmetry can exchange the phases.

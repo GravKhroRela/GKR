@@ -1,0 +1,33 @@
+(a) chiral rotation of the rotor frame by beta tilts the home axis into the slice
+    check: untilted bundle F(y)/[y^2/2 + Gtilde(y)] at y = 0.05: 1.0000000000
+    beta =  0.000 rad: F''(0) along tilt = 6.1976e-09 (sin^2 beta = 0.0000e+00), across = 6.2e-09 (~0)
+    beta =  0.003 rad: F''(0) along tilt = 9.0818e-06 (sin^2 beta = 9.0000e-06), across = 6.2e-09 (~0)
+    beta =  0.010 rad: F''(0) along tilt = 1.0026e-04 (sin^2 beta = 9.9997e-05), across = 6.2e-09 (~0)
+    beta =  0.050 rad: F''(0) along tilt = 2.4992e-03 (sin^2 beta = 2.4979e-03), across = 6.2e-09 (~0)
+    beta =  0.300 rad: F''(0) along tilt = 8.7339e-02 (sin^2 beta = 8.7332e-02), across = 6.2e-09 (~0)
+    criticality (eps_G < 1.3e-4, i.e. F''(0) < 6.5e-5) => |beta| < 8e-3 rad: the clock locks L and R to the diagonal;
+    at y = 0 the tilt costs nothing (every rotor sits at its home): the L/R freedom is visible only in the response.
+(b) home-sign partners: z -> -z (orientation reversal of R^4 = L<->R exchange)
+    y =  0.001: F(north home) = 9.9887500169e-10  F(south home) = 9.9887500169e-10
+    y =  0.100: F(north home) = 8.8913298255e-04  F(south home) = 8.8913298255e-04
+    y =  1.000: F(north home) = 3.6582308883e-01  F(south home) = 3.6582308883e-01
+    path s: 1 -> 0 -> -1, all norms scaled by |s| (a rotor flips its home only through zero norm, Delta = |n.m|/3 -> 0):
+    F_s(y) = s^2 F_1(y/|s|) ; ratio F_s / (y^2/2) (1 = Newtonian, blocked-equivalent):
+      s = 1.00: y=0.01 -> 0.0198 ; y=0.1 -> 0.1778   (scaling identity check 1.0000000000)
+      s = 0.30: y=0.01 -> 0.0642 ; y=0.1 -> 0.4477   (scaling identity check 1.0000000000)
+      s = 0.10: y=0.01 -> 0.1778 ; y=0.1 -> 0.7316   (scaling identity check 1.0000000000)
+      s = 0.03: y=0.01 -> 0.4477 ; y=0.1 -> 0.9064   (scaling identity check 1.0000000000)
+      s = 0.00: y=0.01 -> 1.0000 ; y=0.1 -> 1.0000   (scaling identity check 1.0000000000)
+    => P_N and P_S are exact partners (same law) but both are POLARISED; a wall between them has a Newtonian core.
+(c) v27 coexistence wall, independent recomputation (u-metric K_u/2 u'^2, lam = sin^2(pi u/2), W = lam/(1+lam) - lam/2)
+    tension sigma_c = 0.2637 PI0 ell = 92.0 PI0 kpc ; 10-90% width (in lambda) = 1.707 ell = 596 kpc
+    Laplace pressure 2 sigma_c / R : R=200: 0.92 ; R=300: 0.61 ; R=400: 0.46 ; R=500: 0.37 ; R=700: 0.26 PI0
+(d) degeneracy at the wall (labelled charge 0 beyond r_ex) vs non-polarisable fond
+    sigma*^2 rhobar = PI0/25.1 = 0.0398 PI0 ; allowed uniform gain c < PI0/2 - sigma*^2 rhobar = 0.460 PI0
+    R = 200 kpc: needed c_deg = 3.671 PI0 (1234) ; mismatch c_deg - 0.460 = 3.211 PI0 = sigma*^2 rhobar + field 3.171 ; + Laplace 0.92
+    R = 250 kpc: needed c_deg = 1.787 PI0 (1234) ; mismatch c_deg - 0.460 = 1.327 PI0 = sigma*^2 rhobar + field 1.287 ; + Laplace 0.74
+    R = 300 kpc: needed c_deg = 1.118 PI0 (1234) ; mismatch c_deg - 0.460 = 0.658 PI0 = sigma*^2 rhobar + field 0.618 ; + Laplace 0.61
+    R = 400 kpc: needed c_deg = 0.694 PI0 (1234) ; mismatch c_deg - 0.460 = 0.234 PI0 = sigma*^2 rhobar + field 0.194 ; + Laplace 0.46
+    R = 500 kpc: needed c_deg = 0.579 PI0 (1234) ; mismatch c_deg - 0.460 = 0.119 PI0 = sigma*^2 rhobar + field 0.079 ; + Laplace 0.37
+    R = 700 kpc: needed c_deg = 0.521 PI0 (1234) ; mismatch c_deg - 0.460 = 0.061 PI0 = sigma*^2 rhobar + field 0.021 ; + Laplace 0.26
+    any L<->R construction leaves these numbers unchanged: penalty, latent heat and field cost are Spin(5) scalars.

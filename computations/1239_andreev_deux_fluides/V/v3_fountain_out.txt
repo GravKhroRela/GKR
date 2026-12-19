@@ -1,0 +1,82 @@
+PI0 = 5.099e+07 Msun (km/s)^2/kpc^3 = 3.451e-15 J/m^3 ; sig* = 248.0 km/s ; rho_crit = 126.1 Msun/kpc^3
+PI0/sig*^2 = 829.1 Msun/kpc^3 = 6.58 rho_crit
+
+=== (a) London's relation for the ideal Bose gas (below T_c) ===
+ m= 0.01 eV sigT=  100: rho_n=2.110e-07  P_T=1.084e-03  T dP/dT=2.7092e-03  T*s_vol=2.7092e-03  ratio=1.000000 ; P_T/(rho_n sigT^2) = 0.5135 (zeta(5/2)/zeta(3/2) = 0.5135)
+ m= 0.01 eV sigT=  200: rho_n=1.688e-06  P_T=3.468e-02  T dP/dT=8.6694e-02  T*s_vol=8.6694e-02  ratio=1.000000 ; P_T/(rho_n sigT^2) = 0.5135 (zeta(5/2)/zeta(3/2) = 0.5135)
+ m= 1.00 eV sigT=  100: rho_n=2.110e+01  P_T=1.084e+05  T dP/dT=2.7092e+05  T*s_vol=2.7092e+05  ratio=1.000000 ; P_T/(rho_n sigT^2) = 0.5135 (zeta(5/2)/zeta(3/2) = 0.5135)
+ m= 1.00 eV sigT=  200: rho_n=1.688e+02  P_T=3.468e+06  T dP/dT=8.6694e+06  T*s_vol=8.6694e+06  ratio=1.000000 ; P_T/(rho_n sigT^2) = 0.5135 (zeta(5/2)/zeta(3/2) = 0.5135)
+ => at fixed mu: dP = s_vol dT (London) ; integrated: Delta P = P_T(T_in) - P_T(T_out), independent of the total density
+
+=== (b) normal-component pressure in the mass window (Msun (km/s)^2/kpc^3 and PI0) ===
+ m= 0.006 eV | sig=100: P_T=2.8e-12 PI0, rho_n=2.7e-08 | sig=200: P_T=8.8e-11 PI0, rho_n=2.2e-07 | sig=248: P_T=2.6e-10 PI0, rho_n=4.2e-07
+ m= 0.012 eV | sig=100: P_T=4.4e-11 PI0, rho_n=4.4e-07 | sig=200: P_T=1.4e-09 PI0, rho_n=3.5e-06 | sig=248: P_T=4.1e-09 PI0, rho_n=6.7e-06
+ m= 0.300 eV | sig=100: P_T=1.7e-05 PI0, rho_n=1.7e-01 | sig=200: P_T=5.5e-04 PI0, rho_n=1.4e+00 | sig=248: P_T=1.6e-03 PI0, rho_n=2.6e+00
+ m= 1.800 eV | sig=100: P_T=2.2e-02 PI0, rho_n=2.2e+02 | sig=200: P_T=7.1e-01 PI0, rho_n=1.8e+03 | sig=248: P_T=2.1e+00 PI0, rho_n=3.4e+03
+ m= 4.500 eV | sig=100: P_T=8.7e-01 PI0, rho_n=8.7e+03 | sig=200: P_T=2.8e+01 PI0, rho_n=6.9e+04 | sig=248: P_T=8.2e+01 PI0, rho_n=1.3e+05
+ mass m needed for P_T = F PI0 (degenerate normal component), and the normal density it implies:
+  F=  0.9  sigT=100: m c^2 =  4.54 eV, rho_n = 8.94e+03 Msun/kpc^3 =   70.9 rho_crit
+  F=  0.9  sigT=200: m c^2 =  1.91 eV, rho_n = 2.23e+03 Msun/kpc^3 =   17.7 rho_crit
+  F=  0.9  sigT=248: m c^2 =  1.46 eV, rho_n = 1.45e+03 Msun/kpc^3 =   11.5 rho_crit
+  F=  1.6  sigT=100: m c^2 =  5.24 eV, rho_n = 1.59e+04 Msun/kpc^3 =  126.0 rho_crit
+  F=  1.6  sigT=200: m c^2 =  2.20 eV, rho_n = 3.97e+03 Msun/kpc^3 =   31.5 rho_crit
+  F=  1.6  sigT=248: m c^2 =  1.68 eV, rho_n = 2.58e+03 Msun/kpc^3 =   20.5 rho_crit
+  F=  3.7  sigT=100: m c^2 =  6.46 eV, rho_n = 3.67e+04 Msun/kpc^3 =  291.4 rho_crit
+  F=  3.7  sigT=200: m c^2 =  2.72 eV, rho_n = 9.19e+03 Msun/kpc^3 =   72.9 rho_crit
+  F=  3.7  sigT=248: m c^2 =  2.08 eV, rho_n = 5.97e+03 Msun/kpc^3 =   47.4 rho_crit
+  F= 15.0  sigT=100: m c^2 =  9.17 eV, rho_n = 1.49e+05 Msun/kpc^3 = 1181.4 rho_crit
+  F= 15.0  sigT=200: m c^2 =  3.85 eV, rho_n = 3.72e+04 Msun/kpc^3 =  295.4 rho_crit
+  F= 15.0  sigT=248: m c^2 =  2.95 eV, rho_n = 2.42e+04 Msun/kpc^3 =  192.1 rho_crit
+
+=== (c) minimal mass of the carrier (any fluid that reads lambda), Milky Way ===
+ R(kpc)  F(PI0)  sig(km/s)  rho_min(Msun/kpc^3)  [rho_crit]   M uniform(<R)   M isothermal r^-2 (<R)   M_lens(<R)=V_f^2R/G
+   250   15.0    122.5     5.095e+04  [ 404.1]    3.33e+12        1.00e+13             1.75e+12   (trial, wall at 230-300 (v27))
+   250   15.0    200.0     1.912e+04  [ 151.7]    1.25e+12        3.75e+12             1.75e+12   (trial, wall at 230-300 (v27))
+   250   15.0    248.0     1.244e+04  [  98.6]    8.14e+11        2.44e+12             1.75e+12   (trial, wall at 230-300 (v27))
+   300    3.7    122.5     1.257e+04  [  99.7]    1.42e+12        4.26e+12             2.09e+12   (stationary, 1234)
+   300    3.7    200.0     4.717e+03  [  37.4]    5.33e+11        1.60e+12             2.09e+12   (stationary, 1234)
+   300    3.7    248.0     3.068e+03  [  24.3]    3.47e+11        1.04e+12             2.09e+12   (stationary, 1234)
+   500    1.6    122.5     5.435e+03  [  43.1]    2.85e+12        8.54e+12             3.49e+12   (broad wall, v27)
+   500    1.6    200.0     2.040e+03  [  16.2]    1.07e+12        3.20e+12             3.49e+12   (broad wall, v27)
+   500    1.6    248.0     1.327e+03  [  10.5]    6.95e+11        2.08e+12             3.49e+12   (broad wall, v27)
+   700    0.9    122.5     3.057e+03  [  24.2]    4.39e+12        1.32e+13             4.89e+12   (stationary large wall, 1234)
+   700    0.9    200.0     1.147e+03  [   9.1]    1.65e+12        4.95e+12             4.89e+12   (stationary large wall, 1234)
+   700    0.9    248.0     7.462e+02  [   5.9]    1.07e+12        3.22e+12             4.89e+12   (stationary large wall, 1234)
+ (labelled inventory of the law N(<180) = 1.21e+12 ; M_b = 6e+10)
+
+=== (d) upper bound: whole lens mass as one isothermal gas, sigma^2 = V_f^2/2 (tau = 1): P = V_f^4/(8 pi G R^2) ===
+  R= 250: P_SIS =  2.62 PI0 vs deficit  15.0 (trial, wall at 230-300 (v27)) ; held by the step at sig*: sig*^2 rho_SIS = 10.72 PI0
+  R= 300: P_SIS =  1.82 PI0 vs deficit   3.7 (stationary, 1234) ; held by the step at sig*: sig*^2 rho_SIS =  7.44 PI0
+  R= 500: P_SIS =  0.65 PI0 vs deficit   1.6 (broad wall, v27) ; held by the step at sig*: sig*^2 rho_SIS =  2.68 PI0
+  R= 700: P_SIS =  0.33 PI0 vs deficit   0.9 (stationary large wall, 1234) ; held by the step at sig*: sig*^2 rho_SIS =  1.37 PI0
+
+=== (e) the carrier inside the zone of the law ===
+  wall R= 250, F=15.0: r^-2 carrier at sigma=200 holds M(<75 kpc)=1.13e+12 =  18.8 M_b ; M(<180)=2.70e+12
+  wall R= 300, F= 3.7: r^-2 carrier at sigma=200 holds M(<75 kpc)=4.00e+11 =   6.7 M_b ; M(<180)=9.60e+11
+  wall R= 500, F= 1.6: r^-2 carrier at sigma=200 holds M(<75 kpc)=4.81e+11 =   8.0 M_b ; M(<180)=1.15e+12
+  wall R= 700, F= 0.9: r^-2 carrier at sigma=200 holds M(<75 kpc)=5.30e+11 =   8.8 M_b ; M(<180)=1.27e+12
+  uniform normal component (degenerate zone): no force inside (uniform P), but its mass fraction of the law charge:
+   F=0.9: rho_n = 2.24e+03 ; at r=   75 the law charge is ~9.88e+04 -> f_n = 0.02
+   F=0.9: rho_n = 2.24e+03 ; at r=  180 the law charge is ~1.71e+04 -> f_n = 0.13
+   F=1.6: rho_n = 3.98e+03 ; at r=   75 the law charge is ~9.88e+04 -> f_n = 0.04
+   F=1.6: rho_n = 3.98e+03 ; at r=  180 the law charge is ~1.71e+04 -> f_n = 0.23
+   F=3.7: rho_n = 9.19e+03 ; at r=   75 the law charge is ~9.88e+04 -> f_n = 0.09
+   F=3.7: rho_n = 9.19e+03 ; at r=  180 the law charge is ~1.71e+04 -> f_n = 0.54
+
+=== (f) pressure of the condensate itself (contact g_c n^2/2 = 2 pi G kappa lam^3 rho^2) ===
+  rho = 1.73e+04: P_contact = 8.09e+02 = 1.6e-05 PI0
+  rho = 1.00e+05: P_contact = 2.70e+04 = 5.3e-04 PI0
+  rho = 1.00e+06: P_contact = 2.70e+06 = 5.3e-02 PI0
+
+=== (g) PI0 in baryonic units (baryons do not read lambda: their pressure does not act on the wall) ===
+  PI0 / k_B = 250 K cm^-3
+
+=== (h) a carrier held only by the step leaks over it: evaporation time t ~ (R/3 sigma) exp(sig*^2/sigma^2) ===
+  R= 300, sigma= 100: t_ev ~   458.50 Gyr
+  R= 300, sigma= 150: t_ev ~    10.03 Gyr
+  R= 300, sigma= 200: t_ev ~     2.28 Gyr
+  R= 300, sigma= 248: t_ev ~     1.07 Gyr
+  R= 500, sigma= 100: t_ev ~   764.16 Gyr
+  R= 500, sigma= 150: t_ev ~    16.72 Gyr
+  R= 500, sigma= 200: t_ev ~     3.79 Gyr
+  R= 500, sigma= 248: t_ev ~     1.79 Gyr

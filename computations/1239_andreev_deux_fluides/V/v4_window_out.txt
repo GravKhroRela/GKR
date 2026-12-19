@@ -1,0 +1,71 @@
+Milky Way, V_f = 173.3 km/s ; inventory needed to reach R: N(<R) = V_f^2 R / G (Kravtsov: 1.21e+12 within 180 kpc)
+ R    N(<R)   rho_law(R)  sigma_T  m(eV)  F_bath  F_classical  ceiling  need(stat/trial)   t_leak(Gyr)  E_th(uniform bath)
+ 250  1.75e+12  8.89e+03    150    3.34   1.88    3.67      10.72   2.50-15.0           41.3     1.01e+16
+ 250  1.75e+12  8.89e+03    200    2.69   2.81    5.47      10.72   2.50-15.0            4.7     1.79e+16
+ 250  1.75e+12  8.89e+03    248    2.29   3.48    6.78      10.72   2.50-15.0            1.6     2.76e+16
+ 250  1.75e+12  8.89e+03    350    1.77   4.33    8.43      10.72   2.50-15.0            0.5     5.49e+16
+ 300  2.09e+12  6.17e+03    150    3.05   1.31    2.55       7.44   2.50- 3.7           41.8     1.21e+16
+ 300  2.09e+12  6.17e+03    200    2.46   1.95    3.80       7.44   2.50- 3.7            5.1     2.15e+16
+ 300  2.09e+12  6.17e+03    248    2.09   2.42    4.71       7.44   2.50- 3.7            1.8     3.31e+16
+ 300  2.09e+12  6.17e+03    350    1.62   3.01    5.85       7.44   2.50- 3.7            0.6     6.59e+16
+ 400  2.79e+12  3.47e+03    150    2.64   0.74    1.43       4.19   1.30- 2.2           43.8     1.61e+16
+ 400  2.79e+12  3.47e+03    200    2.13   1.10    2.14       4.19   1.30- 2.2            5.9     2.87e+16
+ 400  2.79e+12  3.47e+03    248    1.81   1.36    2.65       4.19   1.30- 2.2            2.2     4.41e+16
+ 400  2.79e+12  3.47e+03    350    1.40   1.69    3.29       4.19   1.30- 2.2            0.8     8.78e+16
+ 500  3.49e+12  2.22e+03    150    2.36   0.47    0.92       2.68   1.30- 1.8           46.4     2.02e+16
+ 500  3.49e+12  2.22e+03    200    1.90   0.70    1.37       2.68   1.30- 1.8            6.7     3.58e+16
+ 500  3.49e+12  2.22e+03    248    1.62   0.87    1.69       2.68   1.30- 1.8            2.6     5.51e+16
+ 500  3.49e+12  2.22e+03    350    1.25   1.08    2.11       2.68   1.30- 1.8            0.9     1.10e+17
+ 700  4.89e+12  1.13e+03    150    2.00   0.24    0.47       1.37   0.75- 0.9           52.5     2.82e+16
+ 700  4.89e+12  1.13e+03    200    1.61   0.36    0.70       1.37   0.75- 0.9            8.4     5.02e+16
+ 700  4.89e+12  1.13e+03    248    1.37   0.44    0.86       1.37   0.75- 0.9            3.4     7.72e+16
+ 700  4.89e+12  1.13e+03    350    1.06   0.55    1.08       1.37   0.75- 0.9            1.2     1.54e+17
+ 900  6.28e+12  6.86e+02    150    1.76   0.15    0.28       0.83   0.75- 0.9           59.1     3.63e+16
+ 900  6.28e+12  6.86e+02    200    1.42   0.22    0.42       0.83   0.75- 0.9           10.0     6.45e+16
+ 900  6.28e+12  6.86e+02    248    1.21   0.27    0.52       0.83   0.75- 0.9            4.1     9.92e+16
+ 900  6.28e+12  6.86e+02    350    0.93   0.33    0.65       0.83   0.75- 0.9            1.6     1.98e+17
+ accreted energy since polarization (step + fall), 0.6-1.0e12 Msun x 7-8e4 (km/s)^2 = 4-8e16 Msun (km/s)^2 (v2)
+
+ best ratio F_bath / need (sigma_T <= sig*, stationary needs, i.e. the most favourable):
+  R=250: F_bath(sig*) =  3.48 PI0 ; need 2.50-15.00 -> ratio 0.23-1.39
+  R=300: F_bath(sig*) =  2.42 PI0 ; need 2.50- 3.70 -> ratio 0.65-0.97
+  R=400: F_bath(sig*) =  1.36 PI0 ; need 1.30- 2.20 -> ratio 0.62-1.05
+  R=500: F_bath(sig*) =  0.87 PI0 ; need 1.30- 1.80 -> ratio 0.48-0.67
+  R=700: F_bath(sig*) =  0.44 PI0 ; need 0.75- 0.95 -> ratio 0.47-0.59
+  R=900: F_bath(sig*) =  0.27 PI0 ; need 0.75- 0.95 -> ratio 0.28-0.36
+
+=== classical hot gas (not degenerate) inside the zone of the law: its gradient acts like tau ===
+  sigma=200, wall R=300: at r=  30 kpc gas/law = 0.056, pressure-gradient share of the support = 0.056 (tau-like ; SPARC: < 0.03)
+  sigma=200, wall R=300: at r=  75 kpc gas/law = 0.177, pressure-gradient share of the support = 0.177 (tau-like ; SPARC: < 0.03)
+  sigma=200, wall R=500: at r=  30 kpc gas/law = 0.030, pressure-gradient share of the support = 0.030 (tau-like ; SPARC: < 0.03)
+  sigma=200, wall R=500: at r=  75 kpc gas/law = 0.093, pressure-gradient share of the support = 0.093 (tau-like ; SPARC: < 0.03)
+  sigma=248, wall R=300: at r=  30 kpc gas/law = 0.031, pressure-gradient share of the support = 0.031 (tau-like ; SPARC: < 0.03)
+  sigma=248, wall R=300: at r=  75 kpc gas/law = 0.123, pressure-gradient share of the support = 0.123 (tau-like ; SPARC: < 0.03)
+  sigma=248, wall R=500: at r=  30 kpc gas/law = 0.014, pressure-gradient share of the support = 0.014 (tau-like ; SPARC: < 0.03)
+  sigma=248, wall R=500: at r=  75 kpc gas/law = 0.057, pressure-gradient share of the support = 0.057 (tau-like ; SPARC: < 0.03)
+
+=== dwarfs: same construction (V_f = 62 km/s), ceiling and bath at sig* ===
+  R= 100: rho_law = 7.11e+03, F_bath(sig*) =  2.785 PI0, ceiling sig*^2 rho =  8.578 PI0 (floor of any deficit: 0.5 PI0)
+  R= 200: rho_law = 1.78e+03, F_bath(sig*) =  0.696 PI0, ceiling sig*^2 rho =  2.145 PI0 (floor of any deficit: 0.5 PI0)
+  R= 300: rho_law = 7.90e+02, F_bath(sig*) =  0.309 PI0, ceiling sig*^2 rho =  0.953 PI0 (floor of any deficit: 0.5 PI0)
+  R= 850: rho_law = 9.84e+01, F_bath(sig*) =  0.039 PI0, ceiling sig*^2 rho =  0.119 PI0 (floor of any deficit: 0.5 PI0)
+
+=== the scaling that decides: F_bath / F_need ~ sigma_T^2 V_f^2 / (G R^2 PI0) ; at fixed R the bath falls as V_f^2 ===
+  V_f =  62.0: F_bath(sig*) reaches the absolute floor PI0/2 only for R <  236.0 kpc
+  V_f = 100.0: F_bath(sig*) reaches the absolute floor PI0/2 only for R <  380.6 kpc
+  V_f = 173.3: F_bath(sig*) reaches the absolute floor PI0/2 only for R <  659.6 kpc
+  V_f = 250.0: F_bath(sig*) reaches the absolute floor PI0/2 only for R <  951.6 kpc
+
+=== heat budget of the bath vs heat brought by the charge that must build the inventory (accreted share 75-99 %) ===
+  R=300 sigma_T=200: E_th=2.15e+16 = 0.17 of accreted heat 1.25e+17; escape must remove 1.10e+12 -> inventory 9.89e+11 = 0.47 of the 2.09e+12 needed (accreted share 0.75)
+  R=300 sigma_T=200: E_th=2.15e+16 = 0.13 of accreted heat 1.65e+17; escape must remove 1.53e+12 -> inventory 5.62e+11 = 0.27 of the 2.09e+12 needed (accreted share 0.99)
+  R=300 sigma_T=248: E_th=3.31e+16 = 0.26 of accreted heat 1.25e+17; escape must remove 9.81e+11 -> inventory 1.11e+12 = 0.53 of the 2.09e+12 needed (accreted share 0.75)
+  R=300 sigma_T=248: E_th=3.31e+16 = 0.20 of accreted heat 1.65e+17; escape must remove 1.41e+12 -> inventory 6.86e+11 = 0.33 of the 2.09e+12 needed (accreted share 0.99)
+  R=400 sigma_T=200: E_th=2.87e+16 = 0.18 of accreted heat 1.55e+17; escape must remove 1.43e+12 -> inventory 1.36e+12 = 0.49 of the 2.79e+12 needed (accreted share 0.75)
+  R=400 sigma_T=200: E_th=2.87e+16 = 0.14 of accreted heat 2.05e+17; escape must remove 2.00e+12 -> inventory 7.94e+11 = 0.28 of the 2.79e+12 needed (accreted share 0.99)
+  R=400 sigma_T=248: E_th=4.41e+16 = 0.28 of accreted heat 1.55e+17; escape must remove 1.26e+12 -> inventory 1.53e+12 = 0.55 of the 2.79e+12 needed (accreted share 0.75)
+  R=400 sigma_T=248: E_th=4.41e+16 = 0.22 of accreted heat 2.05e+17; escape must remove 1.82e+12 -> inventory 9.69e+11 = 0.35 of the 2.79e+12 needed (accreted share 0.99)
+  R=500 sigma_T=200: E_th=3.58e+16 = 0.19 of accreted heat 1.84e+17; escape must remove 1.76e+12 -> inventory 1.73e+12 = 0.50 of the 3.49e+12 needed (accreted share 0.75)
+  R=500 sigma_T=200: E_th=3.58e+16 = 0.15 of accreted heat 2.43e+17; escape must remove 2.46e+12 -> inventory 1.04e+12 = 0.30 of the 3.49e+12 needed (accreted share 0.99)
+  R=500 sigma_T=248: E_th=5.51e+16 = 0.30 of accreted heat 1.84e+17; escape must remove 1.53e+12 -> inventory 1.96e+12 = 0.56 of the 3.49e+12 needed (accreted share 0.75)
+  R=500 sigma_T=248: E_th=5.51e+16 = 0.23 of accreted heat 2.43e+17; escape must remove 2.23e+12 -> inventory 1.26e+12 = 0.36 of the 3.49e+12 needed (accreted share 0.99)

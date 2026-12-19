@@ -1,0 +1,13 @@
+# 1237 — BILAN : le tri des naines exige-t-il K_u ?
+
+19 décembre 2026. Protocole écrit avant calcul ; V indépendant (`V/V_1237.md`, scripts v1–v4, lib1237.py), relu par E. Aucun dossier E/ lu par V. Read et al. 2019 (MNRAS 484, 1401 ; arXiv:1808.06634) vérifié en ligne ; table 1 identique au fichier du dépôt.
+
+## Verdict : non — K_u peut descendre à ~0,2 K_u,v27 [C, N, Ca]
+1. **Données** : les classes observées sont séparées par l'**environnement** (satellite contre isolé), sans exception ; la densité ne trie rien (tous les objets 600–4 000 fois au-dessus du seuil de naissance local). Read et al. rangent Aquarius et CVnIdwA avec les irrégulières peu denses, à cœur : à 150 pc la charge héritée (NFW) les surestime d'un facteur 3,5–4,8 et la loi fait mieux. **Correction pour la v27** : Aquarius et CVnIdwA sont du côté polarisé dans les données, contrairement au classement « non polarisables » de l'article.
+2. Depuis « une seule polarisation par milieu », K_u ne compte pour les satellites que par une marge ∝ K_u (135–450 pour les sphéroïdes ; 4,8–5,4 pour le Grand Nuage). Les seules isolées qui fixaient K_u sont polarisées.
+3. **K_u minimal** : fixé par le Grand Nuage seul, K_u ≳ 0,19–0,21 K_u,v27 ≈ 0,8×10²⁹ J/m (V_∞ ≈ 7,4 km/s, ℓ ≈ 150–160 kpc), si le bord du satellite est au rayon de Jacobi (≳ 0,65 K_u,v27 s'il va à deux rayons de Jacobi). Borne haute facultative V_∞ < 10,8 km/s (Aquarius polarisable ; SPARC 98,8 % → 100 %). Ni les cœurs, ni les lentilles, ni le fond, ni κ ne bornent K_u par le bas. Marges du Grand Nuage reprises de 1106, non recalculées : le K_u minimal en dépend.
+4. **Paroi** : sans voie C, rien ne tient (déficit ≥ Π₀/2 ; parois larges 0,70–0,83 Π₀ à k = 0,2). **Avec la voie C (activité conservée, 1234) à k = 0,2** : plus petit domaine tenu 437 → 195 kpc ; la Voie lactée tient, loi intacte, dès R_h ≈ 400 kpc (contre ~700 à k = 1) ; une naine vers 300–400 kpc (contre 850) ; l'activité de naissance ne manque plus que d'un facteur 1,6 pour la Voie lactée (contre ~9), encore 8–30 pour les naines. La voie C reste posée [P].
+5. **Ce qui devient fragile** : la marge du Grand Nuage (→ 1 à k ≈ 0,2) ; Leo I et Leo II (210–260 kpc) dans le domaine de l'hôte (5–7 % de rotors libres ; la loi rate Leo II d'environ 6 erreurs). À réécrire : nombre des pépites (σ*⁴/4πGK_u : 11 → 56), coïncidence κ–K_u de 1173, paragraphe « Satellites et petites naines ».
+
+## Synthèse
+Baisser K_u ne coûte rien d'observable et aide beaucoup la voie C ; il ne suffit pas seul. Combinaison à examiner : K_u ≈ 0,2 K_u,v27 + activité conservée + une source d'activité (manque résiduel ×1,6 pour la Voie lactée).

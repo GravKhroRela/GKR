@@ -56,3 +56,6 @@
 | 1234 | computations/1234_activite_etat_helium3 | Activité comme état (³He, aimants, gaz de Fermi) : voie D échoue ; voie C (activité conservée) tient au-delà de ~1,25 ℓ seulement ; ℓ sans liberté |
 | 1235 | computations/1235_modele_dynamique_etape1 | Modèle dynamique, étape 1 : inventaire du statique ; raideur cinétique (charge, trios) ne dérive pas K_u ; cohésion covariante = front à c |
 | 1236 | computations/1236_rotors_dynamiques_etape2 | Rotors dynamiques à l'Étage I : forme de Maxwell (½F² + div²) satisfait causalité, énergie, limite statique, criticité ; graviton exact à c |
+| 1237 | computations/1237_tri_naines_Ku | Tri des naines : par l'environnement ; K_u peut descendre à ~0,2 ; voie C tient la Voie lactée dès ~400 kpc |
+| 1238 | computations/1238_chiralites_spin4 | Chiralités SU(2)_L×SU(2)_R : n'ouvrent pas la porte D ; mesure mieux motivée, non dérivée |
+| 1239 | computations/1239_andreev_deux_fluides | Andreev et deux fluides : pas de source d'activité ; effet fontaine à l'ordre de grandeur mais budget de chaleur et d'inventaire non fermé |

@@ -1,0 +1,14 @@
+# part empty, K_u = 0.200 K_u,v27 = 8.000e+28 J/m ; V_inf = 7.43 km/s ; ell = 156 kpc
+--- empty space ---
+  mu/PI0   R_h   R(0.9)  R(0.1)  R_eq   Q[kpc^3]   lam_centre lam(r_c) lam(233) lam(254)  B/PI0  latent/PI0  mu-latent
+  0.600     826     680     948     833  2.421e+09  0.9998  nan  nan  nan  0.100  +0.000  0.600
+  0.700     398     230     528     421  3.126e+08  0.9730  nan  nan  nan  0.188  +0.000  0.700
+  0.800     233       0     383     283  9.468e+07  0.8351  nan  nan  nan  0.213  +0.000  0.800
+  0.900      77       0     302     215  4.143e+07  0.5461  nan  nan  nan  0.138  +0.000  0.900
+  0.940       0       0     272     199  3.308e+07  0.3776  nan  nan  nan  0.081  +0.000  0.940
+  0.960       0       0     249     195  3.121e+07  0.2760  nan  nan  nan  0.049  +0.000  0.960
+  0.970       0       0     230     196  3.133e+07  0.2188  nan  nan  nan  0.033  +0.000  0.970
+  0.980       0       0     188     199  3.302e+07  0.1558  nan  nan  nan  0.018  +0.000  0.980
+  dQ/dmu signs: - - - - - + +
+  Q_min over the scan: 3.121e+07 kpc^3 at mu = 0.960 PI0 (R_eq = 195 kpc = 1.25 ell, R_h = 0 kpc)
+  expected from 1234 (wall units): R_eq,min = 1.25 ell = 195 kpc, Q_min = 8.22 ell^3 = 3.122e+07 kpc^3

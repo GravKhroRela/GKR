@@ -1,0 +1,22 @@
+# check: K_u,v27 = 6.2072e+12 Msun(km/s)^2/kpc ; (3 pi^2/4) kappa eps_L with kappa = 0.1 : 6.0158e+12 (ratio 1.032)
+
+  k      K[J/m]   V_inf  ell   R_eq,min  Q_min[kpc^3]  M200 with Q_birth=Q_min   N_nugget  phonon coupl.  kappa_1173  force/grav(V=60)  sat bound V_s<  birth radius(rho=2rho_nais)
+  1.000  4.00e+29  16.62   349    436    3.49e+08      1.5e+12                   11.3     43- 270   0.1032       13.9           366          493 kpc
+  0.650  2.60e+29  13.40   281    352    1.83e+08      8.3e+11                   17.3     66- 415   0.0671       17.2           295          398 kpc
+  0.422  1.69e+29  10.80   227    283    9.57e+07      4.5e+11                   26.7    102- 640   0.0435       21.4           238          321 kpc
+  0.300  1.20e+29   9.10   191    239    5.74e+07      2.8e+11                   37.6    143- 900   0.0310       25.3           201          270 kpc
+  0.200  8.00e+28   7.43   156    195    3.12e+07      1.5e+11                   56.4    215-1350   0.0206       31.0           164          221 kpc
+  0.185  7.40e+28   7.15   150    188    2.78e+07      1.4e+11                   60.9    232-1459   0.0191       32.3           158          212 kpc
+  0.100  4.00e+28   5.26   110    138    1.10e+07      5.7e+10                  112.8    430-2700   0.0103       43.9           116          156 kpc
+
+  layer thickness pi sqrt2 (V_inf/V) r, in units of r:
+  k = 1.000: V = 30: 2.46 r ; V = 60: 1.23 r ; V = 120: 0.62 r ; V = 200: 0.37 r
+  k = 0.422: V = 30: 1.60 r ; V = 60: 0.80 r ; V = 120: 0.40 r ; V = 200: 0.24 r
+  k = 0.200: V = 30: 1.10 r ; V = 60: 0.55 r ; V = 120: 0.28 r ; V = 200: 0.17 r
+
+  small-halo polarisation speed (v27: 23-27 km/s at V_inf = 16.5, ratio 1.39-1.64 from cores/edges):
+  k = 1.000: ~23-27 km/s
+  k = 0.422: ~15-18 km/s
+  k = 0.200: ~10-12 km/s
+
+  LMC (V_s = 92 km/s, V_h = 200): analytic bound requires V_inf > 4.2 km/s (k > 0.063) ; 1106 joint-cost numerics (margin 4.8-5.4) require k > 0.185-0.208

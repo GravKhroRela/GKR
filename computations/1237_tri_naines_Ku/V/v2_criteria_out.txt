@@ -1,0 +1,55 @@
+
+## v27 classes: NP = 7 dSph + Aquarius + CVnIdwA | P = Fornax + 6 dIrr
+  criterion                              misclassified  sense        margin (separable)   NP range | P range
+  Hardy threshold V_inf,sp [km/s]          0          P higher     x1.49               [10.3, 16.4] | [24.4, 32]
+  V_max of the charge [km/s]               0          P higher     x1.07               [15.3, 32.5] | [34.8, 50.4]
+  V_c(R1/2) [km/s]                         0          P higher     x1.07               [7.6, 16.9] | [18.1, 23.4]
+  R1/2 [kpc]                               1          P higher     overlap             [0.176, 1.14] | [0.71, 1.9]
+  r_s [kpc]                                2          P higher     overlap             [1.14, 4.17] | [2.75, 4.64]
+  edge radius R [kpc]                      1          P higher     overlap             [4.46, 57.8] | [13.6, 147]
+  rho(150pc)/rho_nais                      2          P lower      overlap             [3.98e+04, 2.85e+05] | [2.17e+04, 9.53e+04]
+  <rho>_edge [Msun/kpc^3]                  3          P lower      overlap             [3.1e+03, 2.2e+06] | [2.85e+03, 7.55e+05]
+  q(R1/2)/a0                               3          P lower      overlap             [0.0447, 0.274] | [0.0701, 0.151]
+  M200 [Msun]                              0          P higher     x1.46               [6.8e+08, 5.7e+09] | [8.3e+09, 2.4e+10]
+  M_b [Msun]                               1          P higher     overlap             [2.9e+05, 6.83e+07] | [4.3e+07, 1.8e+09]
+  environment (1 sat, 2 isolated)          3          P higher     overlap             [1, 2] | [1, 2]
+
+## data classes (Read+2019 / v1 part B): dense = 7 dSph | low-density = 8 dIrr (Fornax excluded)
+  criterion                              misclassified  sense        margin (separable)   NP range | P range
+  Hardy threshold V_inf,sp [km/s]          2          P higher     overlap             [10.3, 16.4] | [10.8, 32]
+  V_max of the charge [km/s]               2          P higher     overlap             [17.1, 32.5] | [15.3, 46.4]
+  V_c(R1/2) [km/s]                         2          P higher     overlap             [10.4, 16.9] | [7.6, 23.4]
+  R1/2 [kpc]                               1          P higher     overlap             [0.176, 0.695] | [0.37, 1.9]
+  r_s [kpc]                                4          P higher     overlap             [1.14, 4.17] | [1.17, 4.64]
+  edge radius R [kpc]                      0          P higher     x6.36               [4.46, 6.65] | [42.3, 147]
+  rho(150pc)/rho_nais                      0          P lower      x2.23               [1.4e+05, 2.85e+05] | [2.17e+04, 6.27e+04]
+  <rho>_edge [Msun/kpc^3]                  0          P lower      x208.15             [6.57e+05, 2.2e+06] | [2.85e+03, 3.16e+03]
+  q(R1/2)/a0                               0          P lower      x1.14               [0.118, 0.274] | [0.0447, 0.103]
+  M200 [Msun]                              2          P higher     overlap             [8e+08, 5.7e+09] | [6.8e+08, 2.4e+10]
+  M_b [Msun]                               1          P higher     overlap             [2.9e+05, 5.5e+06] | [3.98e+06, 1.8e+09]
+  environment (1 sat, 2 isolated)          0          P higher     x2.00               [1, 1] | [2, 2]
+
+## SPARC Q1-2 (n = 163): Hardy threshold V_inf,sp per galaxy (1103/V construction)
+  lowest: UGC07577 11.4, CamB 12.5, D564-8 18.3, UGC04483 18.6, UGC07559 23.0, UGC07866 23.3
+  V_inf = 16.62 km/s  (K_u/K_u,v27 = 1.000, ell = 349 kpc): SPARC polarisable (V_inf,sp > V_inf) =  98.8 %
+  V_inf = 14.00 km/s  (K_u/K_u,v27 = 0.709, ell = 294 kpc): SPARC polarisable (V_inf,sp > V_inf) =  98.8 %
+  V_inf = 12.00 km/s  (K_u/K_u,v27 = 0.521, ell = 252 kpc): SPARC polarisable (V_inf,sp > V_inf) =  99.4 %
+  V_inf = 10.80 km/s  (K_u/K_u,v27 = 0.422, ell = 227 kpc): SPARC polarisable (V_inf,sp > V_inf) = 100.0 %
+  V_inf =  9.00 km/s  (K_u/K_u,v27 = 0.293, ell = 189 kpc): SPARC polarisable (V_inf,sp > V_inf) = 100.0 %
+  V_inf =  7.60 km/s  (K_u/K_u,v27 = 0.209, ell = 160 kpc): SPARC polarisable (V_inf,sp > V_inf) = 100.0 %
+  V_inf =  5.00 km/s  (K_u/K_u,v27 = 0.090, ell = 105 kpc): SPARC polarisable (V_inf,sp > V_inf) = 100.0 %
+
+## Satellites in the host domain (1106/V, "une seule polarisation par milieu"): margin = factor by which the gradient
+   cost exceeds the gain at V_inf = 16.5 km/s ; dividing K_u by the margin brings it to 1.
+  analytic Poincare bound (separable gain): V_s < 4 sqrt2 pi sig* V_inf / V_h = 364 km/s (V_inf = 16.5) ; LMC margin (V_b/V_s)^2 = 15.6 -> V_inf >= 4.2 km/s
+  8 dSph, joint vectorial cost, domain r_J   margin 135.0-450.0 -> K_u >= 0.002-0.007 K_u,v27 ; V_inf >= 0.8-1.4 km/s ; ell >= 16-30 kpc
+  LMC, joint vectorial cost, domain r_J      margin   4.8-  5.4 -> K_u >= 0.185-0.208 K_u,v27 ; V_inf >= 7.1-7.5 km/s ; ell >= 150-159 kpc
+  LMC, joint vectorial cost, domain 2 r_J    margin   1.4-  1.6 -> K_u >= 0.625-0.714 K_u,v27 ; V_inf >= 13.0-13.9 km/s ; ell >= 276-295 kpc
+  LMC, separable cost, domain r_J            margin  60.0-150.0 -> K_u >= 0.007-0.017 K_u,v27 ; V_inf >= 1.3-2.1 km/s ; ell >= 28-45 kpc
+
+## Window (isolated dwarfs all polarisable, as the data prefer, AND LMC dust in the host):
+  upper bound: V_inf < V_inf,sp(Aquarius) = 10.79 km/s -> K_u < 0.422 K_u,v27, ell < 227 kpc (CVnIdwA: 14.36)
+  LMC margin 5.4: V_inf >= 7.15 km/s -> window [7.15, 10.79] km/s, K_u in [0.185, 0.422] K_u,v27, ell in [150, 227] kpc
+  LMC margin 4.8: V_inf >= 7.59 km/s -> window [7.59, 10.79] km/s, K_u in [0.208, 0.422] K_u,v27, ell in [159, 227] kpc
+  LMC margin 1.6: V_inf >= 13.14 km/s -> window CLOSED
+  LMC margin 1.4: V_inf >= 14.05 km/s -> window CLOSED
