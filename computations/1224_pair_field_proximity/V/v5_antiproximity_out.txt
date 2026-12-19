@@ -1,0 +1,10 @@
+ r0    w   F1216 | dF/eta: X=A^2   X=|A|  | eta needed (A^2, |A|)
+ 180  100   17.31 |       -0.490   -1.374  |   35.3   12.6
+ 180  600    1.83 |       -0.214   -0.717  |   8.6   2.6
+ 250  100   12.69 |       -0.177   -0.494  |   71.6   25.7
+ 250  600    1.63 |       -0.119   -0.378  |   13.7   4.3
+ 180   25   76.37 |       -0.234   -0.645  |   326.9   118.5
+
+analytic version = reshaped latent heat of unlabelled charge: -sig*^2 rho [(1-eta) lam + eta lam^2]
+birth by linear instability needs (1-eta) sig*^2 rho > U_lam(0): birth density x 1/(1-eta); none for eta >= 1
+cusp version: +c|A| makes u = 0 a cusp minimum wherever unlabelled charge sits -> no birth by instability at all

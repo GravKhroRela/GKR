@@ -1,0 +1,36 @@
+== (a) lam is even and 2-periodic in u; A is odd under u->-u and under u->2-u
+  max|lam(u)-lam(-u)| = 0.0e+00 ; max|lam(u)-lam(2-u)| = 1.6e-15
+  max|A(u)+A(-u)|     = 0.0e+00 ; max|A(u)+A(2-u)|     = 1.5e-15
+== (b) A^2 = lam(1-lam); dlam/du = pi A; (1-2lam)^2 + 4A^2 = 1
+  max|A^2-lam(1-lam)| = 1.6e-16 ; max|dlam/du - pi A| = 5.5e-10 ; max|nz^2+nperp^2-1| = 6.7e-16
+  => K_u u'^2/2 = K_u lam'^2 / (2 pi^2 lam(1-lam)) : Fisher-Rao metric of a Bernoulli(lam) variable
+    lam=0.110: u'^2 = 0.0006579249, lam'^2/(pi^2 lam(1-lam)) = 0.0006579249
+    lam=0.923: u'^2 = 0.0117800257, lam'^2/(pi^2 lam(1-lam)) = 0.0117800257
+    lam=0.585: u'^2 = 3.8641314265, lam'^2/(pi^2 lam(1-lam)) = 3.8641314265
+    lam=0.325: u'^2 = 0.0400999409, lam'^2/(pi^2 lam(1-lam)) = 0.0400999409
+    lam=0.806: u'^2 = 0.0015572240, lam'^2/(pi^2 lam(1-lam)) = 0.0015572240
+== (c) every force on u carries a factor A: dE/du = pi A dE/dlam -> poles are fixed points for ANY sources
+  (no function of lam alone has dE/du != 0 at u = 0 or 1)
+== (d) the selection energy already contains a bilinear in the pair amplitude:
+  E(lam) = Pi(lam) - lam S + lam U1(q)/4piG + A^2 q^2/8piG   (check against article form)
+   q/a0=0.0050 rho=    0 rhobar: max diff = 7.31e-17 Pi0 ; A^2 coefficient q^2/8piG = 0.055 Pi0
+   q/a0=0.0050 rho=  100 rhobar: max diff = 5.84e-16 Pi0 ; A^2 coefficient q^2/8piG = 0.055 Pi0
+   q/a0=0.0461 rho=    0 rhobar: max diff = 1.17e-15 Pi0 ; A^2 coefficient q^2/8piG = 4.704 Pi0
+   q/a0=0.0461 rho=  100 rhobar: max diff = 1.17e-15 Pi0 ; A^2 coefficient q^2/8piG = 4.704 Pi0
+   q/a0=0.2000 rho=    0 rhobar: max diff = 3.74e-14 Pi0 ; A^2 coefficient q^2/8piG = 88.546 Pi0
+   q/a0=0.2000 rho=  100 rhobar: max diff = 1.87e-14 Pi0 ; A^2 coefficient q^2/8piG = 88.546 Pi0
+  sign: +A^2 q^2/8piG >= 0 = REPULSIVE pair term (anti-proximity); in pseudo-spin language
+  A^2 = (1-nz^2)/4, i.e. an easy-axis anisotropy -(q^2/32piG) nz^2 favouring the poles (type I, beta<0).
+== (e) isotropic exchange -J n_i.n_j: local parts cancel exactly; XY-only exchange leaves -4J A^2
+   u_i=0.801 u_j=0.115: nz nz' + 4AA' = -0.551395775600, cos(pi(u_i-u_j)) = -0.551395775600
+   u_i=0.700 u_j=0.020: nz nz' + 4AA' = -0.535096777761, cos(pi(u_i-u_j)) = -0.535096777761
+   u_i=0.434 u_j=0.349: nz nz' + 4AA' = 0.964200328463, cos(pi(u_i-u_j)) = 0.964200328463
+   u_i=0.012 u_j=0.831: nz nz' + 4AA' = -0.842552743008, cos(pi(u_i-u_j)) = -0.842552743008
+   u_i=0.496 u_j=0.529: nz nz' + 4AA' = 0.994785195718, cos(pi(u_i-u_j)) = 0.994785195718
+   -> Heisenberg exchange = K_u-type stiffness only (nothing new); its transverse half alone =
+      Josephson -4J A_i A_j = -4J A^2 (local, = -4J lam(1-lam)) + 2J (A_i - A_j)^2.
+== (f) E's remark 2: d/du[-h A] at u=0 is -pi h/2 (not -pi h) with A = sin(pi u)/2;
+   induced background activity for small h: lam_bg = h^2/(4 U_lam(0)^2) (quadratic in h)
+   h=0.01 Pi0: numerical lam_bg = 2.711e-05, formula = 2.712e-05
+   h=0.10 Pi0: numerical lam_bg = 2.720e-03, formula = 2.712e-03
+   h=0.50 Pi0: numerical lam_bg = 7.157e-02, formula = 6.779e-02
