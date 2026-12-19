@@ -30,3 +30,10 @@ Données fournies par l'auteur :
 ## Suites possibles, au choix de l'auteur
 - **1245 (proposé par V).** Diagonalisation exacte de 2×2 et 2×2×2 cellules avec H_c, pour chercher une symétrie qui rendrait dégénérées la phase liée et la phase séparée. C'est le seul verrou entre la forme acquise et la grandeur. Il faut demander à l'auteur l'échelle de J_c et de a.
 - **Arrêt de la dérivation de K_u.** Garder K_u [A] avec la phrase honnête de 1243, et chercher plutôt ce qui fixe ℓ ≈ 10⁻⁴ c/H.
+
+## Addendum (19 déc., soir) : l'annexe de l'auteur « Échelle d'échange » (J1–J8)
+- L'auteur montre que le transport de la charge est exactement indépendant de J_c (∂(PHP)/∂J_c = 0). J_c ne se mesure que par un spectre interne (J3–J4 : J_c = 5(Ē_O − Ē_Q)), que l'action de la v27 ne spécifie pas.
+- La saturation fixe le produit n_act J_c = 20B²/(27C) = 4,074×10⁻¹⁰ J/m³, soit **(20/27) ε_Λ** (recalculé : ε_Λ = B²/4πG = 5,50×10⁻¹⁰ J/m³). La densité d'énergie d'échange de la cellule est celle du vide [D, sous l'hypothèse du raccord à la saturation].
+- Avec ses échelles (J_c ≈ 1,5–3,1 meV, J8), on obtient une maille a = (J_c/n_act J_c)^{1/3} ≈ 84–107 µm. La raideur cinétique (π²/2) x J_c/a donne alors K ≈ 1,4–5,8×10⁻¹⁸ J/m, soit **K/K_u ≈ 10⁻⁴⁷**, et une longueur de paroi microscopique √(K/Π₀) ≈ 2–4 cm [N, calcul E].
+- Cela confirme le résultat de 1244 aux échelles de l'auteur, et rend inutile la voie 1245 « constituants du vide », qui exigeait une maille de 10⁻²⁸ m.
+- La raideur requise s'écrit K_u = ε_Λ L² avec L ≈ 0,87 kpc. C'est la piste κε_Λ déjà examinée (et jugée sans coefficient dérivé) en 1233.
