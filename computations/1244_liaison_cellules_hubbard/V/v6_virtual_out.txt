@@ -1,0 +1,5 @@
+(a) A + 2B additive, charges A+, B+, B-: lowest 1.226922, 1.226922, 1.226922, 1.226922, 1.869712, 1.869712, 1.869712, 2.306564
+(a) A + 2B additive, charges A+, B+, B+: lowest 1.121536, 1.121536, 1.121536, 1.121536, 1.816422, 1.816422, 1.816422, 2.223660
+    note: penalty >= 1271/1800 = 0.706111 ; relative to the m f pair energy 1/5: lowest - 1/5 shown below
+    lowest - 0.2 = 1.026922 ; lowest = 1.226922 ; 1271/1800 = 0.706111
+(b) 2A + B additive, all charges +: lowest 1.121536, 1.121536, 1.121536, 1.121536, 1.816422, 1.816422, 1.816422, 1.816422, 2.223660, 2.223660 ; note first reached 1.816422204

@@ -1,0 +1,27 @@
+two writings of H_c: max |difference| = 4.4e-16 ; hermiticity 0.0e+00
+[H,Q_A] = 0.0e+00, [H,Q_B] = 0.0e+00
+
+lowest levels by sector (energy in J_c, degeneracy):
+Q_A = +1, Q_B = +1: dim  400; -0.000000(x1), 1.000000(x5), 1.177778(x10), 1.816667(x10), 2.177778(x1)
+Q_A = +1, Q_B = -1: dim  400; 0.200000(x1), 1.111111(x10), 1.200000(x5), 1.750000(x10), 2.111111(x1)
+Q_A = +1, Q_B = +0: dim  480; 0.977778(x10), 1.708798(x5), 1.857869(x5), 1.977778(x1), 2.208798(x10)
+Q_A = -1, Q_B = +1: dim  400; 0.200000(x1), 1.111111(x10), 1.200000(x5), 1.750000(x10), 2.111111(x1)
+Q_A = -1, Q_B = -1: dim  400; -0.000000(x1), 1.000000(x5), 1.177778(x10), 1.816667(x10), 2.177778(x1)
+Q_A = -1, Q_B = +0: dim  480; 0.977778(x10), 1.708798(x5), 1.857869(x5), 1.977778(x1), 2.208798(x10)
+Q_A = +0, Q_B = +1: dim  480; 0.977778(x10), 1.708798(x5), 1.857869(x5), 1.977778(x1), 2.208798(x10)
+Q_A = +0, Q_B = -1: dim  480; 0.977778(x10), 1.708798(x5), 1.857869(x5), 1.977778(x1), 2.208798(x10)
+Q_A = +0, Q_B = +0: dim  576; -0.000000(x1), 0.911111(x10), 1.000000(x5), 1.911111(x1), 2.366667(x35)
+
+full spectrum: 58 distinct levels, from -0.000000 to 4.700000
+first levels: -0.000000, 0.200000, 0.911111, 0.977778, 1.000000, 1.111111, 1.177778, 1.200000, 1.708798, 1.750000, 1.816667, 1.857869
+
+== intra-trio Hamiltonians (64 states): h_X = -sum_{pairs in X} Pi - (X + X^dag)/45 ==
+trio Q = +1: -1.227778(x4), 0.022222(x16)
+trio Q = -1: -1.227778(x4), 0.022222(x16)
+trio Q = +0: -0.544444(x4), -0.044444(x20)
+
+== separated energies, t = 0 (complete cell ground = 0) ==
+rule 1 (whole local matrix off): E_A = E_B = 0 => E_sep - E_ens = 0 ; no binding
+rule 2, constant kept whole with the separated pair: E_A + E_B = 2*(-1.227778) + 4.522222 = 2.066667 J_c  (note: 31/15 = 2.066667)
+rule 2, constant dropped: E_A + E_B = 2*(-1.227778) + 0.000000 = -2.455556 J_c  (note: 31/15 = 2.066667)
+note: mixed part alone, trace per state = -0.550000 ; intra parts traces -0.190278 each

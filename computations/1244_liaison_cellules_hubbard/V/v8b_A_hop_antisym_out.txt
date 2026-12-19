@@ -1,0 +1,4 @@
+antisymmetric: norm fraction 0.3992; Lanczos steps 400 (last beta 1.8e+00); distinct energies with weight > 1e-10: 37
+   first: 1.816422204 (7.18e-01); 2.476463805 (7.52e-03); 2.585109532 (8.18e-02); 2.629933101 (1.35e-02); 3.365589038 (4.05e-02); 3.402997063 (3.27e-02)
+symmetric: norm fraction 0.6008; Lanczos steps 400 (last beta 2.0e+00); distinct energies with weight > 1e-10: 36
+   first: 1.121535789 (8.32e-01); 2.223659615 (3.83e-02); 2.926556629 (1.60e-02); 3.142576665 (4.08e-02); 3.359052059 (3.54e-03); 3.533135289 (6.33e-03)
