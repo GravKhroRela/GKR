@@ -1,0 +1,11 @@
+(a) charge-free active state beyond r_ex: growth rate s(k) = c sqrt[(pi^2/2) U_lam(1)/K_u - k^2]
+   r = 200 kpc: s(0) = 1094 km/s/kpc (e-fold 0.89 Myr), unstable band k < 0.0037 /kpc (lambda > 1721 kpc); max at k = 0
+   r = 300 kpc: s(0) = 967 km/s/kpc (e-fold 1.01 Myr), unstable band k < 0.0032 /kpc (lambda > 1947 kpc); max at k = 0
+   r = 500 kpc: s(0) = 955 km/s/kpc (e-fold 1.02 Myr), unstable band k < 0.0032 /kpc (lambda > 1972 kpc); max at k = 0
+   (with the Rayleigh damping of 1221 the ordering is unchanged: rate is monotone decreasing in k)
+
+(b) co-clumping where a wall overlaps the law charge (r = 180 kpc, rho = 519 rhobar)
+   lam = 0.8: s_max = 4.06 km/s/kpc at k = 0.01/kpc (period 628.3 kpc); e-fold 0.24 Gyr; plateau sqrt(rho sig*^4/K_lam) = 4.06
+   lam = 0.9: s_max = 3.03 km/s/kpc at k = 0.01/kpc (period 628.3 kpc); e-fold 0.32 Gyr; plateau sqrt(rho sig*^4/K_lam) = 3.05
+   lam = 0.95: s_max = 2.19 km/s/kpc at k = 0.01/kpc (period 628.3 kpc); e-fold 0.45 Gyr; plateau sqrt(rho sig*^4/K_lam) = 2.21
+   lam = 0.99: s_max = 0.96 km/s/kpc at k = 0.01/kpc (period 628.3 kpc); e-fold 1.01 Gyr; plateau sqrt(rho sig*^4/K_lam) = 1.01

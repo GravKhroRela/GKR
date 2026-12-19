@@ -1,0 +1,33 @@
+v0 constants: Pi0 = 5.0991e+07 Msun(km/s)^2/kpc^3, K_u = 6.2072e+12, ell = 348.9 kpc, N = 1.2143e+12 Msun, sig*^4/(4piG K_u) = 11.276, sig*^2/(2 pi^2 V_inf^2) = 11.276
+
+(a) Uniform states beyond r_ex (rho = 0, q = GN/r^2). m^2 = (pi^2/2) U_lam(0) about lam = 0 ; (pi^2/2) U_lam(1) about lam = 1
+    (U_lam(1) > 0 means lam = 1 is unstable at k = 0: the fastest mode is the uniform one, not a finite k).
+    r[kpc]  q/a0     q^2/8piG   U_lam(0)   U_lam(1)   [Pi0]   minimum of E2(k) at k =
+      180  0.0461     4.714     10.576      0.399          0 (both poles, K_u > 0)
+      250  0.0239     1.267      3.554      0.270          0 (both poles, K_u > 0)
+      315  0.0151     0.503      2.010      0.255          0 (both poles, K_u > 0)
+      400  0.0093     0.193      1.388      0.251          0 (both poles, K_u > 0)
+      500  0.0060     0.079      1.159      0.250          0 (both poles, K_u > 0)
+      600  0.0042     0.038      1.076      0.250          0 (both poles, K_u > 0)
+
+(b) S2 through the charge, MW at r = 180 kpc (law): rho = 519 rhobar, sig*^2 rho = 20.7 Pi0, q/a0 = 0.0461, V'' = 0.0973, V'/q = 0.0478
+    lam   mu   V_mu      k_c or k_J [1/kpc]   N_L (Lifshitz)   k_min [1/kpc]  period [kpc]   d lam_sat = c_s^2/sig*^2
+    0.30  1  -0.4608   k_J =  13.064   charge alone Jeans-unstable for k < k_J (lambda_J = 0.5 kpc): no static uniform state
+    0.30  0  -0.4757   k_J =  13.273   charge alone Jeans-unstable for k < k_J (lambda_J = 0.5 kpc): no static uniform state
+    0.50  1  -0.2013   k_J =   4.013   charge alone Jeans-unstable for k < k_J (lambda_J = 1.6 kpc): no static uniform state
+    0.50  0  -0.2261   k_J =   4.253   charge alone Jeans-unstable for k < k_J (lambda_J = 1.5 kpc): no static uniform state
+    0.70  1  -0.0219   k_J =   0.798   charge alone Jeans-unstable for k < k_J (lambda_J = 7.9 kpc): no static uniform state
+    0.70  0  -0.0565   k_J =   1.284   charge alone Jeans-unstable for k < k_J (lambda_J = 4.9 kpc): no static uniform state
+    0.80  1  +0.0379   k_c =   0.860             470.2           3.911          1.61       7.7e-07
+    0.80  0  -0.0018   k_J =   0.185   charge alone Jeans-unstable for k < k_J (lambda_J = 33.9 kpc): no static uniform state
+    0.90  1  +0.0776   k_c =   1.032             129.1           3.321          1.89       1.1e-06
+    0.90  0  +0.0330   k_c =   0.673             303.3           2.727          2.30       1.1e-06
+    0.95  1  +0.0900   k_c =   1.024              58.8           2.645          2.38       1.3e-06
+    0.95  0  +0.0429   k_c =   0.707             123.2           2.248          2.79       1.3e-06
+    0.99  1  +0.0963   k_c =   0.996              11.4           1.538          4.09       1.5e-06
+    0.99  0  +0.0472   k_c =   0.698              23.3           1.365          4.60       1.5e-06
+    -> where V_mu > 0 (lam close to 1), N_L >> 1: the lam-rho co-modulation passes a Lifshitz point (N_L = 11-470);
+       linear response saturates at d lam ~ 1e-6 (c_s << sig*): it is the charge pile-up of the K_u layer, nonlinear.
+
+(c) min over lam in (0,1], |X| in [0, lam a0) of U_lam(|X|) = 0.000e+00 (>= 0) ; small-field check U_lam(lam q)/(lam(2-lam) q^2/2) at q = 0.01 a0, lam = 0.5: 1.0045
+    => beyond r_ex, for ANY lam pattern and ANY divergence-free vacuum polarisation: e - e(lam=0) >= Pi(lam) + K_u|grad u|^2/2 > 0.
