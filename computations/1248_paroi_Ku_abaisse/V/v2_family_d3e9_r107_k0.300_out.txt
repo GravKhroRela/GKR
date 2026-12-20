@@ -1,0 +1,16 @@
+# M_b = 3.0e+09 (a = 1.55 kpc), r_ex = 107 kpc, N = 1.635e+11 ; k = 0.300 ; V_inf = 9.10 km/s ; ell = 191.1 kpc ; r_c = 107.0 kpc ; N = 1.635e+11 Msun
+  mu/PI0   R_h   R(0.9)  R(0.1)  R_eq     Q[kpc^3]  lam(r_c)  B/PI0  latent/PI0  mu-latent  lam_h(211.5,235.6,258.2,262.0,409,415)
+  0.560    1690    1514    1839    1692  2.031e+10  1.0000  0.060  -0.000  0.560   1.000 1.000 1.000 1.000 1.000 1.000
+  0.590    1125     948    1276    1133  6.089e+09  1.0000  0.090  -0.000  0.590   1.000 1.000 1.000 1.000 1.000 1.000
+  0.620     840     660     993     853  2.601e+09  0.9999  0.122  -0.002  0.622   0.999 0.998 0.998 0.998 0.992 0.992
+  0.650     667     482     821     685  1.348e+09  0.9993  0.161  -0.011  0.661   0.992 0.990 0.988 0.987 0.950 0.947
+  0.680     549     355     705     573  7.863e+08  0.9978  0.217  -0.038  0.718   0.974 0.967 0.959 0.958 0.836 0.827
+  0.710     460     261     620     491  4.953e+08  0.9948  0.298  -0.090  0.800   0.939 0.921 0.902 0.899 0.646 0.630
+  0.740  no stationary monotone domain found
+  0.770  no stationary monotone domain found
+  0.800  no stationary monotone domain found
+  0.830  no stationary monotone domain found
+  0.860  no stationary monotone domain found
+  0.890  no stationary monotone domain found
+  dQ/dmu signs: - - - - -
+  CRITERION law+ceiling: mu* = 0.710 -> R_h = 460 kpc, Q = 4.953e+08 kpc^3 = 70.98 ell^3 ; (law: 0.710 ; ceiling: 0.710)

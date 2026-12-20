@@ -1,0 +1,78 @@
+# A. Milky Way (M_b 6e10, law charge to r_ex = 180 kpc, N = 1.21e12) ; birth activity of M200 = 1.2e12: Q_b = 2.681e+08 kpc^3
+  k      Q_min     Q_b/Q_min | law+ceiling: mu*  R_h  Q_need  Q_need/Q_b | +Leo I/II lam_h>=0.95: R_h  Q  ratio | +lam_h>=0.95 at 409-415 (Leo T, Phoenix): R_h Q ratio
+  0.120  1.45e+07   18.47    | 0.880   368  2.50e+08   0.93     |  409  3.20e+08   1.19 |  nan  nan    nan   [mw_k0.12]
+  0.125  1.54e+07   17.38    | 0.880   368  2.53e+08   0.94     |  413  3.30e+08   1.23 |  571  8.13e+08   3.03   [mw_k0.125]
+  0.200  3.12e+07    8.59    | 0.840   398  3.40e+08   1.27     |  461  4.74e+08   1.77 |  nan  nan    nan   [mw_k0.20]
+  0.300  5.74e+07    4.67    | 0.804   443  4.80e+08   1.79     |  511  6.65e+08   2.48 |  673  1.38e+09   5.17   [mw_k0.300]
+  0.420  9.50e+07    2.82    | 0.782   495  6.74e+08   2.52     |  559  8.92e+08   3.33 |  725  1.76e+09   6.58   [mw_k0.420]
+  birth activity alone meets "law intact + ceiling" for k <= 0.137 (Q_need/Q_b = 0.93 0.94 1.27 1.79 2.52 at k = 0.120 0.125 0.200 0.300 0.420)
+  birth activity alone meets "+ Leo I/II (lam_h >= 0.95)" for k <= nan (Q_need/Q_b = 1.19 1.23 1.77 2.48 3.33 at k = 0.120 0.125 0.200 0.300 0.420)
+  birth activity alone meets "+ lam_h >= 0.95 at 409-415 kpc" for k <= nan (Q_need/Q_b = 3.03 5.17 6.58 at k = 0.125 0.300 0.420)
+  k=0.125 law : accretion heat needed eta = -0.01--0.01
+  k=0.125 Leo : accretion heat needed eta = 0.02-0.03
+  k=0.125 Phoenix inside: accretion heat needed eta = 0.18-0.24
+  k=0.300 law : accretion heat needed eta = 0.09-0.11
+  k=0.300 Leo : accretion heat needed eta = 0.15-0.20
+  k=0.300 Phoenix inside: accretion heat needed eta = 0.38-0.50
+  k=0.420 law : accretion heat needed eta = 0.16-0.21
+  k=0.420 Leo : accretion heat needed eta = 0.23-0.31
+  k=0.420 Phoenix inside: accretion heat needed eta = 0.51-0.67
+
+# B. smaller galaxies (Hernquist baryons, law charge to r_ex ; M200 ~ N as in 1240)
+  object             k      Q_min     M200      Q_b       Q_b/Q_min (exist)  Q_need(law)  Q_need/Q_b  Q_need/ell^3
+  d1e11_r254         0.200  3.12e+07  2.20e+12  5.06e+08    16.211           5.75e+08         1.1      151.4
+  d1e11_r254         0.300  5.74e+07  2.20e+12  5.06e+08     8.824           7.14e+08         1.4      102.3
+  d1e8_r40           0.125  1.54e+07  1.12e+10  2.03e+06     0.131           1.04e+08        51.5       55.6
+  d1e8_r40           0.300  5.74e+07  1.12e+10  2.03e+06     0.035           5.02e+08       247.8       71.9
+  d1e9_r40           0.120  1.45e+07  6.96e+10  1.36e+07     0.936           9.99e+07         7.4       56.6
+  d1e9_r40           0.200  3.12e+07  6.96e+10  1.36e+07     0.435           2.51e+08        18.5       66.1
+  d1e9_r80           0.120  1.45e+07  7.08e+10  1.38e+07     0.953           1.24e+08         9.0       70.2
+  d1e9_r80           0.125  1.54e+07  7.08e+10  1.38e+07     0.897           1.32e+08         9.5       70.2
+  d1e9_r80           0.200  3.12e+07  7.08e+10  1.38e+07     0.443           1.82e+08        13.1       47.9
+  d1e9_r80           0.300  5.74e+07  7.08e+10  1.38e+07     0.241           3.55e+08        25.7       50.9
+  d1e9_r80           0.420  9.50e+07  7.08e+10  1.38e+07     0.146           6.32e+08        45.7       54.7
+  d3e10_r137         0.120  1.45e+07  6.47e+11  1.40e+08     9.662           1.44e+08         1.0       81.4
+  d3e10_r137         0.200  3.12e+07  6.47e+11  1.40e+08     4.490           2.31e+08         1.6       60.8
+  d3e10_r137         0.300  5.74e+07  6.47e+11  1.40e+08     2.444           3.65e+08         2.6       52.3
+  d3e10_r137         0.420  9.50e+07  6.47e+11  1.40e+08     1.476           5.75e+08         4.1       49.7
+  d3e9_r107          0.120  1.45e+07  1.64e+11  3.32e+07     2.287           9.37e+07         2.8       53.1
+  d3e9_r107          0.200  3.12e+07  1.64e+11  3.32e+07     1.063           2.73e+08         8.2       71.9
+  d3e9_r107          0.300  5.74e+07  1.64e+11  3.32e+07     0.579           4.95e+08        14.9       71.0
+  d3e9_r107          0.420  9.50e+07  1.64e+11  3.32e+07     0.349           5.78e+08        17.4       50.0
+  d1e11_r254   k=0.300: accretion heat needed eta = 0.04-0.06 (Q_need/Q_b = 1.41)
+  d3e10_r137   k=0.300: accretion heat needed eta = 0.18-0.24 (Q_need/Q_b = 2.60)
+  d3e10_r137   k=0.420: accretion heat needed eta = 0.34-0.45 (Q_need/Q_b = 4.10)
+
+# C. Read et al. (2019) isolated irregulars (M200 from Read+2019, as in 1237/1240): existence and law factors
+  Q_need/ell^3 for small dwarfs (families d1e8_r40, d1e9_r80): k=0.125: 56, k=0.300: 72, k=0.120: 70, k=0.125: 70, k=0.200: 48, k=0.300: 51, k=0.420: 55
+  name       M200      Q_b       k=0.125: exist x / law x   k=0.300: exist x / law x   k=0.420: exist x / law x
+  Aquarius   6.80e+08  1.09e+05      142 /   825- 1238       526 /  3066- 4604       872 /  5078- 7627
+  CVnIdwA    1.70e+09  2.83e+05       55 /   318-  477       203 /  1182- 1775       336 /  1958- 2940
+  WLM        8.30e+09  1.48e+06       10 /    61-   92        39 /   227-  340        64 /   375-  564
+  DDO 87     1.13e+10  2.03e+06        8 /    44-   66        28 /   164-  247        47 /   272-  409
+  DDO 52     1.20e+10  2.17e+06        7 /    41-   62        26 /   154-  232        44 /   255-  384
+  DDO 154    1.26e+10  2.28e+06        7 /    39-   59        25 /   147-  220        42 /   243-  365
+  DDO 168    2.10e+10  3.89e+06        4 /    23-   35        15 /    86-  129        24 /   142-  214
+  NGC 2366   2.40e+10  4.47e+06        3 /    20-   30        13 /    75-  112        21 /   124-  186
+  halo 1e10 : Q_b = 1.79e+06 ; existence factor Q_min/Q_b = k=0.120: 8, k=0.125: 9, k=0.200: 17, k=0.300: 32, k=0.420: 53 ; law factor = k=0.125: 50-75, k=0.300: 187-280, k=0.420: 309-464
+
+# D. existence threshold: M200 such that Q_b(M200) = Q_min(k) ; and k_max for existence of a given halo (Q_min(k) = Q_b)
+  k = 0.120 : existence threshold M200 = 7.41e+10 Msun
+  k = 0.125 : existence threshold M200 = 7.86e+10 Msun
+  k = 0.200 : existence threshold M200 = 1.54e+11 Msun
+  k = 0.300 : existence threshold M200 = 2.76e+11 Msun
+  k = 0.420 : existence threshold M200 = 4.46e+11 Msun
+  k = 1.000 : existence threshold M200 = 1.54e+12 Msun
+  Aquarius  M200 6.80e+08: exists for k <= 0.0046 ; law intact for k <= 0.0011-0.0014
+  CVnIdwA   M200 1.70e+09: exists for k <= 0.0087 ; law intact for k <= 0.0020-0.0027
+  WLM       M200 8.30e+09: exists for k <= 0.0261 ; law intact for k <= 0.0062-0.0081
+  DDO 87    M200 1.13e+10: exists for k <= 0.0324 ; law intact for k <= 0.0076-0.0100
+  DDO 52    M200 1.20e+10: exists for k <= 0.0338 ; law intact for k <= 0.0080-0.0104
+  DDO 154   M200 1.26e+10: exists for k <= 0.0349 ; law intact for k <= 0.0082-0.0108
+  DDO 168   M200 2.10e+10: exists for k <= 0.0498 ; law intact for k <= 0.0117-0.0154
+  NGC 2366  M200 2.40e+10: exists for k <= 0.0547 ; law intact for k <= 0.0129-0.0169
+  halo 1e10 M200 1.00e+10: exists for k <= 0.0298 ; law intact for k <= 0.0070-0.0092
+  halo 1e11 M200 1.00e+11: exists for k <= 0.1478 ; law intact for k <= 0.0348-0.0457
+
+# E. overlap with the 1247 window k in [0.125, 0.42] ([0.33, 0.42] with the heavy M33 halo)
+  see sections A and D: the MW needs k below the value printed in A; the dwarfs need k below the values in D.
