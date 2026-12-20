@@ -1,0 +1,69 @@
+galaxies dans la table : 175
+points retenus (Q<=2, i>=30, errV/V<=0.1, g_b>0) : 2700 dans 149 galaxies
+residu global : moyenne -0.0117 dex, ecart-type 0.1324 dex
+points sous 1e-3 a0 : 0 ; sous 1e-4 a0 : 0 ; min g_b = 7.350e-03 a0
+galaxies ayant des points sous 1e-3 a0 : []
+
+# bins de 0.2 dex en log10(g_b/a0) ; residu moyen, erreur moyenne propagee sigma/sqrt(N) (mesure),
+#  dispersion/sqrt(N), N, N_gal ; puis deviation predite moyenne (dex) par hypothese
+bin           N  Ngal   resid   err_mes  err_disp |     v/c, v=600 |    v/3c, v=600 |      v/c, v=50 |     v/3c, v=50 | (v/c)^2, v=600
+[-4.4,-4.2)  0
+[-4.2,-4.0)  0
+[-4.0,-3.8)  0
+[-3.8,-3.6)  0
+[-3.6,-3.4)  0
+[-3.4,-3.2)  0
+[-3.2,-3.0)  0
+[-3.0,-2.8)  0
+[-2.8,-2.6)  0
+[-2.6,-2.4)  0
+[-2.4,-2.2)  0
+[-2.2,-2.0)    9    6  +0.0532  0.0188  0.0851 |        +0.0000 |        +0.0000 |        +0.0000 |        +0.0000 |        +0.0000
+[-2.0,-1.8)   31   10  +0.0054  0.0074  0.0292 |        +0.0000 |        +0.0000 |        +0.0000 |        +0.0000 |        +0.0000
+[-1.8,-1.6)   86   27  +0.0052  0.0056  0.0183 |        +0.0000 |        +0.0000 |        +0.0000 |        +0.0000 |        +0.0000
+[-1.6,-1.4)  196   53  -0.0380  0.0030  0.0109 |        +0.0000 |        +0.0000 |        +0.0000 |        +0.0000 |        +0.0000
+[-1.4,-1.2)  296   78  -0.0221  0.0027  0.0082 |        +0.0000 |        +0.0000 |        +0.0000 |        +0.0000 |        +0.0000
+[-1.2,-1.0)  302   85  -0.0052  0.0025  0.0079 |        +0.0000 |        +0.0000 |        +0.0000 |        +0.0000 |        +0.0000
+
+sans aucune coupure : 3391 points, g_b>0 : 3389, min g_b>0 = 1.843e-03 a0, N(g_b<1e-3)=0, N(g_b<1e-2)=19, N(g_b<=0)=2
+   selection v28 : N(g_b<1.000e-02)=9
+   selection v28 : N(g_b<1.585e-02)=40
+   selection v28 : N(g_b<2.512e-02)=126
+        v/c, v=600 : w=2.001e-03, g_b*(1%)~29.9 w^2 = 1.198e-04 a0 (min SPARC retenu 7.350e-03)
+       v/3c, v=600 : w=6.671e-04, g_b*(1%)~29.9 w^2 = 1.331e-05 a0 (min SPARC retenu 7.350e-03)
+         v/c, v=50 : w=1.668e-04, g_b*(1%)~29.9 w^2 = 8.317e-07 a0 (min SPARC retenu 7.350e-03)
+        v/3c, v=50 : w=5.559e-05, g_b*(1%)~29.9 w^2 = 9.241e-08 a0 (min SPARC retenu 7.350e-03)
+    (v/c)^2, v=600 : w=4.006e-06, g_b*(1%)~29.9 w^2 = 4.797e-10 a0 (min SPARC retenu 7.350e-03)
+
+seuil g_b<1.000e-02 a0 : N=9, Ngal=6, residu moyen +0.0532, sigma(points) 0.0851, moyenne des galaxies +0.0914 +- 0.1225
+   w=3.0e-03 : deviation moyenne predite +0.0000 dex
+   w=1.0e-02 : deviation moyenne predite +0.0000 dex
+   w=1.5e-02 : deviation moyenne predite -0.0002 dex
+   w=2.0e-02 : deviation moyenne predite -0.0208 dex
+   w=3.0e-02 : deviation moyenne predite -0.1155 dex
+   w=5.0e-02 : deviation moyenne predite -0.2976 dex
+   D = r - 2 sigma_gal       : w_max = 3.7648e-02  (f=1 -> v = 11287 km/s ; f=1/3 -> 33860 km/s)
+   D = -2 sigma_gal (r:=0)   : w_max = 4.3520e-02  (f=1 -> v = 13047 km/s ; f=1/3 -> 39141 km/s)
+   D = -0.05 dex             : w_max = 2.3471e-02  (f=1 -> v = 7036 km/s ; f=1/3 -> 21109 km/s)
+
+seuil g_b<1.585e-02 a0 : N=40, Ngal=12, residu moyen +0.0162, sigma(points) 0.0292, moyenne des galaxies +0.0113 +- 0.0801
+   w=3.0e-03 : deviation moyenne predite +0.0000 dex
+   w=1.0e-02 : deviation moyenne predite +0.0000 dex
+   w=1.5e-02 : deviation moyenne predite -0.0000 dex
+   w=2.0e-02 : deviation moyenne predite -0.0058 dex
+   w=3.0e-02 : deviation moyenne predite -0.0679 dex
+   w=5.0e-02 : deviation moyenne predite -0.2305 dex
+   D = r - 2 sigma_gal       : w_max = 3.9024e-02  (f=1 -> v = 11699 km/s ; f=1/3 -> 35097 km/s)
+   D = -2 sigma_gal (r:=0)   : w_max = 4.0969e-02  (f=1 -> v = 12282 km/s ; f=1/3 -> 36846 km/s)
+   D = -0.05 dex             : w_max = 2.7737e-02  (f=1 -> v = 8315 km/s ; f=1/3 -> 24946 km/s)
+
+seuil g_b<2.512e-02 a0 : N=126, Ngal=27, residu moyen +0.0087, sigma(points) 0.0155, moyenne des galaxies -0.0219 +- 0.0380
+   w=3.0e-03 : deviation moyenne predite +0.0000 dex
+   w=1.0e-02 : deviation moyenne predite +0.0000 dex
+   w=1.5e-02 : deviation moyenne predite -0.0000 dex
+   w=2.0e-02 : deviation moyenne predite -0.0018 dex
+   w=3.0e-02 : deviation moyenne predite -0.0324 dex
+   w=5.0e-02 : deviation moyenne predite -0.1661 dex
+   D = r - 2 sigma_gal       : w_max = 3.5673e-02  (f=1 -> v = 10694 km/s ; f=1/3 -> 32083 km/s)
+   D = -2 sigma_gal (r:=0)   : w_max = 3.6967e-02  (f=1 -> v = 11082 km/s ; f=1/3 -> 33247 km/s)
+   D = -0.05 dex             : w_max = 3.2990e-02  (f=1 -> v = 9890 km/s ; f=1/3 -> 29670 km/s)

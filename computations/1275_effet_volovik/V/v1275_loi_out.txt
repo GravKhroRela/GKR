@@ -1,0 +1,54 @@
+# (i) loi w=0 contre fonction simple g = g_b/2 + sqrt(g_b^2/4 + a0 g_b)
+g_b=1e-06  g_GKR=1.0006250391e-03  g_simple=1.0005001250e-03  ecart rel=1.25e-04
+g_b=1e-04  g_GKR=1.0062539139e-02  g_simple=1.0050124999e-02  ecart rel=1.24e-03
+g_b=1e-02  g_GKR=1.0628984538e-01  g_simple=1.0512492197e-01  ecart rel=1.11e-02
+g_b=1e+00  g_GKR=1.6714615414e+00  g_simple=1.6180339887e+00  ecart rel=3.30e-02
+g_b=1e+02  g_GKR=1.0099961582e+02  g_simple=1.0099019514e+02  ecart rel=9.33e-05
+
+# (ii) 1-K_w(0) exact contre (2/pi)arctan(3w) et 6w/pi ; eps_G(1273) = (4/pi)arctan(3w)
+w=1e-04  1-K_w(0)=1.90985926e-04  (2/pi)atan(3w)=1.90985926e-04  6w/pi=1.90985932e-04
+w=1e-03  1-K_w(0)=1.90985359e-03  (2/pi)atan(3w)=1.90985359e-03  6w/pi=1.90985932e-03
+w=1e-02  1-K_w(0)=1.90928667e-02  (2/pi)atan(3w)=1.90928667e-02  6w/pi=1.90985932e-02
+w=1e-01  1-K_w(0)=1.85547158e-01  (2/pi)atan(3w)=1.85547158e-01  6w/pi=1.90985932e-01
+w=3e-01  1-K_w(0)=4.66524583e-01  (2/pi)atan(3w)=4.66524583e-01  6w/pi=5.72957795e-01
+
+# (iii) dK exact contre forme fermee (6w/pi) h(y/w)
+w=1e-03 y/w=0.00  -dK_exact=1.909854e-03  closed=1.909859e-03
+w=1e-03 y/w=0.25  -dK_exact=1.219854e-03  closed=1.219859e-03
+w=1e-03 y/w=0.50  -dK_exact=6.539830e-04  closed=6.539867e-04
+w=1e-03 y/w=0.80  -dK_exact=1.627171e-04  closed=1.627183e-04
+w=1e-03 y/w=0.90  -dK_exact=5.722992e-05  closed=5.723039e-05
+w=1e-03 y/w=0.99  -dK_exact=1.801518e-06  closed=1.801534e-06
+w=1e-03 y/w=1.20  -dK_exact=1.110223e-16  closed=0.000000e+00
+w=2e-03 y/w=0.00  -dK_exact=3.819673e-03  closed=3.819719e-03
+w=2e-03 y/w=0.25  -dK_exact=2.439677e-03  closed=2.439719e-03
+w=2e-03 y/w=0.50  -dK_exact=1.307944e-03  closed=1.307973e-03
+w=2e-03 y/w=0.80  -dK_exact=3.254267e-04  closed=3.254366e-04
+w=2e-03 y/w=0.90  -dK_exact=1.144570e-04  closed=1.144608e-04
+w=2e-03 y/w=0.99  -dK_exact=3.602940e-06  closed=3.603069e-06
+w=2e-03 y/w=1.20  -dK_exact=-1.110223e-16  closed=0.000000e+00
+
+# (iv) seuil g_b* (|g_obs/g_law - 1| = 1 %) ; analytique faible champ : t^(3/2) = 0.01*3pi/(2 sqrt2)
+analytique : y*/w = 0.8964, g_b*/a0 = 36 (y*/w)^2 w^2 = 28.930 w^2
+w=2.0014e-03 (v/c, 600) : y*/w=0.9025  g_b*=1.1953e-04 a0  g_b*/w^2=29.842
+w=6.6713e-04 (v/3c, 600) : y*/w=0.9026  g_b*=1.3306e-05 a0  g_b*/w^2=29.898
+w=1.6678e-04 (v/c, 50) : y*/w=0.9026  g_b*=8.3224e-07 a0  g_b*/w^2=29.919
+w=5.5594e-05 (v/3c, 50) : y*/w=0.9026  g_b*=9.2485e-08 a0  g_b*/w^2=29.924
+w=1.0000e-03 (1e-3) : y*/w=0.9026  g_b*=2.9884e-05 a0  g_b*/w^2=29.884
+w=1.0000e-04 (1e-4) : y*/w=0.9026  g_b*=2.9922e-07 a0  g_b*/w^2=29.922
+
+# (v) regime sous-critique : g_obs/g_b -> 1 + pi/(12 w)(1 - 6w/pi)/(1)... comparaison
+w=1e-03 y/w= 0.001 g_b=2.292e-08 g_obs/g_b=  262.300 [1+pi(1-6w/pi)/(12w)=  262.299] log10(g/g_law)=-1.4012
+w=1e-03 y/w= 0.010 g_b=2.292e-07 g_obs/g_b=  262.287 [1+pi(1-6w/pi)/(12w)=  262.299] log10(g/g_law)=-0.9013
+w=1e-03 y/w= 0.100 g_b=2.303e-06 g_obs/g_b=  261.003 [1+pi(1-6w/pi)/(12w)=  262.299] log10(g/g_law)=-0.4026
+w=1e-03 y/w= 0.500 g_b=1.292e-05 g_obs/g_b=  232.749 [1+pi(1-6w/pi)/(12w)=  262.299] log10(g/g_law)=-0.0785
+w=1e-03 y/w= 0.900 g_b=2.974e-05 g_obs/g_b=  182.081 [1+pi(1-6w/pi)/(12w)=  262.299] log10(g/g_law)=-0.0046
+w=1e-03 y/w= 1.000 g_b=3.595e-05 g_obs/g_b=  167.417 [1+pi(1-6w/pi)/(12w)=  262.299] log10(g/g_law)=+0.0000
+w=1e-03 y/w= 1.500 g_b=8.082e-05 g_obs/g_b=  111.862 [1+pi(1-6w/pi)/(12w)=  262.299] log10(g/g_law)=+0.0000
+w=2e-03 y/w= 0.001 g_b=9.167e-08 g_obs/g_b=  131.401 [1+pi(1-6w/pi)/(12w)=  131.400] log10(g/g_law)=-1.4004
+w=2e-03 y/w= 0.010 g_b=9.168e-07 g_obs/g_b=  131.395 [1+pi(1-6w/pi)/(12w)=  131.400] log10(g/g_law)=-0.9006
+w=2e-03 y/w= 0.100 g_b=9.213e-06 g_obs/g_b=  130.756 [1+pi(1-6w/pi)/(12w)=  131.400] log10(g/g_law)=-0.4022
+w=2e-03 y/w= 0.500 g_b=5.164e-05 g_obs/g_b=  116.686 [1+pi(1-6w/pi)/(12w)=  131.400] log10(g/g_law)=-0.0784
+w=2e-03 y/w= 0.900 g_b=1.188e-04 g_obs/g_b=   91.411 [1+pi(1-6w/pi)/(12w)=  131.400] log10(g/g_law)=-0.0045
+w=2e-03 y/w= 1.000 g_b=1.436e-04 g_obs/g_b=   84.084 [1+pi(1-6w/pi)/(12w)=  131.400] log10(g/g_law)=-0.0000
+w=2e-03 y/w= 1.500 g_b=3.225e-04 g_obs/g_b=   56.307 [1+pi(1-6w/pi)/(12w)=  131.400] log10(g/g_law)=+0.0000
