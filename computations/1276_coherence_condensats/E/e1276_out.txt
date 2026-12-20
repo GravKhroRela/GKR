@@ -1,0 +1,24 @@
+mc² = 3.0 eV : g_c = 2.284e-42 J m³ ; longueur de diffusion a = G κ m³/ħ² = 8.74e-11 m
+   cœur (230 km/s, 10 kpc) : ρ = 6.62e-22 kg/m³ (9.79e+06 M☉/kpc³) ; c_s = 7273.2 m/s ; ξ_h = ħ/(√2 m c_s) = 1.917e-03 m
+   100 kpc (230 km/s) : ρ = 6.62e-24 kg/m³ (9.79e+04 M☉/kpc³) ; c_s = 727.3 m/s ; ξ_h = ħ/(√2 m c_s) = 1.917e-02 m
+   pont VL–M31 (390 kpc des deux, 230 et 250 km/s) : ρ = 9.50e-25 kg/m³ (1.40e+04 M☉/kpc³) ; c_s = 275.4 m/s ; ξ_h = ħ/(√2 m c_s) = 5.062e-02 m
+mc² = 2.5 eV : g_c = 1.586e-42 J m³ ; longueur de diffusion a = G κ m³/ħ² = 5.06e-11 m
+   cœur (230 km/s, 10 kpc) : ρ = 6.62e-22 kg/m³ (9.79e+06 M☉/kpc³) ; c_s = 7273.2 m/s ; ξ_h = ħ/(√2 m c_s) = 2.301e-03 m
+   100 kpc (230 km/s) : ρ = 6.62e-24 kg/m³ (9.79e+04 M☉/kpc³) ; c_s = 727.3 m/s ; ξ_h = ħ/(√2 m c_s) = 2.301e-02 m
+   pont VL–M31 (390 kpc des deux, 230 et 250 km/s) : ρ = 9.50e-25 kg/m³ (1.40e+04 M☉/kpc³) ; c_s = 275.4 m/s ; ξ_h = ħ/(√2 m c_s) = 6.075e-02 m
+Déphasage par écart de potentiel chimique : Δμ ~ m Δ(V_f²) (ordre de grandeur des marches χ ~ m V_f²) :
+   VL–M31 : Δ(V_f²) = 250² − 230² km²/s² : Δμ/ħ = 4.87e+08 s⁻¹ (période de déphasage 1.3e-08 s)
+   Grande Ourse : Δ(V_f²) ~ 150² km²/s² : Δμ/ħ = 1.14e+09 s⁻¹ (période de déphasage 5.5e-09 s)
+   VL–Grand Nuage : Δ(V_f²) = 230² − 90² km²/s² : Δμ/ħ = 2.27e+09 s⁻¹ (période de déphasage 2.8e-09 s)
+Couplage Josephson d'un pont condensé (forme hydrodynamique : énergie de phase (ħ²/m) n_pont A/L) :
+   VL–M31 : pont à 390 kpc, section π(200 kpc)², longueur 300 kpc : E_J ~ 4.78e+00 J = 2.98e+19 eV ; E_J/ħ = 4.53e+34 s⁻¹
+   rapport E_J/Δμ = 9.30e+25 : verrouillage possible au sens Josephson, MAIS la vitesse de phase nécessaire au transfert est limitée par c_s :
+   c_s au pont = 275.45 m/s ; vitesses relatives : VL–M31 110 km/s, Grande Ourse ~150 km/s, Grand Nuage 320 km/s : rapports v/c_s = 4.0e+02, 5.4e+02, 2.2e+02
+Rayons de domination locale (densités profondes ρ ∝ V_f²/r², égalité à r_dom = d V_s/(V_h + V_s)) :
+   VL–M31 : le petit système domine jusqu'à 406 kpc de son centre
+   Grande Ourse, voisin à 300 kpc : le petit système domine jusqu'à 150 kpc de son centre
+   VL–Grand Nuage : le petit système domine jusqu'à 14 kpc de son centre
+   r_f (formule locale, 3 eV) pour V_f = 90 km/s : 584 kpc
+   r_f (formule locale, 3 eV) pour V_f = 150 km/s : 453 kpc
+   r_f (formule locale, 3 eV) pour V_f = 230 km/s : 365 kpc
+   r_f (formule locale, 3 eV) pour V_f = 250 km/s : 351 kpc
