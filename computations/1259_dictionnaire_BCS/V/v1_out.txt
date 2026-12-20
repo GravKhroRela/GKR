@@ -1,0 +1,94 @@
+=== 0. Grandeurs GKR de référence ===
+rho_crit = 8.5331e-27 kg/m3 ; rho_nais = Pi0/sig*^2 = 5.6094e-26 = 6.574 rho_crit
+ell = sqrt(Ku/Pi0) = 348.95 kpc ; fenêtre 1247 : 123.4-226.1 kpc
+Pi0/(rho_crit c^2) = 4.4985e-06 ; 1.5*lam_kh = 4.5000e-06  (Pi0 fixé par alpha et H)
+Pi0/(a0^2/4piG) = 2.2580e-04
+sig*^2/c^2 = 6.8432e-07 ; 1.5 lam_kh/(rho_nais/rho_crit) = 6.8455e-07  (=> '6,6' n'est que 1,5 lam_kh c^2/sig*^2)
+V_inf = 16.62 km/s ; sig*^4/(4piG Ku) = 11.276
+ell*H0/sig* = 0.0948  (1243 : c'est Ku réécrit tant que rien ne fixe ce nombre)
+
+=== P1. Clogston prolongé : lois d'échelle en densité ===
+  BCS faible (Delta,h fixés)  : gain ~ rho^0.333, coût ~ rho^0.333, rapport ~ rho^0.000
+  GKR                         : gain ~ rho^1.000, coût ~ rho^0.000, rapport ~ rho^1.000
+  couplage faible, a fixé (Delta ~ E_F e^{-pi/2kF|a|}): f_c/rho non puissance (exponentielle en rho^-1/3)
+  unitarité (Delta = 0,46 E_F ~ rho^{2/3}): f_c/rho ~ rho^+0.667
+  Delta ~ p_F (exigé par sig* constant, P3): f_c/rho ~ rho^+0.000
+  côté BEC (f_c/n -> E_b/2): f_c/rho = E_b/(2 m_f) constant  -> seul régime où sig*^2 constant est naturel
+  Pauli des porteurs côté BEC : susceptibilité de spin à T=0 ~ exp(-E_b/2kT) -> 0 : Pi0 ne peut pas être leur énergie de Pauli.
+
+=== P2. Condensat du vide : ell_pred = (C/g) v / H0 ===
+  combinaisons essayées : 150 (5 C x 5 g x 6 v)
+  dans la fenêtre 123-226 kpc : 16 ; à ±15 % de 349 kpc : 5
+    C=1/sqrt2 (cicatrisation)            g=3*1.764  v=sig*/sqrt2   ell=     347.6 kpc 
+    C=1/sqrt2 (cicatrisation)            g=2pi      v=sqrt3 sig*/2 ell=     358.6 kpc 
+    C=1/pi (Pippard)                     g=3 (K=3H) v=sqrt3 sig*/2 ell=     338.1 kpc 
+    C=1/(2pi*1.764) (xi0 3He)            g=1        v=sig*         ell=     332.0 kpc 
+    C=1/pi (Pippard)                     g=3 (K=3H) v=sig*         ell=     390.4 kpc 
+    C=1/sqrt2 (cicatrisation)            g=2pi      v=sig*         ell=     414.1 kpc 
+    C=1                                  g=2pi      v=sig*/sqrt2   ell=     414.1 kpc 
+    C=1/sqrt2 (cicatrisation)            g=2pi      v=sig*/sqrt2   ell=     292.8 kpc 
+    C=1/(2pi*1.764) (xi0 3He)            g=1        v=sqrt3 sig*/2 ell=     287.5 kpc 
+    C=1/sqrt2 (cicatrisation)            g=3*1.764  v=sqrt3 sig*/2 ell=     425.8 kpc 
+    C=1/pi (Pippard)                     g=3 (K=3H) v=sig*/sqrt2   ell=     276.1 kpc 
+    C=1/sqrt2 (cicatrisation)            g=3*1.764  v=sig*         ell=     491.7 kpc 
+  v=c           : ell de 4.14e+04 à 4.45e+06 kpc
+  v=sig*        : ell de 34.3 à 3.68e+03 kpc
+  v=sig*/sqrt2  : ell de 24.2 à 2.6e+03 kpc
+  v=V_inf       : ell de 2.3 à 247 kpc
+  v=a0/H0       : ell de 7.16e+03 à 7.69e+05 kpc
+  v=sqrt3 sig*/2: ell de 29.7 à 3.19e+03 kpc
+  v=c : facteur manquant min = 119
+  grille : log10(ell/kpc) de 0.36 à 6.65, écart-type 1.61
+  v=c, C=0.3183: Delta_v = 5.833e-30 eV = 4057 hbar H0 ; N_v(0) = 2Pi0/Delta_v^2 = 7.899e+81 /(J m3)
+  v=c, C=0.0902: Delta_v = 1.653e-30 eV = 1150 hbar H0 ; N_v(0) = 2Pi0/Delta_v^2 = 9.832e+82 /(J m3)
+
+=== P3. Porteurs en BCS de couplage faible, m c^2 = 1 eV ===
+  V_f (M_b=6e10) = 173.3 km/s
+  [rho_nais] rho=5.609e-26 n=3.147e+10 m^-3 vF=577.8 km/s EF=1.857e-06 eV Delta=1.841e-06 eV Delta/EF=0.991
+      xi0=hbar vF/(pi Delta)=6.576e-05 m (ell/xi0=1.64e+26) ; 2 K_GL Delta^2=6.510e-24 J/m ; hbar^2 n/4m=4.908e-23 J/m ; Ku/(hbar^2 n/4m)=8.15e+51
+  [loi profonde r=8 kpc] rho=5.875e-22 n=3.296e+14 m^-3 vF=12641.5 km/s EF=8.891e-04 eV Delta=4.028e-05 eV Delta/EF=0.045
+      xi0=hbar vF/(pi Delta)=6.576e-05 m (ell/xi0=1.64e+26) ; 2 K_GL Delta^2=6.818e-20 J/m ; hbar^2 n/4m=5.140e-19 J/m ; Ku/(hbar^2 n/4m)=7.78e+47
+  [loi profonde r=50 kpc] rho=1.504e-23 n=8.437e+12 m^-3 vF=3725.7 km/s EF=7.722e-05 eV Delta=1.187e-05 eV Delta/EF=0.154
+      xi0=hbar vF/(pi Delta)=6.576e-05 m (ell/xi0=1.64e+26) ; 2 K_GL Delta^2=1.745e-21 J/m ; hbar^2 n/4m=1.316e-20 J/m ; Ku/(hbar^2 n/4m)=3.04e+49
+  [loi profonde r=172.5 kpc] rho=1.264e-24 n=7.089e+11 m^-3 vF=1631.8 km/s EF=1.481e-05 eV Delta=5.199e-06 eV Delta/EF=0.351
+      xi0=hbar vF/(pi Delta)=6.576e-05 m (ell/xi0=1.64e+26) ; 2 K_GL Delta^2=1.466e-22 J/m ; hbar^2 n/4m=1.106e-21 J/m ; Ku/(hbar^2 n/4m)=3.62e+50
+  hbar/(m c) = 1.973e-07 m
+  Masse qui donnerait hbar^2 rho_nais/(4 m^2) = Ku : m c^2 = 1.108e-26 eV
+  hbar_eff qui donnerait Ku à m=1 eV, rho_nais : hbar_eff/hbar = 9.028e+25 ; comparer |eta|m/hbar = 5,379e22 : rapport 1678
+
+=== P4. Côté BEC : sig*^2 <-> E_b/m (par unité de masse), constituants m_f = m/2 ===
+  E_b = m sig*^2 = 6.843e-07 eV ; taille de paire a = 3.373e-04 m = 1709.6 hbar/mc
+  [rho_nais] k_F a = 4.151 ; 1/(k_F a) = 0.241 ; espacement des paires / a = 0.94
+  [loi profonde r=8 kpc] k_F a = 90.825 ; 1/(k_F a) = 0.011 ; espacement des paires / a = 0.04
+  [loi profonde r=50 kpc] k_F a = 26.768 ; 1/(k_F a) = 0.037 ; espacement des paires / a = 0.15
+  [loi profonde r=172.5 kpc] k_F a = 11.724 ; 1/(k_F a) = 0.085 ; espacement des paires / a = 0.33
+    m c^2=  0.1 eV : k_F a(rho_nais) = 89.434
+    m c^2=  0.3 eV : k_F a(rho_nais) = 20.670
+    m c^2=  1.0 eV : k_F a(rho_nais) = 4.151
+    m c^2=  3.0 eV : k_F a(rho_nais) = 0.959
+    m c^2= 10.0 eV : k_F a(rho_nais) = 0.193
+  m c^2 pour k_F a = 1 à rho_nais : 2.908 eV (relation m <-> sig*, Pi0 ; pas une dérivation : m est posé)
+
+=== P5. ³He : anisotropie de la raideur (K1=K2=K3=1, couplage faible) ===
+  polaire (axe orbital = q^)      : K_long(le long de q^)=3.0000 K_trans=1.0000  k_perp = K_trans/K_long - 1 = -0.6667
+  A (l^ = q^, m+in dans le plan)  : K_long(le long de q^)=1.0000 K_trans=2.0000  k_perp = K_trans/K_long - 1 = +1.0000
+  B (isotrope)                    : K_long(le long de q^)=1.6667 K_trans=1.6667  k_perp = K_trans/K_long - 1 = +0.0000
+  contrôle : phase A, rho_s(par l^)/rho_s(perp l^) près de Tc = 0.5000 (valeur connue 1/2)
+  1255 demande k_perp >= 0,23-0,29.
+  quartiques (unités beta0) : beta_B = b12 + b345/3 = 1.6667 ; beta_A = b245 = 2.0000 ; polaire = b12+b345 = 3.0000  (toutes > 0 : transitions continues)
+  GKR : beta/2 = -(Pi0 + q^2/8piG) < 0 (premier ordre) -> pas un coefficient BCS de couplage faible.
+
+=== Q4. Anti-numérologie : grille aléatoire de monômes ===
+  monômes de dimension longueur (exposants dans [-2, -1, -0.5, 0, 0.5, 1, 2]) : 246
+  avec 10 préfacteurs : 2460 candidats ; log10(L/kpc) médiane -26.7
+  fraction dans la fenêtre 123-226 kpc : 0.0012 ; à ±15 % de 349 kpc : 0.0020
+  parmi les 128 candidats entre 1 kpc et 1 Gpc : fenêtre 0.023 ; ±15 % de 349 : 0.039
+  monômes sans hbar ni m : 21 ; exemples proches de 349 kpc :
+    0.5669 x c^-1 H0^-2 sig^1 a0^1                    =     360.6 kpc
+    0.0902 x H0^-1 sig^1                              =     332.0 kpc
+    3.1416 x c^1 H0^1 sig^2 a0^-2                     =     320.0 kpc
+    0.5000 x c^-1 H0^-2 sig^1 a0^1                    =     318.0 kpc
+    3.0000 x c^1 H0^1 sig^2 a0^-2                     =     305.6 kpc
+    0.4207 x c^-1 H0^-2 sig^1 a0^1                    =     267.6 kpc
+    0.3333 x c^-1 H0^-2 sig^1 a0^1                    =     212.0 kpc
+    2.0000 x c^1 H0^1 sig^2 a0^-2                     =     203.7 kpc

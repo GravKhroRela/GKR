@@ -77,3 +77,4 @@
 | 1257 | computations/1257_convergence_1eV | Convergence thermodynamique à mc² ≈ 1 eV : évaporation propre perdue (f_n ∝ m^8/5), contre-courant au centre seulement, perte d'inventaire 5–25 % |
 | 1256 | computations/1256_paires_trios_1eV | Paires de trios à mc² ≈ 1 eV : Compton levé dans les galaxies, mais fond relativiste (ΔN_eff 8–26) et répulsion de paires excluent des trios de 0,5 eV ; issue = constituants ≳ MeV |
 | 1255 | computations/1255_note_rotation | Vérification de la note de rotation de l'auteur : chiffres reproduits ; dipôle instable pour tout K_u ; seul un coût transverse d'alignement k_⊥ ≳ 0,29 le stabilise ; lentilles demandent ×7–10 de stock |
+| 1259 | computations/1259_dictionnaire_BCS | Dictionnaires GKR ↔ BCS/³He : aucune dérivation de K_u, Π₀, σ* ; anti-numérologie ; signe de K_⊥ fixé par la phase (polaire −2/3, A +1) |
