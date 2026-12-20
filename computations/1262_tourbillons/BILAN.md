@@ -1,6 +1,6 @@
 # 1262 — BILAN : porter le moment opposé par des tourbillons, comme ³He-B en rotation
 
-20 décembre 2026. Mode à temps limité : le rapport de V (V/V_1262.md ; v1_tourbillons.py, v2_heritage_loi.py et sorties) tient lieu d'analyse. E l'a relu et a contrôlé n_v = mΩ/(πħ) = 2,5×10⁻²¹ m⁻², Ω t_H = 0,21, J(spin des halos, λ′ = 0,035, R ≈ 250 kpc)/J* ≈ 21 et Ω²r/g_b ≈ 1 à 100–150 kpc pour cette rotation héritée.
+20 décembre 2026. Mode à temps limité : le rapport de V (V/V_1262.md ; v1_tourbillons.py, v2_heritage_loi.py et sorties) tient lieu d'analyse. E l'a relu et a contrôlé n_v = mΩ/(πħ) = 2,5×10⁻²¹ m⁻², Ω t_H = 0,21, J(spin des halos, λ′ = 0,035, R ≈ 250 kpc)/J* ≈ 21 et Ω²r/g_b ≈ 0,36 à 100 kpc et 1,2 à 150 kpc pour cette rotation héritée (rigide).
 
 ## Résultats
 - **Correction du protocole [D]** : pour des bosons de masse m, κ = h/m et n_v = mΩ/(πħ) ; la formule 2mΩ/(πħ) vaut pour ³He (κ = h/2m).
