@@ -1,0 +1,20 @@
+grille : log Mb = 10.00 10.10 10.20 10.30 10.40 10.50 10.60 10.70 10.80 10.90 11.00 11.10 11.20 11.30 11.40 11.50 11.60 ; e = 0 0.003 0.01 0.02 0.035 0.05 0.075 0.1 0.14 0.18
+reference loi sans bord : chi2(V) = 140.93 (Mb libres, log Mb = 10.301 10.782 10.923 11.111) ; dossier 1269 : 141.6
+e=0      chi2(Mb fixes 1269)=134.90  chi2(Mb fixes V)=134.87  chi2(Mb libres)=134.80  dchi2 vs loi V=-6.13 vs 141.6=-6.80  log Mb=10.302 10.787 10.928 11.117
+e=0.003  chi2(Mb fixes 1269)=134.90  chi2(Mb fixes V)=134.87  chi2(Mb libres)=134.80  dchi2 vs loi V=-6.13 vs 141.6=-6.80  log Mb=10.302 10.787 10.928 11.117
+e=0.01   chi2(Mb fixes 1269)=134.90  chi2(Mb fixes V)=134.87  chi2(Mb libres)=134.80  dchi2 vs loi V=-6.13 vs 141.6=-6.80  log Mb=10.302 10.787 10.928 11.117
+e=0.02   chi2(Mb fixes 1269)=134.67  chi2(Mb fixes V)=134.65  chi2(Mb libres)=134.57  dchi2 vs loi V=-6.35 vs 141.6=-7.03  log Mb=10.302 10.787 10.928 11.117
+e=0.035  chi2(Mb fixes 1269)=134.32  chi2(Mb fixes V)=134.31  chi2(Mb libres)=134.21  dchi2 vs loi V=-6.71 vs 141.6=-7.39  log Mb=10.302 10.789 10.929 11.116
+e=0.05   chi2(Mb fixes 1269)=141.83  chi2(Mb fixes V)=141.81  chi2(Mb libres)=141.74  dchi2 vs loi V=+0.81 vs 141.6=+0.14  log Mb=10.305 10.789 10.928 11.115
+e=0.075  chi2(Mb fixes 1269)=180.46  chi2(Mb fixes V)=180.17  chi2(Mb libres)=180.15  dchi2 vs loi V=+39.23 vs 141.6=+38.55  log Mb=10.299 10.784 10.925 11.108
+e=0.1    chi2(Mb fixes 1269)=252.25  chi2(Mb fixes V)=251.47  chi2(Mb libres)=250.83  dchi2 vs loi V=+109.90 vs 141.6=+109.23  log Mb=10.267 10.787 10.899 11.103
+e=0.14   chi2(Mb fixes 1269)=404.02  chi2(Mb fixes V)=402.63  chi2(Mb libres)=398.04  dchi2 vs loi V=+257.11 vs 141.6=+256.44  log Mb=10.280 10.734 10.834 11.085
+e=0.18   chi2(Mb fixes 1269)=573.25  chi2(Mb fixes V)=571.59  chi2(Mb libres)=565.57  dchi2 vs loi V=+424.64 vs 141.6=+423.97  log Mb=10.282 10.647 10.854 11.074
+  Mb libres, ref loi V : dchi2<=4 pour e <= 0.0521
+  Mb libres, ref 141.6 : dchi2<=4 pour e <= 0.0525
+  Mb fixes 1269, ref loi V : dchi2<=4 pour e <= 0.0520
+  Mb fixes 1269, ref 141.6 : dchi2<=4 pour e <= 0.0524
+  tranche 1 (log Mb~10.3) : Vf=132 km/s, r_ta=1672 kpc ; rf(e) = 0.003:1672 0.01:1672 0.02:1672 0.035:1345 0.05:1048 0.075:749 0.1:558 0.14:360 0.18:234
+  tranche 2 (log Mb~10.8) : Vf=175 km/s, r_ta=2230 kpc ; rf(e) = 0.003:2230 0.01:2230 0.02:1784 0.035:1212 0.05:905 0.075:597 0.1:413 0.14:240 0.18:148
+  tranche 3 (log Mb~10.9) : Vf=186 km/s, r_ta=2362 kpc ; rf(e) = 0.003:2362 0.01:2362 0.02:1758 0.035:1186 0.05:876 0.075:571 0.1:391 0.14:226 0.18:139
+  tranche 4 (log Mb~11.1) : Vf=209 km/s, r_ta=2650 kpc ; rf(e) = 0.003:2650 0.01:2614 0.02:1709 0.035:1132 0.05:823 0.075:525 0.1:353 0.14:203 0.18:127

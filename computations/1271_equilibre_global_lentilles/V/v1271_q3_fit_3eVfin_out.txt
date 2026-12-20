@@ -1,0 +1,18 @@
+grille : log Mb = 10.00 10.10 10.20 10.30 10.40 10.50 10.60 10.70 10.80 10.90 11.00 11.10 11.20 11.30 11.40 ; e = 0 0.04 0.045 0.05 0.0525 0.055 0.06 0.065
+reference loi sans bord : chi2(V) = 140.93 (Mb libres, log Mb = 10.301 10.782 10.923 11.111) ; dossier 1269 : 141.6
+e=0      chi2(Mb fixes 1269)=134.90  chi2(Mb fixes V)=134.87  chi2(Mb libres)=134.80  dchi2 vs loi V=-6.13 vs 141.6=-6.80  log Mb=10.302 10.787 10.928 11.117
+e=0.04   chi2(Mb fixes 1269)=133.47  chi2(Mb fixes V)=133.50  chi2(Mb libres)=133.30  dchi2 vs loi V=-7.63 vs 141.6=-8.30  log Mb=10.304 10.793 10.936 11.112
+e=0.045  chi2(Mb fixes 1269)=135.79  chi2(Mb fixes V)=135.73  chi2(Mb libres)=135.68  dchi2 vs loi V=-5.24 vs 141.6=-5.92  log Mb=10.305 10.786 10.927 11.115
+e=0.05   chi2(Mb fixes 1269)=141.84  chi2(Mb fixes V)=141.82  chi2(Mb libres)=141.74  dchi2 vs loi V=+0.82 vs 141.6=+0.14  log Mb=10.305 10.789 10.928 11.115
+e=0.0525 chi2(Mb fixes 1269)=144.99  chi2(Mb fixes V)=144.90  chi2(Mb libres)=144.84  dchi2 vs loi V=+3.91 vs 141.6=+3.24  log Mb=10.302 10.790 10.928 11.113
+e=0.055  chi2(Mb fixes 1269)=148.39  chi2(Mb fixes V)=148.26  chi2(Mb libres)=148.21  dchi2 vs loi V=+7.28 vs 141.6=+6.61  log Mb=10.303 10.790 10.928 11.110
+e=0.06   chi2(Mb fixes 1269)=155.19  chi2(Mb fixes V)=155.03  chi2(Mb libres)=155.01  dchi2 vs loi V=+14.09 vs 141.6=+13.41  log Mb=10.304 10.783 10.921 11.114
+e=0.065  chi2(Mb fixes 1269)=163.55  chi2(Mb fixes V)=163.47  chi2(Mb libres)=163.44  dchi2 vs loi V=+22.51 vs 141.6=+21.84  log Mb=10.306 10.785 10.923 11.116
+  Mb libres, ref loi V : dchi2<=4 pour e <= 0.0526
+  Mb libres, ref 141.6 : dchi2<=4 pour e <= 0.0531
+  Mb fixes 1269, ref loi V : dchi2<=4 pour e <= 0.0525
+  Mb fixes 1269, ref 141.6 : dchi2<=4 pour e <= 0.0529
+  tranche 1 (log Mb~10.3) : Vf=132 km/s, r_ta=1672 kpc ; rf(e) = 0.04:1230 0.045:1133 0.05:1048 0.0525:1011 0.055:975 0.06:910 0.065:850
+  tranche 2 (log Mb~10.8) : Vf=175 km/s, r_ta=2230 kpc ; rf(e) = 0.04:1093 0.045:992 0.05:905 0.0525:865 0.055:826 0.06:760 0.065:699
+  tranche 3 (log Mb~10.9) : Vf=186 km/s, r_ta=2362 kpc ; rf(e) = 0.04:1065 0.045:964 0.05:874 0.0525:836 0.055:798 0.06:732 0.065:673
+  tranche 4 (log Mb~11.1) : Vf=209 km/s, r_ta=2650 kpc ; rf(e) = 0.04:1010 0.045:908 0.05:823 0.0525:784 0.055:747 0.06:682 0.065:623

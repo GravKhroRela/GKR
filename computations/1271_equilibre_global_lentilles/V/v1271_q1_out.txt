@@ -1,0 +1,23 @@
+Mb [Msun] = 1.06500e+11  rM = 11.451517 kpc  L = 87.324676  alpha=0.436623  lam=0.00076256  ds_coef=0.00242310
+flux algebrique M_alg(R)/Mb = 86.9485
+terme de surface lam L Q_L^2 = 1.0306e-06
+N= 2048 : t=0.177058319 rf=131.14566 kpc Mc/M=0.36395070 Vc300=139.1117 (loi 202.356) Emin=-2.7547026 [E(t=1e-3)-Emin=1.2e-06, bord froid x_e=30.529 -> 349.6 kpc] exces=0.141823 | rf=300: t=0.060938 exces=0.011129 sigma=49.371 Mc/M=0.85036 | B(R)=-0.046244 masse=30.0000000000 Mc=10.918521  [19.2s]
+     T = 2.74336 mK, sqrt(kT/m)=84.157 km/s, capacite L^3/3*ds = 40.0715 Mb, rM/sqrt(ds)=852.30 kpc, part thermique ds xf^2/(3Qf)=0.8212 %
+N= 4096 : t=0.177058205 rf=131.17360 kpc Mc/M=0.36395065 Vc300=139.1117 (loi 202.356) Emin=-2.7546991 [E(t=1e-3)-Emin=1.2e-06, bord froid x_e=30.473 -> 349.0 kpc] exces=0.141823 | rf=300: t=0.060989 exces=0.011152 sigma=49.392 Mc/M=0.85016 | B(R)=-0.046253 masse=30.0000000000 Mc=10.918519  [25.3s]
+     T = 2.74336 mK, sqrt(kT/m)=84.157 km/s, capacite L^3/3*ds = 40.0714 Mb, rM/sqrt(ds)=852.30 kpc, part thermique ds xf^2/(3Qf)=0.8216 %
+N= 8192 : t=0.177058180 rf=131.16375 kpc Mc/M=0.36395067 Vc300=139.1117 (loi 202.356) Emin=-2.7546982 [E(t=1e-3)-Emin=1.2e-06, bord froid x_e=30.473 -> 349.0 kpc] exces=0.141823 | rf=300: t=0.061002 exces=0.011158 sigma=49.397 Mc/M=0.85011 | B(R)=-0.046257 masse=30.0000000000 Mc=10.918520  [34.8s]
+     T = 2.74336 mK, sqrt(kT/m)=84.157 km/s, capacite L^3/3*ds = 40.0714 Mb, rM/sqrt(ds)=852.30 kpc, part thermique ds xf^2/(3Qf)=0.8214 %
+N=16384 : t=0.177058178 rf=131.17650 kpc Mc/M=0.36395069 Vc300=139.1117 (loi 202.356) Emin=-2.7546980 [E(t=1e-3)-Emin=1.2e-06, bord froid x_e=30.487 -> 349.1 kpc] exces=0.141823 | rf=300: t=0.061000 exces=0.011157 sigma=49.396 Mc/M=0.85012 | B(R)=-0.046259 masse=30.0000000000 Mc=10.918521  [60.3s]
+     T = 2.74336 mK, sqrt(kT/m)=84.157 km/s, capacite L^3/3*ds = 40.0714 Mb, rM/sqrt(ds)=852.30 kpc, part thermique ds xf^2/(3Qf)=0.8216 %
+     Vc(r): 10:236.2 50:213.1 100:206.9 131.18:204.8 200:167.1 300:139.1 400:124.3 600:112.4 800:112.5 1000:119.2
+
+Comparaison a la note (N le plus fin = 16384) :
+  t       V=0.17705818  (N/2: 0.17705818)  note=0.17705818  ecart rel=-1.26e-08
+  rf      V=131.1765  (N/2: 131.16375)  note=131.177  ecart rel=-3.78e-06
+  McM     V=0.36395069  (N/2: 0.36395067)  note=0.363951  ecart rel=-8.48e-07
+  Vc300   V=139.11169  (N/2: 139.11169)  note=139.1  ecart rel=8.41e-05
+  Emin    V=-2.754698  (N/2: -2.7546982)  note=-2.7547  ecart rel=-7.30e-07
+  exc     V=0.14182327  (N/2: 0.14182327)  note=0.14182  ecart rel=2.30e-05
+  exc300  V=0.011157076  (N/2: 0.011158248)  note=0.01116  ecart rel=-2.62e-04
+  sig     V=49.396193  (N/2: 49.397221)  note=49.4  ecart rel=-7.71e-05
+  McM300  V=0.85011778  (N/2: 0.85010765)  note=0.8501  ecart rel=2.09e-05

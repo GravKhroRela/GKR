@@ -1,0 +1,5 @@
+N donnees = 52 ; rayons (Mpc) = 0.035 0.048 0.065 0.089 0.121 0.164 0.223 0.304 0.413 0.561 0.762 1.036 1.409
+controle erreurs : sqrt(diag cov)/erreur fichier : min 1.000 max 1.000
+test SIS : DeltaSigma num/analytique : 1.00005 0.99997 0.99996 1.00001 1.00009 0.99995 0.99997 1.00004 0.99997 0.99996 1.00000 1.00009 0.99995
+chi2 loi aux log Mb du dossier 1269 (10.32,10.79,10.93,11.12) = 141.20
+chi2 loi, Mb libres = 140.93 a log Mb = 10.301 10.782 10.923 11.111

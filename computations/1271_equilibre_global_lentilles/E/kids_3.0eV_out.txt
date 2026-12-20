@@ -1,0 +1,8 @@
+M0 (loi sans bord, baryons ponctuels, M_b libre) : chi2 = 140.48 (N = 52), log M_b = 10.305 10.785 10.926 11.114  [1269 : 141,6 ; 10,32 10,79 10,93 11,12]
+Équilibre global, m = 3.0 eV, M = M_alg(r_ta), baryons de Plummer a = 5 kpc (V_f/200)^2 ; M_b par tranche sur la grille log M_b(M0) + [0.0]
+  e = 0.003 : chi2 =  135.07  Δchi2/M0 =   -5.41  décalages = +0.00 +0.00 +0.00 +0.00 ; r_f (kpc) = 1677 2211 2398 2671 ; M_c/M = 0.91 0.87 0.85 0.83 ; sqrt(kT/m) = 27 30 31 32 km/s
+  e = 0.010 : chi2 =  135.07  Δchi2/M0 =   -5.41  décalages = +0.00 +0.00 +0.00 +0.00 ; r_f (kpc) = 1677 2211 2398 2612 ; M_c/M = 0.80 0.73 0.70 0.66 ; sqrt(kT/m) = 34 38 39 41 km/s
+  e = 0.020 : chi2 =  134.84  Δchi2/M0 =   -5.64  décalages = +0.00 +0.00 +0.00 +0.00 ; r_f (kpc) = 1677 1787 1752 1706 ; M_c/M = 0.70 0.59 0.55 0.50 ; sqrt(kT/m) = 39 44 45 47 km/s
+  e = 0.050 : chi2 =  142.00  Δchi2/M0 =   +1.52  décalages = +0.00 +0.00 +0.00 +0.00 ; r_f (kpc) = 1048 909 869 820 ; M_c/M = 0.50 0.36 0.32 0.28 ; sqrt(kT/m) = 47 53 54 57 km/s
+  e = 0.100 : chi2 =  252.47  Δchi2/M0 = +111.98  décalages = +0.00 +0.00 +0.00 +0.00 ; r_f (kpc) = 557 417 385 351 ; M_c/M = 0.30 0.18 0.15 0.13 ; sqrt(kT/m) = 54 61 64 68 km/s
+  e = 0.180 : chi2 =  572.50  Δchi2/M0 = +432.02  décalages = +0.00 +0.00 +0.00 +0.00 ; r_f (kpc) = 234 150 137 126 ; M_c/M = 0.13 0.07 0.06 0.04 ; sqrt(kT/m) = 61 71 75 81 km/s

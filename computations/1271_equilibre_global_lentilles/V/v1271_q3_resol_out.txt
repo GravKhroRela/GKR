@@ -1,0 +1,4 @@
+e=0.0500 N=2048 : chi2 direct (Mb fixes 1269) = 141.826  [82 s]
+e=0.0500 N=4096 : chi2 direct (Mb fixes 1269) = 141.825  [98 s]
+e=0.0525 N=2048 : chi2 direct (Mb fixes 1269) = 145.007  [72 s]
+e=0.0525 N=4096 : chi2 direct (Mb fixes 1269) = 145.004  [71 s]

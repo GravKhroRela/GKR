@@ -1,0 +1,6 @@
+branche : 90 points, statuts ok = True ; t de 3 à 1e-05
+E_min (t = 1.0e-05) = -2.754698  [note : -2,75470]  ; E(t=3e-5) = [np.float64(-2.754697919684502)]
+E = 1,5 : t = 0.17705835 [0,17705818] ; r_f = 131.1768 kpc [131,177] ; M_c/M = 0.363951 [0,363951] ; excès = 0.14182 [0,14182]
+V_c(300 kpc) = 139.11 km/s [139,1] ; V_loi(300) = 202.36 [202,4]
+r_f = 300 kpc : excès = 0.01116 [0,01116] ; sqrt(t) V_f = 49.40 km/s [49,40] ; M_c/M = 0.8501 [0,8501]
+premier t de la branche avec un cœur : 0.9656 (la note donne t_c = 1,0852)
