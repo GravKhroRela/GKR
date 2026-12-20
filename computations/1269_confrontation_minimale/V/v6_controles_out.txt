@@ -1,0 +1,5 @@
+m=3.0 eV V_f=200.0 : r_f forme fermee = 391 kpc ; numerique = 391 kpc ; M_c(<r_f) = V^2 r_f/G = 3.64e+12 Msun
+m=2.5 eV V_f=200.0 : r_f forme fermee = 563 kpc ; numerique = 563 kpc ; M_c(<r_f) = V^2 r_f/G = 5.24e+12 Msun
+m=3.0 eV V_f=60.0 : r_f forme fermee = 714 kpc ; numerique = 714 kpc ; M_c(<r_f) = V^2 r_f/G = 5.98e+11 Msun
+1/(G a0) = 66.6 Msun km^-4 s^4 ; avec a0 = 1,105e-10 : 68.2
+variante chaude 3 eV : UGC09133 R_last = 108 kpc > r_f = 98 kpc (V_f = 227, Q = 1)

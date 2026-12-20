@@ -1,0 +1,34 @@
+SPARC : 175 galaxies dans la table
+controle loi : x_law(1e-3) = 0.03125 (1136 : 0,03125) ; x_law(1) = 0.6715 (0,6715)
+
+(a) RAR : 2696 points, 147 galaxies
+    loi : biais -0.012 dex, dispersion 0.132 dex ; fonction simple : -0.001, 0.133
+    ecart max loi/simple sur 1e-3..1e2 a0 : 3.53 %
+    residu moyen par galaxie : dispersion 0.134 dex
+
+(b) Domaine condense
+    m = 2.5 eV : points avec D_loi < 2,612 : 0.0000 ; D min = 44.3 ; D median = 2.64e+04
+    m = 3.0 eV : points avec D_loi < 2,612 : 0.0000 ; D min = 21.4 ; D median = 1.27e+04
+    m = 3.5 eV : points avec D_loi < 2,612 : 0.0000 ; D min = 11.5 ; D median = 6.87e+03
+    m = 4.0 eV : points avec D_loi < 2,612 : 0.0000 ; D min = 6.8 ; D median = 4.03e+03
+    frontiere r_f (s = V_f/sqrt2) et variante chaleur au coeur (s = 1,708 V_f) contre dernier point R_last :
+    m = 2.5 eV : r_f = 437-1889 kpc (mediane 797) ; min r_f/R_last = 4.9 ; chaleur au coeur : r_f = 116-503 kpc, min r_f/R_last = 1.30, galaxies avec R_last > r_f : 0
+    m = 3.0 eV : r_f = 304-1312 kpc (mediane 553) ; min r_f/R_last = 3.4 ; chaleur au coeur : r_f = 81-349 kpc, min r_f/R_last = 0.90, galaxies avec R_last > r_f : 1
+    R_last SPARC : max 108 kpc (UGC09133)
+    controle exact/profond (Mb=1e10, 3 eV) : r_f exact 526 kpc, profond 526 kpc
+
+(c) Tully-Fisher baryonique (Q<=2, i>=30, V_flat>0, e_Vf/Vf<0,1)
+    N = 121 ; ajustement direct log Mb = 3.46 log Vf + 2.81 ; dispersion 0.225 dex
+    Mb/Vf^4 median (pente 4) : 49.4 Msun km^-4 s^4 ; dispersion de log(Mb/Vf^4) : 0.257 dex
+    asymptotique 1/(G a0) = 66.6
+    R_last/r_M : mediane 4.53 (5-95 % : 1.64-8.80)
+    loi lue au dernier point : Mb/V^4 = 1/(G a0 (1+5 r_M/8R)^2), mediane 51.4 ; dispersion predite (lecture seule) 0.068 dex
+    controle 5/8 (point, r = 2.0 r_M) : V^4 exact/Vf^4 = 1.7510 ; (1+5/8X)^2 = 1.7227
+    controle 5/8 (point, r = 3.7 r_M) : V^4 exact/Vf^4 = 1.3734 ; (1+5/8X)^2 = 1.3664
+    controle 5/8 (point, r = 6.0 r_M) : V^4 exact/Vf^4 = 1.2217 ; (1+5/8X)^2 = 1.2192
+
+(d) Groupe de la Grande Ourse (f_D = 4) : residus de la RAR
+    26 galaxies, 300 points : biais -0.051, dispersion 0.111 ; autres : biais -0.007, dispersion 0.134
+    regime profond (g_b < 0,3 a0) : UMa biais -0.024 (N=182), autres -0.012 (N=1301)
+    residus moyens par galaxie : UMa -0.049 +/- 0.019, autres -0.023 +/- 0.013 ; KS p = 0.22
+    (un membre non soutenu garderait g_obs = g_b + champ de sa poussiere : aucune raison de suivre la loi a 0,1 dex)

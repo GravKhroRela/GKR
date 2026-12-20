@@ -1,0 +1,28 @@
+(a) rho_c/s = 0.437 eV ; n/s = 0.437 eV / mc^2
+  m = 1.0 eV : n/s = 0.437 ; M_UV/M_Pl,red = 2.09-4.28 ; T_osc = 15.4 TeV (v27 : 15 TeV sqrt(m/1 eV) = 15.0)
+  m = 2.5 eV : n/s = 0.175 ; M_UV/M_Pl,red = 1.14-2.32 ; T_osc = 24.4 TeV (v27 : 15 TeV sqrt(m/1 eV) = 23.7)
+  m = 3.0 eV : n/s = 0.146 ; M_UV/M_Pl,red = 1.01-2.06 ; T_osc = 26.7 TeV (v27 : 15 TeV sqrt(m/1 eV) = 26.0)
+
+(c) Jeans quantique (comobile), Omega_c h^2 = 0,12
+  m = 1e-22 eV : k_J(a=1) = 66.5 Mpc^-1 ; lambda_J = 2.92e+21 m ; a z = 1100 (k_J a^1/4) : 11.5 Mpc^-1
+  m = 2e-20 eV : k_J(a=1) = 940 Mpc^-1 ; lambda_J = 2.06e+20 m ; a z = 1100 (k_J a^1/4) : 163 Mpc^-1
+  m = 1e+00 eV : k_J(a=1) = 6.65e+12 Mpc^-1 ; lambda_J = 2.92e+10 m ; a z = 1100 (k_J a^1/4) : 1.15e+12 Mpc^-1
+  m = 3e+00 eV : k_J(a=1) = 1.15e+13 Mpc^-1 ; lambda_J = 1.68e+10 m ; a z = 1100 (k_J a^1/4) : 2e+12 Mpc^-1
+  controle direct (m = 3 eV, a = 1) : k_J = 3.73e-10 m^-1 = 1.15e+13 Mpc^-1
+  masse de Jeans quantique (a = 1) ~ (4pi/3) rho_m (pi/k_J)^3 = 3.37e-27 Msun
+
+(d) Echelles dans les galaxies
+  m = 3 eV, v = 50 km/s : lambda_dB = h/mv = 2.48 mm
+  m = 3 eV, v = 200 km/s : lambda_dB = h/mv = 0.62 mm
+  hbar/mc a 3 eV = 65.8 nm
+
+(e) Bord cinematique : rayon de rebroussement r_ta = (2 sqrt2/pi) V_f t0 (sphere isotherme, Kepler, sans Lambda)
+  V_f = 60 km/s : r_ta = 762 kpc ; r_f(3 eV) = 714 ; r_f(2,5 eV) = 1029
+  V_f = 110 km/s : r_ta = 1398 kpc ; r_f(3 eV) = 528 ; r_f(2,5 eV) = 760
+  V_f = 170 km/s : r_ta = 2160 kpc ; r_f(3 eV) = 424 ; r_f(2,5 eV) = 611
+  V_f = 200 km/s : r_ta = 2541 kpc ; r_f(3 eV) = 391 ; r_f(2,5 eV) = 563
+  V_f = 250 km/s : r_ta = 3177 kpc ; r_f(3 eV) = 350 ; r_f(2,5 eV) = 504
+
+(f) Si la charge etait une relique thermique (boson, g = 2, decouplee relativiste a g*s = 106,75) :
+  m = 2.5 eV : n = 15.0 cm^-3, Omega h^2 = 0.004 (contre 0,12 requis) : une relique thermique serait chaude, exclue comme composante dominante (borne de type masse des neutrinos)
+  m = 3.0 eV : n = 15.0 cm^-3, Omega h^2 = 0.004 (contre 0,12 requis) : une relique thermique serait chaude, exclue comme composante dominante (borne de type masse des neutrinos)

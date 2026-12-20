@@ -1,0 +1,50 @@
+Brouwer 2021 Fig. 3 : 15 rayons (35-2604 kpc), 4 tranches de masse stellaire ; ajustement sur R <= 1,5 Mpc (13 points/tranche)
+
+Chi2 Brouwer (covariance complete, M_b libre par tranche) :
+  modele          chi2_tot (N=52)   log Mb par tranche
+  M0                  141.6          10.32 10.79 10.93 11.12
+  A 2.5 eV            141.0          10.31 10.79 10.93 11.12
+  A 3.0 eV            141.0          10.31 10.79 10.93 11.12
+  B 2.5 eV            187.6          10.31 10.79 10.93 11.10
+  B 3.0 eV            266.7          10.30 10.80 10.91 11.11
+  C 3.0 eV            159.9          10.32 10.80 10.93 11.12
+  A 3.0 eV chaud      141.0          10.31 10.79 10.93 11.12
+  B 3.0 eV chaud      704.5          10.39 10.75 10.89 11.09
+  Delta chi2 / M0 : A 2.5 eV: -0.7 ; A 3.0 eV: -0.7 ; B 2.5 eV: +46.0 ; B 3.0 eV: +125.1 ; C 3.0 eV: +18.3 ; A 3.0 eV chaud: -0.7 ; B 3.0 eV chaud: +562.9
+  A 3.0 eV : r_f par tranche (kpc) = 481 419 402 381 ; r_ta = 1685 2217 2403 2675
+  B 3.0 eV : r_f par tranche (kpc) = 482 417 405 383 ; r_ta = 1676 2235 2377 2658
+
+Mistele 2024 (echantillon All, erreurs stat+syst diagonales, 30 kpc <= R <= 1,5 Mpc) :
+  tranche  lMb,eff            M0            A3            B3          A2.5          B3ch          A3ch
+  1       10.11      6.8(10.29)    6.8(10.29)    9.8(10.34)    6.8(10.29)   56.9(10.53)    6.8(10.29)
+  2       10.66     16.3(10.72)   16.3(10.72)   14.0(10.80)   16.3(10.72)   95.8(11.02)   16.3(10.72)
+  3       10.96     18.6(11.04)   18.6(11.04)   63.3(11.08)   18.6(11.04)  331.7(11.29)   18.6(11.04)
+  4       11.29     36.4(11.36)   36.4(11.36)  114.2(11.39)   36.4(11.36)  650.5(11.57)   36.4(11.36)
+  total : M0 78.1 ; A3 78.1 ; B3 201.4 ; A2.5 78.1 ; B3ch 1134.9 ; A3ch 78.0  (N = 52)
+  M_b fixe (M_b,eff publie) : <V_obs/V_modele> sur 300-1000 kpc :
+    tranche 1 (V_f = 118 km/s) : M0 1.13 ; A 3 eV 1.13 ; B 3 eV 1.29 ; B 3 eV chaud 2.43
+    tranche 2 (V_f = 162 km/s) : M0 1.00 ; A 3 eV 1.00 ; B 3 eV 1.18 ; B 3 eV chaud 2.22
+    tranche 3 (V_f = 192 km/s) : M0 1.15 ; A 3 eV 1.15 ; B 3 eV 1.36 ; B 3 eV chaud 2.58
+    tranche 4 (V_f = 233 km/s) : M0 1.11 ; A 3 eV 1.11 ; B 3 eV 1.36 ; B 3 eV chaud 2.54
+
+Inventaire : charge requise M_req(<R) = V_f^2 R/G - (3/8) M_b (loi + enveloppe isotherme)
+  disponible = f_c [M_NFW(<R) + (4pi/3) R^3 rho_m], f_c = Omega_c/Omega_m ; M200 par Moster 2013 avec M* = M_b/1,4 (de memoire)
+   Mb      Vf    r_f(3eV) M_c(<r_f)   M200    | rapport requis/disponible  R = 0,3   0,6   1,0   1,5 Mpc
+  1e+09     62     701   6.32e+11   8.57e+10 |   2.17   2.98   2.87   2.04
+  1e+10    111     526   1.50e+12   2.58e+11 |   2.63   3.82   4.52   4.19
+  6e+10    173     420   2.93e+12   1.47e+12 |   1.48   2.09   2.73   3.23
+  1e+11    197     394   3.55e+12   4.61e+12 |   0.77   1.02   1.32   1.62
+  2e+11    234     362   4.61e+12   2.65e+13 |   0.30   0.35   0.43   0.51
+
+Inventaire cosmique : sum_galaxies M_c(<r_f) contre Omega_c rho_crit (fonction de masse de Baldry et al. 2012, H0 = 70)
+  rho_c cosmique = 3.33e+10 Msun/Mpc^3 ; n(M* > 1e8) = 0.0325 Mpc^-3
+  m = 2.5 eV : sum n M_c(<r_f) = 4.64e+10 Msun/Mpc^3 = 1.39 rho_c ; fraction de volume des domaines (sans recouvrement) = 0.12
+      contribution M* >= 1e8 : 1.39 rho_c ; volume 0.12
+      contribution M* >= 1e9 : 0.89 rho_c ; volume 0.03
+      contribution M* >= 1e10 : 0.50 rho_c ; volume 0.01
+  m = 3.0 eV : sum n M_c(<r_f) = 3.22e+10 Msun/Mpc^3 = 0.97 rho_c ; fraction de volume des domaines (sans recouvrement) = 0.04
+      contribution M* >= 1e8 : 0.97 rho_c ; volume 0.04
+      contribution M* >= 1e9 : 0.62 rho_c ; volume 0.01
+      contribution M* >= 1e10 : 0.35 rho_c ; volume 0.00
+  charge a R = 300 kpc autour de chaque galaxie (loi + isotherme) : 0.53 rho_c
+  charge a R = 1000 kpc autour de chaque galaxie (loi + isotherme) : 1.76 rho_c

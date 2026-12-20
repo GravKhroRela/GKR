@@ -1,0 +1,41 @@
+(a) Masse de bascule M_sw(m) : plus petit M200 dont la charge est normale a x = r/r200
+  m = 2.0 eV : x=0.1: >3e15 ; x=0.3: 2.5e+14 ; x=0.5: 7.1e+13 ; x=1.0: 1.4e+13
+  m = 2.5 eV : x=0.1: 1.7e+15 ; x=0.3: 1e+14 ; x=0.5: 2.8e+13 ; x=1.0: 5.3e+12
+  m = 3.0 eV : x=0.1: 8e+14 ; x=0.3: 4.6e+13 ; x=0.5: 1.3e+13 ; x=1.0: 2.5e+12
+  m = 3.5 eV : x=0.1: 4.2e+14 ; x=0.3: 2.4e+13 ; x=0.5: 6.7e+12 ; x=1.0: 1.3e+12
+  controle loi d'echelle : M_sw(x=1) * m^4 doit etre ~ constant
+
+(b) Coeurs de groupes et d'amas : r(q >= a0) et rayon condense r_c (kpc) ; coquille ou la loi s'appliquerait
+     M200     r200  r(q>=a0) | r_c(2,5 eV) r_c(3 eV) | M_loi/M_NFW dans la coquille (3 eV) a r = 0,1 / 0,2 / 0,3 r200
+  3e+12    305       0   |      392         280   |  0.70  0.87  1.03
+  1e+13    456       0   |      346         251   |  0.61  0.75  0.88
+  3e+13    657      13   |      316         232   |  0.55  0.66  0.76
+  1e+14    982      64   |      292         216   |  0.48  0.57  0.66
+  3e+14   1416     175   |      275         204   |  0.43  0.51  0.57
+  1e+15   2116     451   |      259         193   |  0.39  0.44  0.50
+  (M_loi = masse dynamique que donnerait la loi avec des baryons = 0,15 M_NFW ; < 1 : la loi manque de masse)
+
+    Coquille 1e14 a 100 kpc : charge reelle contre charge de la loi
+    q_reel/a0 = 0.83 ; V'(q_reel)/a0 = 2.38 ; g_b/a0 = 0.15 ; acceleration nette vers l'exterieur ~ 2.23 a0 ; temps de vidange ~ 157 Myr
+
+(c) Groupe local et Grande Ourse : la charge entre galaxies est-elle condensee ?
+  m = 2.5 eV, point median Voie lactee-M31 (390 kpc de chacune, densites de la loi additionnees), s = 100 km/s : D = 35.8
+  m = 2.5 eV, point median Voie lactee-M31 (390 kpc de chacune, densites de la loi additionnees), s = 150 km/s : D = 10.6
+     r_f(Voie lactee, V=200) = 563 kpc ; r_f(M31, V=230) = 525 kpc
+  m = 2.5 eV, Grande Ourse (4,4e13 Msun, R_vir 880 kpc, sigma 148 km/s ; Tully 1996 via Karachentsev 2013) : densite moyenne de charge 1.29e+04 Msun/kpc^3, D = 12.6
+  m = 3.0 eV, point median Voie lactee-M31 (390 kpc de chacune, densites de la loi additionnees), s = 100 km/s : D = 17.3
+  m = 3.0 eV, point median Voie lactee-M31 (390 kpc de chacune, densites de la loi additionnees), s = 150 km/s : D = 5.1
+     r_f(Voie lactee, V=200) = 391 kpc ; r_f(M31, V=230) = 365 kpc
+  m = 3.0 eV, Grande Ourse (4,4e13 Msun, R_vir 880 kpc, sigma 148 km/s ; Tully 1996 via Karachentsev 2013) : densite moyenne de charge 1.29e+04 Msun/kpc^3, D = 6.1
+
+(d) Binaires larges et amas globulaires : fraction de la reponse de la charge de l'hote (omega r_h / V)^2
+  binaire large 0,1 pc, 30 km/s, periode de la charge 0.1 Gyr : 4.2e-08
+  binaire large 0,1 pc, 30 km/s, periode de la charge 5.0 Gyr : 1.7e-11
+  binaire large 0,03 pc, 30 km/s, periode de la charge 0.1 Gyr : 3.8e-09
+  binaire large 0,03 pc, 30 km/s, periode de la charge 5.0 Gyr : 1.5e-12
+  Pal 14, r_h 25 pc, 200 km/s, periode de la charge 0.1 Gyr : 5.9e-05
+  Pal 14, r_h 25 pc, 200 km/s, periode de la charge 5.0 Gyr : 2.4e-08
+
+(e) Amas de la Balle (masses de memoire : principal ~1,5e15, sous-amas ~1,5e14 Msun)
+  M200 = 1.5e+14 : r(q>=a0) = 95 kpc ; r_c(2,5 eV) = 285 ; r_c(3 eV) = 211 kpc
+  M200 = 1.5e+15 : r(q>=a0) = 611 kpc ; r_c(2,5 eV) = 254 ; r_c(3 eV) = 190 kpc

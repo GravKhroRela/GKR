@@ -1,0 +1,30 @@
+delta g / g (%) ; "nl" = moyenne spherique non liee (c0 > g_b)
+  Mb=1e+10 s=1.0 lam=0.02: v0=7 km/s (V200=91, R200=135) | 30:-1 50:-2 100:-3 200:-7 300:-10 500:-18 800:-31 | equateur non lie des 1010 kpc, moyenne des 1512 kpc ; r_f(3 eV) = 526, r_f(2,5) = 757
+  Mb=1e+10 s=1.0 lam=0.035: v0=11 km/s (V200=91, R200=135) | 30:-3 50:-5 100:-10 200:-22 300:-37 500:+nan 800:+nan | equateur non lie des 330 kpc, moyenne des 494 kpc ; r_f(3 eV) = 526, r_f(2,5) = 757
+  Mb=1e+10 s=1.0 lam=0.06: v0=20 km/s (V200=91, R200=135) | 30:-8 50:-15 100:-35 200:+nan 300:+nan 500:+nan 800:+nan | equateur non lie des 113 kpc, moyenne des 169 kpc ; r_f(3 eV) = 526, r_f(2,5) = 757
+  Mb=1e+10 s=1.3 lam=0.02: v0=8 km/s (V200=91, R200=135) | 30:-0 50:-1 100:-4 200:-12 300:-24 500:-80 800:+nan | equateur non lie des 401 kpc, moyenne des 517 kpc ; r_f(3 eV) = 526, r_f(2,5) = 757
+  Mb=1e+10 s=1.3 lam=0.035: v0=13 km/s (V200=91, R200=135) | 30:-1 50:-3 100:-11 200:-43 300:+nan 500:+nan 800:+nan | equateur non lie des 199 kpc, moyenne des 256 kpc ; r_f(3 eV) = 526, r_f(2,5) = 757
+  Mb=1e+10 s=1.3 lam=0.06: v0=23 km/s (V200=91, R200=135) | 30:-4 50:-11 100:-40 200:+nan 300:+nan 500:+nan 800:+nan | equateur non lie des 102 kpc, moyenne des 131 kpc ; r_f(3 eV) = 526, r_f(2,5) = 757
+  Mb=6e+10 s=1.0 lam=0.02: v0=12 km/s (V200=162, R200=240) | 30:-0 50:-1 100:-2 200:-3 300:-5 500:-9 800:-15 | equateur non lie des 1904 kpc, moyenne des 2851 kpc ; r_f(3 eV) = 420, r_f(2,5) = 605
+  Mb=6e+10 s=1.0 lam=0.035: v0=20 km/s (V200=162, R200=240) | 30:-1 50:-2 100:-5 200:-11 300:-17 500:-31 800:-62 | equateur non lie des 622 kpc, moyenne des 931 kpc ; r_f(3 eV) = 420, r_f(2,5) = 605
+  Mb=6e+10 s=1.0 lam=0.06: v0=35 km/s (V200=162, R200=240) | 30:-3 50:-7 100:-15 200:-37 300:-75 500:+nan 800:+nan | equateur non lie des 213 kpc, moyenne des 319 kpc ; r_f(3 eV) = 420, r_f(2,5) = 605
+  Mb=6e+10 s=1.3 lam=0.02: v0=13 km/s (V200=162, R200=240) | 30:-0 50:-0 100:-1 200:-4 300:-8 500:-20 800:-51 | equateur non lie des 740 kpc, moyenne des 953 kpc ; r_f(3 eV) = 420, r_f(2,5) = 605
+  Mb=6e+10 s=1.3 lam=0.035: v0=23 km/s (V200=162, R200=240) | 30:-0 50:-1 100:-4 200:-13 300:-27 500:+nan 800:+nan | equateur non lie des 366 kpc, moyenne des 472 kpc ; r_f(3 eV) = 420, r_f(2,5) = 605
+  Mb=6e+10 s=1.3 lam=0.06: v0=40 km/s (V200=162, R200=240) | 30:-1 50:-3 100:-12 200:-47 300:+nan 500:+nan 800:+nan | equateur non lie des 187 kpc, moyenne des 242 kpc ; r_f(3 eV) = 420, r_f(2,5) = 605
+  Mb=1e+11 s=1.0 lam=0.02: v0=17 km/s (V200=237, R200=352) | 30:-0 50:-1 100:-2 200:-4 300:-7 500:-12 800:-20 | equateur non lie des 1477 kpc, moyenne des 2212 kpc ; r_f(3 eV) = 394, r_f(2,5) = 568
+  Mb=1e+11 s=1.0 lam=0.035: v0=30 km/s (V200=237, R200=352) | 30:-1 50:-3 100:-6 200:-14 300:-22 500:-43 800:+nan | equateur non lie des 483 kpc, moyenne des 723 kpc ; r_f(3 eV) = 394, r_f(2,5) = 568
+  Mb=1e+11 s=1.0 lam=0.06: v0=51 km/s (V200=237, R200=352) | 30:-4 50:-8 100:-20 200:-53 300:+nan 500:+nan 800:+nan | equateur non lie des 165 kpc, moyenne des 247 kpc ; r_f(3 eV) = 394, r_f(2,5) = 568
+  Mb=1e+11 s=1.3 lam=0.02: v0=20 km/s (V200=237, R200=352) | 30:-0 50:-0 100:-1 200:-4 300:-8 500:-20 800:-53 | equateur non lie des 731 kpc, moyenne des 942 kpc ; r_f(3 eV) = 394, r_f(2,5) = 568
+  Mb=1e+11 s=1.3 lam=0.035: v0=34 km/s (V200=237, R200=352) | 30:-0 50:-1 100:-4 200:-13 300:-28 500:+nan 800:+nan | equateur non lie des 362 kpc, moyenne des 466 kpc ; r_f(3 eV) = 394, r_f(2,5) = 568
+  Mb=1e+11 s=1.3 lam=0.06: v0=59 km/s (V200=237, R200=352) | 30:-1 50:-3 100:-12 200:-49 300:+nan 500:+nan 800:+nan | equateur non lie des 183 kpc, moyenne des 236 kpc ; r_f(3 eV) = 394, r_f(2,5) = 568
+
+Empilement (lentilles) : <delta g/g> sur lambda' log-normal (mediane 0,035 ; sigma_ln = 0,5), Mb = 6e10, s = 1
+  r = 100 kpc : <dg/g> (lies) = -7.9 % ; mediane -4.8 % ; part non liee 0.01 ; part |dg/g| < 5 % : 0.51
+  r = 200 kpc : <dg/g> (lies) = -14.7 % ; mediane -9.8 % ; part non liee 0.06 ; part |dg/g| < 5 % : 0.23
+  r = 300 kpc : <dg/g> (lies) = -19.7 % ; mediane -14.1 % ; part non liee 0.13 ; part |dg/g| < 5 % : 0.13
+  r = 500 kpc : <dg/g> (lies) = -26.1 % ; mediane -20.7 % ; part non liee 0.27 ; part |dg/g| < 5 % : 0.05
+
+Seuil : lambda' max pour |dg/g| <= 5 % jusqu'a r, Mb = 6e10, s = 1
+  r = 100 kpc : lambda' <= 0.0349 ; fraction des halos : 0.497
+  r = 300 kpc : lambda' <= 0.0196 ; fraction des halos : 0.123
+  r = 500 kpc : lambda' <= 0.0149 ; fraction des halos : 0.044
