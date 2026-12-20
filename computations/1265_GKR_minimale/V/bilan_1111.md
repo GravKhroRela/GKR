@@ -1,0 +1,6 @@
+(Copie du bilan 1111 du Projet, 10 déc. 2026, pour les vérificateurs)
+# 1111 — BILAN : la convergence vers la loi est-elle un processus thermodynamique irréversible ? Verdict PARTIEL.
+- T1 théorème H (Uehling–Uhlenbeck, contact de 1096 en onde s) ; T2 unicité (énergie strictement convexe à λ = 1, minimum = loi) ; T3 capacité calorifique positive ; viriel de la phase polarisable : une charge chaude n'est tenue que par les baryons et la marche, la chaleur doit sortir.
+- Puits d'énergie (T4) : chaque quantum évadé emporte au moins la profondeur de la marche. Évasion après thermalisation (kT ≫ mσ*²) : perte 1e-5–1e-3 de la charge. Conditions : cœur collisionnel pour les quanta chauds, mc² ≳ 4,6–5,9e-3 eV ; fuite plus courte que l'âge des galaxies, temps ∝ m^5,8 : 0,4–1,1 Gyr à 1e-2 eV, 5–12 Gyr à 1,5e-2 eV. Fenêtre propre ≈ 6e-3 – 1,2e-2 eV. Au-dessus de 1,5e-2 eV, la chaleur reste piégée. Au-dessus de ~1 eV, la marche retient le gaz normal, mais sa fraction devient grande.
+- T5 : condensation locale instantanée ; goulot macroscopique : redistribuer sur un rayon r prend ≥ √(2r³/GM_b) : Voie lactée 1,9 Gyr à 100 kpc, 5,3 à 200, 9,8 à 300 ; loi en place jusqu'à ~150 kpc.
+- T6 : moment angulaire en réseau de tourbillons, sans effet ; couche de K_u bloquante (empilement M/M_loi ≈ 1,8).

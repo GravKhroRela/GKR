@@ -1,0 +1,16 @@
+Mb     m   r_f   r_ta  q_c(r_ta)/a0  def[Pi0]  P_env[Pi0]  P_env/def
+1e+09 2.5  1010   679   2.43e-03    1.31e-02   5.92e-03       0.5
+1e+09 3.0   701   679   1.69e-03    6.30e-03   5.92e-03       0.9
+1e+10 2.5   757  1208   1.82e-03    7.32e-03   1.87e-02       2.6
+1e+10 3.0   526  1208   1.26e-03    3.52e-03   1.87e-02       5.3
+6e+10 2.5   605  1892   1.45e-03    4.63e-03   4.57e-02       9.9
+6e+10 3.0   420  1892   1.00e-03    2.22e-03   4.57e-02      20.6
+1e+11 2.5   568  2151   1.35e-03    4.05e-03   5.89e-02      14.6
+1e+11 3.0   394  2151   9.36e-04    1.94e-03   5.89e-02      30.4
+Le deficit au bord cinematique est porte par une perturbation de pression de l'enveloppe de l'ordre de def/P_env [Ca].
+
+Variante A pure : vitesse de recul (q^2/8piG / rho_f)^1/2 = V/sqrt2 en regime profond :
+  Mb=1e+09 : r_f= 701 kpc, v_recul= 44.0 km/s (V_f= 62.3), temps r_f/v = 15.6 Gyr
+  Mb=1e+10 : r_f= 526 kpc, v_recul= 78.1 km/s (V_f=110.7), temps r_f/v = 6.6 Gyr
+  Mb=6e+10 : r_f= 420 kpc, v_recul=121.6 km/s (V_f=173.3), temps r_f/v = 3.4 Gyr
+  Mb=1e+11 : r_f= 394 kpc, v_recul=137.7 km/s (V_f=196.9), temps r_f/v = 2.8 Gyr
