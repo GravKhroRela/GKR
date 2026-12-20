@@ -1,0 +1,60 @@
+=== Verification analytique (mesure uniforme) ===
+g_b=0.001: g=0.0322490197 ; residu loi rationnelle (g-gN)(2g-gN)^2 - gN(4g-3gN) = 1.63e-19
+g_b=0.1: g=0.3800412927 ; residu loi rationnelle (g-gN)(2g-gN)^2 - gN(4g-3gN) = 4.16e-17
+g_b=1: g=1.6714615414 ; residu loi rationnelle (g-gN)(2g-gN)^2 - gN(4g-3gN) = -1.78e-15
+g_b=10: g=10.9734434332 ; residu loi rationnelle (g-gN)(2g-gN)^2 - gN(4g-3gN) = -5.68e-14
+
+=== Q4 : deformations (B fixe) ===
+uniforme [0,0.3333]                M=1.000000 rho(0)=3.0000 a_prof=1.00000 a_sat=1.00000 a_sat/a_prof=1.00000 C(formule)=0.62500 C(num)=0.62500
+uniforme [0,0.3]                   M=1.000000 rho(0)=3.3333 a_prof=0.90000 a_sat=0.90000 a_sat/a_prof=1.00000 C(formule)=0.62500 C(num)=0.62500  max|dlog g| (a a_prof egal) = 0.0000 dex
+uniforme [0,0.4]                   M=1.000000 rho(0)=2.5000 a_prof=1.20000 a_sat=1.20000 a_sat/a_prof=1.00000 C(formule)=0.62500 C(num)=0.62500  max|dlog g| (a a_prof egal) = 0.0000 dex
+/home/claude/gkr/dossier_1266/V/v2_robustesse.py:36: IntegrationWarning: The maximum number of subdivisions (400) has been achieved.
+  If increasing the limit yields no improvement it is advised to analyze 
+  the integrand in order to determine the difficulties.  If the position of a 
+  local difficulty can be determined (singularity, discontinuity) one will 
+  probably gain from splitting up the interval and calling the integrator 
+  on the subranges.  Perhaps a special-purpose integrator should be used.
+  return quad(f, 0, self.Dmax, points=self.pts or None, limit=400)[0] - self.r0/self.Dmax
+N=3xi(1+-1.0xi) renormalisee       M=1.000000 rho(0)=3.6000 a_prof=0.83333 a_sat=0.93333 a_sat/a_prof=1.12000 C(formule)=1.88290 C(num)=0.91625  max|dlog g| (a a_prof egal) = 0.0105 dex
+N=3xi(1+-0.3xi) renormalisee       M=1.000000 rho(0)=3.1579 a_prof=0.95000 a_sat=0.98246 a_sat/a_prof=1.03416 C(formule)=1.04441 C(num)=0.72392  max|dlog g| (a a_prof egal) = 0.0033 dex
+N=3xi(1+0.3xi) renormalisee        M=1.000000 rho(0)=2.8571 a_prof=1.05000 a_sat=1.01587 a_sat/a_prof=0.96750 C(formule)=0.18078 C(num)=0.51634  max|dlog g| (a a_prof egal) = 0.0033 dex
+N=3xi(1+1.0xi) renormalisee        M=1.000000 rho(0)=2.5714 a_prof=1.16667 a_sat=1.04762 a_sat/a_prof=0.89796 C(formule)=-1.08955 C(num)=0.22540  max|dlog g| (a a_prof egal) = 0.0112 dex
+N=3xi(1+3.0xi) renormalisee        M=1.000000 rho(0)=2.0000 a_prof=1.50000 a_sat=1.11111 a_sat/a_prof=0.74074 C(formule)=-6.25134 C(num)=-0.88625  max|dlog g| (a a_prof egal) = 0.0336 dex
+/home/claude/gkr/dossier_1266/V/v2_robustesse.py:24: IntegrationWarning: The algorithm does not converge.  Roundoff error is detected
+  in the extrapolation table.  It is assumed that the requested tolerance
+  cannot be achieved, and that the returned result (if full_output = 1) is 
+  the best which can be obtained.
+  return quad(f, 0, self.Dmax, points=pts or None, limit=400, epsabs=1e-18, epsrel=1e-12)[0] + y*(1-self.M)
+|n.m|/3 en dimension 2             M=1.000000 rho(0)=1.9099 a_prof=1.57080 a_sat=1.27324 a_sat/a_prof=0.81057 C(formule)=0.50000 C(num)=0.49991  max|dlog g| (a a_prof egal) = 0.0186 dex
+|n.m|/3 en dimension 4             M=1.000000 rho(0)=3.8197 a_prof=0.78540 a_sat=0.84883 a_sat/a_prof=1.08076 C(formule)=0.65421 C(num)=0.65421  max|dlog g| (a a_prof egal) = 0.0057 dex
+coupure adoucie w=0.01             M=1.000000 rho(0)=3.0000 a_prof=1.00000 a_sat=1.00296 a_sat/a_prof=1.00296 C(formule)=0.62537 C(num)=0.62537  max|dlog g| (a a_prof egal) = 0.0002 dex
+coupure adoucie w=0.03             M=1.000000 rho(0)=3.0000 a_prof=1.00002 a_sat=1.02665 a_sat/a_prof=1.02663 C(formule)=0.62941 C(num)=0.62901  max|dlog g| (a a_prof egal) = 0.0015 dex
+
+=== Q4 : deformation NON renormalisee N = 3 xi (1 + eps xi) : la criticite est perdue ===
+eps=+0.001: masse M = 1.000167  -> eps_G = 2(1-M)/M = -3.333e-04  (tolerance de la v27 : |eps_G| <~ 1.3e-4)
+eps=-0.001: masse M = 0.999833  -> eps_G = 2(1-M)/M = +3.334e-04  (tolerance de la v27 : |eps_G| <~ 1.3e-4)
+eps=+0.1: masse M = 1.016667  -> eps_G = 2(1-M)/M = -3.279e-02  (tolerance de la v27 : |eps_G| <~ 1.3e-4)
+eps=-0.1: masse M = 0.983333  -> eps_G = 2(1-M)/M = +3.390e-02  (tolerance de la v27 : |eps_G| <~ 1.3e-4)
+  g_b=0.01: g/g_crit = 0.99075 ; (g-g_b)/g_b = 9.531 (newtonien attendu 1/eps_G = 499.5)
+  g_b=0.0001: g/g_crit = 0.90566 ; (g-g_b)/g_b = 90.13 (newtonien attendu 1/eps_G = 499.5)
+  g_b=1e-06: g/g_crit = 0.41452 ; (g-g_b)/g_b = 413.8 (newtonien attendu 1/eps_G = 499.5)
+  g_b=1e-08: g/g_crit = 0.04992 ; (g-g_b)/g_b = 498.3 (newtonien attendu 1/eps_G = 499.5)
+
+=== Q3/Q5 : le 72 dans la lecture de Dirac (cone pur a coupure nette) ===
+xi_m=0.3333: N'(0)=3.000, int N = xi_m/2 = 0.16667, B/a0 = 6.0000, N_Lambda = 2(B/a0)^2 = 8/xi_m^2 = 72.000
+xi_m=0.2500: N'(0)=4.000, int N = xi_m/2 = 0.12500, B/a0 = 8.0000, N_Lambda = 2(B/a0)^2 = 8/xi_m^2 = 128.000
+xi_m=0.5000: N'(0)=2.000, int N = xi_m/2 = 0.25000, B/a0 = 4.0000, N_Lambda = 2(B/a0)^2 = 8/xi_m^2 = 32.000
+d=2: Delta=|n.m|/d, <|t|>=0.63662, <Delta>=0.31831, N_Lambda = 2 d^2/<|t|>^2 = 19.739
+d=3: Delta=|n.m|/d, <|t|>=0.50000, <Delta>=0.16667, N_Lambda = 2 d^2/<|t|>^2 = 72.000
+d=4: Delta=|n.m|/d, <|t|>=0.42441, <Delta>=0.10610, N_Lambda = 2 d^2/<|t|>^2 = 177.653
+d=5: Delta=|n.m|/d, <|t|>=0.37500, <Delta>=0.07500, N_Lambda = 2 d^2/<|t|>^2 = 355.556
+
+=== Q5 : 5/8 = 1/2 (point de Dirac) + 1/8 (bord net de la bande) ===
+pf<Delta^-2> = -9.0  ; -pf/(8 rho0^2) = 0.125
+a_sat/a_prof = 2 N'(0) int N = (N'(0) xi_m)^2 pour un cone pur : 1.0 = 1.0
+
+=== Q3 : constantes ===
+H_Lambda v27: H=57.10 km/s/Mpc, Lambda=1.143e-52 m^-2, a0=c^2 sqrt(Lambda/72)=1.1324e-10 m/s^2, B=c^2 sqrt(Lambda/2)=6.7944e-10 = 1.2247 cH, bord de bande 2B/3 = 4.5296e-10 = 4 a0
+H0 sqrt(Omega_L), Planck 2018: H=55.78 km/s/Mpc, Lambda=1.091e-52 m^-2, a0=c^2 sqrt(Lambda/72)=1.1063e-10 m/s^2, B=c^2 sqrt(Lambda/2)=6.6378e-10 = 1.2247 cH, bord de bande 2B/3 = 4.4252e-10 = 4 a0
+a0=1.132e-10: N_Lambda = Lambda c^4/a0^2 = 68.77  (Planck H0=67.4, Omega_L=0.685)
+a0=1.200e-10: N_Lambda = Lambda c^4/a0^2 = 61.19  (Planck H0=67.4, Omega_L=0.685)

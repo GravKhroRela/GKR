@@ -1,0 +1,54 @@
+=== Q1 : energie d'un rotor de couche Delta (minimisation directe sur la 3-sphere) ===
+Delta=0.1, y=0.05: num=6.966011250105e-05  formule=6.966011250105e-05
+Delta=0.3, y=0.2: num=1.833461736080e-03  formule=1.833461736080e-03
+Delta=0.05, y=0.4: num=6.234435562925e-02  formule=6.234435562925e-02
+identite e = y^2/2 + Delta(Delta-E): 0.0007425582324937486 0.000742558232493749
+R=0.2, h=0.2: coefficient y^2 numerique = 0.000000 ; (1-R/h)/2 = 0.000000
+R=0.15, h=0.2: coefficient y^2 numerique = 0.125000 ; (1-R/h)/2 = 0.125000
+R=0.25, h=0.2: coefficient y^2 numerique = -0.125000 ; (1-R/h)/2 = -0.125000
+
+=== Q1 : faisceau uniforme -> G~(y) et N(xi)=3 xi ===
+y=0.01: 3*int Delta(Delta-E) = -4.901124831307e-05 ; G~ = -4.901124831306e-05
+y=0.1: 3*int Delta(Delta-E) = -4.110867017454e-03 ; G~ = -4.110867017454e-03
+y=0.5: 3*int Delta(Delta-E) = -5.496373417144e-02 ; G~ = -5.496373417144e-02
+y=2.0: 3*int Delta(Delta-E) = -2.986005044827e-01 ; G~ = -2.986005044827e-01
+int_0^1/3 N/xi = 1.0  (= masse de la mesure des couches)
+int_0^1/3 N    = 0.16666666666666666  (= <Delta> = 1/6)
+
+=== Q2 : distributions (Monte Carlo, N = 2000000 ) ===
+|n.e| (axe fixe, Archimede)                                dens. par dixieme:  1.00  1.00  1.00  1.00  1.00  1.00  1.00  1.00  1.00  1.00
+|n.m| (deux directions isotropes)                          dens. par dixieme:  1.00  1.00  1.00  1.00  1.00  1.00  1.00  1.00  1.00  1.00
+|P_plan n| = sin(theta) (projection sur un plan)           dens. par dixieme:  0.05  0.15  0.26  0.37  0.51  0.66  0.86  1.14  1.64  4.36
+|n x m| (sinus de l'angle mutuel)                          dens. par dixieme:  0.05  0.15  0.26  0.38  0.50  0.66  0.86  1.14  1.64  4.35
+|P_plan n|, n isotrope sur S^3 (R^4)                       dens. par dixieme:  0.10  0.30  0.50  0.70  0.90  1.10  1.30  1.50  1.70  1.90
+rayon d'un point uniforme du disque (cone de Dirac 2D)     dens. par dixieme:  0.10  0.30  0.50  0.70  0.90  1.10  1.30  1.50  1.70  1.90
+|n.e| pondere par |n.e| (flux, loi de Lambert)             dens. par dixieme:  0.10  0.30  0.50  0.70  0.90  1.10  1.30  1.50  1.70  1.90
+attendu 2t aux centres :  0.10  0.30  0.50  0.70  0.90  1.10  1.30  1.50  1.70  1.90
+
+=== Q2 : densite de |t| = |n.e| en dimension d : c_d (1-t^2)^((d-3)/2) ===
+d=2: rho(0)=0.63662  <|t|>=0.63662 (MC 0.63612)  a_sat/a_prof=2 rho(0)<|t|>=0.810569  [8/pi^2=0.810569, 32/3pi^2=1.080759]
+d=3: rho(0)=1.00000  <|t|>=0.50000 (MC 0.50062)  a_sat/a_prof=2 rho(0)<|t|>=1.000000  [8/pi^2=0.810569, 32/3pi^2=1.080759]
+d=4: rho(0)=1.27324  <|t|>=0.42441 (MC 0.42413)  a_sat/a_prof=2 rho(0)<|t|>=1.080759  [8/pi^2=0.810569, 32/3pi^2=1.080759]
+d=5: rho(0)=1.50000  <|t|>=0.37500 (MC 0.37486)  a_sat/a_prof=2 rho(0)<|t|>=1.125000  [8/pi^2=0.810569, 32/3pi^2=1.080759]
+
+=== Q2 : exposant p de N ~ xi^p pres de 0 selon la variable choisie (N = xi * rho(xi)) ===
+|n.e| (axe fixe, Archimede)                                P(Delta<e)~e^1.00  => N ~ xi^1.00 => reponse ~ g_b^(1/2.00)
+|n.m| (deux directions isotropes)                          P(Delta<e)~e^1.00  => N ~ xi^1.00 => reponse ~ g_b^(1/2.00)
+|P_plan n| = sin(theta) (projection sur un plan)           P(Delta<e)~e^2.02  => N ~ xi^2.02 => reponse ~ g_b^(1/3.02)
+|n x m| (sinus de l'angle mutuel)                          P(Delta<e)~e^2.01  => N ~ xi^2.01 => reponse ~ g_b^(1/3.01)
+|P_plan n|, n isotrope sur S^3 (R^4)                       P(Delta<e)~e^1.99  => N ~ xi^1.99 => reponse ~ g_b^(1/2.99)
+rayon d'un point uniforme du disque (cone de Dirac 2D)     P(Delta<e)~e^2.02  => N ~ xi^2.02 => reponse ~ g_b^(1/3.02)
+
+=== Q2 : phase polaire (3He) : gap Delta0|cos th|, Delta0 = 1/3 ===
+distribution des gaps polaires sur [0,1/3] : 2.998 3.008 2.999 2.996 3.000 2.998  (=3 : mesure des couches de la v27)
+E=0.01: N_pol num=0.047124  analytique=0.047124  ; N_GKR(E)=0.030000  rapport pol/GKR (E<1/3) = 1.570796
+E=0.1: N_pol num=0.471239  analytique=0.471239  ; N_GKR(E)=0.300000  rapport pol/GKR (E<1/3) = 1.570796
+E=0.3: N_pol num=1.413717  analytique=1.413717  ; N_GKR(E)=0.900000  rapport pol/GKR (E<1/3) = 1.570796
+E=0.5: N_pol num=1.094591  analytique=1.094591  ; N_GKR(E)=0.000000  rapport pol/GKR (E<1/3) = nan
+E=2.0: N_pol num=1.004688  analytique=1.004688  ; N_GKR(E)=0.000000  rapport pol/GKR (E<1/3) = nan
+int_0^X N_pol/E dE diverge en ln X (fond de metal normal) :  [2.7823, 5.0943, 7.3969]
+
+=== Q2 : transformee d'Abel de N (A de la v27) ===
+E=0.0500: A(E^2) = int N/sqrt(E^2-xi^2) = 0.150000  (3E = 0.150000)
+E=0.2000: A(E^2) = int N/sqrt(E^2-xi^2) = 0.600000  (3E = 0.600000)
+E=0.3333: A(E^2) = int N/sqrt(E^2-xi^2) = 1.000000  (3E = 1.000000)

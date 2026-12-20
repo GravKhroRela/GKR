@@ -1,0 +1,5 @@
+eps=+0.0: kappa ajuste = +0.000000, predit -r1/(16 r0^2) = -0.000000 ; (g - sqrt(a_p g_b))/g_b de 0.6251 (g_b=1e-5 a_p) a 0.6250 (g_b=1e-10 a_p)
+eps=+0.3: kappa ajuste = -0.006562, predit -r1/(16 r0^2) = -0.006562 ; (g - sqrt(a_p g_b))/g_b de 0.5447 (g_b=1e-5 a_p) a 0.4692 (g_b=1e-10 a_p)
+eps=-0.3: kappa ajuste = +0.005935, predit -r1/(16 r0^2) = +0.005937 ; (g - sqrt(a_p g_b))/g_b de 0.6985 (g_b=1e-5 a_p) a 0.7666 (g_b=1e-10 a_p)
+eps=+1.0: kappa ajuste = -0.024313, predit -r1/(16 r0^2) = -0.024306 ; (g - sqrt(a_p g_b))/g_b de 0.3306 (g_b=1e-5 a_p) a 0.0506 (g_b=1e-10 a_p)
+Pour eps = 0 on retrouve 5/8 = 0.625 sans logarithme.
