@@ -1,0 +1,73 @@
+=== Q1 ===
+spectre |d|^2 = y^2 + De^2 mu^2 : max err (1000 tirages) = 1.7763568394002505e-15
+N_pol(E=0.3) forme fermee=0.471238898038469 quad=0.471238898038405 rel=1.36e-13
+N_pol(E=0.9) forme fermee=1.413716694115407 quad=1.413716694115596 rel=1.34e-13
+N_pol(E=1.7) forme fermee=1.069087373341588 quad=1.069087373341588 rel=2.08e-16
+N_pol(E=5.0) forme fermee=1.006789603951654 quad=1.006789603951654 rel=2.21e-16
+queue E=10: N-1 = 1.674212e-03, 1/(6x^2)+3/(40x^4) = 1.674167e-03
+queue E=100: N-1 = 1.666742e-05, 1/(6x^2)+3/(40x^4) = 1.666742e-05
+queue E=1000: N-1 = 1.666667e-07, 1/(6x^2)+3/(40x^4) = 1.666667e-07
+w/Tc=1e+03: Delta_P(0)/kTc = 2.461690879623  (forme fermee pi e^(1/3-gamma) = 2.461688641979, rel=9.1e-07)
+w/Tc=1e+05: Delta_P(0)/kTc = 2.461688642203  (forme fermee pi e^(1/3-gamma) = 2.461688641979, rel=9.1e-11)
+w/Tc=1e+07: Delta_P(0)/kTc = 2.461688641979  (forme fermee pi e^(1/3-gamma) = 2.461688641979, rel=7.9e-15)
+=== Q2 ===
+1/lam_par (exact) = 10.236820887369 ; L+1/3 = 10.236820885869
+1/lam_perp critique (exact) = 11.236820886369 ; 1/lam_par + 1 = 11.236820887369 ; diff-1 = -1.00e-09 (O(De^2/w^2))
+T_c_perp/T_c_par = exp(-(1/lq-1/lp)) = 0.367879441539 ; 1/e = 0.367879441171
+1/lam_perp critique (Dpar fixe) = 11.236820886369 ; rel diff avec De fixe = 3.2e-16
+h=0.0001: dOmega/dy2 (De fixe) = 1.045e-02 ; (Dpar fixe) = 1.041e-02   [attendu 0 + O(y)]
+h=1e-05: dOmega/dy2 (De fixe) = 3.309e-03 ; (Dpar fixe) = 3.305e-03   [attendu 0 + O(y)]
+Omega(De fixe, y) - Omega(0), lambda_perp critique :
+  y=0.0001: dOmega/y^3 = 1.0484946245 ; pi/3 = 1.0471975512
+  y=0.0003: dOmega/y^3 = 1.0471459091 ; pi/3 = 1.0471975512
+  y=0.001: dOmega/y^3 = 1.0469487499 ; pi/3 = 1.0471975512
+  y=0.003: dOmega/y^3 = 1.0464527516 ; pi/3 = 1.0471975512
+  y=0.01: dOmega/y^3 = 1.0446975796 ; pi/3 = 1.0471975512
+relaxation de De a y fixe : (Omega_min_De - Omega_De=1)/y^4, attendu -3/4 :
+  y=0.001: dDe/y^2 = -1.49907 (attendu -3/2) ; dOmega/y^4 = -0.74918
+  y=0.003: dDe/y^2 = -1.49120 (attendu -3/2) ; dOmega/y^4 = -0.74531
+  y=0.01: dDe/y^2 = -1.48450 (attendu -3/2) ; dOmega/y^4 = -0.73459
+  y=0.03: dDe/y^2 = -1.45639 (attendu -3/2) ; dOmega/y^4 = -0.70547
+=== Q3 ===
+W=1 : S=np.float64(1.5707963267948966) (pi/2=1.5707963267948966), Delta_e=np.float64(0.3333333333333333), a_sat/a_prof=np.float64(1.0), C=np.float64(0.625)
+  |a_sat/a_prof-1| = 0.0e+00 ; |C-5/8| = 0.0e+00
+W=1.0: norm=1.000000000000000 rho(0)=3.000000000000000 | ratio ferme=1.00000000000000 quad=1.00000000000000 rel=0.0e+00 | C ferme=0.62500000000000 quad=0.62500000000000 rel=0.0e+00
+W=1.5: norm=1.000000000000000 rho(0)=3.000000000000000 | ratio ferme=1.02456988798671 quad=1.02456988798671 rel=2.2e-16 | C ferme=0.62836967299223 quad=0.62836967299223 rel=0.0e+00
+W=3.0: norm=1.000000000000000 rho(0)=3.000000000000000 | ratio ferme=1.19458248228662 quad=1.19458248228662 rel=5.6e-16 | C ferme=0.64885648380319 quad=0.64885648380319 rel=1.7e-16
+W=20.0: norm=1.000000000000000 rho(0)=3.000000000000000 | ratio ferme=2.85692794124647 quad=2.85692794124647 rel=3.1e-16 | C ferme=0.73782782335418 quad=0.73782782335418 rel=0.0e+00
+W=10: S=3.994897 (1+ln2W=3.995732), ratio=1.96523 (pi W/(1+ln2W)^2=1.96769), C=0.703397 (asympt 1/2+(1+ln2W)/(2pi^2) = 0.702426)
+W=100: S=6.298309 (1+ln2W=6.298317), ratio=7.91944 (pi W/(1+ln2W)^2=7.91956), C=0.819092 (asympt 1/2+(1+ln2W)/(2pi^2) = 0.819076)
+W=1000: S=8.600902 (1+ln2W=8.600902), ratio=42.468 (pi W/(1+ln2W)^2=42.468), C=0.935727 (asympt 1/2+(1+ln2W)/(2pi^2) = 0.935727)
+W=10000: S=10.903488 (1+ln2W=10.903488), ratio=264.252 (pi W/(1+ln2W)^2=264.252), C=1.052377 (asympt 1/2+(1+ln2W)/(2pi^2) = 1.052377)
+K_W closed vs quad: W=1.0 y=0.001: 0.997004499989875 0.997004499989875 rel=2.2e-16
+K_W closed vs quad: W=1.0 y=0.1: 0.744030650891055 0.744030650891055 rel=1.5e-16
+K_W closed vs quad: W=1.0 y=3.0: 0.055385138137416 0.055385138137417 rel=1.7e-14
+K_W closed vs quad: W=1.0 y=30.0: 0.005555384098384 0.005555384098375 rel=1.6e-12
+K_W closed vs quad: W=2.0 y=0.001: 0.997004862829272 0.997004862829272 rel=0.0e+00
+K_W closed vs quad: W=2.0 y=0.1: 0.747168050743005 0.747168050743005 rel=4.5e-16
+K_W closed vs quad: W=2.0 y=3.0: 0.059494012348613 0.059494012348610 rel=4.9e-14
+K_W closed vs quad: W=2.0 y=30.0: 0.005974101289480 0.005974101289485 rel=8.3e-13
+K_W closed vs quad: W=30.0 y=0.001: 0.997009295816929 0.997009295816929 rel=1.1e-16
+K_W closed vs quad: W=30.0 y=0.1: 0.782055603782490 0.782055603782490 rel=2.8e-16
+K_W closed vs quad: W=30.0 y=3.0: 0.176794966489589 0.176794966489593 rel=2.4e-14
+K_W closed vs quad: W=30.0 y=30.0: 0.020137013154712 0.020137013154652 rel=3.0e-12
+W=1 K vs sqrt(1+9y^2)-3y : y=0.2 -> 0.566190378969060 0.566190378969060
+W=1.0: fraction couches (rho) au-dela De = 0.00000 ; fraction etats (N) = 0.00000 ; L_eq=S-1=0.57080 ; ln(2W)=0.69315
+W=1.1: fraction couches (rho) au-dela De = 0.07534 ; fraction etats (N) = 0.14583 ; L_eq=S-1=0.69877 ; ln(2W)=0.78846
+W=1.5: fraction couches (rho) au-dela De = 0.23637 ; fraction etats (N) = 0.43085 ; L_eq=S-1=1.05702 ; ln(2W)=1.09861
+W=2.0: fraction couches (rho) au-dela De = 0.33558 ; fraction etats (N) = 0.58949 ; L_eq=S-1=1.36416 ; ln(2W)=1.38629
+W=3.0: fraction couches (rho) au-dela De = 0.43542 ; fraction etats (N) = 0.73317 ; L_eq=S-1=1.78226 ; ln(2W)=1.79176
+=== Q4 ===
+w/De=1e+04 y/De=0.001: K ferme=0.999855982196585 exact(asinh)=0.999855982196597 rel=1.2e-14
+w/De=1e+04 y/De=0.5: K ferme=0.938996937324018 exact(asinh)=0.938996937386002 rel=6.6e-11
+w/De=1e+04 y/De=20.0: K ferme=0.633498125362408 exact(asinh)=0.633498217104056 rel=1.4e-07
+w/De=1e+08 y/De=0.001: K ferme=0.999921929513727 exact(asinh)=0.999921929513727 rel=1.1e-16
+w/De=1e+08 y/De=0.5: K ferme=0.966930902608372 exact(asinh)=0.966930902608372 rel=1.1e-16
+w/De=1e+08 y/De=20.0: K ferme=0.801323316322990 exact(asinh)=0.801323316322991 rel=6.9e-16
+y=0.0001<<De : q^2/g_b = 4.936616 ; (L+1)/pi = 4.936559
+y=0.001<<De : q^2/g_b = 4.937131 ; (L+1)/pi = 4.936559
+De<<y=100<<w : K = 0.638577 ; ln(2w/y)/(L+1) = 0.638578
+De<<y=1000<<w : K = 0.490107 ; ln(2w/y)/(L+1) = 0.490107
+De<<y=10000<<w : K = 0.341638 ; ln(2w/y)/(L+1) = 0.341636
+y=1e+08>>w : q = yK = 64479.038157 ; w/(L+1) = 64480.112777  (a_sat/a_prof = pi w/(De(L+1)^2) = 1.306e+04)
+y=1e+10>>w : q = yK = 64480.112670 ; w/(L+1) = 64480.112777  (a_sat/a_prof = pi w/(De(L+1)^2) = 1.306e+04)

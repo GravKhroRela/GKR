@@ -1,0 +1,58 @@
+Q1 — spectre PdB et densité polaire
+   |d|² = 0.656822189945685, De² mu² + y² = 0.656822189945685
+   |d|² = 0.344716642038566, De² mu² + y² = 0.344716642038566
+   |d|² = 0.822319261233588, De² mu² + y² = 0.822319261233588
+   N_pol(0.3) forme fermée 0.471238898038  quadrature 0.471238898040
+   N_pol(0.9) forme fermée 1.413716694115  quadrature 1.413716694115
+   N_pol(2.5) forme fermée 1.028792115169  quadrature 1.028792115169
+   Delta_P = 1.0: Delta_P/T_c = 2.461689 (forme fermée (pi/e^gamma) e^(1/3) = 2.461689)
+   Delta_P = 3.0: Delta_P/T_c = 2.461689 (forme fermée (pi/e^gamma) e^(1/3) = 2.461689)
+   Delta_P = 10.0: Delta_P/T_c = 2.461689 (forme fermée (pi/e^gamma) e^(1/3) = 2.461689)
+
+Q2 — criticité ; énergie réduite Omega(D, y) = -D²/18 + y²/2 + <a ln a>/2, a = D² mu² + y² (Delta_P = 1)
+   <a ln a>(D=1, y=0.1) forme fermée -0.23017777173023  quadrature -0.23017777173023
+   <a ln a>(D=1.3, y=0.7) forme fermée 0.17083203318891  quadrature 0.17083203318891
+   <a ln a>(D=0.8, y=2.0) forme fermée 6.06412600235944  quadrature 6.06412600235944
+   omega_c = 1e4 Delta_P : 1/lam_perp,c - 1/lam_par = 1.00000000  (prédit 1, à O(Delta²/omega²)) ; T_c,perp/T_c,par = e^-1 = 0.367879
+   à Delta_par fixé : alpha = (2/3)/lam_perp,c - <(1-mu²)asinh> = 2.81e-12 (nul)
+   Omega(1,y) - Omega(1,0) contre (pi/3) y³ - y⁴/4 ; relaxé contre (pi/3) y³ - y⁴ :
+   y=1e-03: fixé (-2.49995e-13)/y⁴ = -0.24999 ; relaxé (-9.98452e-13)/y⁴ = -0.99845 ; D*² - 1 = -2.9968e-06 (prédit -3y² = -3.0000e-06)
+   y=3e-03: fixé (-2.02500e-11)/y⁴ = -0.25000 ; relaxé (-8.06205e-11)/y⁴ = -0.99532 ; D*² - 1 = -2.6916e-05 (prédit -3y² = -2.7000e-05)
+   y=1e-02: fixé (-2.49997e-09)/y⁴ = -0.25000 ; relaxé (-9.84590e-09)/y⁴ = -0.98459 ; D*² - 1 = -2.9692e-04 (prédit -3y² = -3.0000e-04)
+   y=3e-02: fixé (-2.02480e-07)/y⁴ = -0.24998 ; relaxé (-7.73913e-07)/y⁴ = -0.95545 ; D*² - 1 = -2.6197e-03 (prédit -3y² = -2.7000e-03)
+
+Q3 — famille W : densité polaire coupée à W Delta_e, critique, rho(0) = 3
+   W=1.5: Z 2.057015134460/2.057015134460 ; I1 0.594562444233/0.594562444233 ; C 0.628369672992/0.628369672992
+   W=3: Z 2.782257902401/2.782257902401 ; I1 2.158081491519/2.158081491519 ; C 0.648856483803/0.648856483803
+   W=20: Z 4.688671003477/4.688671003478 ; I1 19.206265375476/19.206265375475 ; C 0.737827823354/0.737827823354
+   W = 1 : a_sat/a_prof = 1.000000000000000 ; C = 0.625000000000000 (5/8 = 0.625)
+   W=       1: Z = 1.57080 ; a_sat/a_prof = 1.00000 ; C = 0.62500 ; part des états (pondérés par N) au-delà de Delta_e = 0.0000
+   W=     1.1: Z = 1.69877 ; a_sat/a_prof = 1.00098 ; C = 0.62513 ; part des états (pondérés par N) au-delà de Delta_e = 0.1458
+   W=     1.3: Z = 1.89736 ; a_sat/a_prof = 1.00962 ; C = 0.62631 ; part des états (pondérés par N) au-delà de Delta_e = 0.3211
+   W=     1.5: Z = 2.05702 ; a_sat/a_prof = 1.02457 ; C = 0.62837 ; part des états (pondérés par N) au-delà de Delta_e = 0.4309
+   W=       2: Z = 2.36416 ; a_sat/a_prof = 1.07538 ; C = 0.63508 ; part des états (pondérés par N) au-delà de Delta_e = 0.5895
+   W=       3: Z = 2.78226 ; a_sat/a_prof = 1.19458 ; C = 0.64886 ; part des états (pondérés par N) au-delà de Delta_e = 0.7332
+   W=       5: Z = 3.29922 ; a_sat/a_prof = 1.43342 ; C = 0.67049 ; part des états (pondérés par N) au-delà de Delta_e = 0.8419
+   W=      10: Z = 3.99490 ; a_sat/a_prof = 1.96523 ; C = 0.70340 ; part des états (pondérés par N) au-delà de Delta_e = 0.9213
+   W=     100: Z = 6.29831 ; a_sat/a_prof = 7.91944 ; C = 0.81909 ; part des états (pondérés par N) au-delà de Delta_e = 0.9921
+   W=   10000: Z = 10.90349 ; a_sat/a_prof = 264.25244 ; C = 1.05238 ; part des états (pondérés par N) au-delà de Delta_e = 0.9999
+   K_1(0.01) = 0.970449898795537 contre GKR 0.970449898795537
+   K_1(0.3) = 0.445362404707371 contre GKR 0.445362404707371
+   K_1(3.0) = 0.055385138137416 contre GKR 0.055385138137417
+   W=2.0: K(0) = 0.999999999997 (critique : 1)
+   W=10.0: K(0) = 0.999999999997 (critique : 1)
+
+Q4 — couplage faible, coupure omega_c : K_L(t) = [L + 1 - ln(1+t²)/2 - t arctan(1/t)]/(L+1), t = y/Delta_e
+   L=4.0, t=0.2: forme fermée 0.9411418980 ; quadrature (omega fini) 0.9411458966
+   L=4.0, t=3.0: forme fermée 0.5766911581 ; quadrature (omega fini) 0.5773015244
+   L=8.0, t=1.0: forme fermée 0.8742253607 ; quadrature (omega fini) 0.8742253737
+   régimes (unités GKR, Delta = pi/(6(L+1)), B = 6 a0) : g/g_b et q/a0
+   L=2.0: t=  0.01  g_b/a0 = 1.093e-04  q/a0 = 1.042e-02  g/g_b = 96.298  (racine de Milgrom : 96.645)
+   L=2.0: t=     1  g_b/a0 = 7.903e-01  q/a0 = 6.521e-01  g/g_b = 1.825  (racine de Milgrom : 2.125)
+   L=4.0: t=  0.01  g_b/a0 = 3.935e-05  q/a0 = 6.264e-03  g/g_b = 160.163  (racine de Milgrom : 160.409)
+   L=4.0: t=     1  g_b/a0 = 2.845e-01  q/a0 = 4.861e-01  g/g_b = 2.709  (racine de Milgrom : 2.875)
+   L=4.0: t=    10  g_b/a0 = 8.304e+00  q/a0 = 2.131e+00  g/g_b = 1.257  (racine de Milgrom : 1.347)
+   L=6.0: t=  0.01  g_b/a0 = 2.008e-05  q/a0 = 4.478e-03  g/g_b = 224.028  (racine de Milgrom : 224.172)
+   L=6.0: t=     1  g_b/a0 = 1.452e-01  q/a0 = 3.762e-01  g/g_b = 3.592  (racine de Milgrom : 3.625)
+   L=6.0: t=    10  g_b/a0 = 4.237e+00  q/a0 = 2.370e+00  g/g_b = 1.559  (racine de Milgrom : 1.486)
+   L=6.0: t=   100  g_b/a0 = 7.187e+01  q/a0 = 8.943e+00  g/g_b = 1.124  (racine de Milgrom : 1.118)
