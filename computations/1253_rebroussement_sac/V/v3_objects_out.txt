@@ -1,0 +1,68 @@
+Check of the calibration on the MW runs (phi from v2c): F computed here vs lib1250 for 410+300, k=0.3: 1.14 Pi0 (lib1250: 1.16-1.18)
+
+=== wall shape w = 0.73 r0 (410+300 shape) ; equilibrium mid-wall radius R_h (inner edge r0, outer edge r0+w) ===
+ --- k = 0.125 ---
+ object              R200m      R_sp | phi=0.2: r0-out (R_h/R_sp) | phi=0.33: r0-out (R_h/R_sp) | phi=0.6: r0-out (R_h/R_sp) | phi=0.9: r0-out (R_h/R_sp)
+ MW 1.2e12             360  461- 488 |                none |                none |   371-  643 (1.04) |   444-  768 (1.24)
+ MW 1.0e12             339  434- 459 |                none |                none |   341-  591 (1.01) |   411-  710 (1.22)
+ M33-like 4.3e11       255  331- 348 |                none |                none |   219-  379 (0.86) |   275-  475 (1.08)
+ M33-like 2.5e11       212  277- 291 |                none |                none |   154-  267 (0.72) |   202-  349 (0.95)
+ LMC-like 1.4e11       175  230- 241 |                none |                none |    98-  170 (0.56) |   136-  235 (0.77)
+ NGC2366 2.4e10         96  129- 134 |     5-    9 (0.05) |    10-   17 (0.10) |    18-   32 (0.19) |    27-   48 (0.28)
+ DDO154 1.26e10         78  105- 109 |                none |     5-    9 (0.06) |    10-   17 (0.12) |    14-   25 (0.18)
+ halo 1e10              72   97- 101 |                none |     4-    7 (0.06) |     8-   13 (0.10) |    11-   20 (0.15)
+ WLM 8.3e9              67   91-  95 |                none |     3-    6 (0.05) |     6-   11 (0.09) |     9-   16 (0.14)
+ CVnIdwA 1.7e9          40   54-  56 |                none |                none |                none |     2-    3 (0.05)
+ Aquarius 6.8e8         29   40-  41 |                none |                none |                none |                none
+ group 1.2e13          783  968-1037 |                none |                none |                none |  1065- 1843 (1.40)
+ --- k = 0.3 ---
+ object              R200m      R_sp | phi=0.2: r0-out (R_h/R_sp) | phi=0.33: r0-out (R_h/R_sp) | phi=0.6: r0-out (R_h/R_sp) | phi=0.9: r0-out (R_h/R_sp)
+ MW 1.2e12             360  461- 488 |                none |                none |   286-  495 (0.80) |   367-  634 (1.03)
+ MW 1.0e12             339  434- 459 |                none |                none |   253-  438 (0.75) |   330-  570 (0.98)
+ M33-like 4.3e11       255  331- 348 |                none |                none |   130-  226 (0.51) |   183-  317 (0.72)
+ M33-like 2.5e11       212  277- 291 |                none |                none |    79-  137 (0.37) |   116-  200 (0.54)
+ LMC-like 1.4e11       175  230- 241 |                none |                none |    45-   78 (0.25) |    67-  116 (0.38)
+ NGC2366 2.4e10         96  129- 134 |                none |     4-    7 (0.04) |     8-   13 (0.08) |    12-   20 (0.12)
+ DDO154 1.26e10         78  105- 109 |                none |                none |     4-    7 (0.05) |     6-   10 (0.08)
+ halo 1e10              72   97- 101 |                none |                none |     3-    5 (0.04) |     5-    8 (0.06)
+ WLM 8.3e9              67   91-  95 |                none |                none |     3-    5 (0.04) |     4-    7 (0.06)
+ CVnIdwA 1.7e9          40   54-  56 |                none |                none |                none |                none
+ Aquarius 6.8e8         29   40-  41 |                none |                none |                none |                none
+ group 1.2e13          783  968-1037 |                none |                none |                none |  1028- 1778 (1.35)
+
+=== wall shape w = r0 (300+300 shape) ; equilibrium mid-wall radius R_h (inner edge r0, outer edge r0+w) ===
+ --- k = 0.125 ---
+ object              R200m      R_sp | phi=0.2: r0-out (R_h/R_sp) | phi=0.33: r0-out (R_h/R_sp) | phi=0.6: r0-out (R_h/R_sp) | phi=0.9: r0-out (R_h/R_sp)
+ MW 1.2e12             360  461- 488 |                none |                none |   350-  700 (1.08) |   414-  829 (1.27)
+ MW 1.0e12             339  434- 459 |                none |                none |   323-  646 (1.06) |   384-  769 (1.26)
+ M33-like 4.3e11       255  331- 348 |                none |                none |   215-  429 (0.93) |   264-  528 (1.14)
+ M33-like 2.5e11       212  277- 291 |                none |                none |   156-  313 (0.81) |   199-  398 (1.03)
+ LMC-like 1.4e11       175  230- 241 |                none |    63-  125 (0.39) |   104-  208 (0.65) |   139-  279 (0.87)
+ NGC2366 2.4e10         96  129- 134 |     6-   13 (0.07) |    11-   23 (0.13) |    21-   41 (0.23) |    31-   62 (0.34)
+ DDO154 1.26e10         78  105- 109 |     3-    7 (0.05) |     6-   12 (0.08) |    11-   22 (0.15) |    16-   33 (0.22)
+ halo 1e10              72   97- 101 |     3-    5 (0.04) |     5-    9 (0.07) |     9-   17 (0.13) |    13-   26 (0.19)
+ WLM 8.3e9              67   91-  95 |                none |     4-    8 (0.06) |     7-   14 (0.11) |    11-   21 (0.17)
+ CVnIdwA 1.7e9          40   54-  56 |                none |                none |     1-    3 (0.04) |     2-    4 (0.06)
+ Aquarius 6.8e8         29   40-  41 |                none |                none |                none |                none
+ group 1.2e13          783  968-1037 |                none |                none |                none |   974- 1948 (1.41)
+ --- k = 0.3 ---
+ object              R200m      R_sp | phi=0.2: r0-out (R_h/R_sp) | phi=0.33: r0-out (R_h/R_sp) | phi=0.6: r0-out (R_h/R_sp) | phi=0.9: r0-out (R_h/R_sp)
+ MW 1.2e12             360  461- 488 |                none |                none |   285-  570 (0.88) |   356-  713 (1.10)
+ MW 1.0e12             339  434- 459 |                none |                none |   256-  511 (0.83) |   324-  647 (1.06)
+ M33-like 4.3e11       255  331- 348 |                none |                none |   140-  280 (0.60) |   191-  382 (0.82)
+ M33-like 2.5e11       212  277- 291 |                none |                none |    88-  175 (0.45) |   125-  250 (0.64)
+ LMC-like 1.4e11       175  230- 241 |                none |    27-   54 (0.17) |    50-  101 (0.31) |    74-  149 (0.46)
+ NGC2366 2.4e10         96  129- 134 |                none |     5-    9 (0.05) |     9-   17 (0.10) |    13-   26 (0.15)
+ DDO154 1.26e10         78  105- 109 |                none |                none |     5-    9 (0.06) |     7-   14 (0.09)
+ halo 1e10              72   97- 101 |                none |                none |     4-    7 (0.05) |     5-   11 (0.08)
+ WLM 8.3e9              67   91-  95 |                none |                none |     3-    6 (0.05) |     4-    9 (0.07)
+ CVnIdwA 1.7e9          40   54-  56 |                none |                none |                none |                none
+ Aquarius 6.8e8         29   40-  41 |                none |                none |                none |                none
+ group 1.2e13          783  968-1037 |                none |                none |                none |   947- 1893 (1.37)
+
+=== Ratio P_bag/F for a wall whose outer edge sits at R_sp (median Gamma), phi = 0.33, shape 410+300 ===
+ k=0.125: MW:0.94  MW:0.89  M33-like:0.63  M33-like:0.48  LMC-like:0.35  NGC2366:0.12  DDO154:0.08  halo:0.07  WLM:0.06  CVnIdwA:0.02  Aquarius:0.01  group:1.30
+ k=0.3: MW:0.55  MW:0.51  M33-like:0.32  M33-like:0.24  LMC-like:0.17  NGC2366:0.05  DDO154:0.03  halo:0.03  WLM:0.03  CVnIdwA:0.01  Aquarius:0.00  group:1.08
+ k=0.42: MW:0.43  MW:0.39  M33-like:0.24  M33-like:0.17  LMC-like:0.12  NGC2366:0.04  DDO154:0.02  halo:0.02  WLM:0.02  CVnIdwA:0.01  Aquarius:0.00  group:0.97
+
+Scaling: P_bag/Pi0 depends on phi and R_h/R200m only (self-similar), B/Pi0 ~ (ell/R)^2 grows for small objects.

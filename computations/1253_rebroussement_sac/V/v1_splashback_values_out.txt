@@ -1,0 +1,57 @@
+=== A. Calibration R_sp/R200m (More, Diemer & Kravtsov 2015, eq. 5) ===
+ Gamma :   z=0     z=0.5    z=1     z=2     z=3
+  0.3  :  1.407   1.594   1.708   1.797   1.823
+  0.5  :  1.357   1.538   1.648   1.733   1.759
+  1.0  :  1.247   1.413   1.514   1.593   1.616
+  1.5  :  1.153   1.307   1.400   1.473   1.495
+  2.0  :  1.074   1.217   1.304   1.372   1.392
+  3.0  :  0.950   1.076   1.153   1.213   1.231
+  4.0  :  0.860   0.975   1.044   1.099   1.115
+  6.0  :  0.749   0.849   0.910   0.957   0.971
+
+=== B. Objects at z = 0 (Gamma from Fakhouri 2010 median / mean; M200c -> M200m with NFW-DM14) ===
+object                  c200c   R200c     M200m   R200m Gam_med Gam_mean  Rsp/R200m       Rsp(kpc)  Rsp/R200c
+MW 1.0e12                8.36   211.6  1.29e+12   338.6    0.50     0.83  1.28-1.36    434-   459  2.05-2.17
+MW 1.2e12                8.21   224.8  1.55e+12   360.1    0.51     0.84  1.28-1.35    461-   488  2.05-2.17
+MW 1.5e12                8.03   242.2  1.95e+12   388.3    0.52     0.86  1.28-1.35    495-   525  2.05-2.17
+LMC infall 1.4e11       10.20   109.9  1.77e+11   174.6    0.41     0.68  1.31-1.38    230-   241  2.09-2.19
+LMC infall 2.5e11        9.62   133.3  3.18e+11   212.3    0.44     0.72  1.31-1.37    277-   291  2.08-2.19
+M33 2.5e11               9.62   133.3  3.18e+11   212.3    0.44     0.72  1.31-1.37    277-   291  2.08-2.19
+M33 4.3e11               9.11   159.7  5.50e+11   254.8    0.46     0.76  1.30-1.37    331-   348  2.07-2.18
+Aquarius 6.8e8          17.47    18.6  8.21e+08    29.1    0.24     0.40  1.38-1.42     40-    41  2.16-2.22
+CVnIdwA 1.7e9           15.92    25.2  2.07e+09    39.6    0.27     0.44  1.37-1.42     54-    56  2.15-2.22
+WLM 8.3e9               13.57    42.8  1.02e+10    67.5    0.31     0.52  1.35-1.40     91-    95  2.13-2.21
+DDO154 1.26e10          13.01    49.2  1.56e+10    77.7    0.33     0.54  1.35-1.40    105-   109  2.13-2.21
+NGC2366 2.4e10          12.19    61.0  2.98e+10    96.4    0.35     0.57  1.34-1.39    129-   134  2.12-2.20
+halo 1e10               13.31    45.6  1.23e+10    71.8    0.32     0.53  1.35-1.40     97-   101  2.13-2.21
+group 1.2e13             6.51   484.4  1.60e+13   783.4    0.64     1.06  1.24-1.32    968-  1037  2.00-2.14
+cluster 1e14             5.25   982.0  1.37e+14  1604.4    0.79     1.30  1.19-1.29   1908-  2070  1.94-2.11
+cluster 1e15             4.16  2115.6  1.43e+15  3501.0    0.99     1.63  1.13-1.25   3964-  4370  1.87-2.07
+  (Fakhouri 2010 is calibrated on Millennium halos >~1e10 Msun; below that Gamma is extrapolated)
+
+=== C. Milky Way: splashback (Gamma = 0.5 .. 3) against the GKR targets ===
+ M200c=1.0e+12: R200c=212 R200m=339 kpc ; R_sp(Gamma=0.5,1,2,3) = 460, 422, 364, 322 kpc ; 1.4 R200m = 474 ; 0.6-0.8 R200m = 203-271
+ M200c=1.2e+12: R200c=225 R200m=360 kpc ; R_sp(Gamma=0.5,1,2,3) = 489, 449, 387, 342 kpc ; 1.4 R200m = 504 ; 0.6-0.8 R200m = 216-288
+ M200c=1.5e+12: R200c=242 R200m=388 kpc ; R_sp(Gamma=0.5,1,2,3) = 527, 484, 417, 369 kpc ; 1.4 R200m = 544 ; 0.6-0.8 R200m = 233-311
+ targets: Leo II ~233, Leo I ~254 kpc (1240) ; Phoenix 409 +- 23 kpc (Battaglia 2012) ; wall 410-460 kpc
+ Deason et al. 2020: second caustic ('edge') 292 +- 61 kpc ~ 0.8 r200m ; outer (splashback) caustic ~1.4 r200m in their simulations ; MW splashback 'typically ~500 kpc'
+
+=== D. z-dependence, Milky Way progenitor (M200c(0) = 1.2e12, median / mean history) ===
+   z   M200c(z)  Gamma   R200m   Rsp/R200m   Rsp(phys kpc)  rho_nais(z)/rho_crit(z)
+ median z=0.0  1.20e+12  0.51   360.1     1.354        488     6.58
+ median z=0.5  9.75e+11  0.86   214.6     1.445        310     6.58
+ median z=1.0  7.74e+11  1.19   146.1     1.468        214     6.58
+ median z=2.0  4.77e+11  1.79    81.7     1.412        115     6.58
+ median z=3.0  2.93e+11  2.32    51.9     1.335         69     6.58
+ mean   z=0.0  1.20e+12  0.84   360.1     1.280        461     6.58
+ mean   z=0.5  8.53e+11  1.25   205.2     1.358        279     6.58
+ mean   z=1.0  6.08e+11  1.62   134.8     1.376        185     6.58
+ mean   z=2.0  3.15e+11  2.27    71.2     1.323         94     6.58
+ mean   z=3.0  1.69e+11  2.83    43.2     1.254         54     6.58
+
+=== E. Mean densities around the MW splashback (z = 0), in rho_crit and rho_nais = Pi0/sig*^2 ===
+ r = 0.6 R200m =   216 kpc : NFW-extrapolated mean density =  220.0 rho_crit = 33.45 rho_nais ; local = 44.51 rho_crit =  6.77 rho_nais
+ r = 1.0 R200m =   360 kpc : NFW-extrapolated mean density =   63.0 rho_crit =  9.58 rho_nais ; local = 10.54 rho_crit =  1.60 rho_nais
+ r = 1.2 R200m =   432 kpc : NFW-extrapolated mean density =   39.8 rho_crit =  6.06 rho_nais ; local =  6.25 rho_crit =  0.95 rho_nais
+ r = 1.4 R200m =   504 kpc : NFW-extrapolated mean density =   26.9 rho_crit =  4.09 rho_nais ; local =  4.00 rho_crit =  0.61 rho_nais
+ rho_nais = 829 Msun/kpc^3 = 6.58 rho_crit

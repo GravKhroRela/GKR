@@ -1,0 +1,24 @@
+
+##### median history (birth z_b = 4)
+ wall 410+300, rule n=2  : N_lab=1.36e+12 (r_ex=195) dust in domain=2.79e+11 dlog g(30,100)=+0.002,+0.079 | P=0.20 P/F(0.125,0.3,0.42)=0.24/0.17/0.14 | min_z P/F(0.3)=0.23 | equilibrium wall: k=0.125 281+205, k=0.3 242+177
+ wall 410+300, rule n=3  : N_lab=1.13e+12 (r_ex=162) dust in domain=5.12e+11 dlog g(30,100)=+0.005,+0.139 | P=0.32 P/F(0.125,0.3,0.42)=0.40/0.28/0.23 | min_z P/F(0.3)=0.37 | equilibrium wall: k=0.125 326+238, k=0.3 286+209
+ wall 410+300, rule n=4  : N_lab=7.84e+11 (r_ex=112) dust in domain=8.54e+11 dlog g(30,100)=+0.010,+0.185 | P=0.40 P/F(0.125,0.3,0.42)=0.51/0.35/0.29 | min_z P/F(0.3)=0.46 | equilibrium wall: k=0.125 348+255, k=0.3 308+225
+ wall 410+300, rule n=6  : N_lab=3.11e+11 (r_ex= 45) dust in domain=1.32e+12 dlog g(30,100)=+0.048,+0.292 | P=0.43 P/F(0.125,0.3,0.42)=0.57/0.38/0.31 | min_z P/F(0.3)=0.51 | equilibrium wall: k=0.125 359+262, k=0.3 318+232
+ wall 410+300, rule none : N_lab=2.37e+11 (r_ex= 34) dust in domain=1.38e+12 dlog g(30,100)=+0.061,+0.316 | P=0.43 P/F(0.125,0.3,0.42)=0.57/0.39/0.32 | min_z P/F(0.3)=0.52 | equilibrium wall: k=0.125 359+263, k=0.3 318+233
+ wall 300+300, rule n=2  : N_lab=1.37e+12 (r_ex=196) dust in domain=2.35e+11 dlog g(30,100)=+0.002,+0.082 | P=0.32 P/F(0.125,0.3,0.42)=0.33/0.23/0.19 | min_z P/F(0.3)=0.29 | equilibrium wall: k=0.125 217+217, k=0.3 187+187
+ wall 300+300, rule n=3  : N_lab=1.20e+12 (r_ex=172) dust in domain=4.02e+11 dlog g(30,100)=+0.003,+0.134 | P=0.52 P/F(0.125,0.3,0.42)=0.56/0.38/0.31 | min_z P/F(0.3)=0.50 | equilibrium wall: k=0.125 257+257, k=0.3 224+224
+ wall 300+300, rule n=4  : N_lab=1.01e+12 (r_ex=144) dust in domain=6.07e+11 dlog g(30,100)=+0.007,+0.195 | P=0.70 P/F(0.125,0.3,0.42)=0.78/0.52/0.42 | min_z P/F(0.3)=0.64 | equilibrium wall: k=0.125 282+282, k=0.3 249+249
+ wall 300+300, rule n=6  : N_lab=4.86e+11 (r_ex= 70) dust in domain=1.11e+12 dlog g(30,100)=+0.028,+0.296 | P=0.74 P/F(0.125,0.3,0.42)=0.88/0.57/0.46 | min_z P/F(0.3)=0.82 | equilibrium wall: k=0.125 291+291, k=0.3 257+257
+ wall 300+300, rule none : N_lab=2.19e+11 (r_ex= 31) dust in domain=1.36e+12 dlog g(30,100)=+0.066,+0.363 | P=0.76 P/F(0.125,0.3,0.42)=0.92/0.59/0.48 | min_z P/F(0.3)=0.86 | equilibrium wall: k=0.125 294+294, k=0.3 261+261
+
+##### mean history (birth z_b = 4)
+ wall 410+300, rule n=2  : N_lab=1.27e+12 (r_ex=182) dust in domain=5.23e+11 dlog g(30,100)=+0.004,+0.121 | P=0.36 P/F(0.125,0.3,0.42)=0.44/0.31/0.25 | min_z P/F(0.3)=0.36 | equilibrium wall: k=0.125 334+244, k=0.3 294+215
+ wall 410+300, rule n=3  : N_lab=9.48e+11 (r_ex=136) dust in domain=8.40e+11 dlog g(30,100)=+0.010,+0.191 | P=0.51 P/F(0.125,0.3,0.42)=0.65/0.44/0.36 | min_z P/F(0.3)=0.51 | equilibrium wall: k=0.125 369+270, k=0.3 329+241
+ wall 410+300, rule n=4  : N_lab=5.59e+11 (r_ex= 80) dust in domain=1.21e+12 dlog g(30,100)=+0.014,+0.226 | P=0.58 P/F(0.125,0.3,0.42)=0.76/0.51/0.42 | min_z P/F(0.3)=0.56 | equilibrium wall: k=0.125 384+281, k=0.3 344+252
+ wall 410+300, rule n=6  : N_lab=1.89e+11 (r_ex= 27) dust in domain=1.58e+12 dlog g(30,100)=+0.042,+0.290 | P=0.59 P/F(0.125,0.3,0.42)=0.77/0.52/0.43 | min_z P/F(0.3)=0.62 | equilibrium wall: k=0.125 386+283, k=0.3 346+253
+ wall 410+300, rule none : N_lab=9.73e+10 (r_ex= 14) dust in domain=1.66e+12 dlog g(30,100)=+0.064,+0.331 | P=0.59 P/F(0.125,0.3,0.42)=0.78/0.53/0.43 | min_z P/F(0.3)=0.62 | equilibrium wall: k=0.125 387+283, k=0.3 347+254
+ wall 300+300, rule n=2  : N_lab=1.28e+12 (r_ex=184) dust in domain=4.18e+11 dlog g(30,100)=+0.003,+0.129 | P=0.55 P/F(0.125,0.3,0.42)=0.59/0.40/0.32 | min_z P/F(0.3)=0.44 | equilibrium wall: k=0.125 259+259, k=0.3 227+227
+ wall 300+300, rule n=3  : N_lab=1.04e+12 (r_ex=149) dust in domain=6.50e+11 dlog g(30,100)=+0.006,+0.190 | P=0.81 P/F(0.125,0.3,0.42)=0.90/0.60/0.49 | min_z P/F(0.3)=0.70 | equilibrium wall: k=0.125 292+292, k=0.3 260+260
+ wall 300+300, rule n=4  : N_lab=7.97e+11 (r_ex=114) dust in domain=8.94e+11 dlog g(30,100)=+0.011,+0.245 | P=0.97 P/F(0.125,0.3,0.42)=1.11/0.73/0.59 | min_z P/F(0.3)=0.87 | equilibrium wall: k=0.125 308+308, k=0.3 275+275
+ wall 300+300, rule n=6  : N_lab=3.43e+11 (r_ex= 49) dust in domain=1.34e+12 dlog g(30,100)=+0.037,+0.329 | P=1.04 P/F(0.125,0.3,0.42)=1.25/0.81/0.65 | min_z P/F(0.3)=0.95 | equilibrium wall: k=0.125 316+316, k=0.3 284+284
+ wall 300+300, rule none : N_lab=8.72e+10 (r_ex= 12) dust in domain=1.58e+12 dlog g(30,100)=+0.092,+0.409 | P=1.10 P/F(0.125,0.3,0.42)=1.33/0.86/0.69 | min_z P/F(0.3)=0.95 | equilibrium wall: k=0.125 321+321, k=0.3 288+288
