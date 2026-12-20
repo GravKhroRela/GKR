@@ -1,0 +1,28 @@
+M_c = 2.4526e+42 kg (1.2334e+12 Msun), bord 172.50 kpc, I_z = 1.6482e+85 kg m^2 (note 1,648e85)
+J* = Omega_note I_z = 7.7929e+66 J s
+
+R_200c: M_t = 1.293e+12 Msun, R = 230.5 kpc, V = 155.4 km/s ; j = 5.469e+25 m2/s ; J_inh(0,035)/J* = 17.21
+   50 kpc : Omega^2 r/g_b = 0.031 ; delta_g(l=0) = -0.82 % ; lineaire -c0/(q V'') / (1+g_b/q) = -0.82 %
+   100 kpc : Omega^2 r/g_b = 0.245 ; delta_g(l=0) = -7.61 % ; lineaire -c0/(q V'') / (1+g_b/q) = -7.27 %
+   150 kpc : Omega^2 r/g_b = 0.826 ; delta_g(l=0) = -30.70 % ; lineaire -c0/(q V'') / (1+g_b/q) = -25.45 %
+   180 kpc : Omega^2 r/g_b = 1.427 ; delta_g(l=0) = -74.00 % ; lineaire -c0/(q V'') / (1+g_b/q) = -44.54 %
+   equateur non lie des 160 kpc
+   v_eq(172,5 kpc) = 43.3 km/s
+
+R_vir (Delta=340 rho_m): M_t = 1.293e+12 Msun, R = 283.8 kpc, V = 140.0 km/s ; j = 6.069e+25 m2/s ; J_inh(0,035)/J* = 19.10
+   50 kpc : Omega^2 r/g_b = 0.038 ; delta_g(l=0) = -1.01 % ; lineaire -c0/(q V'') / (1+g_b/q) = -1.01 %
+   100 kpc : Omega^2 r/g_b = 0.302 ; delta_g(l=0) = -9.48 % ; lineaire -c0/(q V'') / (1+g_b/q) = -8.95 %
+   150 kpc : Omega^2 r/g_b = 1.017 ; delta_g(l=0) = -40.38 % ; lineaire -c0/(q V'') / (1+g_b/q) = -31.34 %
+   180 kpc : Omega^2 r/g_b = 1.757 ; delta_g(l=0) = -95.37 % ; lineaire -c0/(q V'') / (1+g_b/q) = -54.85 %
+   equateur non lie des 149 kpc
+   v_eq(172,5 kpc) = 48.1 km/s
+
+Comparateur q V''(q) / g_b et (rapport v27) g/g_b :
+   10 kpc : q V''/g_b = 2.843 ; (g_b+q)/g_b = 2.03 ; F = (2/3)/V''(q) [delta_g/g = -F (v_eq/V)^2, l=0] = 0.24
+   50 kpc : q V''/g_b = 2.141 ; (g_b+q)/g_b = 6.49 ; F = (2/3)/V''(q) [delta_g/g = -F (v_eq/V)^2, l=0] = 1.71
+   100 kpc : q V''/g_b = 2.067 ; (g_b+q)/g_b = 12.28 ; F = (2/3)/V''(q) [delta_g/g = -F (v_eq/V)^2, l=0] = 3.64
+   150 kpc : q V''/g_b = 2.044 ; (g_b+q)/g_b = 18.09 ; F = (2/3)/V''(q) [delta_g/g = -F (v_eq/V)^2, l=0] = 5.57
+   180 kpc : q V''/g_b = 2.037 ; (g_b+q)/g_b = 21.58 ; F = (2/3)/V''(q) [delta_g/g = -F (v_eq/V)^2, l=0] = 6.74
+max|delta_g| (5-180 kpc) <= 1.0 % : lambda' <= 0.0052 ; fraction log-normale (0,035 ; 0,5) sous ce seuil : 0.000
+max|delta_g| (5-180 kpc) <= 4.5 % : lambda' <= 0.0110 ; fraction log-normale (0,035 ; 0,5) sous ce seuil : 0.010
+max|delta_g| (5-180 kpc) <= 14.0 % : lambda' <= 0.0189 ; fraction log-normale (0,035 ; 0,5) sous ce seuil : 0.108

@@ -1,0 +1,13 @@
+J_inh(0,035) = 17.21 J*
+1. baryons (meme j moyen) : J_b = 4.9 % de J_inh ; pour absorber 65-80 % de J_inh, j_b devrait croitre d'un facteur 13-16
+2. ejection des grands j, Bullock mu=1.06 : lambda'_tol=0.012: masse gardee 73 % (perte 27 %) ; lambda'_tol=0.02: masse gardee 89 % (perte 11 %)
+2. ejection des grands j, Bullock mu=1.25 : lambda'_tol=0.012: masse gardee 58 % (perte 42 %) ; lambda'_tol=0.02: masse gardee 79 % (perte 21 %)
+2. ejection des grands j, Bullock mu=2.0 : lambda'_tol=0.012: masse gardee 45 % (perte 55 %) ; lambda'_tol=0.02: masse gardee 68 % (perte 32 %)
+3. normale de 1257 (8-15 % de la masse, j moyen) : emporte 8-15 % de J_inh ; il faudrait 65-80 %
+4. rayon lagrangien comobile de la charge (+ baryons cosmiques) : 2.06 Mpc ; nuage du sec. 8 : 0,5 Mpc ; compression du nuage de 500 kpc a ~170 kpc : facteur 2.9
+5. Omega_inh/Omega_s ~ 0.34-1.20 (mise a l'echelle de 1262, [Ca]) ; n_v = m Omega/(pi hbar) = 4.38e-20 m^-2 ; N_v ~ 3.90e+24
+6. a/b = 1.1 : ((a^2-b^2)/(a^2+b^2))^2 = 0.009 -> Omega_figure / Omega_rigide = 111 pour le meme J
+6. a/b = 1.3 : ((a^2-b^2)/(a^2+b^2))^2 = 0.066 -> Omega_figure / Omega_rigide = 15 pour le meme J
+6. a/b = 1.5 : ((a^2-b^2)/(a^2+b^2))^2 = 0.148 -> Omega_figure / Omega_rigide = 7 pour le meme J
+7. Omega_inh = 8.138e-18 s^-1 ; periode 24.5 Gyr ; Omega_inh t_H = 3.54
+   Omega_inh / Omega_note = 17.21
