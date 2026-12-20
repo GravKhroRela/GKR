@@ -1,0 +1,61 @@
+Facteurs s_T/V_f : F1 = 0.707 ; F2 = 1.709 ; F3 = 0.987
+Controle 1265 (F1, 3 eV, Mb=1e9..1e12 : 0,30-0,94 Mpc ; 2,5 eV : 0,43-1,35 Mpc)
+
+=== r_f (kpc) ===
+m(eV) ferm.  Mb=1e+09  Mb=1e+10  Mb=6e+10  Mb=1e+11  Mb=1e+12
+ 2.5  F1        1010        757        605        568        426
+ 2.5  F3         613        459        367        345        258
+ 2.5  F2         269        202        161        151        113
+ 3.0  F1         701        526        420        394        296
+ 3.0  F3         425        319        255        239        179
+ 3.0  F2         187        140        112        105         78
+V_f (km/s) : 62, 111, 173, 197, 350
+
+=== Fraction normale dans r_f (profil de la loi, baryons ponctuels) ===
+ m=2.5 eV, Mb=1e+10 : r_f=757 kpc, M_n/M_c(<r_f) = 0.3339 (1/3 en r^-2)
+ m=2.5 eV, Mb=1e+11 : r_f=568 kpc, M_n/M_c(<r_f) = 0.3358 (1/3 en r^-2)
+ m=3.0 eV, Mb=1e+10 : r_f=526 kpc, M_n/M_c(<r_f) = 0.3342 (1/3 en r^-2)
+ m=3.0 eV, Mb=1e+11 : r_f=394 kpc, M_n/M_c(<r_f) = 0.3369 (1/3 en r^-2)
+
+=== Lecture S : liaison de la composante thermique soutenue au-dela de r_f ===
+ m=2.5, Mb=1e+10, r_f=757, B=1000 : z(B)/z(r_f) >= exp(-0.002) = 0.998
+ m=2.5, Mb=1e+10, r_f=757, B=2000 : z(B)/z(r_f) >= exp(-0.006) = 0.994
+ m=2.5, Mb=1e+10, r_f=757, B=3800 : z(B)/z(r_f) >= exp(-0.007) = 0.993
+ m=2.5, Mb=1e+11, r_f=568, B=700 : z(B)/z(r_f) >= exp(-0.007) = 0.993
+ m=2.5, Mb=1e+11, r_f=568, B=1000 : z(B)/z(r_f) >= exp(-0.017) = 0.983
+ m=2.5, Mb=1e+11, r_f=568, B=2000 : z(B)/z(r_f) >= exp(-0.028) = 0.972
+ m=2.5, Mb=1e+11, r_f=568, B=3800 : z(B)/z(r_f) >= exp(-0.033) = 0.967
+ m=3.0, Mb=1e+10, r_f=526, B=700 : z(B)/z(r_f) >= exp(-0.003) = 0.997
+ m=3.0, Mb=1e+10, r_f=526, B=1000 : z(B)/z(r_f) >= exp(-0.006) = 0.994
+ m=3.0, Mb=1e+10, r_f=526, B=2000 : z(B)/z(r_f) >= exp(-0.010) = 0.990
+ m=3.0, Mb=1e+10, r_f=526, B=3800 : z(B)/z(r_f) >= exp(-0.011) = 0.989
+ m=3.0, Mb=1e+11, r_f=394, B=700 : z(B)/z(r_f) >= exp(-0.025) = 0.976
+ m=3.0, Mb=1e+11, r_f=394, B=1000 : z(B)/z(r_f) >= exp(-0.034) = 0.966
+ m=3.0, Mb=1e+11, r_f=394, B=2000 : z(B)/z(r_f) >= exp(-0.045) = 0.956
+ m=3.0, Mb=1e+11, r_f=394, B=3800 : z(B)/z(r_f) >= exp(-0.050) = 0.951
+
+=== Lecture S : inventaire requis pour qu'un condensat existe, f_req = M_sat(B)/(V_f^2 B/G) ===
+(f_req > ~1 : la charge de la loi jusqu'a B ne suffit pas ; pas de condensat, pas de loi)
+ m=2.5 F1 Mb=1e+09 : B=700:  0.16  B=1000:  0.33  B=2000:  1.31  B=3800:  4.72
+ m=2.5 F1 Mb=1e+10 : B=700:  0.28  B=1000:  0.58  B=2000:  2.32  B=3800:  8.39
+ m=2.5 F1 Mb=1e+11 : B=700:  0.51  B=1000:  1.03  B=2000:  4.13  B=3800: 14.92
+ m=2.5 F3 Mb=1e+09 : B=700:  0.44  B=1000:  0.89  B=2000:  3.55  B=3800: 12.82
+ m=2.5 F3 Mb=1e+10 : B=700:  0.77  B=1000:  1.58  B=2000:  6.32  B=3800: 22.81
+ m=2.5 F3 Mb=1e+11 : B=700:  1.38  B=1000:  2.81  B=2000: 11.23  B=3800: 40.55
+ m=3.0 F1 Mb=1e+09 : B=700:  0.33  B=1000:  0.68  B=2000:  2.71  B=3800:  9.79
+ m=3.0 F1 Mb=1e+10 : B=700:  0.59  B=1000:  1.21  B=2000:  4.82  B=3800: 17.40
+ m=3.0 F1 Mb=1e+11 : B=700:  1.05  B=1000:  2.14  B=2000:  8.57  B=3800: 30.95
+ m=3.0 F3 Mb=1e+09 : B=700:  0.90  B=1000:  1.84  B=2000:  7.37  B=3800: 26.59
+ m=3.0 F3 Mb=1e+10 : B=700:  1.60  B=1000:  3.27  B=2000: 13.10  B=3800: 47.29
+ m=3.0 F3 Mb=1e+11 : B=700:  2.85  B=1000:  5.82  B=2000: 23.29  B=3800: 84.09
+
+=== Ou va la chaleur : capacites (par unite de masse de charge) ===
+ gaz non degenere : (3/2) s_T^2 ; s_T = V/sqrt2 -> 0.750 V^2 (= chaleur de viriel)
+ normale saturee dans r_f (f_n = 1/3) : (1/3)(3/2)(zeta52/zeta32) s_T^2 = 0.1284 V^2 pour s_T=V/sqrt2
+ chaleur a sortir du coeur si e=0,75 V^2 et temperature commune s_T=V/sqrt2 : 0.622 V^2 par unite de masse du coeur
+
+=== Lecture N/liaison eps_b : cout en masse d'une evaporation propre, e/eps_b ===
+ eps_b = 5 V^2 : chaleur 0,75 V^2 -> masse emportee >= 0.150 (borne basse, quanta au ras du seuil)
+ eps_b = 7 V^2 : chaleur 0,75 V^2 -> masse emportee >= 0.107 (borne basse, quanta au ras du seuil)
+ eps_b = 10 V^2 : chaleur 0,75 V^2 -> masse emportee >= 0.075 (borne basse, quanta au ras du seuil)
+ eps_b = 14 V^2 : chaleur 0,75 V^2 -> masse emportee >= 0.054 (borne basse, quanta au ras du seuil)

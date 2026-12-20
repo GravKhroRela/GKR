@@ -1,0 +1,51 @@
+=== (a) mu_* = m Phi_tot(r_d) : verification numerique ===
+M_b = 6.00e+10 Msun, V_f = 173.3 km/s
+(a1) Domaine critique = support du condensat (bord a r_d) :
+ r_d =  100.0 kpc : dE/dM = -1.675327e+04 ; Phi_tot(r_d) = -3.164472e+04 ; Phi_tot + U1(q_d)/(4piG rho_d) = -1.675327e+04 (ecart 3.3e-08) ; marche = 0.496 V_f^2
+ r_d =  200.0 kpc : dE/dM = -1.587710e+04 ; Phi_tot(r_d) = -3.083168e+04 ; Phi_tot + U1(q_d)/(4piG rho_d) = -1.587710e+04 (ecart 1.8e-08) ; marche = 0.498 V_f^2
+ r_d =  300.0 kpc : dE/dM = -1.558739e+04 ; Phi_tot(r_d) = -3.056165e+04 ; Phi_tot + U1(q_d)/(4piG rho_d) = -1.558739e+04 (ecart 1.2e-08) ; marche = 0.499 V_f^2
+(a2) Vide critique jusqu'a B (bord cinematique), bord du condensat r_f < B :
+ r_f =  200.0, B =    700 kpc : dE/dM = -9.315870e+03 ; Phi_tot(r_f) + int_rf^B U1'(q) dr = -9.315870e+03 (ecart 3.1e-08) ; marche au bord = 0.717 V_f^2
+ r_f =  300.0, B =   1000 kpc : dE/dM = -9.493950e+03 ; Phi_tot(r_f) + int_rf^B U1'(q) dr = -9.493950e+03 (ecart 2.0e-08) ; marche au bord = 0.702 V_f^2
+ r_f =  300.0, B =   2000 kpc : dE/dM = -5.032092e+03 ; Phi_tot(r_f) + int_rf^B U1'(q) dr = -5.032092e+03 (ecart 3.8e-08) ; marche au bord = 0.850 V_f^2
+
+=== (b) Lecture N : ln z(r) = chi(r)/(m s_T^2), chi(r) = m int_r^B U1'(q_c) dr' (vide critique jusqu'a B) ===
+ r_f= 200, B=  700 kpc, s_T=V/sqrt2                r=   1: 25.68 ; r=  10:  8.48 ; r=  50:  4.37 ; r= 100:  2.87 ; r= 200:  1.43
+ r_f= 200, B=  700 kpc, s_T=1,71V (chaleur gardee) r=   1:  4.40 ; r=  10:  1.45 ; r=  50:  0.75 ; r= 100:  0.49 ; r= 200:  0.25
+ r_f= 300, B= 1000 kpc, s_T=V/sqrt2                r=   1: 26.48 ; r=  10:  9.28 ; r=  50:  5.17 ; r= 100:  3.67 ; r= 300:  1.40
+ r_f= 300, B= 1000 kpc, s_T=1,71V (chaleur gardee) r=   1:  4.53 ; r=  10:  1.59 ; r=  50:  0.88 ; r= 100:  0.63 ; r= 300:  0.24
+ r_f= 600, B= 2000 kpc, s_T=V/sqrt2                r=   1: 27.89 ; r=  10: 10.68 ; r=  50:  6.57 ; r= 100:  5.08 ; r= 600:  1.40
+ r_f= 600, B= 2000 kpc, s_T=1,71V (chaleur gardee) r=   1:  4.77 ; r=  10:  1.83 ; r=  50:  1.12 ; r= 100:  0.87 ; r= 600:  0.24
+ ln z > 0 : etats normaux sous le potentiel chimique du condensat -> pas d'equilibre (decondensation).
+ Liaison minimale qui retablirait l'equilibre : eps_b >= max chi = chi(0) ; en V_f^2 :
+   r_f= 200, B=  700, depuis r= 0.1 kpc : chi/m = 90.30 V_f^2 = 3.02e-05 c^2
+   r_f= 200, B=  700, depuis r= 1.0 kpc : chi/m = 12.84 V_f^2 = 4.29e-06 c^2
+   r_f= 200, B=  700, depuis r= 3.0 kpc : chi/m =  6.88 V_f^2 = 2.30e-06 c^2
+   r_f= 300, B= 1000, depuis r= 0.1 kpc : chi/m = 90.70 V_f^2 = 3.03e-05 c^2
+   r_f= 300, B= 1000, depuis r= 1.0 kpc : chi/m = 13.24 V_f^2 = 4.42e-06 c^2
+   r_f= 300, B= 1000, depuis r= 3.0 kpc : chi/m =  7.28 V_f^2 = 2.43e-06 c^2
+   r_f= 600, B= 2000, depuis r= 0.1 kpc : chi/m = 91.40 V_f^2 = 3.05e-05 c^2
+   r_f= 600, B= 2000, depuis r= 1.0 kpc : chi/m = 13.94 V_f^2 = 4.66e-06 c^2
+   r_f= 600, B= 2000, depuis r= 3.0 kpc : chi/m =  7.98 V_f^2 = 2.67e-06 c^2
+
+=== (c)-(d) Lecture D : enveloppe normale non soutenue au-dela de r_d (s_T = V/sqrt2) ===
+Seuils analytiques (enveloppe en r^-2, Boltzmann, nu''+2nu/r^2=0) :
+  reservoir interieur mou (nu'(r_d)=0) : R_B/r_d < 2.495
+  echange bloque (nu(r_d)=0)          : R_B/r_d < 10.749
+ r_d=300 kpc, Boltzmann:
+   R_B/r_d= 1.5: M_env/M_in=0.49, l_min(mou)=+, l_min(bloque)=+
+   R_B/r_d= 2.0: M_env/M_in=0.97, l_min(mou)=+, l_min(bloque)=+
+   R_B/r_d= 2.5: M_env/M_in=1.46, l_min(mou)=+, l_min(bloque)=+
+   R_B/r_d= 3.0: M_env/M_in=1.94, l_min(mou)=-, l_min(bloque)=+
+   R_B/r_d= 5.0: M_env/M_in=3.88, l_min(mou)=-, l_min(bloque)=+
+   R_B/r_d=10.0: M_env/M_in=8.76, l_min(mou)=-, l_min(bloque)=+
+ r_d=300 kpc, Bose:
+   R_B/r_d= 1.5: M_env/M_in=0.28, l_min(mou)=+, l_min(bloque)=+
+   R_B/r_d= 2.0: M_env/M_in=0.52, l_min(mou)=+, l_min(bloque)=+
+   R_B/r_d= 2.5: M_env/M_in=0.77, l_min(mou)=+, l_min(bloque)=+
+   R_B/r_d= 3.0: M_env/M_in=1.05, l_min(mou)=+, l_min(bloque)=+
+   R_B/r_d= 5.0: M_env/M_in=2.40, l_min(mou)=-, l_min(bloque)=+
+   R_B/r_d=10.0: M_env/M_in=7.12, l_min(mou)=-, l_min(bloque)=+
+ Enveloppe s_T=V/sqrt2 : V_c/V_f a r_d, 2r_d, 5r_d, 10r_d = 1.0089, 1.0021, 0.9965, 0.9968
+ Loi au bord : V_c(r_d)/V_f = 1.0089 ; predicition 5/8 : sqrt(1+5GM_b/(8 r V^2)) = 1.0089
+ Chaleur de l'enveloppe Boltzmann : (3/2) s_T^2 = 0.750 V^2 par unite de masse

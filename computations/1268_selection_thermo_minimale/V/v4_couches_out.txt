@@ -1,0 +1,30 @@
+Controle : g_b/a0 = 4e-5 : q0/a0 = 0.006309565215 (note : 0,006309565215) ; Theta_99 = 2.62455166e-07 (note : 2,62455166e-7)
+Vitesse limite si E_c = m c^2 : s_T <= c sqrt(Theta_99) = 153.6 km/s
+Controle : s_T = 200 km/s, mc^2 = 1 eV : E_c >= 1.696 eV (note : 1,696)
+
+=== Theta_99 et vitesse limite c sqrt(eps Theta_99) en fonction de g_b ===
+ g_b/a0 = 4.0e-05 : Theta_99 = 2.625e-07 ; s_max(eps=1) =   153.6 km/s
+ g_b/a0 = 1.0e-04 : Theta_99 = 6.556e-07 ; s_max(eps=1) =   242.7 km/s
+ g_b/a0 = 1.0e-03 : Theta_99 = 6.521e-06 ; s_max(eps=1) =   765.6 km/s
+ g_b/a0 = 1.0e-02 : Theta_99 = 6.413e-05 ; s_max(eps=1) =  2400.8 km/s
+ g_b/a0 = 1.0e-01 : Theta_99 = 6.077e-04 ; s_max(eps=1) =  7390.6 km/s
+
+=== Au bord de coherence r_f (F1, s_T = V/sqrt2), E_c requis en unites de mc^2 ===
+ m=2.5 Mb=1e+09 : r_f= 1010 kpc, g_b/a0=1.21e-06, Theta_99=7.93e-09, E_c/mc^2 >= 2.719 ; au test profond (4e-5) : 0.082
+ m=2.5 Mb=1e+10 : r_f=  757 kpc, g_b/a0=2.15e-05, Theta_99=1.41e-07, E_c/mc^2 >= 0.484 ; au test profond (4e-5) : 0.260
+ m=2.5 Mb=6e+10 : r_f=  605 kpc, g_b/a0=2.02e-04, Theta_99=1.32e-06, E_c/mc^2 >= 0.127 ; au test profond (4e-5) : 0.636
+ m=2.5 Mb=1e+11 : r_f=  568 kpc, g_b/a0=3.82e-04, Theta_99=2.50e-06, E_c/mc^2 >= 0.086 ; au test profond (4e-5) : 0.822
+ m=2.5 Mb=1e+12 : r_f=  426 kpc, g_b/a0=6.79e-03, Theta_99=4.37e-05, E_c/mc^2 >= 0.016 ; au test profond (4e-5) : 2.598
+ m=3.0 Mb=1e+09 : r_f=  701 kpc, g_b/a0=2.50e-06, Theta_99=1.64e-08, E_c/mc^2 >= 1.311 ; au test profond (4e-5) : 0.082
+ m=3.0 Mb=1e+10 : r_f=  526 kpc, g_b/a0=4.45e-05, Theta_99=2.92e-07, E_c/mc^2 >= 0.233 ; au test profond (4e-5) : 0.260
+ m=3.0 Mb=6e+10 : r_f=  420 kpc, g_b/a0=4.18e-04, Theta_99=2.73e-06, E_c/mc^2 >= 0.061 ; au test profond (4e-5) : 0.636
+ m=3.0 Mb=1e+11 : r_f=  394 kpc, g_b/a0=7.92e-04, Theta_99=5.17e-06, E_c/mc^2 >= 0.042 ; au test profond (4e-5) : 0.822
+ m=3.0 Mb=1e+12 : r_f=  296 kpc, g_b/a0=1.41e-02, Theta_99=8.99e-05, E_c/mc^2 >= 0.008 ; au test profond (4e-5) : 2.598
+
+=== Reponse a eps = E_c/mc^2 = 1 au test profond pour les vitesses de la fenetre ===
+ s_T =    50 km/s : Theta = 2.78e-08, q_Theta/q_0 = 0.9999
+ s_T =   100 km/s : Theta = 1.11e-07, q_Theta/q_0 = 0.9980
+ s_T =   141 km/s : Theta = 2.21e-07, q_Theta/q_0 = 0.9927
+ s_T =   154 km/s : Theta = 2.64e-07, q_Theta/q_0 = 0.9899
+ s_T =   200 km/s : Theta = 4.45e-07, q_Theta/q_0 = 0.9752
+ s_T =   250 km/s : Theta = 6.95e-07, q_Theta/q_0 = 0.9500

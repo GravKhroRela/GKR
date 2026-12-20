@@ -1,0 +1,82 @@
+Voie lactee : M_b = 6.0e+10 Msun, V_f = 173.3 km/s, r_M = 8.60 kpc
+
+=== A. Chaleur de mise en place d'une charge soutenue nee froide (travail du vide, fonction d'etat) ===
+e_s = [E_0(uniforme, R_i) - E_0(loi)]/M_c, E_0 = (1/G) int_0^B [V(q) - g_b q] r^2 dr, B = 1 Mpc
+ loi jusqu'a  150 kpc (M_c=1.02e+12), charge initiale uniforme jusqu'a   150 kpc : e_s = 0.120 V_f^2
+ loi jusqu'a  150 kpc (M_c=1.02e+12), charge initiale uniforme jusqu'a   300 kpc : e_s = 0.155 V_f^2
+ loi jusqu'a  150 kpc (M_c=1.02e+12), charge initiale uniforme jusqu'a  1000 kpc : e_s = 0.184 V_f^2
+ loi jusqu'a  300 kpc (M_c=2.07e+12), charge initiale uniforme jusqu'a   300 kpc : e_s = 0.073 V_f^2
+ loi jusqu'a  300 kpc (M_c=2.07e+12), charge initiale uniforme jusqu'a   600 kpc : e_s = 0.090 V_f^2
+ loi jusqu'a  300 kpc (M_c=2.07e+12), charge initiale uniforme jusqu'a  1000 kpc : e_s = 0.098 V_f^2
+ loi jusqu'a  600 kpc (M_c=4.17e+12), charge initiale uniforme jusqu'a   600 kpc : e_s = 0.043 V_f^2
+ loi jusqu'a  600 kpc (M_c=4.17e+12), charge initiale uniforme jusqu'a  1000 kpc : e_s = 0.049 V_f^2
+ (a comparer a la chaleur de viriel d'une chute libre, 0,75 V_f^2)
+
+=== B. Collisions (contact, lambda = 1) ===
+ m = 1.0 eV : a = 3.237e-12 m ; sigma/m = 1.477e+15 cm^2/g
+    r =   10 kpc : rho = 3.62e-22 kg/m^3, libre parcours = 1.87e+04 km, temps de collision = 1.53e+02 s ; conduction r^2/(l v/3) = 3.9e+12 Gyr
+    r =  100 kpc : rho = 3.76e-24 kg/m^3, libre parcours = 1.80e+06 km, temps de collision = 1.47e+04 s ; conduction r^2/(l v/3) = 4.1e+12 Gyr
+    r =  300 kpc : rho = 4.18e-25 kg/m^3, libre parcours = 1.62e+07 km, temps de collision = 1.32e+05 s ; conduction r^2/(l v/3) = 4.1e+12 Gyr
+ m = 2.5 eV : a = 5.058e-11 m ; sigma/m = 1.443e+17 cm^2/g
+    r =   10 kpc : rho = 3.62e-22 kg/m^3, libre parcours = 1.92e+02 km, temps de collision = 1.56e+00 s ; conduction r^2/(l v/3) = 3.9e+14 Gyr
+    r =  100 kpc : rho = 3.76e-24 kg/m^3, libre parcours = 1.84e+04 km, temps de collision = 1.50e+02 s ; conduction r^2/(l v/3) = 4.0e+14 Gyr
+    r =  300 kpc : rho = 4.18e-25 kg/m^3, libre parcours = 1.66e+05 km, temps de collision = 1.35e+03 s ; conduction r^2/(l v/3) = 4.0e+14 Gyr
+ m = 3.0 eV : a = 8.740e-11 m ; sigma/m = 3.590e+17 cm^2/g
+    r =   10 kpc : rho = 3.62e-22 kg/m^3, libre parcours = 7.70e+01 km, temps de collision = 6.28e-01 s ; conduction r^2/(l v/3) = 9.6e+14 Gyr
+    r =  100 kpc : rho = 3.76e-24 kg/m^3, libre parcours = 7.41e+03 km, temps de collision = 6.05e+01 s ; conduction r^2/(l v/3) = 1.0e+15 Gyr
+    r =  300 kpc : rho = 4.18e-25 kg/m^3, libre parcours = 6.67e+04 km, temps de collision = 5.44e+02 s ; conduction r^2/(l v/3) = 1.0e+15 Gyr
+ Rapport 3 eV / 1 eV de sigma/m : (3)^5 = 243 ; 2,5 eV : 2,5^5 = 97,7
+
+=== C. Separation thermique ===
+ contre-courant sous c_s = V sqrt(kappa)/r : r =    10 kpc -> t =    0.36 Gyr
+ contre-courant sous c_s = V sqrt(kappa)/r : r =    20 kpc -> t =    1.43 Gyr
+ contre-courant sous c_s = V sqrt(kappa)/r : r =    50 kpc -> t =    8.92 Gyr
+ contre-courant sous c_s = V sqrt(kappa)/r : r =   100 kpc -> t =   35.69 Gyr
+ contre-courant sous c_s = V sqrt(kappa)/r : r =   180 kpc -> t =  115.64 Gyr
+ contre-courant sous c_s = V sqrt(kappa)/r : r =   300 kpc -> t =  321.22 Gyr
+ detente de la composante thermique soutenue jusqu'a B=700 kpc a s_T=0.71 V : B/s_T = 5.6 Gyr
+ detente de la composante thermique soutenue jusqu'a B=1000 kpc a s_T=0.71 V : B/s_T = 8.0 Gyr
+ detente de la composante thermique soutenue jusqu'a B=2000 kpc a s_T=0.71 V : B/s_T = 16.0 Gyr
+ detente de la composante thermique soutenue jusqu'a B=3800 kpc a s_T=0.71 V : B/s_T = 30.3 Gyr
+ detente de la composante thermique soutenue jusqu'a B=700 kpc a s_T=0.99 V : B/s_T = 4.0 Gyr
+ detente de la composante thermique soutenue jusqu'a B=1000 kpc a s_T=0.99 V : B/s_T = 5.7 Gyr
+ detente de la composante thermique soutenue jusqu'a B=2000 kpc a s_T=0.99 V : B/s_T = 11.4 Gyr
+ detente de la composante thermique soutenue jusqu'a B=3800 kpc a s_T=0.99 V : B/s_T = 21.7 Gyr
+
+=== D. Goulot macroscopique t >= sqrt(2 r^3/G M_b) = 2/omega_par ===
+ M_b=6.00e+10, t=10.0 Gyr : r(2/omega)=  238 kpc ; r(2pi/omega)=  111 kpc
+ M_b=6.00e+10, t=13.8 Gyr : r(2/omega)=  295 kpc ; r(2pi/omega)=  138 kpc
+ M_b=6.24e+10, t=10.0 Gyr : r(2/omega)=  241 kpc ; r(2pi/omega)=  112 kpc
+ M_b=6.24e+10, t=13.8 Gyr : r(2/omega)=  299 kpc ; r(2pi/omega)=  139 kpc
+ M_b=8.00e+10, t=10.0 Gyr : r(2/omega)=  262 kpc ; r(2pi/omega)=  122 kpc
+ M_b=8.00e+10, t=13.8 Gyr : r(2/omega)=  325 kpc ; r(2pi/omega)=  151 kpc
+ M_b=1e+09 : r(2/omega, 13,8 Gyr) =    75 kpc
+ M_b=1e+10 : r(2/omega, 13,8 Gyr) =   162 kpc
+ M_b=1e+11 : r(2/omega, 13,8 Gyr) =   350 kpc
+
+=== E. Lecture S, modele uniforme : composante thermique saturee remplissant B, condensat = reste ===
+chaleur e M_ch = 0,5 (zeta52/zeta32)... : (3/2)(zeta52/zeta32) s_T^2 M_sat(s_T) = e M_ch V^2 ; M_sat = (4pi/3) B^3 rho_sat(s_T)
+ m=2.5 B=1000 f_av=0.5 e=0.10 : s_T=  83.0 km/s, f_thermique= 0.57, r_f=1086 kpc
+ m=2.5 B=1000 f_av=0.5 e=0.30 : s_T= 103.4 km/s, f_thermique= 1.09, pas de condensat
+ m=2.5 B=1000 f_av=0.5 e=0.75 : s_T= 124.2 km/s, f_thermique= 1.90, pas de condensat
+ m=2.5 B=1000 f_av=1.0 e=0.10 : s_T=  95.4 km/s, f_thermique= 0.43, r_f=882 kpc
+ m=2.5 B=1000 f_av=1.0 e=0.30 : s_T= 118.8 km/s, f_thermique= 0.83, r_f=634 kpc
+ m=2.5 B=1000 f_av=1.0 e=0.75 : s_T= 142.7 km/s, f_thermique= 1.44, pas de condensat
+ m=2.5 B=2000 f_av=0.5 e=0.10 : s_T=  62.9 km/s, f_thermique= 0.98, r_f=1645 kpc
+ m=2.5 B=2000 f_av=0.5 e=0.30 : s_T=  78.4 km/s, f_thermique= 1.90, pas de condensat
+ m=2.5 B=2000 f_av=0.5 e=0.75 : s_T=  94.1 km/s, f_thermique= 3.30, pas de condensat
+ m=2.5 B=2000 f_av=1.0 e=0.10 : s_T=  72.3 km/s, f_thermique= 0.75, r_f=1337 kpc
+ m=2.5 B=2000 f_av=1.0 e=0.30 : s_T=  90.0 km/s, f_thermique= 1.44, pas de condensat
+ m=2.5 B=2000 f_av=1.0 e=0.75 : s_T= 108.1 km/s, f_thermique= 2.50, pas de condensat
+ m=3.0 B=1000 f_av=0.5 e=0.10 : s_T=  71.7 km/s, f_thermique= 0.76, r_f=938 kpc
+ m=3.0 B=1000 f_av=0.5 e=0.30 : s_T=  89.4 km/s, f_thermique= 1.46, pas de condensat
+ m=3.0 B=1000 f_av=0.5 e=0.75 : s_T= 107.3 km/s, f_thermique= 2.54, pas de condensat
+ m=3.0 B=1000 f_av=1.0 e=0.10 : s_T=  82.4 km/s, f_thermique= 0.57, r_f=762 kpc
+ m=3.0 B=1000 f_av=1.0 e=0.30 : s_T= 102.7 km/s, f_thermique= 1.11, pas de condensat
+ m=3.0 B=1000 f_av=1.0 e=0.75 : s_T= 123.3 km/s, f_thermique= 1.92, pas de condensat
+ m=3.0 B=2000 f_av=0.5 e=0.10 : s_T=  54.4 km/s, f_thermique= 1.32, pas de condensat
+ m=3.0 B=2000 f_av=0.5 e=0.30 : s_T=  67.7 km/s, f_thermique= 2.55, pas de condensat
+ m=3.0 B=2000 f_av=0.5 e=0.75 : s_T=  81.4 km/s, f_thermique= 4.42, pas de condensat
+ m=3.0 B=2000 f_av=1.0 e=0.10 : s_T=  62.5 km/s, f_thermique= 1.00, r_f=1155 kpc
+ m=3.0 B=2000 f_av=1.0 e=0.30 : s_T=  77.8 km/s, f_thermique= 1.93, pas de condensat
+ m=3.0 B=2000 f_av=1.0 e=0.75 : s_T=  93.4 km/s, f_thermique= 3.35, pas de condensat

@@ -1,0 +1,12 @@
+m=2.5 Mb=1e+09 : r_f(formule) =   1010 kpc ; r_f(loi exacte) =   1010 kpc
+m=2.5 Mb=1e+10 : r_f(formule) =    757 kpc ; r_f(loi exacte) =    757 kpc
+m=2.5 Mb=1e+11 : r_f(formule) =    568 kpc ; r_f(loi exacte) =    568 kpc
+m=3.0 Mb=1e+09 : r_f(formule) =    701 kpc ; r_f(loi exacte) =    701 kpc
+m=3.0 Mb=1e+10 : r_f(formule) =    526 kpc ; r_f(loi exacte) =    526 kpc
+m=3.0 Mb=1e+11 : r_f(formule) =    394 kpc ; r_f(loi exacte) =    394 kpc
+g_b/a0=1e-05 : Theta_99/(g_b/a0) = 0.00657
+g_b/a0=4e-05 : Theta_99/(g_b/a0) = 0.00656
+g_b/a0=1e-04 : Theta_99/(g_b/a0) = 0.00656
+g_b/a0=1e-03 : Theta_99/(g_b/a0) = 0.00652
+g_b/a0=1e-02 : Theta_99/(g_b/a0) = 0.00641
+int_0^inf (1 - tanh z^2) dz = 0.758128
