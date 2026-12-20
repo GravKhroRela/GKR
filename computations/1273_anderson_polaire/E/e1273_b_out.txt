@@ -1,0 +1,5 @@
+loi : g_b = 4e-5 a0 -> y = 1.054928e-03, q/a0 = 6.309565e-03
+contrôle K_P3(w=0) vs loi à y0 : 0.99671358 vs 0.99684023
+99 % du supplément à 4e-5 a0 : theta_max = 6.207e-04 (1272 : 6,21e-4) ; Gamma_max = 1.491e-04 ; h_max = 1.065e-03 (y0 = 1.055e-03)
+P3 (a = pi/2) q/q_loi : [w=1.0e-04: 0.9801] [w=3.0e-04: 0.9801] [w=6.0e-04: 0.9801] [w=9.0e-04: 0.9801] [w=1.2e-03: 0.9590] [w=1.5e-03: 0.8859]
+Comparaison avec la borne par eps_G constant (|eps_G| <= 1,3e-4) : theta 3,1e-5 ; Gamma 1,4e-5 ; h 2,2e-5 ; w 3,4e-5

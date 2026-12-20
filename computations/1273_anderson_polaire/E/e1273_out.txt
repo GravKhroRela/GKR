@@ -1,0 +1,33 @@
+P1 élargissement : K(0) = 1 - 3G arctan(1/3G) [D dans le modèle] ; eps_G ≈ 3 pi G
+   G=1e-06: K num=0.99999528762002 exact=0.99999528762002 ; eps_G=9.424760e-06 ; 3piG=9.424778e-06 ; rapport=0.999998
+   G=1e-05: K num=0.99995287701020 exact=0.99995287701020 ; eps_G=9.424598e-05 ; 3piG=9.424778e-05 ; rapport=0.999981
+   G=1e-04: K num=0.99952885110196 exact=0.99952885110196 ; eps_G=9.422978e-04 ; 3piG=9.424778e-04 ; rapport=0.999809
+   G=1e-03: K num=0.99529661099262 exact=0.99529661099262 ; eps_G=9.406778e-03 ; 3piG=9.424778e-03 ; rapport=0.998090
+P2 décalage h : K(0) = 1 - 3h ; eps_G = 6h [D dans le modèle]
+   h=1e-06: K num=0.99999700103972 1-3h=0.99999700000000 ; eps_G/(6h)=0.99965343
+   h=1e-05: K num=0.99997000000000 1-3h=0.99997000000000 ; eps_G/(6h)=1.00000000
+   h=1e-04: K num=0.99970000000000 1-3h=0.99970000000000 ; eps_G/(6h)=1.00000000
+   h=1e-03: K num=0.99700000000000 1-3h=0.99700000000000 ; eps_G/(6h)=1.00000000
+P3 Doppler : eps_G ≈ (12/pi) w sin a ; nul au premier ordre pour a = 0 (le long de l'axe) [Ca]
+   w=1e-04 a=0.000: eps_G=0.00000e+00 ; (12/pi) w sin a=0.00000e+00
+   w=1e-04 a=0.785: eps_G=2.67637e-04 ; (12/pi) w sin a=2.70095e-04 ; rapport=0.9909
+   w=1e-04 a=1.571: eps_G=3.83781e-04 ; (12/pi) w sin a=3.81972e-04 ; rapport=1.0047
+   w=1e-03 a=0.000: eps_G=0.00000e+00 ; (12/pi) w sin a=0.00000e+00
+   w=1e-03 a=0.785: eps_G=2.69932e-03 ; (12/pi) w sin a=2.70095e-03 ; rapport=0.9994
+   w=1e-03 a=1.571: eps_G=3.82081e-03 ; (12/pi) w sin a=3.81972e-03 ; rapport=1.0003
+   w=1e-02 a=0.000: eps_G=0.00000e+00 ; (12/pi) w sin a=0.00000e+00
+   w=1e-02 a=0.785: eps_G=2.70172e-02 ; (12/pi) w sin a=2.70095e-02 ; rapport=1.0003
+   w=1e-02 a=1.571: eps_G=3.81859e-02 ; (12/pi) w sin a=3.81972e-02 ; rapport=0.9997
+   a=0 : seuil attendu w = 1/3 (delta = 3 w xi < xi tant que w < 1/3) :
+     w=0.2: eps_G=0.0000e+00
+     w=0.3: eps_G=0.0000e+00
+     w=0.34: eps_G=2.0000e+00
+     w=0.4: eps_G=2.0000e+00
+P4 contrôle : eps_G = -eps/3
+   eps=0.001: eps_G=-3.333333e-04 ; -eps/3=-3.333333e-04
+   eps=0.01: eps_G=-3.333333e-03 ; -eps/3=-3.333333e-03
+   exposant : N(xi) = p * 3^p * xi^p (int N/xi = 1) ; deficit 1 - int N/E ∝ y^p -> q ∝ g_b^{1/(p+1)}
+   p=0.5: pente du déficit = 0.5000 (attendu 0.5) ; réponse q ∝ g_b^0.6667
+   p=1.0: pente du déficit = 0.9999 (attendu 1.0) ; réponse q ∝ g_b^0.5000
+   p=1.5: pente du déficit = 1.4958 (attendu 1.5) ; réponse q ∝ g_b^0.4007
+Bornes pour |eps_G| <= 0.00013 : Gamma_max = 1.379e-05 ; h_max = 2.167e-05 ; w_max (a = pi/2) = 3.403e-05 ; (rappel température : theta_max = 3.126e-05)

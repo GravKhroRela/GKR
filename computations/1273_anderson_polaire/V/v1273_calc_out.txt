@@ -1,0 +1,66 @@
+== Calibration : q0(4e-5) = 0.006309565214956579  sqrt(g) = 0.006324555320336759
+   modele nu, eps_G=1.3e-4 : q/q0 = 0.9897595672518268
+
+== P1 : AG, noyau par couche (1/pi) Int dw 1/((|w|+Gam)^2+xi^2) = (2/(pi xi)) arctan(xi/Gam)
+  Gam=1e-03: eps_G num=2.6009016093e-02 ferme=2.6009016093e-02 rel=2.89e-15  lead=2.600901e-02 lead/exact=0.99999978
+           N(0) induite = 5.547327e-03 ;  (3G/pi)ln(1/3G) = 5.547323e-03 ; eps_G/N(0) = 4.6886
+  Gam=1e-04: eps_G num=3.4804237607e-03 ferme=3.4804237607e-03 rel=3.82e-14  lead=3.480424e-03 lead/exact=1.00000000
+           N(0) induite = 7.746130e-04 ;  (3G/pi)ln(1/3G) = 7.746130e-04 ; eps_G/N(0) = 4.4931
+  Gam=1e-05: eps_G num=4.3599464737e-04 ferme=4.3599464737e-04 rel=6.79e-14  lead=4.359946e-04 lead/exact=1.00000000
+           N(0) induite = 9.944937e-05 ;  (3G/pi)ln(1/3G) = 9.944937e-05 ; eps_G/N(0) = 4.3841
+  Gam_max (|eps_G|=1.3e-4) = 2.672723e-06  ; eps_G lead(Gmax)=1.300000e-04
+  controle K1y(1e-9,G)=K1_closed: 0.9982597881 vs 0.9982597881
+  Gam=2.673e-06: q/q0(4e-5) = 0.995340
+  Gam=1.000e-05: q/q0(4e-5) = 0.982637
+  Gam tel que q/q0(4e-5)=0.99 (noyau AG naif a y fini) = 5.7451e-06
+  Variante Anderson (N lisse par la lorentzienne, noyau 1/|xi'|) : K(y) diverge en ln(1/y)
+   Gam=1e-4, y=1e-06: K_Anderson = 1.012515
+   Gam=1e-4, y=1e-09: K_Anderson = 1.023216
+   Gam=1e-4, y=1e-12: K_Anderson = 1.033918
+   N_lisse(0) = 7.746130e-04 ; pente attendue dK/dln(1/y) = 2 N(0) = 1.549226e-03
+
+== P2 : decalage +-h, T=0, noyau Int_{E>h} N/E
+  h=1e-03: eps_G num=6.0000000000e-03  6h=6.0000000000e-03 rel=3.80e-14 ; N(0) induite = 3h = 3.0e-03
+  h=1e-04: eps_G num=6.0000000000e-04  6h=6.0000000000e-04 rel=1.10e-13 ; N(0) induite = 3h = 3.0e-04
+  h=1e-05: eps_G num=6.0000000000e-05  6h=6.0000000000e-05 rel=2.85e-12 ; N(0) induite = 3h = 3.0e-05
+  K2(y=0.0005,h=0.001) num=0.997001124999 ferme=0.997001124999
+  K2(y=0.002,h=0.001) num=0.994017999838 ferme=0.994017999838
+  K2(y=1e-05,h=0.0001) num=0.999700000450 ferme=0.999700000450
+  h_max (|eps_G|=1.3e-4) = 2.166667e-05
+  y(4e-5) non perturbe = 1.054928e-03  -> loi profonde intacte a 4e-5 a0 tant que h < y0
+  h tel que q/q0(4e-5)=0.99 : 1.065499e-03 (= 1.010 y0)
+
+== P3 : Doppler w = v . k (k unitaire), blocage si |u|/3 < |w| ; u = k.m
+  beta=1.5708 v=1e-03: eps_G num=3.8197071751e-03 ferme=3.8197071751e-03 rel/abs=5.89e-13 lead 12 v sinb/pi=3.8197186342e-03
+  beta=1.5708 v=1e-04: eps_G num=3.8197185196e-04 ferme=3.8197185185e-04 rel/abs=2.89e-10 lead 12 v sinb/pi=3.8197186342e-04
+  beta=1.5708 v=1e-05: eps_G num=3.8197186331e-05 ferme=3.8197186750e-05 rel/abs=1.10e-08 lead 12 v sinb/pi=3.8197186342e-05
+  beta=0.7854 v=1e-03: eps_G num=2.7009570513e-03 ferme=2.7009570513e-03 rel/abs=5.89e-12 lead 12 v sinb/pi=2.7009489485e-03
+  beta=0.7854 v=1e-04: eps_G num=2.7009490295e-04 ferme=2.7009490255e-04 rel/abs=1.48e-09 lead 12 v sinb/pi=2.7009489485e-04
+  beta=0.7854 v=1e-05: eps_G num=2.7009489493e-05 ferme=2.7009488938e-05 rel/abs=2.05e-08 lead 12 v sinb/pi=2.7009489485e-05
+  beta=0.0000 v=1e-03: eps_G num=0.0000000000e+00 ferme=0.0000000000e+00 rel/abs=0.00e+00 lead 12 v sinb/pi=0.0000000000e+00
+  beta=0.0000 v=1e-04: eps_G num=0.0000000000e+00 ferme=0.0000000000e+00 rel/abs=0.00e+00 lead 12 v sinb/pi=0.0000000000e+00
+  beta=0.0000 v=1e-05: eps_G num=0.0000000000e+00 ferme=0.0000000000e+00 rel/abs=0.00e+00 lead 12 v sinb/pi=0.0000000000e+00
+  v//m au-dela du seuil : eps_G(v=0.34,beta=0) ferme=2.0000
+  v_max (v perp m) = 3.403392e-05 ; pi*1.3e-4/12 = 3.403392e-05
+  v_max(beta) = v_max/sin(beta) au premier ordre ; v_max(beta=pi/4) = 4.813123e-05
+  N(0) induite (v perp m) = 6v/pi ; en unites N_F : (pi/2)(6v/pi) = 3v = v_s/c (Autti)
+  K3(y=0.0001,v=0.001): 2D=0.998080634048 formule=0.998080628405 ecart(1-K)rel=2.94e-06
+  K3(y=0.0005,v=0.001): 2D=0.997847142035 formule=0.997847138313 ecart(1-K)rel=1.73e-06
+  K3(y=1e-05,v=3e-05): 2D=0.999939491064 formule=0.999939491064 ecart(1-K)rel=2.68e-09
+  v tel que q/q0(4e-5)=0.99 (v perp m) : 1.156647e-03 (= 1.096 y0)
+
+== g_b ou q/q0 = 0.99 aux amplitudes bornes (eps_G = 1.3e-4)
+  modele nu   : g_1% = 4.1960e-05  (2500 eps^2 = 4.2250e-05)
+  P1 Gam_max  : g_1% = 1.0702e-05
+  P2 h_max    : g_1% = 1.6563e-08 ; seuil 36 h^2 = 1.6900e-08
+  P3 v_max    : g_1% = 3.4663e-08 ; seuil 36 v^2 = 4.1699e-08
+
+== P4 : N = 3 xi (1 + eps xi)  et  N = p 3^p xi^p
+  eps=1e-02: eps_G=-3.3333333333e-03  -eps/3=-3.3333333333e-03 rel=1.10e-13
+  eps=1e-03: eps_G=-3.3333333333e-04  -eps/3=-3.3333333333e-04 rel=1.44e-12
+  eps=1e-04: eps_G=-3.3333333334e-05  -eps/3=-3.3333333333e-05 rel=6.55e-12
+  controle p=1 : 1-K(1e-3) = 0.002995500010 vs 1-K0 = 0.002995500010
+  p=0.5: pente dlnq/dlng (g in 1e-12..1e-10) = 0.66662  1/(p+1) = 0.66667 ; I_p num(y=1e-9)=1.694426 ferme Gamma(1-p/2)Gamma((1+p)/2)/(p sqrt(pi))=1.694426
+  p=1.0: pente dlnq/dlng (g in 1e-12..1e-10) = 0.50000  1/(p+1) = 0.50000 ; I_p num(y=1e-9)=1.000000 ferme Gamma(1-p/2)Gamma((1+p)/2)/(p sqrt(pi))=1.000000
+  p=1.5: pente dlnq/dlng (g in 1e-12..1e-10) = 0.40028  1/(p+1) = 0.40000 ; I_p num(y=1e-9)=1.235904 ferme Gamma(1-p/2)Gamma((1+p)/2)/(p sqrt(pi))=1.236050
+  p=2.5: pente dlnq/dlng (g in 1e-12..1e-10) = 0.33392  1/(p+1) = 0.28571 ; (p>2 : 1-K ~ y^2, pente attendue 1/3)
