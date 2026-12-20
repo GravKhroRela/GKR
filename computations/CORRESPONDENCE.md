@@ -79,3 +79,4 @@
 | 1255 | computations/1255_note_rotation | Vérification de la note de rotation de l'auteur : chiffres reproduits ; dipôle instable pour tout K_u ; seul un coût transverse d'alignement k_⊥ ≳ 0,29 le stabilise ; lentilles demandent ×7–10 de stock |
 | 1259 | computations/1259_dictionnaire_BCS | Dictionnaires GKR ↔ BCS/³He : aucune dérivation de K_u, Π₀, σ* ; anti-numérologie ; signe de K_⊥ fixé par la phase (polaire −2/3, A +1) |
 | 1261 | computations/1261_interface_AB | Paroi = interface A–B inversée ; mauvais signe du dipôle = énergie de Newton de la phase inactive ; remède λ(1−λ)q² coûteux, non recommandé |
+| 1262 | computations/1262_tourbillons | Moment opposé porté par des tourbillons : cohérent, sans effet sur pression ni dipôle ; alerte : la rotation héritée (spin des halos) décalerait la loi de 6–20 % |

@@ -1,0 +1,67 @@
+=== Recontrole des chiffres de la note (sec. 36, 55, 56) ===
+M_c = 2.4526e+42 kg ; M_h/M_c = 0.99851 ; R_c (dernier dM>0) = 172.38 kpc
+J* = 7.7928e+66 J s ; I_theta = 4.5725e+80 ; I_z = 1.6482e+85 kg m^2
+|omega_D| = 1.7043e-14 s^-1 ; Omega = 4.7281e-19 s^-1
+E_theta = 6.6406e+52 J ; E_orb,min = 1.8423e+48 J
+(I_th/(I_th+I_z))^2 = 7.696e-10
+m (1 eV) = 1.7827e-36 kg ; hbar/m = 59.157 m^2/s
+|eta| m/hbar = 5.3791e+22   (note : 5,379e22)
+v_rot(172.5 kpc) = 2.517 km/s
+V_f = (G M_b a0)^1/4 = 173.3 km/s
+
+=== Q2 : densite de tourbillons (Feynman n_v = 2 Omega / kappa) ===
+kappa = h/m = 371.70 m^2/s ; n_v = m Omega/(pi hbar) = 2.5441e-21 m^-2
+formule du protocole 2 m Omega/(pi hbar) = 5.0881e-21 m^-2 : facteur 2 (vaut pour kappa = h/2m)
+distance entre tourbillons b = 1.983e+10 m = 0.133 ua
+N_v (disque equatorial R_c=172,5 kpc) = 2.2644e+23  (note sec. 55 : 2,26e23)
+eta / (hbar/m) = 5.3791e+22 ; eta = 3.1821e+24 m^2/s
+circulation au bord Gamma = 8.4167e+25 m^2/s = 2.2644e+23 quanta ; eta/Gamma = 0.038
+J*/L_QM (L_QM = hbar M/m, Rindler-Daller & Shapiro) = 5.3711e+22
+r=  20 kpc rho=9.718e-23 kg/m3  c_s(coh)=2774.4 m/s  xi(coh)=1.508e-02 m  c_s(contact)=2786.99 m/s  xi(contact)=1.501e-02 m  Omega r=288.1 m/s
+r=  50 kpc rho=1.528e-23 kg/m3  c_s(coh)=1101.4 m/s  xi(coh)=3.798e-02 m  c_s(contact)=1105.03 m/s  xi(contact)=3.785e-02 m  Omega r=725.8 m/s
+r= 100 kpc rho=3.865e-24 kg/m3  c_s(coh)=549.3 m/s  xi(coh)=7.615e-02 m  c_s(contact)=555.81 m/s  xi(contact)=7.526e-02 m  Omega r=1455.3 m/s
+r= 150 kpc rho=1.915e-24 kg/m3  c_s(coh)=365.6 m/s  xi(coh)=1.144e-01 m  c_s(contact)=391.27 m/s  xi(contact)=1.069e-01 m  Omega r=2186.6 m/s
+r= 170 kpc rho=1.567e-24 kg/m3  c_s(coh)=322.6 m/s  xi(coh)=1.297e-01 m  c_s(contact)=353.87 m/s  xi(contact)=1.182e-01 m  Omega r=2478.4 m/s
+Omega r = c_s(coh) a r = 61.3 kpc (au-dela, rotation supercritique au sens de Landau)
+
+=== Q3 : cout du reseau ===
+ln(b/xi) = 25.7..32.3 ; energie des lignes = 1.825e+27 J ; / E_orb,min = 9.90e-22
+controle analytique 4 ln/N_v ~ 4.64e-22
+Omega_c1 (thermodynamique) = 1.098e-40 s^-1 ; Omega/Omega_c1 = 4.31e+21
+r=100 kpc : omega_par = 2.328e-17, V/r = 5.615e-17 ; seuil de surface ~omega/sqrt2 : Omega/(omega_par/sqrt2) = 0.029, Omega/(V/r/sqrt2) = 0.012
+r=172.5 kpc : omega_par = 1.028e-17, V/r = 3.255e-17 ; seuil de surface ~omega/sqrt2 : Omega/(omega_par/sqrt2) = 0.065, Omega/(V/r/sqrt2) = 0.021
+rho(100-170 kpc) = 2.006e-24 ; module de Tkachenko C2 = 7.014e-42 Pa = 2.03e-27 Pi0 ; flexion n_v T_v = 1.474e-39 Pa = 4.27e-25 Pi0
+  rapporte a K_perp requis (1,1e29 J/m) : C2 L^2 = 8.13e+02 J/m ; n_v T_v L^2 = 1.71e+05 J/m
+raideur de theta chi c^2 = 2.594e+30 J/m ; matiere rho (hbar/m)^2 = 7.021e-21 J/m ; rapport = 3.69e+50
+
+=== Q3 : frottement mutuel ===
+Omega t_H = 0.206 ; periode 2pi/Omega = 421 Gyr
+alpha = 0.0005 : t = 1/(2 alpha Omega) = 6.702e+04 Gyr
+alpha = 0.01 : t = 1/(2 alpha Omega) = 3.351e+03 Gyr
+alpha = 0.18 : t = 1/(2 alpha Omega) = 1.862e+02 Gyr
+alpha = 1 : t = 1/(2 alpha Omega) = 3.351e+01 Gyr
+
+=== Q3 : rotation heritee (spin des halos de galaxies) ===
+R_200 (M_c+M_b): R=230 kpc V=155 km/s  J_inh=1.341e+68 J s = 17.2 J*  Omega_inh=8.138e-18 = 17.2 Omega  v(172,5)=43.3 km/s (v/V_f)^2=0.063  lambda'(J*)=2.03e-03  P(lambda'<lambda'*)=6.3e-09
+R_c = 172,5 kpc: R=172 kpc V=180 km/s  J_inh=1.160e+68 J s = 14.9 J*  Omega_inh=7.040e-18 = 14.9 Omega  v(172,5)=37.5 km/s (v/V_f)^2=0.047  lambda'(J*)=2.35e-03  P(lambda'<lambda'*)=3.3e-08
+R_i = 500 kpc: R=500 kpc V=105 km/s  J_inh=1.976e+68 J s = 25.4 J*  Omega_inh=1.199e-17 = 25.4 Omega  v(172,5)=63.8 km/s (v/V_f)^2=0.136  lambda'(J*)=1.38e-03  P(lambda'<lambda'*)=5.0e-11
+centrifuge a R_c (Omega_inh) / g_b : 1.254 ; (Omega)/g_b : 0.0042 ; par rapport a V_f^2/R_c : 0.063
+N_v herites ~ 3.898e+24 ; L_inh/(N hbar) = 9.245e+23
+echange libre avec L_inh : P/P_D = (L_inh/J*)^2 (I_th/(I_th+I_z))^2 = 2.28e-07
+energie de selection d axe 2 J* L_inh / I_z = 1.268e+50 J (marge 6,173e50 J)
+temps de frottement avec Omega_inh, alpha=0.18 : 10.82 Gyr ; alpha=5e-4 : 3894 Gyr
+contraction du reseau herite pour absorber J* : dr ~ 5.01 kpc ; en t=0.49 Myr : v = 1e+04 km/s
+contraction du reseau herite pour absorber J* : dr ~ 5.01 kpc ; en t=1000.00 Myr : v = 4.9 km/s
+
+=== Q4 : gyroscopie ===
+taux du dipole gamma = 5.070e-15 s^-1 ; Omega/gamma = 9.33e-05 ; Omega_inh/gamma = 1.61e-03 ; omega_D/gamma = 3.36
+
+=== Q5 : chaleur ===
+chaleur heritee 0,75 V^2 M_c = 5.523e+52 J
+f_n=0.014: dissipation de corotation normale <= 2.543e+46 J -> e = 3.45e-07 V^2
+f_n=0.08: dissipation de corotation normale <= 1.356e+47 J -> e = 1.84e-06 V^2
+f_n=0.15: dissipation de corotation normale <= 2.349e+47 J -> e = 3.19e-06 V^2
+reseau entier dissipe (borne) E_orb,min = 1.842e+48 J -> e = 2.50e-05 V^2
+rotation heritee : E = 5.458e+50 J -> e = 0.007 V^2
+echange libre : chaleur = 6.640e+52 J -> e = 0.90 V^2 (tolerance 0,02-0,1)
+sigma*^2 : E_theta/(M_c sigma*^2) = 0.44

@@ -1,0 +1,14 @@
+etalonnage Omega note : max delta_g = 0.150 % (note sec. 60 : 0,125 %) ; centrifuge/g_b(180) = 0.482 % (x3/2 -> equateur)
+Omega_inh (R_200) = 8.138e-18 : delta_g 50 kpc: 0.8 % ; 100 kpc: 7.5 % ; 150 kpc: 30.5 % ; 180 kpc: 73.9 %
+Omega_inh (R_c) = 7.040e-18 : delta_g 50 kpc: 0.6 % ; 100 kpc: 5.6 % ; 150 kpc: 21.5 % ; 180 kpc: 43.6 %
+Omega_inh (R_i) = 1.199e-17 : delta_g 50 kpc: 1.8 % ; 100 kpc: 17.4 % ; 150 kpc: 94.4 % ; 180 kpc: 95.3 %
+max delta_g <= 1.0 % : Omega <= 1.220e-18 = 2.58 Omega_note ; lambda' tolere ~ 0.0052 (R_200)
+max delta_g <= 4.5 % : Omega <= 2.562e-18 = 5.42 Omega_note ; lambda' tolere ~ 0.0110 (R_200)
+fraction log-normale (0,035 ; 0,5) sous lambda'=0.0053: 7.99e-05
+fraction log-normale (0,035 ; 0,5) sous lambda'=0.0113: 1.19e-02
+R_200: centrifuge moyen < g_b jusqu'a 180 kpc (max 0.95)
+   equateur : Omega^2 r >= g_b des 160 kpc
+R_c: centrifuge moyen < g_b jusqu'a 180 kpc (max 0.71)
+   equateur : Omega^2 r >= g_b des 176 kpc
+R_i: centrifuge moyen >= g_b des 142 kpc
+   equateur : Omega^2 r >= g_b des 124 kpc
