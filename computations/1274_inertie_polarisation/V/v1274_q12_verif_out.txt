@@ -1,0 +1,31 @@
+=== Q1 : equilibre ===
+y0=0.01: h0=2.955010e-04  y_autocoh=1.000000000000e-02  ecart=1.7e-18  K_quad=0.970449898796 K_ferme=0.970449898796  G_quad=-4.9011238350e-05 G_ferme=-4.9011248313e-05
+y0=0.05: h0=6.940629e-03  y_autocoh=5.000000000000e-02  ecart=6.9e-18  K_quad=0.861187420808 K_ferme=0.861187420808  G_quad=-1.1320050096e-03 G_ferme=-1.1320051028e-03
+y0=0.3: h0=1.663913e-01  y_autocoh=3.000000000000e-01  ecart=-5.6e-17  K_quad=0.445362404707 K_ferme=0.445362404707  G_quad=-2.6152071806e-02 G_ferme=-2.6152072316e-02
+y0=1.0: h0=8.377223e-01  y_autocoh=1.000000000000e+00  ecart=0.0e+00  K_quad=0.162277660168 K_ferme=0.162277660168  G_quad=-1.3417691049e-01 G_ferme=-1.3417691117e-01
+
+=== Q2 : limite statique et forme fermee vs quadrature ===
+y0=0.01: chi(0) ferme=17.0501513009  loi dy/dh=17.0501513009  quad=17.0501513008
+    w/2y0=0.3: ferme=17.5753931716  quad=17.5753931716
+    w/2y0=0.7: ferme=20.8125417129  quad=20.8125417128
+    w/2y0=0.95: ferme=28.4881425326  quad=28.4881425325
+y0=0.05: chi(0) ferme=3.7514793314  loi dy/dh=3.7514793314  quad=3.7514793314
+    w/2y0=0.3: ferme=3.8553154932  quad=3.8553154932
+    w/2y0=0.7: ferme=4.5003074625  quad=4.5003074625
+    w/2y0=0.95: ferme=6.0669175422  quad=6.0669175421
+y0=0.3: chi(0) ferme=1.1729251297  loi dy/dh=1.1729251297  quad=1.1729251297
+    w/2y0=0.3: ferme=1.1845458132  quad=1.1845458132
+    w/2y0=0.7: ferme=1.2652965201  quad=1.2652965201
+    w/2y0=0.95: ferme=1.5278767526  quad=1.5278767526
+y0=1.0: chi(0) ferme=1.0083974848  loi dy/dh=1.0083974848  quad=1.0083974848
+    w/2y0=0.3: ferme=1.0091738752  quad=1.0091738752
+    w/2y0=0.7: ferme=1.0155793365  quad=1.0155793365
+    w/2y0=0.95: ferme=1.0566433922  quad=1.0566433922
+
+=== Q2 : integration directe (non lineaire), petite modulation ===
+y0=0.05 w=0.02500 (0.25*2y0): chi_sim=3.82244966 (quad. -6.9e-08)  chi_ferme=3.82244968  ecart rel=4.23e-09  nfev=42485
+y0=0.05 w=0.06000 (0.6*2y0): chi_sim=4.24740826 (quad. -1.0e-05)  chi_ferme=4.24740883  ecart rel=1.35e-07  nfev=20021
+y0=0.05 w=0.09000 (0.9*2y0): chi_sim=5.51916863 (quad. -1.5e-03)  chi_ferme=5.51938001  ecart rel=3.83e-05  nfev=11978
+y0=0.3 w=0.18000 (0.3*2y0): chi_sim=1.18454582 (quad. -3.0e-08)  chi_ferme=1.18454581  ecart rel=1.56e-09  nfev=19553
+y0=0.3 w=0.48000 (0.8*2y0): chi_sim=1.31988162 (quad. -3.8e-05)  chi_ferme=1.31988317  ecart rel=1.17e-06  nfev=7298
+y0=0.05 w=0.87636 (1.3*2E1 (au-dessus du continuum)): chi_sim=0.76250723 (quad. -6.6e-05)  chi_ferme=0.76250239  ecart rel=6.36e-06  nfev=5933

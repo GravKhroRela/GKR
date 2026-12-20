@@ -1,0 +1,26 @@
+Q2 limite statique : 1 - Pi(0) = ds/dy (loi)
+   y0=0.001: 1-Pi(0)=0.005986500051 ds/dy=0.005986499680 ; 6 y0=0.006000
+   y0=0.01: 1-Pi(0)=0.058650505931 ds/dy=0.058650506598 ; 6 y0=0.060000
+   y0=0.05: 1-Pi(0)=0.266561511253 ds/dy=0.266561511666 ; 6 y0=0.300000
+   y0=0.2: 1-Pi(0)=0.725112167774 ds/dy=0.725112167185 ; 6 y0=1.200000
+Q3 seuil omega = 2 y0 : 1 - Pi(2y0^-) ; prédiction petit y0 : 3 y0 (aucun pôle sous le seuil)
+   y0=0.0001: 1-Pi(seuil)=2.999550e-04 (3y0=3.000e-04, rapport 0.9999) ; min sur [0,seuil) = 2.999594e-04 > 0
+   y0=0.001: 1-Pi(seuil)=2.995500e-03 (3y0=3.000e-03, rapport 0.9985) ; min sur [0,seuil) = 2.995544e-03 > 0
+   y0=0.01: 1-Pi(seuil)=2.955010e-02 (3y0=3.000e-02, rapport 0.9850) ; min sur [0,seuil) = 2.955053e-02 > 0
+   y0=0.05: 1-Pi(seuil)=1.388126e-01 (3y0=1.500e-01, rapport 0.9254) ; min sur [0,seuil) = 1.388147e-01 > 0
+Q4 Omega : 1 - Pi(om) ≈ (1-Pi(0)) (1 - om^2/Omega^2) ; prédiction petit y0 : Omega = 2 sqrt(3) y0
+   y0=0.0001: Omega(diff fin)=3.46448879e-04 Omega(forme fermée)=3.46449148e-04 ; Omega/(2 sqrt3 y0)=1.000113
+   y0=0.001: Omega(diff fin)=3.46801470e-03 Omega(forme fermée)=3.46801409e-03 ; Omega/(2 sqrt3 y0)=1.001129
+   y0=0.01: Omega(diff fin)=3.50462461e-02 Omega(forme fermée)=3.50462477e-02 ; Omega/(2 sqrt3 y0)=1.011698
+   y0=0.05: Omega(diff fin)=1.84967801e-01 Omega(forme fermée)=1.84967807e-01 ; Omega/(2 sqrt3 y0)=1.067912
+Q2 contrôle par intégration directe (y0 = 0,05 ; n = 3000 couches)
+   om=0.02: chi forme fermée=3.796324 intégration=3.795374 rel=-2.50e-04
+   om=0.05: chi forme fermée=4.070212 intégration=4.069194 rel=-2.50e-04
+   om=0.08: chi forme fermée=4.879939 intégration=4.878717 rel=-2.50e-04
+Q5 échelles (E_c = 3 eV) : tau = 1/Omega = sqrt(3) (hbar/E_c) sqrt(a0/g_b) au premier ordre
+   g_b/a0=0.0001: y0=1.6688e-03 Omega=5.7917e-03 E_c/hbar ; tau=3.788e-14 s
+   g_b/a0=0.01: y0=1.6882e-02 Omega=5.9666e-02 E_c/hbar ; tau=3.677e-15 s
+   g_b/a0=1: y0=1.9524e-01 Omega=9.5554e-01 E_c/hbar ; tau=2.296e-16 s
+   g_b/a0=10: y0=9.9557e-01 Omega=2.2368e+01 E_c/hbar ; tau=9.809e-18 s
+   g_b/a0=0.0001: vitesse de propagation avec la seule inertie des pseudo-spins = 1.805e+33 m/s = 6.02e+24 c
+   g_b/a0=1: vitesse de propagation avec la seule inertie des pseudo-spins = 1.006e+34 m/s = 3.36e+25 c
