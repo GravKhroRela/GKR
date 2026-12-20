@@ -1,0 +1,40 @@
+=== (1) occupation number n lambda_dB^3, lambda_dB = h/(m v) ===
+  m = 6e-03 eV: background 0.26 rho_crit, v = 200: 6.2e+09 ; v = 1 km/s: 4.9e+16 ; MW law charge at 8 kpc (v=200): 1.3e+15 ; at 435 kpc (v=173): 8.5e+11
+  m = 1e-02 eV: background 0.26 rho_crit, v = 200: 3.9e+08 ; v = 1 km/s: 3.1e+15 ; MW law charge at 8 kpc (v=200): 8.2e+13 ; at 435 kpc (v=173): 5.3e+10
+  -> degenerate everywhere (also hot): the T < T_c criterion never acts for 6-12 meV [cf. v2_criteria (A)]
+
+=== (2) lambda-independent pair scattering (acts at lambda = 0 too) ===
+  m = 6e-03 eV: sigma/m = 2.3e-10 (a_pp = 1e-25 m) ; 4.6e-12 (kappa_eq = 2e-9 kpc^2) cm^2/g ; BK eq.14 needs >= 1.6e-09 (z=2) / 7.6e-08 (z=0) -> ratio available/needed = 1.4e-01
+                 vs BK fiducial 0.1-1 cm^2/g (m ~ eV): ratio 2e-10-2e-09
+    a = 1.0e-25 m: Bose-enhanced thermal edge (Gamma r/V = 1) on the MW law tail: R_T = 163 kpc
+    a = 1.4e-26 m: Bose-enhanced thermal edge (Gamma r/V = 1) on the MW law tail: R_T = 44 kpc
+    Mb=3e9 (LMC-like) (V_f = 83): R_T = 128.1 kpc
+    Mb=1e8 dwarf (V_f = 35): R_T = 96.0 kpc
+  m = 1e-02 eV: sigma/m = 1.2e-10 (a_pp = 1e-25 m) ; 1.5e-10 (kappa_eq = 2e-9 kpc^2) cm^2/g ; BK eq.14 needs >= 2.6e-08 (z=2) / 1.2e-06 (z=0) -> ratio available/needed = 4.5e-03
+                 vs BK fiducial 0.1-1 cm^2/g (m ~ eV): ratio 1e-10-1e-09
+    a = 1.0e-25 m: Bose-enhanced thermal edge (Gamma r/V = 1) on the MW law tail: R_T = 51 kpc
+    a = 1.4e-26 m: Bose-enhanced thermal edge (Gamma r/V = 1) on the MW law tail: R_T = 13 kpc
+    Mb=3e9 (LMC-like) (V_f = 83): R_T = 40.3 kpc
+    Mb=1e8 dwarf (V_f = 35): R_T = 30.2 kpc
+
+=== (3) Landau critical velocity of the v27 charge (kappa = 0.1 kpc^2) ===
+  r =     1 kpc: rho = 1.15e+08 Msun/kpc^3, c_s = 24.980 km/s, hbar omega0/m = 2.9e-17 (km/s)^2 -> v_L = 24.980 km/s ; V_c = 139 km/s
+  r =     8 kpc: rho = 6.98e+06 Msun/kpc^3, c_s = 6.141 km/s, hbar omega0/m = 3.7e-18 (km/s)^2 -> v_L = 6.141 km/s ; V_c = 182 km/s
+  r =    50 kpc: rho = 2.20e+05 Msun/kpc^3, c_s = 1.090 km/s, hbar omega0/m = 3.1e-19 (km/s)^2 -> v_L = 1.090 km/s ; V_c = 177 km/s
+  r =   180 kpc: rho = 1.71e+04 Msun/kpc^3, c_s = 0.304 km/s, hbar omega0/m = 4.7e-20 (km/s)^2 -> v_L = 0.304 km/s ; V_c = 174 km/s
+  r =   435 kpc: rho = 2.94e+03 Msun/kpc^3, c_s = 0.126 km/s, hbar omega0/m = 1.3e-20 (km/s)^2 -> v_L = 0.126 km/s ; V_c = 174 km/s
+  c_s = 100 km/s needs rho = 1.9e+09 Msun/kpc^3 (the law reaches this only at r = 0.07 kpc)
+
+=== (4) gravitational condensation time (Levkov+2018), b = 0.7 ===
+  m = 6e-03 eV, r = 8 kpc (law charge, v = V_f): tau_gr = 1.5e+78 s = 3.5e+60 t_age
+  m = 6e-03 eV, r = 435 kpc (law charge, v = V_f): tau_gr = 7.9e+84 s = 1.8e+67 t_age
+  m = 6e-03 eV, background rhobar, v = 1 km/s, L = 1 Mpc: tau_gr = 5.8e+57 t_age
+  m = 1e-02 eV, r = 8 kpc (law charge, v = V_f): tau_gr = 1.2e+79 s = 2.7e+61 t_age
+  m = 1e-02 eV, r = 435 kpc (law charge, v = V_f): tau_gr = 6.3e+85 s = 1.4e+68 t_age
+  m = 1e-02 eV, background rhobar, v = 1 km/s, L = 1 Mpc: tau_gr = 4.6e+58 t_age
+  self-interaction condensation ~ 1/Gamma(Bose): v27 contact at lambda = 1 -> Gamma t_dyn ~ 1e12 (v2_criteria B); 0 at lambda = 0
+
+=== (5) coherence length vs streams ===
+  m = 6e-03 eV: lambda_dB = h/(m v) = 0.31 m (v = 200 km/s) ; 62 m (v = 1 km/s)
+  m = 1e-02 eV: lambda_dB = h/(m v) = 0.15 m (v = 200 km/s) ; 31 m (v = 1 km/s)
+  a virialised (multi-stream) region has phase coherence only over ~lambda_dB (granules) until collisions condense it; the cold infall/background is single-stream: by phase coherence the BACKGROUND is the coherent medium.

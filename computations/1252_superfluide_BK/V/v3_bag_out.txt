@@ -1,0 +1,26 @@
+=== (a) local selection surfaces of the inherited charge (MW, M200 = 1.2e12, charge = (1-fb) NFW) ===
+  birth        surface at r = 310 kpc (q = 0.0156 a0, rho_c = 1722 Msun/kpc^3)
+  coexistence  surface at r = 462 kpc (q = 0.0085 a0, rho_c = 549 Msun/kpc^3)
+  return       surface at r = 645 kpc (q = 0.0050 a0, rho_c = 207 Msun/kpc^3)
+  (v27: coexistence 480-550 kpc without, 440-490 kpc with the field cost)
+
+=== (b) slaved lambda: Euler pressure of the effective local energy (units Pi0) ===
+  R = 410 kpc, q = G N/R^2 = 0.0089 a0, rho_coex = 560 Msun/kpc^3
+    v27 (Pi0)              rho = 2 x threshold: lambda* = 1.000 ; p_Euler = -0.6749 Pi0 [-(Pi(1)+U1/4piG) = -0.6749] ; + cold support V/4piG -> net -0.6739 Pi0 [-(Pi(1) + q^2/8piG) = -0.6739]
+    v27 (Pi0)              rho = 5 x threshold: lambda* = 1.000 ; p_Euler = -0.6749 Pi0 [-(Pi(1)+U1/4piG) = -0.6749] ; + cold support V/4piG -> net -0.6739 Pi0 [-(Pi(1) + q^2/8piG) = -0.6739]
+    BK-faithful (Pi0 -> 0) rho = 2 x threshold: lambda* = 1.000 ; p_Euler = -0.1749 Pi0 [-(Pi(1)+U1/4piG) = -0.1749] ; + cold support V/4piG -> net -0.1739 Pi0 [-(Pi(1) + q^2/8piG) = -0.1739]
+    BK-faithful (Pi0 -> 0) rho = 5 x threshold: lambda* = 1.000 ; p_Euler = -0.1749 Pi0 [-(Pi(1)+U1/4piG) = -0.1749] ; + cold support V/4piG -> net -0.1739 Pi0 [-(Pi(1) + q^2/8piG) = -0.1739]
+  R = 460 kpc, q = G N/R^2 = 0.0070 a0, rho_coex = 506 Msun/kpc^3
+    v27 (Pi0)              rho = 2 x threshold: lambda* = 1.000 ; p_Euler = -0.6103 Pi0 [-(Pi(1)+U1/4piG) = -0.6103] ; + cold support V/4piG -> net -0.6097 Pi0 [-(Pi(1) + q^2/8piG) = -0.6097]
+    v27 (Pi0)              rho = 5 x threshold: lambda* = 1.000 ; p_Euler = -0.6103 Pi0 [-(Pi(1)+U1/4piG) = -0.6103] ; + cold support V/4piG -> net -0.6097 Pi0 [-(Pi(1) + q^2/8piG) = -0.6097]
+    BK-faithful (Pi0 -> 0) rho = 2 x threshold: lambda* = 1.000 ; p_Euler = -0.1103 Pi0 [-(Pi(1)+U1/4piG) = -0.1103] ; + cold support V/4piG -> net -0.1097 Pi0 [-(Pi(1) + q^2/8piG) = -0.1097]
+    BK-faithful (Pi0 -> 0) rho = 5 x threshold: lambda* = 1.000 ; p_Euler = -0.1103 Pi0 [-(Pi(1)+U1/4piG) = -0.1103] ; + cold support V/4piG -> net -0.1097 Pi0 [-(Pi(1) + q^2/8piG) = -0.1097]
+
+=== (c) inward bag pressure vs. what could push, at the target radii (units Pi0) ===
+       R |  q2/8piG(N) q2/8piG(law) |  rho_i s_i^2    law tau=1 |   need v27    need BK
+     300 |       0.607        1.744 |        0.195        1.816 |      1.107      0.607
+     410 |       0.174        0.944 |        0.066        0.973 |      0.674      0.174
+     435 |       0.137        0.840 |        0.054        0.864 |      0.637      0.137
+     460 |       0.110        0.752 |        0.044        0.773 |      0.610      0.110
+     540 |       0.058        0.548 |        0.025        0.561 |      0.558      0.058
+  need v27 = Pi0/2 + q_b^2/8piG (N fixed) ; need BK = q_b^2/8piG only (no vacuum cost) ; rho_i s_i^2 = inherited-halo kinetic pressure (Jeans) ; law tau=1: law charge with sigma = V_f/sqrt2

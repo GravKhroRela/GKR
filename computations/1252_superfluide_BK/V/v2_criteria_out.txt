@@ -1,0 +1,78 @@
+MW: inherited halo M200 = 1.2e12, c = 8.21, R200c = 225 kpc, R200m = 360 kpc ; law V_f = 173.3 km/s
+rho_crit = 126.1 Msun/kpc^3 ; rho_nais = Pi0/sig*^2 = 829 (= 6.58 rho_crit) ; mean charge rhobar = 33.0
+
+=== (A) degeneracy D = n lambda_T^3 / zeta(3/2) ===
+  MW profiles at r = 100/200/300/410/460/600/1000 kpc:
+   inherited: rho = [37334.  5858.  1884.   772.   554.   257.    57.] Msun/kpc^3 ; sigma = [95. 81. 73. 66. 64. 59. 50.] km/s
+   law      : rho = [55391. 13877.  6170.  3304.  2625.  1543.   555.] ; sigma = V_f/sqrt2 = 123
+   m = 6e-03 eV: D(inherited) = [1.6e+12 4.0e+11 1.8e+11 9.7e+10 7.8e+10 4.6e+10 1.7e+10] ; D(law) = [1.1e+12 2.8e+11 1.2e+11 6.6e+10 5.2e+10 3.1e+10 1.1e+10]
+   m = 1e-02 eV: D(inherited) = [9.9e+10 2.5e+10 1.1e+10 6.1e+09 4.8e+09 2.9e+09 1.1e+09] ; D(law) = [6.9e+10 1.7e+10 7.7e+09 4.1e+09 3.3e+09 1.9e+09 6.9e+08]
+   m = 6e-03 eV: edge on extrapolated tails ~ 2.0e+06 kpc (inherited, r^-3) / 1.1e+08 kpc (law, r^-2)
+   m = 1e-02 eV: edge on extrapolated tails ~ 7.8e+05 kpc (inherited, r^-3) / 2.6e+07 kpc (law, r^-2)
+
+  m needed for an MW degeneracy edge at 410 / 460 kpc:
+   inherited: mc^2 = 3.35 eV (410) ; 3.17 eV (460)
+   law      : mc^2 = 3.04 eV (410) ; 2.87 eV (460)
+  (v27: degeneracy at 300 kpc needs mc^2 <= 3.4-4.5 eV ; convergence window 6e-3 - 1.2e-2 eV)
+
+  At m* = 3.26 eV (inherited, MW edge ~435 kpc): edge of each object (inherited halo, Jeans sigma):
+   objet                       M200   R200c   R200m     R_deg R_deg/R200m
+   Voie lactee             1.20e+12     225     360       434      1.21
+   Grand Nuage (isole)     1.60e+11     115     183       628      3.44
+   M33 (halo 2.5e11)       2.50e+11     133     212       575      2.71
+   M33 (halo 4.3e11)       4.30e+11     160     255       525      2.06
+   naine 1e10 (halo)       1.00e+10      46      72      1120     15.59
+   WLM                     8.30e+09      43      67      1168     17.31
+   Aquarius                6.80e+08      19      29       inf       inf
+  groups and clusters (M200; inherited NFW): D at r = 0.1, 0.5, 1 R200c (D > 1 coherent)
+   groupe 5e12    R200c=  362 kpc : D = 72.26 / 3.74 / 0.94 ; edge = 350 kpc = 0.97 R200c
+   groupe 1.2e13  R200c=  484 kpc : D = 31.29 / 1.60 / 0.40 ; edge = 307 kpc = 0.63 R200c
+   groupe 2.5e13  R200c=  619 kpc : D = 15.52 / 0.79 / 0.20 ; edge = 274 kpc = 0.44 R200c
+   amas 1e14      R200c=  982 kpc : D = 3.99 / 0.20 / 0.05 ; edge = 215 kpc = 0.22 R200c
+   amas 1e15      R200c= 2116 kpc : D = 0.39 / 0.02 / 0.01 ; edge = 114 kpc = 0.05 R200c
+
+  Background (mean charge rhobar = 33.0 Msun/kpc^3): D for sigma_bg = 0.1 / 1 / 10 / 30 km/s
+   m = 0.006 eV: D = 1.21e+18 / 1.21e+15 / 1.21e+12 / 4.47e+10 ; T = T_c at sigma = 106492.41 km/s
+   m = 0.012 eV: D = 7.55e+16 / 7.55e+13 / 7.55e+10 / 2.80e+09 ; T = T_c at sigma = 42261.54 km/s
+   m = 3.26 eV: D = 1.39e+07 / 1.39e+04 / 1.39e+01 / 5.15e-01 ; T = T_c at sigma = 24.05 km/s
+
+=== (B) thermalisation with the v27 contact (lambda = 1, kappa = 0.1 kpc^2) ===
+   m = 1 eV: a = 3.24e-12 m, sigma/m = 1.48e+15 cm^2/g (v27: 1.5e15 (mc2/eV)^5 = 1.50e+15)
+   m = 0.006 eV: a = 6.99e-19 m, sigma/m = 1.15e+04 cm^2/g (v27: 1.5e15 (mc2/eV)^5 = 1.17e+04)
+   m = 0.012 eV: a = 5.59e-18 m, sigma/m = 3.68e+05 cm^2/g (v27: 1.5e15 (mc2/eV)^5 = 3.73e+05)
+   R = 410 kpc (law charge 3304 Msun/kpc^3, v = 173): m = 0.006 eV: N_occ = 9.6e+11 ; Gamma t_dyn = 3.1e+12 (Bose) / 3.3e+00 (no Bose) ; Gamma t_age = 1.9e+13 / 1.9e+01
+   R = 410 kpc (law charge 3304 Msun/kpc^3, v = 173): m = 0.012 eV: N_occ = 6.0e+10 ; Gamma t_dyn = 6.2e+12 (Bose) / 1.0e+02 (no Bose) ; Gamma t_age = 3.7e+13 / 6.2e+02
+   R = 410 kpc (law charge 3304 Msun/kpc^3, v = 173): m = 3.26 eV: N_occ = 1.1e+01 ; Gamma t_dyn = 1.7e+15 (Bose) / 1.5e+14 (no Bose) ; Gamma t_age = 1.0e+16 / 9.1e+14
+   R = 460 kpc (law charge 2625 Msun/kpc^3, v = 173): m = 0.006 eV: N_occ = 7.6e+11 ; Gamma t_dyn = 2.2e+12 (Bose) / 2.9e+00 (no Bose) ; Gamma t_age = 1.2e+13 / 1.5e+01
+   R = 460 kpc (law charge 2625 Msun/kpc^3, v = 173): m = 0.012 eV: N_occ = 4.7e+10 ; Gamma t_dyn = 4.4e+12 (Bose) / 9.3e+01 (no Bose) ; Gamma t_age = 2.3e+13 / 4.9e+02
+   R = 460 kpc (law charge 2625 Msun/kpc^3, v = 173): m = 3.26 eV: N_occ = 8.7e+00 ; Gamma t_dyn = 1.2e+15 (Bose) / 1.4e+14 (no Bose) ; Gamma t_age = 6.3e+15 / 7.3e+14
+  no-Bose thermal edge R_T = (sigma/m) V_f^2/(4 pi G) on the law tail:
+   m = 3e-03 eV: R_T(MW) = 4.17e+01 kpc ; scaling R_T ~ V_f^2 ~ M_b^{1/2}
+   m = 4e-03 eV: R_T(MW) = 1.76e+02 kpc ; scaling R_T ~ V_f^2 ~ M_b^{1/2}
+   m = 6e-03 eV: R_T(MW) = 1.33e+03 kpc ; scaling R_T ~ V_f^2 ~ M_b^{1/2}
+   m = 1e-02 eV: R_T(MW) = 4.27e+04 kpc ; scaling R_T ~ V_f^2 ~ M_b^{1/2}
+  Bose-enhanced rate scales as m^1 (N_occ ~ m^-4, sigma/m ~ m^5): Gamma(1.2e-2)/Gamma(6e-3) = 2.00
+  lambda-independent quartic (kappa_eq <= 2e-9 kpc^2, Ly-alpha bound quoted by v27):
+   m = 0.006 eV, r = 20 kpc: Gamma t_dyn = 9.6e+00 (Bose) / 2.5e-14 (no Bose)
+   m = 0.006 eV, r = 100 kpc: Gamma t_dyn = 8.5e-02 (Bose) / 5.3e-15 (no Bose)
+   m = 0.006 eV, r = 435 kpc: Gamma t_dyn = 1.0e-03 (Bose) / 1.2e-15 (no Bose)
+   m = 0.012 eV, r = 20 kpc: Gamma t_dyn = 1.9e+01 (Bose) / 8.1e-13 (no Bose)
+   m = 0.012 eV, r = 100 kpc: Gamma t_dyn = 1.7e-01 (Bose) / 1.7e-13 (no Bose)
+   m = 0.012 eV, r = 435 kpc: Gamma t_dyn = 2.1e-03 (Bose) / 3.9e-14 (no Bose)
+   m = 3.26 eV, r = 20 kpc: Gamma t_dyn = 5.2e+03 (Bose) / 1.2e+00 (no Bose)
+   m = 3.26 eV, r = 100 kpc: Gamma t_dyn = 4.6e+01 (Bose) / 2.5e-01 (no Bose)
+   m = 3.26 eV, r = 435 kpc: Gamma t_dyn = 5.6e-01 (Bose) / 5.8e-02 (no Bose)
+  background (lambda = 0): contact g_c ~ lambda^3 = 0 -> Gamma = 0 exactly ; at lambda = 1 with sigma_bg = 1 km/s, rhobar:
+   m = 6e-03 eV: N_occ = 5.0e+16, Gamma/H0 = 5.8e+13
+   m = 1e-02 eV: N_occ = 3.1e+15, Gamma/H0 = 1.2e+14
+
+=== (C) edge of the virialised (multi-stream) region: R_sp = 0.8-1.5 R200m (More, Diemer & Kravtsov 2015) ===
+   objet                    R200m    R_sp lo    R_sp hi     r_ex (v27) mean dens/rho_nais
+   Voie lactee                360        288        540            180     3.00-14.74
+   Grand Nuage (isole)        183        146        274            107     2.90-14.44
+   M33 (halo 2.5e11)          212        170        318            121     2.94-14.62
+   M33 (halo 4.3e11)          255        204        382            121     2.92-14.38
+   naine 1e10 (halo)           72         57        108             40     2.84-14.44
+   WLM                         67         54        101             40     2.83-14.42
+   Aquarius                    29         23         44             15     2.79-14.50
+   MW: Leo I 254-262, Leo II 233, Phoenix 409+-23, Leo T 409 kpc

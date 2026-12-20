@@ -1,0 +1,26 @@
+(a) Lane-Emden n=1/2 first zero xi_1 = 2.7527 (BK 2015: ~2.75)
+
+(b) BK 2015 eq.45: fiducial (m=0.6 eV, Lambda=0.2 meV), M_DM=1e12 -> R = 158 kpc (paper: ~158)
+    R = 410 kpc for M_DM=1e12 needs m = 0.271 eV (Lambda=0.2 meV) or Lambda = 0.0185 meV (m=0.6 eV)
+    R = 460 kpc for M_DM=1e12 needs m = 0.246 eV (Lambda=0.2 meV) or Lambda = 0.0139 meV (m=0.6 eV)
+
+    BK radius with parameters calibrated on the MW at 435 kpc (m=0.258 eV, Lambda=0.2 meV), and fiducial:
+    objet                     M_DM     R200      R_fid      R_cal     r_ex R_cal/r_ex
+    Voie lactee           1.20e+12      225        164        451      180       2.51
+    Grand Nuage isole     1.60e+11      115        110        302      107       2.82
+    M33 (2.5e11)          2.50e+11      133        120        330      121       2.72
+    M33 (4.3e11)          4.30e+11      160        134        367      121       3.04
+    naine 1e10            1.00e+10       46         63        173       40       4.33
+    naine 7e10            7.00e+10       87         93        256       80       3.19
+    Aquarius 6.8e8        6.80e+08       19         37        101       15       6.74
+
+(c) BFK 2018 eq.22 (upper bound on R_T): 
+    m=0.6 eV, sigma/m=1.0 cm2/g: R_T(1e12) <= 556 kpc ; R_T(1e10) <= 288 kpc ; ratio M^{1/7} over 1e12->1e10 = 0.52
+    m=1.0 eV, sigma/m=1.0 cm2/g: R_T(1e12) <= 310 kpc ; R_T(1e10) <= 161 kpc ; ratio M^{1/7} over 1e12->1e10 = 0.52
+    m=0.6 eV, sigma/m=0.1 cm2/g: R_T(1e12) <= 288 kpc ; R_T(1e10) <= 149 kpc ; ratio M^{1/7} over 1e12->1e10 = 0.52
+    m=2.0 eV, sigma/m=1.0 cm2/g: R_T(1e12) <= 140 kpc ; R_T(1e10) <= 73 kpc ; ratio M^{1/7} over 1e12->1e10 = 0.52
+    R_T = 410 kpc (MW, M=1.2e12) with sigma/m = 1 cm2/g needs m <= 0.801 eV
+    R_T = 460 kpc (MW, M=1.2e12) with sigma/m = 1 cm2/g needs m <= 0.724 eV
+
+(d) Hossenfelder & Mistele 2020 (MW, M200 = 0.5-3e12): R_NFW = 65-73 kpc, R_T = 67-105 kpc -> ratio to the 410-460 kpc target: 0.14-0.26
+    BFK 2018 IC 2574: R_NFW = 40-47 kpc, R_T = 49-67 kpc (R200 = 57-96 kpc); toy 1e10 disk: R_NFW = 52, R_T = 60 kpc
