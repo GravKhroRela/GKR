@@ -1,0 +1,17 @@
+test masse unique : |u - g_N|/|g_N| median 2.66e-04, 95% 2.06e-03
+rapport 0.6: point (R=0.005, z=1.476) : |S|/|g_N| = 0.125 ; S_z = -0.069, g_Nz = -0.554
+rapport 0.6: point (R=0.005, z=-1.476) : |S|/|g_N| = 0.080 ; S_z = 0.060, g_Nz = 0.752
+rapport 0.6: point (R=0.495, z=0.000) : |S|/|g_N| = 0.215 ; S_z = 0.005, g_Nz = -0.359
+rapport 0.6: point (R=0.995, z=0.000) : |S|/|g_N| = 0.112 ; S_z = -0.008, g_Nz = -0.091
+rapport 0.6: point (R=0.005, z=0.060) : |S|/|g_N| = 0.473 ; S_z = 0.024, g_Nz = -0.056
+rapport 0.6: R=20.2 : |q| r / sqrt(G M a0) = 1.0013
+rapport 0.6: R=98.2 : |q| r / sqrt(G M a0) = 1.0026
+rapport 0.6: dS_z/dz au selle = -12.347 ; 2 lam_N = 16.004
+rapport 0.1: point (R=0.005, z=1.476) : |S|/|g_N| = 0.102 ; S_z = -0.034, g_Nz = -0.328
+rapport 0.1: point (R=0.005, z=-1.476) : |S|/|g_N| = 0.023 ; S_z = 0.022, g_Nz = 0.978
+rapport 0.1: point (R=0.495, z=0.000) : |S|/|g_N| = 0.027 ; S_z = 0.010, g_Nz = -1.175
+rapport 0.1: point (R=0.995, z=0.000) : |S|/|g_N| = 0.023 ; S_z = -0.008, g_Nz = -0.296
+rapport 0.1: point (R=0.005, z=0.260) : |S|/|g_N| = 2.872 ; S_z = -0.124, g_Nz = 0.003
+rapport 0.1: R=20.2 : |q| r / sqrt(G M a0) = 1.0019
+rapport 0.1: R=98.2 : |q| r / sqrt(G M a0) = 1.0027
+rapport 0.1: dS_z/dz au selle = -11.233 ; 2 lam_N = 17.257

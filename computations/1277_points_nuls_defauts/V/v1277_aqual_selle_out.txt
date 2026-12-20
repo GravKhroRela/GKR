@@ -1,0 +1,4 @@
+M2/M1=0.6  h=0.02: zero AQUAL a d1=0.5731 D du plus massif (Newton 0.5635 D ; controle grille 0.5635) ; A_zz/(2 lam_N)=0.247  |A_RR|/lam_N=0.377  trace/A_zz=-0.526  [2lam_N=16.004 G M_tot/D^3]  (15 s)
+M2/M1=0.6  h=0.01: zero AQUAL a d1=0.5719 D du plus massif (Newton 0.5635 D ; controle grille 0.5635) ; A_zz/(2 lam_N)=0.247  |A_RR|/lam_N=0.267  trace/A_zz=-0.083  [2lam_N=16.004 G M_tot/D^3]  (33 s)
+M2/M1=0.1  h=0.02: zero AQUAL a d1=0.7835 D du plus massif (Newton 0.7597 D ; controle grille 0.7600) ; A_zz/(2 lam_N)=0.406  |A_RR|/lam_N=0.429  trace/A_zz=-0.057  [2lam_N=17.257 G M_tot/D^3]  (13 s)
+M2/M1=0.1  h=0.01: zero AQUAL a d1=0.7848 D du plus massif (Newton 0.7597 D ; controle grille 0.7598) ; A_zz/(2 lam_N)=0.364  |A_RR|/lam_N=0.352  trace/A_zz=0.031  [2lam_N=17.257 G M_tot/D^3]  (30 s)

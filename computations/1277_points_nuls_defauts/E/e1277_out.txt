@@ -1,0 +1,16 @@
+a0 = 3493.0 (km/s)²/kpc
+Voie lactée–M31 : point nul à 340 kpc du premier, 440 kpc du second ; gradient T = 2.321e-02 (km/s)²/kpc²
+   y < 1e-03 : g_b < 1.257e-01 (km/s)²/kpc ; demi-taille longitudinale 5.42e+03 pc, volume ~ 2.67e+03 kpc³
+   y < 1e-04 : g_b < 1.257e-03 (km/s)²/kpc ; demi-taille longitudinale 54.2 pc, volume ~ 2.67e-03 kpc³
+galaxie–satellite (M2/M1 = 0,1) : point nul à 38 kpc du premier, 12 kpc du second ; gradient T = 3.919e+01 (km/s)²/kpc²
+   y < 1e-03 : g_b < 1.257e-01 (km/s)²/kpc ; demi-taille longitudinale 3.21 pc, volume ~ 5.54e-07 kpc³
+   y < 1e-04 : g_b < 1.257e-03 (km/s)²/kpc ; demi-taille longitudinale 0.0321 pc, volume ~ 5.54e-13 kpc³
+Centre d'une galaxie : g_b ≈ (4π/3) G ρ_b0 r
+   ρ_b0 = 1e+08 M☉/kpc³, y < 1e-03 : r < 1.44e+04 UA
+   ρ_b0 = 1e+08 M☉/kpc³, y < 1e-04 : r < 144 UA
+   ρ_b0 = 1e+09 M☉/kpc³, y < 1e-03 : r < 1.44e+03 UA
+   ρ_b0 = 1e+09 M☉/kpc³, y < 1e-04 : r < 14.4 UA
+   ρ_b0 = 1e+10 M☉/kpc³, y < 1e-03 : r < 144 UA
+   ρ_b0 = 1e+10 M☉/kpc³, y < 1e-04 : r < 1.44 UA
+Rotation 8.0 km/s à 100.0 kpc : Ω = 2.59e-18 s⁻¹ ; quantum h/m = 123.9 m²/s ; densité de tourbillons 4.18e-20 m⁻² ; espacement 4.89e+09 m = 3.27e-02 UA ; fraction de surface des cœurs (ξ_h = 2 cm) ~ 1.7e-23
+Rotation 20.0 km/s à 100.0 kpc : Ω = 6.48e-18 s⁻¹ ; quantum h/m = 123.9 m²/s ; densité de tourbillons 1.05e-19 m⁻² ; espacement 3.09e+09 m = 2.07e-02 UA ; fraction de surface des cœurs (ξ_h = 2 cm) ~ 4.2e-23

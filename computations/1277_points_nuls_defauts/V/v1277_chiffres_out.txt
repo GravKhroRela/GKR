@@ -1,0 +1,75 @@
+y=0.001: g_b/a0 exact = 3.5946e-05 (approx 36 y^2 = 3.6000e-05) ; q/a0 = 5.9820e-03
+y=0.0001: g_b/a0 exact = 3.5995e-07 (approx 36 y^2 = 3.6000e-07) ; q/a0 = 5.9982e-04
+
+=== Q2 point-selle ===
+coeur universel (cohesion, profond) : converge=True, W'(0)=0.8133, W/sqrt(x) a 10% pour x>1.916
+
+Voie lactee - M31: M1=1.0e+11, M2=6.0e+10, D=780.0 kpc ; selle newtonien a 439.5 kpc de M1 / 340.5 kpc de M2
+  champ d'un corps au selle g1 = 6.375e-04 a0 ; lam_N = 3.323e-06 a0/kpc ; facteur AQUAL f = 0.247
+  zero de la loi (AQUAL profond) deplace de 6.6 kpc vers M2 (Newton -> loi)
+  cohesion : L=(kap^2 a0/lam)^(1/5) = 6.56 kpc ; q(L)~2.321e-03 a0, y(L)~3.87e-04 ; regime lineaire pour r < ~12.58 kpc
+  y<0.001 sans cohesion [Newton ponctuel] : demi-axes a_z=5.42 kpc, a_R=10.8 kpc ; V=2.66e+03 kpc^3 ; fraction du volume (sphere de rayon D/2) = 1.07e-05
+  y<0.001 sans cohesion [AQUAL profond] : demi-axes a_z=21.9 kpc, a_R=43.9 kpc ; V=1.77e+05 kpc^3 ; fraction du volume (sphere de rayon D/2) = 7.11e-04
+  y<0.001 avec cohesion (modele spherique, lam_eff = f lam_N) : rayon ~ 44.3 kpc ; fraction ~ 1.47e-03
+  y<0.0001 sans cohesion [Newton ponctuel] : demi-axes a_z=0.0542 kpc, a_R=0.108 kpc ; V=0.00266 kpc^3 ; fraction du volume (sphere de rayon D/2) = 1.07e-11
+  y<0.0001 sans cohesion [AQUAL profond] : demi-axes a_z=0.219 kpc, a_R=0.439 kpc ; V=0.177 kpc^3 ; fraction du volume (sphere de rayon D/2) = 7.11e-10
+  y<0.0001 avec cohesion (modele spherique, lam_eff = f lam_N) : rayon ~ 2.11 kpc ; fraction ~ 1.59e-07
+  perturbation h=s=0.001: a la frontiere y=s, loi exacte q=6.00e-03 a0 ; sous-critique g_b/eps_G=6.00e-03 a0 (rapport 1.000)
+  perturbation theta=s=0.001: a la frontiere y=s, loi exacte q=6.00e-03 a0 ; sous-critique g_b/eps_G=8.66e-03 a0 (rapport 1.443)
+  perturbation w=s=0.001: a la frontiere y=s, loi exacte q=6.00e-03 a0 ; sous-critique g_b/eps_G=9.42e-03 a0 (rapport 1.571)
+  ecart maximal du champ dans la bulle ~ 6 a0 s = 6.79e-13 m/s^2 (s=1e-3), 6.79e-14 (s=1e-4)
+
+galaxie - satellite: M1=6.0e+10, M2=6.0e+09, D=50.0 kpc ; selle newtonien a 38.0 kpc de M1 / 12.0 kpc de M2
+  champ d'un corps au selle g1 = 5.121e-02 a0 ; lam_N = 5.611e-03 a0/kpc ; facteur AQUAL f = 0.364
+  zero de la loi (AQUAL profond) deplace de 1.3 kpc vers M2 (Newton -> loi)
+  cohesion : L=(kap^2 a0/lam)^(1/5) = 1.37 kpc ; q(L)~5.297e-02 a0, y(L)~9.07e-03 ; regime lineaire pour r < ~2.63 kpc
+  y<0.001 sans cohesion [Newton ponctuel] : demi-axes a_z=0.00321 kpc, a_R=0.00642 kpc ; V=5.53e-07 kpc^3 ; fraction du volume (sphere de rayon D/2) = 8.45e-12
+  y<0.001 sans cohesion [AQUAL profond] : demi-axes a_z=0.00881 kpc, a_R=0.0176 kpc ; V=1.15e-05 kpc^3 ; fraction du volume (sphere de rayon D/2) = 1.75e-10
+  y<0.001 avec cohesion (modele spherique, lam_eff = f lam_N) : rayon ~ 0.192 kpc ; fraction ~ 4.52e-07
+  y<0.0001 sans cohesion [Newton ponctuel] : demi-axes a_z=3.21e-05 kpc, a_R=6.42e-05 kpc ; V=5.53e-13 kpc^3 ; fraction du volume (sphere de rayon D/2) = 8.45e-18
+  y<0.0001 sans cohesion [AQUAL profond] : demi-axes a_z=8.81e-05 kpc, a_R=0.000176 kpc ; V=1.15e-11 kpc^3 ; fraction du volume (sphere de rayon D/2) = 1.75e-16
+  y<0.0001 avec cohesion (modele spherique, lam_eff = f lam_N) : rayon ~ 0.0192 kpc ; fraction ~ 4.55e-10
+  perturbation h=s=0.001: a la frontiere y=s, loi exacte q=6.00e-03 a0 ; sous-critique g_b/eps_G=6.00e-03 a0 (rapport 1.000)
+  perturbation theta=s=0.001: a la frontiere y=s, loi exacte q=6.00e-03 a0 ; sous-critique g_b/eps_G=8.66e-03 a0 (rapport 1.443)
+  perturbation w=s=0.001: a la frontiere y=s, loi exacte q=6.00e-03 a0 ; sous-critique g_b/eps_G=9.42e-03 a0 (rapport 1.571)
+  ecart maximal du champ dans la bulle ~ 6 a0 s = 6.79e-13 m/s^2 (s=1e-3), 6.79e-14 (s=1e-4)
+
+=== Q3 centre ===
+disque LSB (Sig0=20 Msun/pc2, Rd=2 kpc, z0=0.3 kpc): T_R=7.358e-02 a0/kpc, T_z=3.686e-01 a0/kpc, rho0=0.033 Msun/pc3
+   y<0.001 sans cohesion : R<0.489 pc, |z|<0.0977 pc
+   y<0.0001 sans cohesion : R<0.00489 pc, |z|<0.000977 pc
+   cohesion : lam_eff=1.259e-01 a0/kpc, L=0.603 kpc, g_b(L)~0.076 a0 (profond si <<1)
+   y<0.001 avec cohesion (modele spherique profond) : r ~ 16.1 pc
+   y<0.0001 avec cohesion (modele spherique profond) : r ~ 1.69 pc
+   champ granulaire de Holtsmark ~ 2.63e-04 a0 -> y_gran ~ 2.73e-03 ; separation stellaire ~ 2.47 pc
+disque type VL sans bulbe ni TN (Sig0=800, Rd=2.6 kpc, z0=0.3 kpc): T_R=2.323e+00 a0/kpc, T_z=1.599e+01 a0/kpc, rho0=1.333 Msun/pc3
+   y<0.001 sans cohesion : R<0.0155 pc, |z|<0.00225 pc
+   y<0.0001 sans cohesion : R<0.000155 pc, |z|<2.25e-05 pc
+   cohesion : lam_eff=4.418e+00 a0/kpc, L=0.296 kpc, g_b(L)~1.307 a0 (profond si <<1)
+   y<0.001 avec cohesion (modele spherique profond) : r ~ 1.95 pc
+   y<0.0001 avec cohesion (modele spherique profond) : r ~ 0.296 pc
+   champ granulaire de Holtsmark ~ 3.08e-03 a0 -> y_gran ~ 9.51e-03 ; separation stellaire ~ 0.72 pc
+sphere homogene rho0=0.01 Msun/pc3: Lam=5.158e-02 a0/kpc, L=0.720 kpc, BVP ok=True, pente centrale P'(0)=2.036e-01 /kpc ; y<0.001: r=29.4 pc (sans cohesion 0.698 pc ; profond) ; y<0.0001: r=2.95 pc (sans cohesion 0.00698 pc ; profond)
+sphere homogene rho0=0.1 Msun/pc3: Lam=5.158e-01 a0/kpc, L=0.454 kpc, BVP ok=True, pente centrale P'(0)=7.353e-01 /kpc ; y<0.001: r=8.15 pc (sans cohesion 0.0698 pc ; profond) ; y<0.0001: r=0.845 pc (sans cohesion 0.000698 pc ; profond)
+sphere homogene rho0=1.0 Msun/pc3: Lam=5.158e+00 a0/kpc, L=0.287 kpc, BVP ok=True, pente centrale P'(0)=2.351e+00 /kpc ; y<0.001: r=2.55 pc (sans cohesion 0.00698 pc ; profond) ; y<0.0001: r=0.258 pc (sans cohesion 6.98e-05 pc ; profond)
+TN 4.3e+06 Msun : q(0)=GM/(2 kappa) = 2.648e-02 a0 -> y(0) = 4.47e-03
+TN 1.0e+08 Msun : q(0)=GM/(2 kappa) = 6.158e-01 a0 -> y(0) = 1.66e-01
+masse centrale au-dela de laquelle q(0) atteindrait a0 : 1.62e+08 Msun
+rayon ou G M_TN / r^2 = (4pi/3) G rho0 r pour 4.3e6 Msun et rho0=0.1 : 217 pc
+
+=== Q4 ===
+s=0.001: ecart de champ ~6.79e-13 m/s^2 ; densite surfacique equivalente ~7.75e-01 Msun/pc^2 ; convergence ~1.6e-07 (Sigma_crit=4.89e+06 Msun/pc^2)
+   traversee de 20.8 kpc a 100.0 km/s : t=203.37 Myr ; Delta v ~ 4.36e+00 km/s
+   traversee de 0.07 kpc a 200.0 km/s : t=0.34 Myr ; Delta v ~ 7.34e-03 km/s
+s=0.0001: ecart de champ ~6.79e-14 m/s^2 ; densite surfacique equivalente ~7.75e-02 Msun/pc^2 ; convergence ~1.6e-08 (Sigma_crit=4.89e+06 Msun/pc^2)
+   traversee de 20.8 kpc a 100.0 km/s : t=203.37 Myr ; Delta v ~ 4.36e-01 km/s
+   traversee de 0.07 kpc a 200.0 km/s : t=0.34 Myr ; Delta v ~ 7.34e-04 km/s
+Hubble : Delta v ~ 6e-3 a0 * 13.8 Gyr = 295.8 km/s (si le traceur restait au selle)
+selle Terre-Soleil a 2.59e+05 km de la Terre ; lam=4.606e-11 s^-2 ; a0/lam = 2.46 m ; region y<1e-3 (ponctuel) ~ 0.0885 mm
+longueur de cohesion minimale sqrt(kappa/2) = 0.224 kpc = 4.61e+07 UA
+
+=== Q5 ===
+mc2=2.5 eV, h/m=148.7 m^2/s, V_f=200, v_rot=200 km/s : Omega=6.48e-17 s^-1, n_v=8.72e-19 m^-2, espacement b=1.07e+09 m (0.0 UA) ; rho_s=5.01e-24 kg/m^3, c_s=632 m/s, xi=2.65 cm ; fraction des coeurs pi xi^2 n_v=1.9e-21 ; N(<100 kpc)~2.6e+25 ; E_reseau/E_cin~9e-25 ; lambda_dB=7.4e-04 m
+mc2=2.5 eV, h/m=148.7 m^2/s, V_f=200, v_rot=20 km/s : Omega=6.48e-18 s^-1, n_v=8.72e-20 m^-2, espacement b=3.39e+09 m (0.0 UA) ; rho_s=5.01e-24 kg/m^3, c_s=632 m/s, xi=2.65 cm ; fraction des coeurs pi xi^2 n_v=1.9e-22 ; N(<100 kpc)~2.6e+24 ; E_reseau/E_cin~1e-23 ; lambda_dB=7.4e-03 m
+mc2=3.0 eV, h/m=123.9 m^2/s, V_f=200, v_rot=200 km/s : Omega=6.48e-17 s^-1, n_v=1.05e-18 m^-2, espacement b=9.78e+08 m (0.0 UA) ; rho_s=5.01e-24 kg/m^3, c_s=632 m/s, xi=2.20 cm ; fraction des coeurs pi xi^2 n_v=1.6e-21 ; N(<100 kpc)~3.1e+25 ; E_reseau/E_cin~8e-25 ; lambda_dB=6.2e-04 m
+mc2=3.0 eV, h/m=123.9 m^2/s, V_f=200, v_rot=20 km/s : Omega=6.48e-18 s^-1, n_v=1.05e-19 m^-2, espacement b=3.09e+09 m (0.0 UA) ; rho_s=5.01e-24 kg/m^3, c_s=632 m/s, xi=2.20 cm ; fraction des coeurs pi xi^2 n_v=1.6e-22 ; N(<100 kpc)~3.1e+24 ; E_reseau/E_cin~8e-24 ; lambda_dB=6.2e-03 m
