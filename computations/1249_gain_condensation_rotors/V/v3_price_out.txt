@@ -1,0 +1,93 @@
+# 1249 V - Q3 ; Pi0 = 2.2588e-04 a0^2/4piG
+
+## 1. Delta log10 g_obs (gain - v27 law) at g_b/a0 = 0.0001 0.0003 0.001 0.003 0.01 0.03 0.1 1
+   v27 law q/a0 at these g_b: 0.0100 0.0172 0.0312 0.0537 0.0963 0.1622 0.2800 0.6715
+   q2 gamma=0.06        dlog g = +0.769 +0.550 +0.345 +0.205 +0.107 +0.055 +0.023 +0.002   | eps_eff(q_law) = -0.06 -0.06 -0.06 -0.06 -0.06 -0.06 -0.06 -0.06
+   q2 gamma=3           dlog g = +1.922 +1.681 +1.416 +1.173 +0.903 +0.657 +0.397 +0.054   | eps_eff(q_law) = -3 -3 -3 -3 -3 -3 -3 -3
+   q2 gamma=7           dlog g = +1.975 +1.735 +1.470 +1.226 +0.956 +0.708 +0.442 +0.069   | eps_eff(q_law) = -7 -7 -7 -7 -7 -7 -7 -7
+   q2sw g=40 qs=0.005   dlog g = -0.295 -0.518 -0.729 -0.012 -0.001 -0.000 -0.000 -0.000   | eps_eff(q_law) = +2.1 +0.28 +0.026 +0.003 +0.00029 +3.6e-05 +4.1e-06 +1.2e-07
+   q2sw g=20 qs=0.01    dlog g = +0.002 -0.230 -0.465 -0.634 -0.004 -0.000 -0.000 -0.000   | eps_eff(q_law) = -0.076 +1.6 +0.2 +0.024 +0.0023 +0.00029 +3.3e-05 +9.8e-07
+   pow n=1/2 c=1.5      dlog g = +0.882 +0.648 +0.404 +0.214 +0.077 +0.022 +0.004 +0.000   | eps_eff(q_law) = -1.7 -0.75 -0.31 -0.14 -0.057 -0.026 -0.011 -0.0031
+   step 1.5 @0.006      dlog g = +0.214 +0.038 +0.000 +0.000 +0.000 +0.000 +0.000 +0.000   | eps_eff(q_law) = -0.72 -0.0068 -3.9e-05 -3.6e-07 -2.2e-09 -2.4e-11 -2.1e-13 -1.1e-16
+   step 2.0 @0.006      dlog g = +0.225 +0.045 +0.000 +0.000 +0.000 +0.000 +0.000 +0.000   | eps_eff(q_law) = -0.97 -0.009 -5.1e-05 -4.7e-07 -3e-09 -3.3e-11 -2.9e-13 -1.5e-16
+   step 3.0 @0.003      dlog g = +0.074 +0.002 +0.000 +0.000 +0.000 +0.000 +0.000 +0.000   | eps_eff(q_law) = -0.015 -0.00013 -7.6e-07 -7e-09 -4.4e-11 -4.8e-13 -4.2e-15 -2.2e-18
+   (SPARC: 2696 points, bias -0.012 dex, scatter 0.13 dex, lowest g_b ~ 1e-12 m/s^2 ~ 0.01 a0 (from memory) ; eps_G in [-0.06, 0.10] at 95 %, v27)
+
+## 2. Milky Way (N = 1.214e+12 fixed): r_c, V/V_v27 at 8.2, 30, 100, 150 kpc, local charge density ratio at 8.2 kpc
+   q2 gamma=0.06        r_c =  122.9 kpc ; V/V27 = 1.005 1.037 1.163 1.094 ; rho_c(8.2)/rho_c,27 = 1.037
+   q2 gamma=3           r_c =   42.2 kpc ; V/V27 = 1.126 1.734 1.335 1.094 ; rho_c(8.2)/rho_c,27 = 2.014
+   q2 gamma=7           r_c =   39.7 kpc ; V/V27 = 1.156 1.832 1.335 1.094 ; rho_c(8.2)/rho_c,27 = 2.245
+   q2sw g=40 qs=0.005   r_c =  546.5 kpc ; V/V27 = 1.000 1.000 0.998 0.988 ; rho_c(8.2)/rho_c,27 = 1.000
+   q2sw g=20 qs=0.01    r_c =  386.3 kpc ; V/V27 = 1.000 1.000 0.986 0.478 ; rho_c(8.2)/rho_c,27 = 1.000
+   pow n=1/2 c=1.5      r_c =  124.6 kpc ; V/V27 = 1.000 1.009 1.133 1.094 ; rho_c(8.2)/rho_c,27 = 1.003
+   step 1.5 @0.006      r_c =  180.0 kpc ; V/V27 = 1.000 1.000 1.000 1.000 ; rho_c(8.2)/rho_c,27 = 1.000
+   step 2.0 @0.006      r_c =  180.0 kpc ; V/V27 = 1.000 1.000 1.000 1.000 ; rho_c(8.2)/rho_c,27 = 1.000
+   step 3.0 @0.003      r_c =  180.0 kpc ; V/V27 = 1.000 1.000 1.000 1.000 ; rho_c(8.2)/rho_c,27 = 1.000
+
+## 3. Isolated lenses, V_circ/V_v27 at 100, 200, 300 kpc (inventory fixed, r_ex Kravtsov-like)
+   M_b=1e+10 r_ex=115  q2 gamma=0.06        r_c=  68.3  V/V27 = 1.073 1.000 1.000
+   M_b=1e+10 r_ex=115  q2 gamma=3           r_c=  21.6  V/V27 = 1.073 1.000 1.000
+   M_b=1e+10 r_ex=115  q2 gamma=7           r_c=  20.3  V/V27 = 1.073 1.000 1.000
+   M_b=1e+10 r_ex=115  q2sw g=40 qs=0.005   r_c= 279.4  V/V27 = 0.421 0.726 1.000
+   M_b=1e+10 r_ex=115  q2sw g=20 qs=0.01    r_c= 197.5  V/V27 = 0.567 1.000 1.000
+   M_b=1e+10 r_ex=115  pow n=1/2 c=1.5      r_c=  66.6  V/V27 = 1.073 1.000 1.000
+   M_b=1e+10 r_ex=115  step 1.5 @0.006      r_c= 114.9  V/V27 = 1.000 1.000 1.000
+   M_b=1e+10 r_ex=115  step 2.0 @0.006      r_c= 114.9  V/V27 = 1.000 1.000 1.000
+   M_b=1e+10 r_ex=115  step 3.0 @0.003      r_c= 115.1  V/V27 = 1.000 1.000 1.000
+   M_b=3e+10 r_ex=137  q2 gamma=0.06        r_c=  91.5  V/V27 = 1.170 1.000 1.000
+   M_b=3e+10 r_ex=137  q2 gamma=3           r_c=  30.8  V/V27 = 1.170 1.000 1.000
+   M_b=3e+10 r_ex=137  q2 gamma=7           r_c=  29.0  V/V27 = 1.170 1.000 1.000
+   M_b=3e+10 r_ex=137  q2sw g=40 qs=0.005   r_c= 399.0  V/V27 = 0.990 0.533 0.765
+   M_b=3e+10 r_ex=137  q2sw g=20 qs=0.01    r_c= 282.0  V/V27 = 0.473 0.725 1.000
+   M_b=3e+10 r_ex=137  pow n=1/2 c=1.5      r_c=  92.1  V/V27 = 1.170 1.000 1.000
+   M_b=3e+10 r_ex=137  step 1.5 @0.006      r_c= 137.0  V/V27 = 1.000 1.000 1.000
+   M_b=3e+10 r_ex=137  step 2.0 @0.006      r_c= 137.0  V/V27 = 1.000 1.000 1.000
+   M_b=3e+10 r_ex=137  step 3.0 @0.003      r_c= 137.0  V/V27 = 1.000 1.000 1.000
+   M_b=1e+11 r_ex=254  q2 gamma=0.06        r_c= 168.9  V/V27 = 1.125 1.126 1.000
+   M_b=1e+11 r_ex=254  q2 gamma=3           r_c=  56.7  V/V27 = 1.591 1.126 1.000
+   M_b=1e+11 r_ex=254  q2 gamma=7           r_c=  53.3  V/V27 = 1.591 1.126 1.000
+   M_b=1e+11 r_ex=254  q2sw g=40 qs=0.005   r_c= 735.4  V/V27 = 1.000 0.984 0.450
+   M_b=1e+11 r_ex=254  q2sw g=20 qs=0.01    r_c= 519.8  V/V27 = 0.996 0.484 0.602
+   M_b=1e+11 r_ex=254  pow n=1/2 c=1.5      r_c= 169.8  V/V27 = 1.084 1.126 1.000
+   M_b=1e+11 r_ex=254  step 1.5 @0.006      r_c= 254.1  V/V27 = 1.000 1.000 1.000
+   M_b=1e+11 r_ex=254  step 2.0 @0.006      r_c= 254.1  V/V27 = 1.000 1.000 1.000
+   M_b=1e+11 r_ex=254  step 3.0 @0.003      r_c= 254.1  V/V27 = 1.000 1.000 1.000
+
+## 4. Tully-Fisher: V at r = 3.7 r_M (SPARC reading radius), ratio to v27
+   M_b=1e+08 r=1.3 kpc q/a0=0.191 : q2gamma:1.051 q2gamma:1.946 q2gamma:2.061 q2swg=40:1.000 q2swg=20:1.000 pown=1/2:1.016 step1.5:1.000 step2.0:1.000 step3.0:1.000
+   M_b=1e+09 r=4.1 kpc q/a0=0.200 : q2gamma:1.048 q2gamma:1.898 q2gamma:2.009 q2swg=40:1.000 q2swg=20:1.000 pown=1/2:1.014 step1.5:1.000 step2.0:1.000 step3.0:1.000
+   M_b=1e+10 r=13.0 kpc q/a0=0.208 : q2gamma:1.045 q2gamma:1.859 q2gamma:1.967 q2swg=40:1.000 q2swg=20:1.000 pown=1/2:1.013 step1.5:1.000 step2.0:1.000 step3.0:1.000
+   M_b=1e+11 r=41.1 kpc q/a0=0.214 : q2gamma:1.043 q2gamma:1.828 q2gamma:1.934 q2swg=40:1.000 q2swg=20:1.000 pown=1/2:1.012 step1.5:1.000 step2.0:1.000 step3.0:1.000
+
+## 5. Selection with the gain: birth and coexistence thresholds at zero own field are unchanged if g(0) = 0 ;
+   at own field q: sig^2 rho_birth = Pi0 + (U1+q^2/2)/4piG - g(q) ; sig^2 rho_coex = Pi0/2 + U1/4piG - g(q)  [rhobar units]
+   q2sw g=40 qs=0.005   q/a0 = 0.0002 0.0010 0.0030 0.0060 0.0100 0.0300 0.1000
+        birth/rhobar =    25.0    23.0     8.4     3.1    23.2   124.6  1175.4
+        coex/rhobar  =    12.5    10.4    -4.7   -11.5     5.1    62.0   607.3
+   q2sw g=20 qs=0.01    q/a0 = 0.0002 0.0010 0.0030 0.0060 0.0100 0.0300 0.1000
+        birth/rhobar =    25.1    24.1    16.2    -6.3   -19.3   113.9  1174.5
+        coex/rhobar  =    12.5    11.5     3.1   -20.9   -37.4    51.4   606.3
+   pow n=1/2 c=1.5      q/a0 = 0.0002 0.0010 0.0030 0.0060 0.0100 0.0300 0.1000
+        birth/rhobar =    19.8    13.3     5.5    -0.1    -1.4    60.9  1056.5
+        coex/rhobar  =     7.2     0.7    -7.6   -14.6   -19.5    -1.6   488.4
+   step 1.5 @0.006      q/a0 = 0.0002 0.0010 0.0030 0.0060 0.0100 0.0300 0.1000
+        birth/rhobar =    25.1    25.2    25.7    10.3    -0.2    88.5  1137.9
+        coex/rhobar  =    12.6    12.6    12.7    -4.3   -18.3    25.9   569.8
+   step 2.0 @0.006      q/a0 = 0.0002 0.0010 0.0030 0.0060 0.0100 0.0300 0.1000
+        birth/rhobar =    25.1    25.2    25.6     4.0   -12.3    75.9  1125.4
+        coex/rhobar  =    12.6    12.6    12.6   -10.5   -30.4    13.4   557.2
+   step 3.0 @0.003      q/a0 = 0.0002 0.0010 0.0030 0.0060 0.0100 0.0300 0.1000
+        birth/rhobar =    25.1    25.2   -11.5   -45.5   -39.0    50.8  1100.3
+        coex/rhobar  =    12.6    12.6   -24.6   -60.0   -57.1   -11.7   532.1
+   (negative coexistence threshold: the active phase is preferred at ZERO density wherever the own field is that large)
+
+   radius where the own field G M/r^2 of a structure falls to q_c:
+     M = 1.2e+12 Msun : q_c = 0.003 a0 ->    702 kpc ; 0.006 a0 ->    496 kpc ; 0.01 a0 ->    384 kpc
+     M = 1.0e+13 Msun : q_c = 0.003 a0 ->   2026 kpc ; 0.006 a0 ->   1433 kpc ; 0.01 a0 ->   1110 kpc
+     M = 1.0e+14 Msun : q_c = 0.003 a0 ->   6406 kpc ; 0.006 a0 ->   4530 kpc ; 0.01 a0 ->   3509 kpc
+     M = 1.0e+15 Msun : q_c = 0.003 a0 ->  20259 kpc ; 0.006 a0 ->  14325 kpc ; 0.01 a0 ->  11096 kpc
+   own field of a uniform overdense region (charge only, rhobar_c = 0.262 rho_crit = 33.0 Msun/kpc^3):
+     delta = 1 : q/a0 at R = 1, 2, 5, 10 Mpc = 0.0002 0.0003 0.0009 0.0017
+     delta = 5 : q/a0 at R = 1, 2, 5, 10 Mpc = 0.0009 0.0017 0.0043 0.0085
+   linear-theory peculiar acceleration for v = 300 km/s: g = 1.5 Om H0 v / f = 18.0 (km/s)^2/kpc = 0.0052 a0
+   linear-theory peculiar acceleration for v = 627 km/s: g = 1.5 Om H0 v / f = 37.7 (km/s)^2/kpc = 0.0108 a0

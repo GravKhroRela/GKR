@@ -1,0 +1,166 @@
+# 1249 V - Q1 ; PI0 = 5.0992e+07 Msun(km/s)^2/kpc^3 = 2.2588e-04 a0^2/4piG ; a0 = 3493.0 (km/s)^2/kpc
+
+## A. Background (homogeneous, q = 0): E(lam) = Pi0(z) lam/(1+lam) - lam sig^2 rhobar(z) - lam g(0)
+   b(z) = Pi0(z)/(sig^2 rhobar(z)) = E(z)^2/(0.0399 (1+z)^3) at alpha = 3e-6 (v27), proportional to alpha
+   local stability  E'(0) > 0 : x = g(0)/Pi0(z) < 1 - 1/b ;  global (large bubbles) E(1) > E(0) : x < 1/2 - 1/b
+   non-percolation (v27): coexistence threshold b(1/2 - x) >= P_perc = 5-8 rhobar at z ~ 1-1.5 : x < 1/2 - P/b
+     z     b(3e-6)  local x<   global x<  | perc P=5: a=3e-6  a=5e-6 | P=8: a=3e-6  a=5e-6 | global, g0 const [Pi0(0)]
+       0   25.063    0.960      0.460    |      +0.300   +0.380    |      +0.181  +0.308   |     0.460
+     0.5   12.982    0.923      0.423    |      +0.115   +0.269    |      -0.116  +0.130   |     0.739
+       1   10.041    0.900      0.400    |      +0.002   +0.201    |      -0.297  +0.022   |     1.283
+     1.5    8.993    0.889      0.389    |      -0.056   +0.166    |      -0.390  -0.034   |     2.180
+       3    8.163    0.877      0.377    |      -0.113   +0.132    |      -0.480  -0.088   |     7.869
+    1000    7.895    0.873      0.373    |      -0.133   +0.120    |      -0.513  -0.108   |  117953153.260
+  -> g(0) < 0.460 Pi0 today (global), 0.373 Pi0(z) at high z ; a constant g(0) is most constrained today (0.460 Pi0).
+  -> non-percolation: at alpha = 3e-6 there is no room at z = 1-1.5 (x < 0.00 / -0.06) ; at alpha = 5e-6, x < 0.20 (P=5).
+
+## B. Identity check with the gain acting on the charge (MW, k = 1) [units Pi0]
+   gain                       r0   w   r_c    F_g      FJ      push   F_0(same r0,w)  F_0 - push
+   const 0.3                   250  600 180.0   1.3298   1.3298  0.3000    1.6298        1.3298
+   const 0.3                   180  100 180.0  17.0137  17.0133  0.3000   17.3137       17.0137
+   const 0.3                   300  300 180.0   2.9080   2.9080  0.3000    3.2080        2.9080
+   q2 gamma=0.05               250  600 128.5   1.6264   1.6264  0.0034    1.6298        1.6264
+   q2 gamma=0.05               180  100 128.5  17.2224  17.2220  0.0913   17.3137       17.2224
+   q2 gamma=0.05               300  300 128.5   3.2015   3.2014  0.0065    3.2080        3.2015
+   step 0.2->1.2 at 0.004a0    250  600 180.0   0.7118   0.7117  0.9180    1.6298        0.7118
+   step 0.2->1.2 at 0.004a0    180  100 180.0  16.1137  16.1133  1.2000   17.3137       16.1137
+   step 0.2->1.2 at 0.004a0    300  300 180.0   2.0355   2.0355  1.1725    3.2080        2.0355
+   pow c=1 n=2 qr=0.01a0       250  600  40.6   1.3244   1.3244  0.3054    1.6298        1.3244
+   pow c=1 n=2 qr=0.01a0       180  100  40.6   9.0616   9.0612  8.2521   17.3137        9.0616
+   pow c=1 n=2 qr=0.01a0       300  300  40.6   2.6186   2.6186  0.5894    3.2080        2.6186
+  -> F_g = FJ (identity exact) ; when the gain does not move the charge (r_c = 180), F_g = F_0 - int g |lam'| exactly.
+     q^2 gain with gamma = 0.05 already moves r_c from 180 to ~128 kpc (law changed near r_ex).
+
+## C. Milky Way walls, law charge intact to r_ex = 180 kpc ; required mean gain on the wall = F_0 [Pi0]
+   r0    w    R_h   q(R_h)/a0   <q^2/8piG>   F_0(k=0.3)  F_0(k=1)  | gamma_req (q^2): k=0.3   k=1
+   180   25    192    0.04035      3.6137     25.764     76.371   |       7.1      21.1
+   180  100    230    0.02826      1.8267      6.683     17.314   |       3.7       9.5
+   250  300    400    0.00934      0.2136      1.548      3.603   |       7.2      16.9
+   180  600    480    0.00649      0.1263      0.954      1.833   |       7.6      14.5
+   250  600    550    0.00494      0.0676      0.871      1.630   |      12.9      24.1
+   180  780    570    0.00460      0.0683      0.785      1.359   |      11.5      19.9
+   300  900    750    0.00266      0.0206      0.673      1.047   |      32.6      50.7
+   400  600    700    0.00305      0.0235      0.770      1.360   |      32.7      57.8
+
+## D. Isolated objects: walls starting at r_ex, width w = c ell(k) ; F_0 and gamma_req
+  MW (6e10, 180) : N = 1.214e+12 Msun, q(r_ex) = 0.0461 a0
+     k=0.3 w=0.5 ell=   96 kpc: R_h=  228 q(R_h)=0.02882 a0  F_0=  7.010  <q^2/8piG>=1.8948  gamma_req=    3.7
+     k=0.3 w=1.0 ell=  191 kpc: R_h=  276 q(R_h)=0.01969 a0  F_0=  3.257  <q^2/8piG>=0.9342  gamma_req=    3.5
+     k=0.3 w=2.0 ell=  382 kpc: R_h=  371 q(R_h)=0.01086 a0  F_0=  1.475  <q^2/8piG>=0.3176  gamma_req=    4.6
+     k=0.3 w=3.0 ell=  573 kpc: R_h=  467 q(R_h)=0.00687 a0  F_0=  0.992  <q^2/8piG>=0.1397  gamma_req=    7.1
+     k=1.0 w=0.5 ell=  174 kpc: R_h=  267 q(R_h)=0.02094 a0  F_0=  8.892  <q^2/8piG>=1.0457  gamma_req=    8.5
+     k=1.0 w=1.0 ell=  349 kpc: R_h=  354 q(R_h)=0.01190 a0  F_0=  3.644  <q^2/8piG>=0.3746  gamma_req=    9.7
+     k=1.0 w=2.0 ell=  698 kpc: R_h=  529 q(R_h)=0.00534 a0  F_0=  1.537  <q^2/8piG>=0.0893  gamma_req=   17.2
+     k=1.0 w=3.0 ell= 1047 kpc: R_h=  703 q(R_h)=0.00302 a0  F_0=  1.017  <q^2/8piG>=0.0321  gamma_req=   31.6
+  1e11, 254 : N = 2.198e+12 Msun, q(r_ex) = 0.0419 a0
+     k=0.3 w=0.5 ell=   96 kpc: R_h=  302 q(R_h)=0.02972 a0  F_0=  5.970  <q^2/8piG>=1.9888  gamma_req=    3.0
+     k=0.3 w=1.0 ell=  191 kpc: R_h=  350 q(R_h)=0.02215 a0  F_0=  3.048  <q^2/8piG>=1.1439  gamma_req=    2.7
+     k=0.3 w=2.0 ell=  382 kpc: R_h=  445 q(R_h)=0.01366 a0  F_0=  1.478  <q^2/8piG>=0.4718  gamma_req=    3.1
+     k=0.3 w=3.0 ell=  573 kpc: R_h=  541 q(R_h)=0.00926 a0  F_0=  1.006  <q^2/8piG>=0.2340  gamma_req=    4.3
+     k=1.0 w=0.5 ell=  174 kpc: R_h=  341 q(R_h)=0.02324 a0  F_0=  7.459  <q^2/8piG>=1.2513  gamma_req=    6.0
+     k=1.0 w=1.0 ell=  349 kpc: R_h=  428 q(R_h)=0.01474 a0  F_0=  3.278  <q^2/8piG>=0.5418  gamma_req=    6.0
+     k=1.0 w=2.0 ell=  698 kpc: R_h=  603 q(R_h)=0.00745 a0  F_0=  1.457  <q^2/8piG>=0.1584  gamma_req=    9.2
+     k=1.0 w=3.0 ell= 1047 kpc: R_h=  777 q(R_h)=0.00448 a0  F_0=  0.984  <q^2/8piG>=0.0638  gamma_req=   15.4
+  3e10, 137 : N = 6.469e+11 Msun, q(r_ex) = 0.0424 a0
+     k=0.3 w=0.5 ell=   96 kpc: R_h=  185 q(R_h)=0.02333 a0  F_0=  7.535  <q^2/8piG>=1.2621  gamma_req=    6.0
+     k=0.3 w=1.0 ell=  191 kpc: R_h=  233 q(R_h)=0.01473 a0  F_0=  3.299  <q^2/8piG>=0.5420  gamma_req=    6.1
+     k=0.3 w=2.0 ell=  382 kpc: R_h=  328 q(R_h)=0.00740 a0  F_0=  1.461  <q^2/8piG>=0.1570  gamma_req=    9.3
+     k=0.3 w=3.0 ell=  573 kpc: R_h=  424 q(R_h)=0.00444 a0  F_0=  0.986  <q^2/8piG>=0.0629  gamma_req=   15.7
+     k=1.0 w=0.5 ell=  174 kpc: R_h=  224 q(R_h)=0.01584 a0  F_0=  9.999  <q^2/8piG>=0.6189  gamma_req=   16.2
+     k=1.0 w=1.0 ell=  349 kpc: R_h=  311 q(R_h)=0.00821 a0  F_0=  3.925  <q^2/8piG>=0.1892  gamma_req=   20.7
+     k=1.0 w=2.0 ell=  698 kpc: R_h=  486 q(R_h)=0.00337 a0  F_0=  1.602  <q^2/8piG>=0.0385  gamma_req=   41.6
+     k=1.0 w=3.0 ell= 1047 kpc: R_h=  660 q(R_h)=0.00183 a0  F_0=  1.043  <q^2/8piG>=0.0128  gamma_req=   81.8
+  M33-like 8.6e9, 121 : N = 3.106e+11 Msun, q(r_ex) = 0.0261 a0
+     k=0.3 w=0.5 ell=   96 kpc: R_h=  169 q(R_h)=0.01342 a0  F_0=  7.373  <q^2/8piG>=0.4218  gamma_req=   17.5
+     k=0.3 w=1.0 ell=  191 kpc: R_h=  217 q(R_h)=0.00815 a0  F_0=  3.193  <q^2/8piG>=0.1694  gamma_req=   18.8
+     k=0.3 w=2.0 ell=  382 kpc: R_h=  312 q(R_h)=0.00393 a0  F_0=  1.436  <q^2/8piG>=0.0456  gamma_req=   31.5
+     k=0.3 w=3.0 ell=  573 kpc: R_h=  408 q(R_h)=0.00230 a0  F_0=  0.979  <q^2/8piG>=0.0175  gamma_req=   55.8
+     k=1.0 w=0.5 ell=  174 kpc: R_h=  208 q(R_h)=0.00882 a0  F_0= 10.381  <q^2/8piG>=0.1953  gamma_req=   53.2
+     k=1.0 w=1.0 ell=  349 kpc: R_h=  295 q(R_h)=0.00438 a0  F_0=  4.026  <q^2/8piG>=0.0555  gamma_req=   72.6
+     k=1.0 w=2.0 ell=  698 kpc: R_h=  470 q(R_h)=0.00173 a0  F_0=  1.628  <q^2/8piG>=0.0105  gamma_req=  154.6
+     k=1.0 w=3.0 ell= 1047 kpc: R_h=  644 q(R_h)=0.00092 a0  F_0=  1.054  <q^2/8piG>=0.0034  gamma_req=  313.0
+  LMC-like 3.2e9, 107 : N = 1.688e+11 Msun, q(r_ex) = 0.0182 a0
+     k=0.3 w=0.5 ell=   96 kpc: R_h=  155 q(R_h)=0.00868 a0  F_0=  7.764  <q^2/8piG>=0.1781  gamma_req=   43.6
+     k=0.3 w=1.0 ell=  191 kpc: R_h=  203 q(R_h)=0.00507 a0  F_0=  3.301  <q^2/8piG>=0.0668  gamma_req=   49.4
+     k=0.3 w=2.0 ell=  382 kpc: R_h=  298 q(R_h)=0.00234 a0  F_0=  1.464  <q^2/8piG>=0.0167  gamma_req=   87.5
+     k=0.3 w=3.0 ell=  573 kpc: R_h=  394 q(R_h)=0.00134 a0  F_0=  0.991  <q^2/8piG>=0.0062  gamma_req=  160.5
+     k=1.0 w=0.5 ell=  174 kpc: R_h=  194 q(R_h)=0.00551 a0  F_0= 11.019  <q^2/8piG>=0.0778  gamma_req=  141.7
+     k=1.0 w=1.0 ell=  349 kpc: R_h=  281 q(R_h)=0.00262 a0  F_0=  4.191  <q^2/8piG>=0.0205  gamma_req=  204.1
+     k=1.0 w=2.0 ell=  698 kpc: R_h=  456 q(R_h)=0.00100 a0  F_0=  1.663  <q^2/8piG>=0.0036  gamma_req=  456.4
+     k=1.0 w=3.0 ell= 1047 kpc: R_h=  630 q(R_h)=0.00052 a0  F_0=  1.068  <q^2/8piG>=0.0011  gamma_req=  947.0
+  dwarf 1e9, 80 : N = 7.084e+10 Msun, q(r_ex) = 0.0136 a0
+     k=0.3 w=0.5 ell=   96 kpc: R_h=  128 q(R_h)=0.00534 a0  F_0=  9.213  <q^2/8piG>=0.0698  gamma_req=  132.0
+     k=0.3 w=1.0 ell=  191 kpc: R_h=  176 q(R_h)=0.00283 a0  F_0=  3.715  <q^2/8piG>=0.0221  gamma_req=  167.8
+     k=0.3 w=2.0 ell=  382 kpc: R_h=  271 q(R_h)=0.00119 a0  F_0=  1.561  <q^2/8piG>=0.0047  gamma_req=  334.0
+     k=0.3 w=3.0 ell=  573 kpc: R_h=  367 q(R_h)=0.00065 a0  F_0=  1.030  <q^2/8piG>=0.0016  gamma_req=  652.2
+     k=1.0 w=0.5 ell=  174 kpc: R_h=  167 q(R_h)=0.00312 a0  F_0= 12.756  <q^2/8piG>=0.0264  gamma_req=  483.8
+     k=1.0 w=1.0 ell=  349 kpc: R_h=  254 q(R_h)=0.00135 a0  F_0=  4.610  <q^2/8piG>=0.0059  gamma_req=  785.8
+     k=1.0 w=2.0 ell=  698 kpc: R_h=  429 q(R_h)=0.00047 a0  F_0=  1.746  <q^2/8piG>=0.0009  gamma_req= 1951.2
+     k=1.0 w=3.0 ell= 1047 kpc: R_h=  603 q(R_h)=0.00024 a0  F_0=  1.098  <q^2/8piG>=0.0003  gamma_req= 4263.6
+  dwarf 1e8, 40 : N = 1.125e+10 Msun, q(r_ex) = 0.0087 a0
+     k=0.3 w=0.5 ell=   96 kpc: R_h=   88 q(R_h)=0.00180 a0  F_0= 13.307  <q^2/8piG>=0.0089  gamma_req= 1489.1
+     k=0.3 w=1.0 ell=  191 kpc: R_h=  136 q(R_h)=0.00075 a0  F_0=  4.736  <q^2/8piG>=0.0019  gamma_req= 2510.5
+     k=0.3 w=2.0 ell=  382 kpc: R_h=  231 q(R_h)=0.00026 a0  F_0=  1.770  <q^2/8piG>=0.0003  gamma_req= 6431.2
+     k=0.3 w=3.0 ell=  573 kpc: R_h=  327 q(R_h)=0.00013 a0  F_0=  1.106  <q^2/8piG>=0.0001  gamma_req=14267.0
+     k=1.0 w=0.5 ell=  174 kpc: R_h=  127 q(R_h)=0.00086 a0  F_0= 16.929  <q^2/8piG>=0.0024  gamma_req= 7150.8
+     k=1.0 w=1.0 ell=  349 kpc: R_h=  214 q(R_h)=0.00030 a0  F_0=  5.484  <q^2/8piG>=0.0004  gamma_req=15183.5
+     k=1.0 w=2.0 ell=  698 kpc: R_h=  389 q(R_h)=0.00009 a0  F_0=  1.900  <q^2/8piG>=0.0000  gamma_req=46735.5
+     k=1.0 w=3.0 ell= 1047 kpc: R_h=  563 q(R_h)=0.00004 a0  F_0=  1.150  <q^2/8piG>=0.0000  gamma_req=112974.6
+
+  summary (least-demanding wall of the four widths):
+   object                 k    q(r_ex)/a0   min F_0   R_h    q(R_h)/a0   gamma_req(q^2)   Dg_min = F_0 - 0.46
+   MW (6e10, 180)         0.3   0.0461      0.992    467   0.00687         7.1          0.532
+   MW (6e10, 180)         1.0   0.0461      1.017    703   0.00302        31.6          0.557
+   1e11, 254              0.3   0.0419      1.006    541   0.00926         4.3          0.546
+   1e11, 254              1.0   0.0419      0.984    777   0.00448        15.4          0.524
+   3e10, 137              0.3   0.0424      0.986    424   0.00444        15.7          0.526
+   3e10, 137              1.0   0.0424      1.043    660   0.00183        81.8          0.583
+   M33-like 8.6e9, 121    0.3   0.0261      0.979    408   0.00230        55.8          0.519
+   M33-like 8.6e9, 121    1.0   0.0261      1.054    644   0.00092       313.0          0.594
+   LMC-like 3.2e9, 107    0.3   0.0182      0.991    394   0.00134       160.5          0.531
+   LMC-like 3.2e9, 107    1.0   0.0182      1.068    630   0.00052       947.0          0.608
+   dwarf 1e9, 80          0.3   0.0136      1.030    367   0.00065       652.2          0.570
+   dwarf 1e9, 80          1.0   0.0136      1.098    603   0.00024      4263.6          0.638
+   dwarf 1e8, 40          0.3   0.0087      1.106    327   0.00013     14267.0          0.646
+   dwarf 1e8, 40          1.0   0.0087      1.150    563   0.00004    112974.6          0.690
+
+## E. Uniform gain g = g0: push = g0 exactly (B). Wall needs g0 = F_0 >= Pi0/2 + C + B > Pi0/2 ;
+   background needs g0 < Pi0/2 - sig^2 rhobar = 0.460 Pi0  -> excluded [D]. Moreover F_0 decreases with R:
+   k=0.3, w = 2 ell : F_0 = R_h=371:1.475  R_h=491:1.137  R_h=691:0.917  R_h=991:0.781  R_h=1391:0.698  R_h=2191:0.625  R_h=4191:0.565
+   k=1.0, w = 2 ell : F_0 = R_h=529:1.537  R_h=649:1.313  R_h=849:1.105  R_h=1149:0.940  R_h=1549:0.824  R_h=2349:0.713  R_h=4349:0.615
+   -> a root F_0(R*) = g0 is a critical bubble (dF_0/dR < 0): R > R* expands, R < R* collapses. Unstable.
+
+## F. If |eps_eff(q)| = 4piG g'(q)/q <= eps for all q below the wall, then g(q) - g(0) <= eps q^2/8piG,
+   so push <= g(0) + eps <q^2/8piG>_wall, i.e. eps >= (F_0 - g(0))/<q^2/8piG>. With g(0) = 0.46 Pi0 (largest allowed):
+   MW (6e10, 180)         k=0.3 : eps_min =    77.47 on the least-demanding wall,     2.99 minimised over the four widths (SPARC |eps| <~ 0.06-0.1 ; theory 1.3e-4)
+   MW (6e10, 180)         k=1.0 : eps_min =   184.26 on the least-demanding wall,     8.06 minimised over the four widths (SPARC |eps| <~ 0.06-0.1 ; theory 1.3e-4)
+   1e11, 254              k=0.3 : eps_min =    58.92 on the least-demanding wall,     2.16 minimised over the four widths (SPARC |eps| <~ 0.06-0.1 ; theory 1.3e-4)
+   1e11, 254              k=1.0 : eps_min =   117.05 on the least-demanding wall,     5.20 minimised over the four widths (SPARC |eps| <~ 0.06-0.1 ; theory 1.3e-4)
+   3e10, 137              k=0.3 : eps_min =   118.53 on the least-demanding wall,     5.24 minimised over the four widths (SPARC |eps| <~ 0.06-0.1 ; theory 1.3e-4)
+   3e10, 137              k=1.0 : eps_min =   319.41 on the least-demanding wall,    15.41 minimised over the four widths (SPARC |eps| <~ 0.06-0.1 ; theory 1.3e-4)
+   M33-like 8.6e9, 121    k=0.3 : eps_min =   225.56 on the least-demanding wall,    16.13 minimised over the four widths (SPARC |eps| <~ 0.06-0.1 ; theory 1.3e-4)
+   M33-like 8.6e9, 121    k=1.0 : eps_min =   645.32 on the least-demanding wall,    50.80 minimised over the four widths (SPARC |eps| <~ 0.06-0.1 ; theory 1.3e-4)
+   LMC-like 3.2e9, 107    k=0.3 : eps_min =   396.10 on the least-demanding wall,    41.01 minimised over the four widths (SPARC |eps| <~ 0.06-0.1 ; theory 1.3e-4)
+   LMC-like 3.2e9, 107    k=1.0 : eps_min =  1161.66 on the least-demanding wall,   135.77 minimised over the four widths (SPARC |eps| <~ 0.06-0.1 ; theory 1.3e-4)
+   dwarf 1e9, 80          k=0.3 : eps_min =   878.03 on the least-demanding wall,   125.45 minimised over the four widths (SPARC |eps| <~ 0.06-0.1 ; theory 1.3e-4)
+   dwarf 1e9, 80          k=1.0 : eps_min =  2660.56 on the least-demanding wall,   466.38 minimised over the four widths (SPARC |eps| <~ 0.06-0.1 ; theory 1.3e-4)
+   dwarf 1e8, 40          k=0.3 : eps_min =  4974.60 on the least-demanding wall,  1437.63 minimised over the four widths (SPARC |eps| <~ 0.06-0.1 ; theory 1.3e-4)
+   dwarf 1e8, 40          k=1.0 : eps_min = 15800.31 on the least-demanding wall,  6956.47 minimised over the four widths (SPARC |eps| <~ 0.06-0.1 ; theory 1.3e-4)
+   MW trial walls of C (g(0) = 0.46):
+   r0=180 w=25 R_h=192 : eps_min(k=0.3) = 7.00 ; eps_min(k=1) = 21.01
+   r0=180 w=100 R_h=230 : eps_min(k=0.3) = 3.41 ; eps_min(k=1) = 9.23
+   r0=250 w=300 R_h=400 : eps_min(k=0.3) = 5.09 ; eps_min(k=1) = 14.72
+   r0=180 w=600 R_h=480 : eps_min(k=0.3) = 3.91 ; eps_min(k=1) = 10.87
+   r0=250 w=600 R_h=550 : eps_min(k=0.3) = 6.07 ; eps_min(k=1) = 17.30
+   r0=180 w=780 R_h=570 : eps_min(k=0.3) = 4.76 ; eps_min(k=1) = 13.16
+   r0=300 w=900 R_h=750 : eps_min(k=0.3) = 10.33 ; eps_min(k=1) = 28.45
+   r0=400 w=600 R_h=700 : eps_min(k=0.3) = 13.19 ; eps_min(k=1) = 38.26
+
+## G. Smallest field where the law must hold (q at r_ex, Kravtsov inventory) vs field at the walls
+   MW (6e10, 180)         q(r_ex) = 0.0461 a0 ; g_b(r_ex) = 2.21e-03 a0 ; q at R = 1.25 ell (k=0.3, 239 kpc) = 0.02620 a0
+   1e11, 254              q(r_ex) = 0.0419 a0 ; g_b(r_ex) = 1.82e-03 a0 ; q at R = 1.25 ell (k=0.3, 239 kpc) = 0.04743 a0
+   3e10, 137              q(r_ex) = 0.0424 a0 ; g_b(r_ex) = 1.86e-03 a0 ; q at R = 1.25 ell (k=0.3, 239 kpc) = 0.01396 a0
+   M33-like 8.6e9, 121    q(r_ex) = 0.0261 a0 ; g_b(r_ex) = 6.96e-04 a0 ; q at R = 1.25 ell (k=0.3, 239 kpc) = 0.00670 a0
+   LMC-like 3.2e9, 107    q(r_ex) = 0.0182 a0 ; g_b(r_ex) = 3.34e-04 a0 ; q at R = 1.25 ell (k=0.3, 239 kpc) = 0.00364 a0
+   dwarf 1e9, 80          q(r_ex) = 0.0136 a0 ; g_b(r_ex) = 1.88e-04 a0 ; q at R = 1.25 ell (k=0.3, 239 kpc) = 0.00153 a0
+   dwarf 1e8, 40          q(r_ex) = 0.0087 a0 ; g_b(r_ex) = 7.54e-05 a0 ; q at R = 1.25 ell (k=0.3, 239 kpc) = 0.00024 a0

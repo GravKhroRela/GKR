@@ -1,0 +1,88 @@
+# 1249 V - Q2b ; k = 0.3, ell = 191 kpc
+## 1. one step for all objects: R_h, r_c (v27 r_ex in brackets), lam(r_c)
+  q_c = 0.006 a0, g1 = 1.5 Pi0
+    MW 6e10, 180           r_c = 180.0 (180)  R_h =    468  lam(r_c) = 0.9995  law intact: True  lam(211, 262, 409) = 0.997 0.988 0.790
+    1e11, 254              r_c = 254.1 (254)  R_h =    658  lam(r_c) = 1.0000  law intact: True 
+    3e10, 137              r_c = 137.0 (137)  R_h =    301  lam(r_c) = 0.9925  law intact: True 
+    M33-like 8.6e9, 121    r_c = 120.6 (121)  R_h =    184  lam(r_c) = 0.9394  law intact: False
+    LMC-like 3.2e9, 107    r_c = 102.1 (107)  R_h =    140  lam(r_c) = 0.8911  law intact: False
+    dwarf 1e9, 80          r_c =  69.6 ( 80)  R_h =     91  lam(r_c) = 0.8396  law intact: False
+    dwarf 1e8, 40          r_c =  28.7 ( 40)  R_h =     35  lam(r_c) = 0.7030  law intact: False
+  q_c = 0.006 a0, g1 = 3 Pi0
+    MW 6e10, 180           r_c = 180.0 (180)  R_h =    543  lam(r_c) = 1.0000  law intact: True  lam(211, 262, 409) = 1.000 1.000 0.984
+    1e11, 254              r_c = 254.0 (254)  R_h =    739  lam(r_c) = 1.0000  law intact: True 
+    3e10, 137              r_c = 137.0 (137)  R_h =    389  lam(r_c) = 0.9999  law intact: True 
+    M33-like 8.6e9, 121    r_c = 120.3 (121)  R_h =    255  lam(r_c) = 0.9944  law intact: True 
+    LMC-like 3.2e9, 107    r_c = 100.2 (107)  R_h =    176  lam(r_c) = 0.9689  law intact: False
+    dwarf 1e9, 80          r_c =  67.7 ( 80)  R_h =    102  lam(r_c) = 0.9073  law intact: False
+    dwarf 1e8, 40          r_c =  27.8 ( 40)  R_h =     36  lam(r_c) = 0.7402  law intact: False
+  q_c = 0.003 a0, g1 = 1.5 Pi0
+    MW 6e10, 180           r_c = 180.0 (180)  R_h =    707  lam(r_c) = 1.0000  law intact: True  lam(211, 262, 409) = 1.000 1.000 0.999
+    1e11, 254              r_c = 254.1 (254)  R_h =    969  lam(r_c) = 1.0000  law intact: True 
+    3e10, 137              r_c = 137.0 (137)  R_h =    497  lam(r_c) = 0.9999  law intact: True 
+    M33-like 8.6e9, 121    r_c = 121.0 (121)  R_h =    313  lam(r_c) = 0.9943  law intact: True 
+    LMC-like 3.2e9, 107    r_c = 106.9 (107)  R_h =    195  lam(r_c) = 0.9525  law intact: False
+    dwarf 1e9, 80          r_c =  79.0 ( 80)  R_h =    110  lam(r_c) = 0.8398  law intact: False
+    dwarf 1e8, 40          r_c =  35.1 ( 40)  R_h =     40  lam(r_c) = 0.6201  law intact: False
+  q_c = 0.003 a0, g1 = 3 Pi0
+    MW 6e10, 180           r_c = 180.0 (180)  R_h =    783  lam(r_c) = 1.0000  law intact: True  lam(211, 262, 409) = 1.000 1.000 1.000
+    1e11, 254              r_c = 254.1 (254)  R_h =   1058  lam(r_c) = 1.0000  law intact: True 
+    3e10, 137              r_c = 137.0 (137)  R_h =    566  lam(r_c) = 1.0000  law intact: True 
+    M33-like 8.6e9, 121    r_c = 121.0 (121)  R_h =    383  lam(r_c) = 0.9999  law intact: True 
+    LMC-like 3.2e9, 107    r_c = 106.8 (107)  R_h =    271  lam(r_c) = 0.9969  law intact: True 
+    dwarf 1e9, 80          r_c =  78.2 ( 80)  R_h =    153  lam(r_c) = 0.9571  law intact: False
+    dwarf 1e8, 40          r_c =  34.2 ( 40)  R_h =     42  lam(r_c) = 0.6969  law intact: False
+  q_c = 0.0015 a0, g1 = 1.5 Pi0
+    MW 6e10, 180           r_c = 180.0 (180)  R_h =   1023  lam(r_c) = 1.0000  law intact: True  lam(211, 262, 409) = 1.000 1.000 1.000
+    1e11, 254              r_c = 254.1 (254)  R_h =   1389  lam(r_c) = 1.0000  law intact: True 
+    3e10, 137              r_c = 137.0 (137)  R_h =    734  lam(r_c) = 1.0000  law intact: True 
+    M33-like 8.6e9, 121    r_c = 121.0 (121)  R_h =    489  lam(r_c) = 0.9998  law intact: True 
+    LMC-like 3.2e9, 107    r_c = 107.0 (107)  R_h =    334  lam(r_c) = 0.9963  law intact: True 
+    dwarf 1e9, 80          r_c =  80.0 ( 80)  R_h =    156  lam(r_c) = 0.9290  law intact: False
+    dwarf 1e8, 40          r_c =  39.6 ( 40)  R_h =     43  lam(r_c) = 0.5722  law intact: False
+  q_c = 0.0015 a0, g1 = 3 Pi0
+    MW 6e10, 180           r_c = 180.0 (180)  R_h =   1115  lam(r_c) = 1.0000  law intact: True  lam(211, 262, 409) = 1.000 1.000 1.000
+    1e11, 254              r_c = 254.1 (254)  R_h =   1505  lam(r_c) = 1.0000  law intact: True 
+    3e10, 137              r_c = 137.0 (137)  R_h =    810  lam(r_c) = 1.0000  law intact: True 
+    M33-like 8.6e9, 121    r_c = 121.0 (121)  R_h =    555  lam(r_c) = 1.0000  law intact: True 
+    LMC-like 3.2e9, 107    r_c = 107.0 (107)  R_h =    401  lam(r_c) = 0.9999  law intact: True 
+    dwarf 1e9, 80          r_c =  80.0 ( 80)  R_h =    244  lam(r_c) = 0.9959  law intact: True 
+    dwarf 1e8, 40          r_c =  39.2 ( 40)  R_h =     53  lam(r_c) = 0.7147  law intact: False
+  q_c = 0.0007 a0, g1 = 1.5 Pi0
+    MW 6e10, 180           r_c = 180.0 (180)  R_h =   1515  lam(r_c) = 1.0000  law intact: True  lam(211, 262, 409) = 1.000 1.000 1.000
+    1e11, 254              r_c = 254.1 (254)  R_h =   2048  lam(r_c) = 1.0000  law intact: True 
+    3e10, 137              r_c = 137.0 (137)  R_h =   1097  lam(r_c) = 1.0000  law intact: True 
+    M33-like 8.6e9, 121    r_c = 121.0 (121)  R_h =    746  lam(r_c) = 1.0000  law intact: True 
+    LMC-like 3.2e9, 107    r_c = 107.0 (107)  R_h =    534  lam(r_c) = 0.9999  law intact: True 
+    dwarf 1e9, 80          r_c =  80.0 ( 80)  R_h =    312  lam(r_c) = 0.9950  law intact: True 
+    dwarf 1e8, 40          r_c =  40.0 ( 40)  R_h =     47  lam(r_c) = 0.6253  law intact: False
+  q_c = 0.0007 a0, g1 = 3 Pi0
+    MW 6e10, 180           r_c = 180.0 (180)  R_h =   1640  lam(r_c) = 1.0000  law intact: True  lam(211, 262, 409) = 1.000 1.000 1.000
+    1e11, 254              r_c = 254.1 (254)  R_h =   2209  lam(r_c) = 1.0000  law intact: True 
+    3e10, 137              r_c = 137.0 (137)  R_h =   1193  lam(r_c) = 1.0000  law intact: True 
+    M33-like 8.6e9, 121    r_c = 121.0 (121)  R_h =    822  lam(r_c) = 1.0000  law intact: True 
+    LMC-like 3.2e9, 107    r_c = 107.0 (107)  R_h =    601  lam(r_c) = 1.0000  law intact: True 
+    dwarf 1e9, 80          r_c =  80.0 ( 80)  R_h =    379  lam(r_c) = 0.9999  law intact: True 
+    dwarf 1e8, 40          r_c =  40.0 ( 40)  R_h =     98  lam(r_c) = 0.8943  law intact: False
+  q_c = 0.0003 a0, g1 = 1.5 Pi0
+    MW 6e10, 180           r_c = 180.0 (180)  R_h =   2330  lam(r_c) = 1.0000  law intact: True  lam(211, 262, 409) = 1.000 1.000 1.000
+    1e11, 254              r_c = 254.1 (254)  R_h =   3143  lam(r_c) = 1.0000  law intact: True 
+    3e10, 137              r_c = 137.0 (137)  R_h =   1694  lam(r_c) = 1.0000  law intact: True 
+    M33-like 8.6e9, 121    r_c = 121.0 (121)  R_h =   1163  lam(r_c) = 1.0000  law intact: True 
+    LMC-like 3.2e9, 107    r_c = 107.0 (107)  R_h =    847  lam(r_c) = 1.0000  law intact: True 
+    dwarf 1e9, 80          r_c =  80.0 ( 80)  R_h =    529  lam(r_c) = 0.9999  law intact: True 
+    dwarf 1e8, 40          r_c =  40.0 ( 40)  R_h =     64  lam(r_c) = 0.7663  law intact: False
+  q_c = 0.0003 a0, g1 = 3 Pi0
+    MW 6e10, 180           r_c = 180.0 (180)  R_h =   2510  lam(r_c) = 1.0000  law intact: True  lam(211, 262, 409) = 1.000 1.000 1.000
+    1e11, 254              r_c = 254.1 (254)  R_h =   3380  lam(r_c) = 1.0000  law intact: True 
+    3e10, 137              r_c = 137.0 (137)  R_h =   1829  lam(r_c) = 1.0000  law intact: True 
+    M33-like 8.6e9, 121    r_c = 121.0 (121)  R_h =   1263  lam(r_c) = 1.0000  law intact: True 
+    LMC-like 3.2e9, 107    r_c = 107.0 (107)  R_h =    928  lam(r_c) = 1.0000  law intact: True 
+    dwarf 1e9, 80          r_c =  80.0 ( 80)  R_h =    595  lam(r_c) = 1.0000  law intact: True 
+    dwarf 1e8, 40          r_c =  40.0 ( 40)  R_h =    210  lam(r_c) = 0.9932  law intact: True 
+
+## 2. stability of the MW domain, step g1 = 1.5 Pi0 at q_c = 0.006 a0, k = 0.3
+  w = 200 kpc : F_g(R) [Pi0] = R_h=300: +1.296  R_h=350: +0.814  R_h=400: +0.581  R_h=450: +0.607  R_h=500: +0.871  R_h=550: +1.148  R_h=600: +1.271  R_h=700: +1.247
+  w = 300 kpc : F_g(R) [Pi0] = R_h=350: +0.323  R_h=400: +0.172  R_h=450: +0.252  R_h=500: +0.519  R_h=550: +0.800  R_h=600: +0.959  R_h=700: +0.996
+  w = 450 kpc : F_g(R) [Pi0] = R_h=450: +0.045  R_h=500: +0.283  R_h=550: +0.539  R_h=600: +0.719  R_h=700: +0.821
+  (F_g > 0: net pull inward ; F_g < 0: net push outward ; stable root where F_g goes from - to + with increasing R)
