@@ -1,0 +1,80 @@
+constants: PI0 = 5.099e+07 Msun(km/s)^2/kpc^3 = 3.451e-15 J/m^3 ; rho0 = rho_birth = 829.1 Msun/kpc^3 = 6.58 rho_crit ; rhobar = 33.03
+          a0^2/4piG = 2.258e+11 ; PI0/(a0^2/4piG) = 2.259e-04 ; a0/2piG = 129.3 Msun/pc^2
+
+## A. Wall condition: rho_coex(q_b) = (PI0/2 + U1(q_b)/4piG)/sigma*^2, q_b = G N/R^2 (charge inside R), planar wall (B = 0)
+  MW Kravtsov N  R =  180 : q_b/a0 = 0.0461 ; q_b^2/8piG = 4.71 PI0 ; sigma*^2 rho_coex = 5.36 PI0 ; rho_coex = 5.36 rho0 = 35.3 rho_crit ; rho_law(R) = 20.66 rho0
+  MW Kravtsov N  R =  300 : q_b/a0 = 0.0166 ; q_b^2/8piG = 0.61 PI0 ; sigma*^2 rho_coex = 1.12 PI0 ; rho_coex = 1.12 rho0 = 7.4 rho_crit ; rho_law(R) = 7.44 rho0
+  MW Kravtsov N  R =  410 : q_b/a0 = 0.0089 ; q_b^2/8piG = 0.18 PI0 ; sigma*^2 rho_coex = 0.68 PI0 ; rho_coex = 0.68 rho0 = 4.4 rho_crit ; rho_law(R) = 3.99 rho0
+  MW Kravtsov N  R =  460 : q_b/a0 = 0.0071 ; q_b^2/8piG = 0.11 PI0 ; sigma*^2 rho_coex = 0.61 PI0 ; rho_coex = 0.61 rho0 = 4.0 rho_crit ; rho_law(R) = 3.17 rho0
+  MW Kravtsov N  R =  600 : q_b/a0 = 0.0042 ; q_b^2/8piG = 0.04 PI0 ; sigma*^2 rho_coex = 0.54 PI0 ; rho_coex = 0.54 rho0 = 3.5 rho_crit ; rho_law(R) = 1.86 rho0
+  MW double N    R =  180 : q_b/a0 = 0.0939 ; q_b^2/8piG = 19.51 PI0 ; sigma*^2 rho_coex = 21.30 PI0 ; rho_coex = 21.30 rho0 = 140.0 rho_crit ; rho_law(R) = 20.66 rho0
+  MW double N    R =  300 : q_b/a0 = 0.0338 ; q_b^2/8piG = 2.53 PI0 ; sigma*^2 rho_coex = 3.09 PI0 ; rho_coex = 3.09 rho0 = 20.3 rho_crit ; rho_law(R) = 7.44 rho0
+  MW double N    R =  410 : q_b/a0 = 0.0181 ; q_b^2/8piG = 0.72 PI0 ; sigma*^2 rho_coex = 1.23 PI0 ; rho_coex = 1.23 rho0 = 8.1 rho_crit ; rho_law(R) = 3.99 rho0
+  MW double N    R =  460 : q_b/a0 = 0.0144 ; q_b^2/8piG = 0.46 PI0 ; sigma*^2 rho_coex = 0.96 PI0 ; rho_coex = 0.96 rho0 = 6.3 rho_crit ; rho_law(R) = 3.17 rho0
+  MW double N    R =  600 : q_b/a0 = 0.0084 ; q_b^2/8piG = 0.16 PI0 ; sigma*^2 rho_coex = 0.66 PI0 ; rho_coex = 0.66 rho0 = 4.3 rho_crit ; rho_law(R) = 1.86 rho0
+
+## B. Weightless domain: max enthalpy drop G M_b / r inside a domain (units sigma*^2)
+  MW        r_ex =  180 : G M_b/r_ex =   1433.6 (km/s)^2 = 2.33e-02 sigma*^2 ; at 2 r_ex 1.17e-02
+  1e11      r_ex =  254 : G M_b/r_ex =   1693.3 (km/s)^2 = 2.75e-02 sigma*^2 ; at 2 r_ex 1.38e-02
+  3e10      r_ex =  137 : G M_b/r_ex =    941.8 (km/s)^2 = 1.53e-02 sigma*^2 ; at 2 r_ex 7.66e-03
+  M33-like  r_ex =  121 : G M_b/r_ex =    305.7 (km/s)^2 = 4.97e-03 sigma*^2 ; at 2 r_ex 2.49e-03
+  LMC-like  r_ex =  107 : G M_b/r_ex =    128.6 (km/s)^2 = 2.09e-03 sigma*^2 ; at 2 r_ex 1.05e-03
+  dwarf 1e9 r_ex =   80 : G M_b/r_ex =     53.8 (km/s)^2 = 8.74e-04 sigma*^2 ; at 2 r_ex 4.37e-04
+  dwarf 1e8 r_ex =   40 : G M_b/r_ex =     10.8 (km/s)^2 = 1.75e-04 sigma*^2 ; at 2 r_ex 8.74e-05
+
+## C. Mass budget (any EOS): law kept to r1, wall at R => M_law(r1) + (4pi/3)(R^3 - r1^3) rho_coex(q_b) <= N
+  MW Kravtsov  R = 410, Laplace B = 0.0 PI0 : law at most to r1 = 158.1 kpc (r_ex = 180) ; envelope >= 1.53e+11 Msun = 13 % of N
+  MW Kravtsov  R = 410, Laplace B = 0.3 PI0 : law at most to r1 = 148.1 kpc (r_ex = 180) ; envelope >= 2.23e+11 Msun = 18 % of N
+  MW Kravtsov  R = 460, Laplace B = 0.0 PI0 : law at most to r1 = 151.4 kpc (r_ex = 180) ; envelope >= 1.99e+11 Msun = 16 % of N
+  MW Kravtsov  R = 460, Laplace B = 0.3 PI0 : law at most to r1 = 137.0 kpc (r_ex = 180) ; envelope >= 3.00e+11 Msun = 25 % of N
+  MW double    R = 410, Laplace B = 0.0 PI0 : law at most to r1 = 342.3 kpc (r_ex = 360) ; envelope >= 1.23e+11 Msun = 5 % of N
+  MW double    R = 410, Laplace B = 0.3 PI0 : law at most to r1 = 336.5 kpc (r_ex = 360) ; envelope >= 1.64e+11 Msun = 7 % of N
+  MW double    R = 460, Laplace B = 0.0 PI0 : law at most to r1 = 330.7 kpc (r_ex = 360) ; envelope >= 2.04e+11 Msun = 8 % of N
+  MW double    R = 460, Laplace B = 0.3 PI0 : law at most to r1 = 319.3 kpc (r_ex = 360) ; envelope >= 2.84e+11 Msun = 11 % of N
+
+## D. Power-law EOS c_s^2 = s0^2 (rho/rho0)^(-n): envelope at rho_in held by the window sigma*^2, reached from the law
+   density rho_e = rho_law(r1) with an enthalpy drop <= eps sigma*^2 (eps = G M_b/(r1 sigma*^2)). We take the largest s0
+   allowed by the transition and ask whether P_in - P_out >= sigma*^2 rho_coex (B = 0, optimistic).
+  MW Kravtsov, R 410, r1 120   rho_e = 46.4 rho0, rho_max = 1.79 rho0, rho_coex = 0.68 rho0, eps = 0.035 | (P_in-P_out)/(sig^2 rho_coex) max: n=0:0.03 n=0.5:0.11 n=1:0.32 n=2:0.82 n=3:1.19 n=4:1.44 n=6:1.76 n=8:1.95
+  MW double, R 410, r1 330     rho_e = 6.2 rho0, rho_max = 1.83 rho0, rho_coex = 1.23 rho0, eps = 0.013 | (P_in-P_out)/(sig^2 rho_coex) max: n=0:0.02 n=0.5:0.04 n=1:0.11 n=2:0.31 n=3:0.50 n=4:0.65 n=6:0.85 n=8:0.97
+  MW double, R 460, r1 330     rho_e = 6.2 rho0, rho_max = 0.98 rho0, rho_coex = 0.96 rho0, eps = 0.013 | (P_in-P_out)/(sig^2 rho_coex) max: n=0:0.01 n=0.5:0.02 n=1:0.06 n=2:0.21 n=3:0.34 n=4:0.44 n=6:0.58 n=8:0.67
+   (n = 1 - gamma ; a value >= 1 means the envelope + wall is possible for that n with the best s0)
+
+## E. Objects: can a wall sit at the edge of the law charge (R ~ r_ex)? need rho_law(r_ex) >= rho_coex(q(r_ex))
+  MW        V_f = 173.3 : rho_law(r_ex) =  20.66 rho0 ; rho_coex(q) =  5.36 rho0 (q/a0 = 0.0461) ; ratio 3.9 ; R_coex of an unlimited law = 1006 kpc
+  1e11      V_f = 196.9 : rho_law(r_ex) =  13.39 rho0 ; rho_coex(q) =  4.51 rho0 (q/a0 = 0.0419) ; ratio 3.0 ; R_coex of an unlimited law = 1089 kpc
+  3e10      V_f = 145.7 : rho_law(r_ex) =  25.20 rho0 ; rho_coex(q) =  4.60 rho0 (q/a0 = 0.0424) ; ratio 5.5 ; R_coex of an unlimited law = 885 kpc
+  M33-like  V_f = 106.6 : rho_law(r_ex) =  17.31 rho0 ; rho_coex(q) =  2.04 rho0 (q/a0 = 0.0261) ; ratio 8.5 ; R_coex of an unlimited law = 679 kpc
+  LMC-like  V_f =  83.3 : rho_law(r_ex) =  13.51 rho0 ; rho_coex(q) =  1.24 rho0 (q/a0 = 0.0182) ; ratio 10.9 ; R_coex of an unlimited law = 540 kpc
+  dwarf 1e9 V_f =  62.3 : rho_law(r_ex) =  13.51 rho0 ; rho_coex(q) =  0.91 rho0 (q/a0 = 0.0136) ; ratio 14.8 ; R_coex of an unlimited law = 409 kpc
+  dwarf 1e8 V_f =  35.0 : rho_law(r_ex) =  17.09 rho0 ; rho_coex(q) =  0.67 rho0 (q/a0 = 0.0087) ; ratio 25.6 ; R_coex of an unlimited law = 233 kpc
+
+## F. SPARC: pressure share of the field on the law, tau_eff = c_s^2 |dln rho/dr| / g (SPARC: tau < 0.03)
+   deep-MOND logotrope (c_s^2 = A/rho): tau_eff = 2 (A / (a0^2/4piG)) (r/r_M)^2 ; A = a PI0 -> tau_eff = 4.52e-04 a (r/r_M)^2
+  gamma +0.0 s0  30 (A = 0.015 PI0 if log): tau at 4 r_M / max(2-10 r_M): MW 0.0001/0.00065 ; 1e11 0.00011/0.00066 ; 3e10 0.00011/0.00067 ; M33-like 0.00011/0.00067 ; LMC-like 0.00011/0.00068 ; d1e9 0.00012/0.00069 ; d1e8 0.00012/0.0007
+  gamma +0.0 s0  60 (A = 0.059 PI0 if log): tau at 4 r_M / max(2-10 r_M): MW 0.0004/0.0026 ; 1e11 0.00043/0.0026 ; 3e10 0.00044/0.0027 ; M33-like 0.00045/0.0027 ; LMC-like 0.00045/0.0027 ; d1e9 0.00047/0.0027 ; d1e8 0.00049/0.0028
+  gamma +0.0 s0 120 (A = 0.234 PI0 if log): tau at 4 r_M / max(2-10 r_M): MW 0.0016/0.01 ; 1e11 0.0017/0.011 ; 3e10 0.0017/0.011 ; M33-like 0.0018/0.011 ; LMC-like 0.0018/0.011 ; d1e9 0.0019/0.011 ; d1e8 0.002/0.011
+  gamma +0.0 s0 250 (A = 1.016 PI0 if log): tau at 4 r_M / max(2-10 r_M): MW 0.007/0.045 ; 1e11 0.0074/0.046 ; 3e10 0.0076/0.046 ; M33-like 0.0077/0.047 ; LMC-like 0.0079/0.047 ; d1e9 0.0081/0.048 ; d1e8 0.0086/0.049
+  gamma -1.0 s0 120 (A = 0.234 PI0 if log): tau at 4 r_M / max(2-10 r_M): MW 2.9e-06/0.00011 ; 1e11 4e-06/0.00015 ; 3e10 2.3e-06/8.4e-05 ; M33-like 1.2e-06/4.5e-05 ; LMC-like 7.8e-07/2.8e-05 ; d1e9 4.5e-07/1.6e-05 ; d1e8 1.5e-07/5.2e-06
+  gamma -1.0 s0 250 (A = 1.016 PI0 if log): tau at 4 r_M / max(2-10 r_M): MW 1.3e-05/0.0005 ; 1e11 1.8e-05/0.00066 ; 3e10 9.8e-06/0.00036 ; M33-like 5.4e-06/0.0002 ; LMC-like 3.4e-06/0.00012 ; d1e9 2e-06/6.9e-05 ; d1e8 6.7e-07/2.2e-05
+  gamma -3.0 s0 250 (A = 1.016 PI0 if log): tau at 4 r_M / max(2-10 r_M): MW 4.1e-11/6.1e-08 ; 1e11 9.8e-11/1.4e-07 ; 3e10 1.7e-11/2.3e-08 ; M33-like 2.7e-12/3.5e-09 ; LMC-like 6.3e-13/8e-10 ; d1e9 1.1e-13/1.4e-10 ; d1e8 4.1e-15/4.7e-12
+  gamma +0.5 s0  60 (A = 0.059 PI0 if log): tau at 4 r_M / max(2-10 r_M): MW 0.0095/0.025 ; 1e11 0.0088/0.022 ; 3e10 0.012/0.03 ; M33-like 0.017/0.042 ; LMC-like 0.022/0.054 ; d1e9 0.03/0.072 ; d1e8 0.056/0.13
+
+## G. Cosmology: the same EOS on the cosmic charge (rho = rhobar (1+z)^3, rhobar = 33.0 Msun/kpc^3)
+  gamma +0.0 s0  30 : z=0: c_s=150 km/s, lam_J=20.4 cMpc | z=1: c_s=53.1 km/s, lam_J=5.1 cMpc | z=3: c_s=18.8 km/s, lam_J=1.27 cMpc ; void (0.1 rhobar, z=0) c_s/c = 0.0016
+  gamma +0.0 s0  60 : z=0: c_s=301 km/s, lam_J=40.8 cMpc | z=1: c_s=106 km/s, lam_J=10.2 cMpc | z=3: c_s=37.6 km/s, lam_J=2.55 cMpc ; void (0.1 rhobar, z=0) c_s/c = 0.0032
+  gamma +0.0 s0 120 : z=0: c_s=601 km/s, lam_J=81.5 cMpc | z=1: c_s=213 km/s, lam_J=20.4 cMpc | z=3: c_s=75.1 km/s, lam_J=5.1 cMpc ; void (0.1 rhobar, z=0) c_s/c = 0.0063
+  gamma +0.0 s0 250 : z=0: c_s=1.25e+03 km/s, lam_J=170 cMpc | z=1: c_s=443 km/s, lam_J=42.5 cMpc | z=3: c_s=157 km/s, lam_J=10.6 cMpc ; void (0.1 rhobar, z=0) c_s/c = 0.013
+  gamma -1.0 s0 120 : z=0: c_s=3.01e+03 km/s, lam_J=408 cMpc | z=1: c_s=376 km/s, lam_J=36.1 cMpc | z=3: c_s=47.1 km/s, lam_J=3.19 cMpc ; void (0.1 rhobar, z=0) c_s/c = 0.1
+  gamma -1.0 s0 250 : z=0: c_s=6.28e+03 km/s, lam_J=851 cMpc | z=1: c_s=784 km/s, lam_J=75.2 cMpc | z=3: c_s=98 km/s, lam_J=6.65 cMpc ; void (0.1 rhobar, z=0) c_s/c = 0.21
+  gamma -3.0 s0 250 : z=0: c_s=1.58e+05 km/s, lam_J=2.14e+04 cMpc | z=1: c_s=2.46e+03 km/s, lam_J=236 cMpc | z=3: c_s=38.5 km/s, lam_J=2.61 cMpc ; void (0.1 rhobar, z=0) c_s/c = 53
+  gamma +0.5 s0  60 : z=0: c_s=134 km/s, lam_J=18.2 cMpc | z=1: c_s=79.9 km/s, lam_J=7.66 cMpc | z=3: c_s=47.5 km/s, lam_J=3.22 cMpc ; void (0.1 rhobar, z=0) c_s/c = 0.0008
+  gamma +0.5 s0 250 : z=0: c_s=560 km/s, lam_J=75.9 cMpc | z=1: c_s=333 km/s, lam_J=31.9 cMpc | z=3: c_s=198 km/s, lam_J=13.4 cMpc ; void (0.1 rhobar, z=0) c_s/c = 0.0033
+   Ferreira & Avelino criterion: growth unaffected on comoving scales > 8 h^-1 Mpc = 11.9 Mpc at z = 1 ; Lyman-alpha: ~0.1 Mpc (de memoire)
+
+## H. Chavanis logotrope in v27 units
+  A_Ch = B eps_Lambda = 1.941e-12 J/m^3 = 563 PI0 ; Sigma_0 = xi_h (A/4piG)^1/2 = 135 Msun/pc^2 (Chavanis: 133 ; Donato et al.: 140 +80/-30)
+  v27: eps_Lambda = 36 a0^2/4piG = 5.500e-10 J/m^3 ; with A = B eps_Lambda(v27): Sigma_0 = 3 xi_h sqrt(B) a0/2piG = 1.042 a0/2piG = 135 Msun/pc^2
+  same logotrope inside a v27 galaxy: tau_eff = 2 (A/(a0^2/4piG)) (r/r_M)^2 = 0.254 (r/r_M)^2 -> tau = 0.03 at r = 0.34 r_M
+  Ferreira & Avelino bound B < 6e-7 -> A < 0.10 PI0 (if the logotrope is the cosmic fluid)
+  Bialynicki-Birula/Mycielski term -b ln(|psi|^2 a^3) |psi|^2 per particle -> P = -+ (b/m) rho : isothermal (gamma = 1), not gamma < 1

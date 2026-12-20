@@ -1,0 +1,9 @@
+# B = 2K int u'^2/r dr, k = 0.3, PI0 units ; planar-wall requirement sigma*^2 rho_coex(q_b) + B with q_b = G N_MW/R_h^2
+r0 =  200 w =  200 R_h =  300 : B = 1.757 ; sigma*^2 rho_coex(q_b) = 1.118 ; total requirement 2.875 PI0 = 2.87 rho0 sigma*^2
+r0 =  300 w =  200 R_h =  400 : B = 1.312 ; sigma*^2 rho_coex(q_b) = 0.694 ; total requirement 2.006 PI0 = 2.01 rho0 sigma*^2
+r0 =  350 w =  200 R_h =  450 : B = 1.165 ; sigma*^2 rho_coex(q_b) = 0.621 ; total requirement 1.786 PI0 = 1.79 rho0 sigma*^2
+r0 =  200 w =  400 R_h =  400 : B = 0.668 ; sigma*^2 rho_coex(q_b) = 0.694 ; total requirement 1.362 PI0 = 1.36 rho0 sigma*^2
+r0 =  250 w =  400 R_h =  450 : B = 0.591 ; sigma*^2 rho_coex(q_b) = 0.621 ; total requirement 1.212 PI0 = 1.21 rho0 sigma*^2
+r0 =  300 w =  400 R_h =  500 : B = 0.530 ; sigma*^2 rho_coex(q_b) = 0.579 ; total requirement 1.109 PI0 = 1.11 rho0 sigma*^2
+r0 =  300 w =  300 R_h =  450 : B = 0.781 ; sigma*^2 rho_coex(q_b) = 0.621 ; total requirement 1.402 PI0 = 1.40 rho0 sigma*^2
+r0 =  250 w =  600 R_h =  550 : B = 0.325 ; sigma*^2 rho_coex(q_b) = 0.554 ; total requirement 0.880 PI0 = 0.88 rho0 sigma*^2

@@ -1,0 +1,4 @@
+gamma -3 s0 500 r0 250 w 400 : M(R_h)/N = 0.9667 ; FJ = -0.088 ; r_law = 89 ; rs = 77.7 dl = -0.0010
+gamma +0 s0 60 r0 200 w 400 : M(R_h)/N = 0.0943 ; FJ = 1.060 ; r_law = 15 ; rs = 11.5 dl = -0.0073
+gamma -2 s0 500 r0 200 w 400 : M(R_h)/N = 0.9144 ; FJ = -0.235 ; r_law = 82 ; rs = 64.5 dl = -0.0055
+# NOTE: computed with the first version of solve_charge_c (continuity |dl| <= 0.01 only, no inventory test); the current lib1251.solve_charge_c adds the inventory test. A test of the new version on (gamma 0, s0 60, r0 200, w 400) did not converge in 30 tries: solutions with M(R_h) = N need a 4-6 % density dip at rs = 35-44 kpc (dl = -0.044 to -0.064); for smaller rs the bracket collapses on a numerical discontinuity (drain vs overshoot).

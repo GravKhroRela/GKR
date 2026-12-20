@@ -1,0 +1,21 @@
+## A. Universal EOS: minimal sound speed in the wall band and the Jeans mass there (B = 0, optimistic)
+  MW Kravtsov R=410 r1=120   rho_coex = 0.68 rho0, rho_max = 1.79 rho0 -> c_s >= 152 km/s somewhere in [rho_out, 1.79 rho0] ; M_J(c_s_min, rho_max) = 5.4e+12 Msun, at rho_coex 8.8e+12
+  MW Kravtsov R=460 r1=120   rho_coex = 0.61 rho0, rho_max = 1.26 rho0 -> c_s >= 173 km/s somewhere in [rho_out, 1.26 rho0] ; M_J(c_s_min, rho_max) = 9.4e+12 Msun, at rho_coex 1.3e+13
+  MW double   R=410 r1=330   rho_coex = 1.23 rho0, rho_max = 1.83 rho0 -> c_s >= 204 km/s somewhere in [rho_out, 1.83 rho0] ; M_J(c_s_min, rho_max) = 1.3e+13 Msun, at rho_coex 1.6e+13
+  MW double   R=460 r1=300   rho_coex = 0.96 rho0, rho_max = 1.71 rho0 -> c_s >= 186 km/s somewhere in [rho_out, 1.71 rho0] ; M_J(c_s_min, rho_max) = 1.0e+13 Msun, at rho_coex 1.3e+13
+  densities crossed by a collapsing halo: turnaround ~5.55 rhobar = 0.22 rho0 ; virial 200 rho_crit = 30.4 rho0 ; birth rho0 = 6.6 rho_crit
+  reference: Jeans mass of a gas at c_s = 10 km/s and rho0: 2.0e+09 Msun
+
+## B. Pressure only in the active phase: lam-dependent logotrope, e = -lam[A ln(rho/rho_*) + A]
+  MW Kravtsov R=410 r1=120   A = 0.063 PI0 (100% of max 0.063) : rho_in = 1.79 rho0, ln(rho_in/rho_*) = 11.8 ; background gain/penalty today = 0.60 (v27: 0.040) ; birth at 7.75 rhobar (v27 25.1), coexistence at 0.30 rhobar (v27 12.6 ; web percolation 5-8)
+  MW Kravtsov R=410 r1=120   A = 0.019 PI0 (30% of max 0.063) : rho_in = 0.54 rho0, ln(rho_in/rho_*) = 37.0 ; background gain/penalty today = 0.70 (v27: 0.040) ; birth at 7.46 rhobar (v27 25.1), coexistence at 0.00 rhobar (v27 12.6 ; web percolation 5-8)
+  MW Kravtsov R=460 r1=120   A = 0.044 PI0 (100% of max 0.044) : rho_in = 1.26 rho0, ln(rho_in/rho_*) = 14.9 ; background gain/penalty today = 0.59 (v27: 0.040) ; birth at 8.95 rhobar (v27 25.1), coexistence at 0.27 rhobar (v27 12.6 ; web percolation 5-8)
+  MW Kravtsov R=460 r1=120   A = 0.013 PI0 (30% of max 0.044) : rho_in = 0.38 rho0, ln(rho_in/rho_*) = 47.2 ; background gain/penalty today = 0.65 (v27: 0.040) ; birth at 9.11 rhobar (v27 25.1), coexistence at 0.00 rhobar (v27 12.6 ; web percolation 5-8)
+  MW double   R=410 r1=330   A = 0.023 PI0 (100% of max 0.023) : rho_in = 1.83 rho0, ln(rho_in/rho_*) = 54.1 ; background gain/penalty today = 1.23 (v27: 0.040) ; birth at 0.00 rhobar (v27 25.1), coexistence at 0.00 rhobar (v27 12.6 ; web percolation 5-8)
+  MW double   R=410 r1=330   A = 0.007 PI0 (30% of max 0.023) : rho_in = 0.55 rho0, ln(rho_in/rho_*) = 177.9 ; background gain/penalty today = 1.27 (v27: 0.040) ; birth at 0.00 rhobar (v27 25.1), coexistence at 0.00 rhobar (v27 12.6 ; web percolation 5-8)
+  MW double   R=460 r1=300   A = 0.024 PI0 (100% of max 0.024) : rho_in = 1.71 rho0, ln(rho_in/rho_*) = 41.1 ; background gain/penalty today = 0.96 (v27: 0.040) ; birth at 1.70 rhobar (v27 25.1), coexistence at 0.00 rhobar (v27 12.6 ; web percolation 5-8)
+  MW double   R=460 r1=300   A = 0.007 PI0 (30% of max 0.024) : rho_in = 0.51 rho0, ln(rho_in/rho_*) = 134.7 ; background gain/penalty today = 1.00 (v27: 0.040) ; birth at 1.05 rhobar (v27 25.1), coexistence at 0.00 rhobar (v27 12.6 ; web percolation 5-8)
+  dwarfs with the largest MW-compatible A (= 0.063 PI0): envelope floor 1/(1/rho_e + G M_b/(A r_ex)) vs rho_law(r_ex):
+    LMC-like  rho_law(r_ex) = 13.5 rho0 ; envelope floor = 9.3 rho0 (ratio 0.69) ; uniform ball of N at the floor: R = 173 kpc (r_ex 107)
+    dwarf 1e9 rho_law(r_ex) = 13.5 rho0 ; envelope floor = 11.4 rho0 (ratio 0.84) ; uniform ball of N at the floor: R = 122 kpc (r_ex 80)
+    dwarf 1e8 rho_law(r_ex) = 17.1 rho0 ; envelope floor = 16.3 rho0 (ratio 0.95) ; uniform ball of N at the floor: R = 58 kpc (r_ex 40)

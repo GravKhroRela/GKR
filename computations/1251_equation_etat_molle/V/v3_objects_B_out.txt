@@ -1,0 +1,11 @@
+# k = 0.3, ell = 191 kpc, EOS gamma = -3.0 s0 = 500 ; cols: object | r0/r_ex w R_h | status FJ fL | rho(R_h) rho_coex [rho0] | r_law/r_ex | V/V_law at 0.5 r_ex, r_ex | rs dl resolved
+M33-like 8.6e9  | 1.0  191   217 | ok   1.866  1.330 |    1.19  0.65 |  0.75 | 1.00 0.87 |  63.4 -0.0076 False
+M33-like 8.6e9  | 1.5  191   277 | ok   1.226  1.314 |    1.19  0.55 |  0.38 | 0.84 0.65 |  40.6 -0.0010 False
+LMC-like 3.2e9  | 1.0  191   203 | ok   1.972  1.331 |    1.19  0.56 |  0.54 | 0.98 0.80 |  46.3 -0.0082 True
+LMC-like 3.2e9  | 1.5  191   256 | ok   1.370  1.310 |    1.19  0.52 |  0.16 | 0.56 0.48 |  15.2 -0.0011 False
+dwarf 1e9       | 1.0  191   176 | ok   2.386  1.330 |    1.19  0.52 |  0.31 | 0.78 0.65 |  21.6 -0.0015 False
+dwarf 1e9       | 1.5  191   216 | law<rs_min (last rs 1.2)
+dwarf 1e8       | 1.0  191   136 | law<rs_min (last rs 1.2)
+dwarf 1e8       | 1.5  191   156 | law<rs_min (last rs 1.2)
+# done in 372 s
+# NOTE (V): produced with the first version of lib1251.solve_charge_c (density continuity |dl| <= 0.01 at rs, no inventory test). 'resolved False' = M(R_h) differs from N by more than 0.2 % (v7_check_inventory: 0.91-0.97 N for gamma = -2, -3 ; 0.09 N for the logotrope s0 = 60, i.e. not a solution). Use FJ signs and law radii only as indications.
