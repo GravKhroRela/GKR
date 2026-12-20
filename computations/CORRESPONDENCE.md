@@ -81,3 +81,4 @@
 | 1261 | computations/1261_interface_AB | Paroi = interface A–B inversée ; mauvais signe du dipôle = énergie de Newton de la phase inactive ; remède λ(1−λ)q² coûteux, non recommandé |
 | 1262 | computations/1262_tourbillons | Moment opposé porté par des tourbillons : cohérent, sans effet sur pression ni dipôle ; alerte : la rotation héritée (spin des halos) décalerait la loi de 6–20 % |
 | 1260 | computations/1260_magnons_HPD | Domaine tournant comme HPD/Q-ball de magnons : η est un terme de Larmor nul dans la paroi ; un piège de fréquence (9 % de ω) stabiliserait le dipôle mais n'a pas d'origine connue |
+| 1258 | computations/1258_cout_transverse | ³He-A donne k_⊥ = 1 (min H₁ = +0,53) mais n'oriente pas l'axe vers q̂ ; seule forme cohérente : raideur lisant la direction du champ, saturée, métrique causale |

@@ -1,0 +1,4 @@
+beta=r^2                : [<|grad n|^2>-base]/eps^2 = +1.30667 ; (2/3) beta'^2 = +1.30667
+beta=1                  : [<|grad n|^2>-base]/eps^2 = -0.00000 ; (2/3) beta'^2 = +0.00000
+beta=sin r              : [<|grad n|^2>-base]/eps^2 = +0.38999 ; (2/3) beta'^2 = +0.38999
+beta=1/r (translation)  : [<|grad n|^2>-base]/eps^2 = +2.77661 ; (2/3) beta'^2 = +2.77662

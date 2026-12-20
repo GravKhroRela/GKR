@@ -1,0 +1,12 @@
+planaire                      : c_tex = r^2 f_tex / K: mean 5.0000 (min 5.0000, max 5.0000)
+polaire (z fixe, n orbital)   : c_tex = r^2 f_tex / K: mean 8.0000 (min 8.0000, max 8.0000)
+planar, weak coupling: k_n(equiv) = 2.500 (K_n/K_u, weight u^2)
+int u^2 dx (profile D) = 1.2346  -> hedgehog energy = 3.087 E_u  vs formation margin 0.011405 E_u (ratio 271)
+k_n allowed by the margin: 0.0092
+  equivalent inward pressure k_n Pi0 (L/R)^2 at R=391 kpc: 1.991 Pi0
+  equivalent inward pressure k_n Pi0 (L/R)^2 at R=550 kpc: 1.007 Pi0
+  equivalent inward pressure k_n Pi0 (L/R)^2 at R=700 kpc: 0.621 Pi0
+  r=    2 kpc: b~2.232e+05, k_n/x^2=7.611e+04 ; b x^2/k_n=2.93 ; delta u~0.138, delta lam~0.0471
+  r=    8 kpc: b~1.395e+04, k_n/x^2=4.757e+03 ; b x^2/k_n=2.93 ; delta u~0.138, delta lam~0.0471
+  r=   50 kpc: b~3.572e+02, k_n/x^2=1.218e+02 ; b x^2/k_n=2.93 ; delta u~0.138, delta lam~0.0471
+  r=  180 kpc: b~2.756e+01, k_n/x^2=9.396e+00 ; b x^2/k_n=2.93 ; delta u~0.138, delta lam~0.0471

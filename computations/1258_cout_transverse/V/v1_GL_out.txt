@@ -1,0 +1,24 @@
+K1,K2,K3 = (1, 1, 1)
+   A (axial, l=z)              : M_zz=1.0000 M_xx=2.0000 -> k_perp(axe z) = +1.0000  (offdiag max 0.0e+00)
+   B (R=I)                     : M_zz=1.6667 M_xx=1.6667 -> k_perp(axe z) = +0.0000  (offdiag max 0.0e+00)
+   polaire (n=z)               : M_zz=3.0000 M_xx=1.0000 -> k_perp(axe z) = -0.6667  (offdiag max 0.0e+00)
+   planaire 2D (orbital x,y)   : M_zz=1.0000 M_xx=2.0000 -> k_perp(axe z) = +1.0000  (offdiag max 0.0e+00)
+K1,K2,K3 = (1, 1.1, 1.1)
+   A (axial, l=z)              : M_zz=1.0000 M_xx=2.1000 -> k_perp(axe z) = +1.1000  (offdiag max 0.0e+00)
+   B (R=I)                     : M_zz=1.7333 M_xx=1.7333 -> k_perp(axe z) = +0.0000  (offdiag max 0.0e+00)
+   polaire (n=z)               : M_zz=3.2000 M_xx=1.0000 -> k_perp(axe z) = -0.6875  (offdiag max 0.0e+00)
+   planaire 2D (orbital x,y)   : M_zz=1.0000 M_xx=2.1000 -> k_perp(axe z) = +1.1000  (offdiag max 0.0e+00)
+K1,K2,K3 = (1, 0.9, 0.9)
+   A (axial, l=z)              : M_zz=1.0000 M_xx=1.9000 -> k_perp(axe z) = +0.9000  (offdiag max 0.0e+00)
+   B (R=I)                     : M_zz=1.6000 M_xx=1.6000 -> k_perp(axe z) = +0.0000  (offdiag max 0.0e+00)
+   polaire (n=z)               : M_zz=2.8000 M_xx=1.0000 -> k_perp(axe z) = -0.6429  (offdiag max 0.0e+00)
+   planaire 2D (orbital x,y)   : M_zz=1.0000 M_xx=1.9000 -> k_perp(axe z) = +0.9000  (offdiag max 0.0e+00)
+check A: (K2+K3)/(2K1) = 1.0000 ; polaire: K1/(K1+K2+K3)-1 = -0.6667
+check A: (K2+K3)/(2K1) = 1.1000 ; polaire: K1/(K1+K2+K3)-1 = -0.6875
+LdG uniaxial, L1=1, L2=+1.0: k_perp (axe de symetrie = q) = -0.3000  [formule -3L2/(6L1+4L2) = -0.3000]
+LdG uniaxial, L1=1, L2=+0.5: k_perp (axe de symetrie = q) = -0.1875  [formule -3L2/(6L1+4L2) = -0.1875]
+LdG uniaxial, L1=1, L2=-0.5: k_perp (axe de symetrie = q) = +0.3750  [formule -3L2/(6L1+4L2) = +0.3750]
+LdG uniaxial, L1=1, L2=-1.0: k_perp (axe de symetrie = q) = +1.5000  [formule -3L2/(6L1+4L2) = +1.5000]
+Frank l=1 beta=r^2  : <|grad n|^2> - 2/r^2 = +1.27349 x eps^2 ; predit (2/3) beta'^2 = +1.30667
+Frank l=1 beta=1    : <|grad n|^2> - 2/r^2 = -0.03316 x eps^2 ; predit (2/3) beta'^2 = +0.00000
+Frank l=1 beta=sin r: <|grad n|^2> - 2/r^2 = +0.35683 x eps^2 ; predit (2/3) beta'^2 = +0.38999

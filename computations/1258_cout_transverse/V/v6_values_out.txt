@@ -1,0 +1,5 @@
+k_perp=0.000: R(note xi) = -0.1695 ; min H1 uniform = -0.21485 ; weight u^2 = -0.21485 ; weight lam = -0.21485 ; satellite margin factor <= 1.00
+k_perp=0.286: R(note xi) = +0.0424 ; min H1 uniform = +0.00008 ; weight u^2 = -0.15453 ; weight lam = -0.11146 ; satellite margin factor <= 1.19
+k_perp=1.000: R(note xi) = +0.5715 ; min H1 uniform = +0.52783 ; weight u^2 = -0.00978 ; weight lam = +0.13528 ; satellite margin factor <= 1.67
+k_perp=1.100: R(note xi) = +0.6456 ; min H1 uniform = +0.60080 ; weight u^2 = +0.00988 ; weight lam = +0.16865 ; satellite margin factor <= 1.73
+K_perp = k_perp K_u: k_perp=1 -> 4.0e+29 J/m ; threshold 0.286 -> 1.14e+29 J/m

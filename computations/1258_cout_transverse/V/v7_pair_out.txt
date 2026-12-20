@@ -1,0 +1,8 @@
+rigid axis, k_perp weighted by cos^2(pi u): k_perp* = 0.909
+int sin^2(pi u) dx = 0.8061 -> hedgehog E/E_u = 0.8061 k_n ; margin allows k_n <= 0.0141
+  k_perp=1.090 (cos2), k_n=0.0000 (sin2), locking w^2 sin2: gam_c = 1.327e+05 (gam/B=29.97) ; hedgehog = 0.000 E_u
+  k_perp=1.090 (cos2), k_n=0.0092 (sin2), locking w^2 sin2: gam_c = 1.246e+05 (gam/B=28.13) ; hedgehog = 0.007 E_u
+  k_perp=1.090 (cos2), k_n=2.7262 (sin2), locking w^2 sin2: gam_c = 3.964e+04 (gam/B=8.95) ; hedgehog = 2.198 E_u
+  k_perp=2.000 (cos2), k_n=0.0000 (sin2), locking w^2 sin2: gam_c = 1.801e+04 (gam/B=4.07) ; hedgehog = 0.000 E_u
+  k_perp=2.000 (cos2), k_n=0.0092 (sin2), locking w^2 sin2: gam_c = 1.511e+04 (gam/B=3.41) ; hedgehog = 0.007 E_u
+  k_perp=2.000 (cos2), k_n=5.0000 (sin2), locking w^2 sin2: gam_c = 1.038e+04 (gam/B=2.34) ; hedgehog = 4.031 E_u

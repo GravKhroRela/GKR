@@ -1,0 +1,14 @@
+(a) kp=1, m=2, k_n=0.0092: gam_c = 2.175e+04  (gam_c/B = 4.91)
+(a) kp=1, m=2, k_n=0.5: gam_c = 4.498e+03  (gam_c/B = 1.02)
+(a) kp=1, m=2, k_n=2.5: gam_c = 1.529e+03  (gam_c/B = 0.35)
+    orientation healing length L sqrt(k_n/(gam w^2)) at w=0.007: 2016 kpc
+    orientation healing length L sqrt(k_n/(gam w^2)) at w=0.0: inf kpc
+    self-orientation ratio gam_c w^2 u^2/(k_perp u'^2) at 391 kpc: 7.318
+    self-orientation ratio gam_c w^2 u^2/(k_perp u'^2) at 450 kpc: 1.818
+    self-orientation ratio gam_c w^2 u^2/(k_perp u'^2) at 550 kpc: 0.233
+    self-orientation ratio gam_c w^2 u^2/(k_perp u'^2) at 700 kpc: 0.037
+(b) saturating form, k_perp=0.5: stable for ws < 4.255e-03 (wall w~0.007 ; equivalent gam = k_perp/ws^2 = 2.762e+04)
+(b) saturating form, k_perp=1.0: stable for ws < 8.517e-03 (wall w~0.007 ; equivalent gam = k_perp/ws^2 = 1.379e+04)
+(b) saturating form, k_perp=2.0: stable for ws < 1.401e-02 (wall w~0.007 ; equivalent gam = k_perp/ws^2 = 1.019e+04)
+(d) k_perp=0.286: v_perp/c = 1.134 (inertia K_u/c^2) ; with inertia (1+k_perp)K_u/c^2: v_perp = c, v_par = 0.882 c
+(d) k_perp=1.0: v_perp/c = 1.414 (inertia K_u/c^2) ; with inertia (1+k_perp)K_u/c^2: v_perp = c, v_par = 0.707 c
