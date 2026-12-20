@@ -1,0 +1,61 @@
+=== 1. Fields of linear cosmic modes (per ln k), in units of a0 = 1.132e-10 m/s^2 ===
+   g = (3/2) Om H0^2 delta / (k a^2) at z = 0 ;  at z_rec: g = (1+z) k c^2 Phi, Phi = (3/5) zeta T(k)
+   growth suppression D(a=1)/a(matter era) = 0.788
+   k(h/Mpc)  Delta(k,z=0)  g0/a0 (from sigma8)  g0/a0 (from A_s)  g(z=1100)/a0  g(z=20)/a0  g(z=3)/a0
+    0.002      0.0017      0.0008      0.0008        1.09      0.021     0.0039
+    0.005      0.0095      0.0017      0.0018        2.49      0.048     0.0090
+    0.010      0.0327      0.0030      0.0031        4.29      0.082     0.0155
+    0.020      0.0966      0.0044      0.0045        6.34      0.121     0.0229
+    0.050      0.2839      0.0052      0.0053        7.45      0.142     0.0269
+    0.100      0.5394      0.0049      0.0051        7.08      0.135     0.0256
+    0.200      0.8766      0.0040      0.0041        5.75      0.110     0.0208
+    0.300      1.0979      0.0033      0.0034        4.80      0.092     0.0173
+   (CDM carries a fraction ~ fc = 0.84 of the source; acoustic scales k = 0.02-0.2 h/Mpc)
+
+=== 2. Fields where the data say "law" (lambda = 1) or "self-gravitating dust" (lambda = 0) ===
+   system : g_tot/a0  (g_b/a0 if point-mass baryons)
+   lensing bin logMb=10.11, R=300 kpc (law)         :   0.0176    0.00018
+   lensing bin logMb=10.11, R=1000 kpc (law)        :   0.0053    0.00002
+   lensing bin logMb=10.66, R=300 kpc (law)         :   0.0293    0.00063
+   lensing bin logMb=10.66, R=1000 kpc (law)        :   0.0088    0.00006
+   lensing bin logMb=10.96, R=300 kpc (law)         :   0.0425    0.00125
+   lensing bin logMb=10.96, R=1000 kpc (law)        :   0.0127    0.00011
+   lensing bin logMb=11.29, R=300 kpc (law)         :   0.0642    0.00267
+   lensing bin logMb=11.29, R=1000 kpc (law)        :   0.0193    0.00024
+   MW field at Leo I (254 kpc)                      :   0.0365    0.00115
+   MW field at Phoenix (409 kpc)                    :   0.0227    0.00044
+   MW field at LMC (50 kpc)                         :   0.2290    0.02955
+   M500=2.0e+12 at R500=196 kpc                     :   0.0639        nan
+   M500=5.0e+12 at R500=267 kpc                     :   0.0867        nan
+   M500=1.2e+13 at R500=357 kpc                     :   0.1160        nan
+   M500=2.5e+13 at R500=456 kpc                     :   0.1482        nan
+   M500=1.0e+14 at R500=723 kpc                     :   0.2352        nan
+   M500=1.0e+15 at R500=1559 kpc                    :   0.5068        nan
+   rho_crit = 126.1 Msun/kpc^3
+
+=== 3. A lambda slaved to the local charge density (birth threshold 6.6 rho_crit, no stiffness) ===
+   V_f=136 km/s : rho_law = 6.6 rho_c at 641 kpc (coexistence 3.3 rho_c at 907 kpc); law mass needed inside: 2.76e+12 Msun
+   V_f=175 km/s : rho_law = 6.6 rho_c at 825 kpc (coexistence 3.3 rho_c at 1167 kpc); law mass needed inside: 5.88e+12 Msun
+   V_f=180 km/s : rho_law = 6.6 rho_c at 849 kpc (coexistence 3.3 rho_c at 1200 kpc); law mass needed inside: 6.39e+12 Msun
+   V_f=211 km/s : rho_law = 6.6 rho_c at 995 kpc (coexistence 3.3 rho_c at 1407 kpc); law mass needed inside: 1.03e+13 Msun
+   V_f=259 km/s : rho_law = 6.6 rho_c at 1221 kpc (coexistence 3.3 rho_c at 1727 kpc); law mass needed inside: 1.90e+13 Msun
+
+=== 4. Linear growth if the cosmic charge is supported (lambda = 1) from z_s on ===
+   baryons: d2 + (2 + dlnH/dlna) d1 = 1.5 Om(a) [fb db + fc dc];  charge: same with fc dc -> (1-S) fc dc, S = 1 after z_s
+   (linear: the non-linear support V'(q) ~ q^2/a0 neglected; valid while q << sqrt(a0 g_b))
+   reference LCDM (S=0): delta_m(z=0) = 6.7682e-01
+   z_s =   1000: delta_m(0)/LCDM = 0.056  -> sigma8 ~ 0.05
+   z_s =    100: delta_m(0)/LCDM = 0.168  -> sigma8 ~ 0.14
+   z_s =     30: delta_m(0)/LCDM = 0.278  -> sigma8 ~ 0.23
+   z_s =     10: delta_m(0)/LCDM = 0.441  -> sigma8 ~ 0.36
+   z_s =      3: delta_m(0)/LCDM = 0.701  -> sigma8 ~ 0.57
+   z_s =      1: delta_m(0)/LCDM = 0.908  -> sigma8 ~ 0.74
+   z_s =    0.5: delta_m(0)/LCDM = 0.968  -> sigma8 ~ 0.79
+
+=== 5. Same background with the full support: equilibrium charge field vs the LCDM CDM field (today) ===
+   equilibrium (law, lambda=1): q = a0 x_law(g_b/a0), g_b = fb g_tot ;  LCDM: q_CDM = fc g_tot
+   k= 0.01 h/Mpc: g_tot/a0=0.0030, g_b/a0=0.00047, q_eq/a0=0.0214, q_CDM/a0=0.0025, ratio=8.5
+   k= 0.02 h/Mpc: g_tot/a0=0.0044, g_b/a0=0.00069, q_eq/a0=0.0260, q_CDM/a0=0.0037, ratio=7.0
+   k= 0.05 h/Mpc: g_tot/a0=0.0052, g_b/a0=0.00081, q_eq/a0=0.0282, q_CDM/a0=0.0044, ratio=6.4
+   k= 0.10 h/Mpc: g_tot/a0=0.0049, g_b/a0=0.00077, q_eq/a0=0.0275, q_CDM/a0=0.0041, ratio=6.6
+   k= 0.20 h/Mpc: g_tot/a0=0.0040, g_b/a0=0.00063, q_eq/a0=0.0248, q_CDM/a0=0.0034, ratio=7.4
