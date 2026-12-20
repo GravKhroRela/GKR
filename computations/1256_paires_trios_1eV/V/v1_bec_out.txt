@@ -1,0 +1,47 @@
+=== (A) Contrôles ===
+E0 = 0.5565 meV ; sqrt(24) E0 = 2.7263 meV
+E0 par eps_Lambda (pi/864)^(1/4)(eps_L (hbar c)^3)^(1/4) = 0.5565 meV (B^2 = 4 pi G eps_L, a0 = B/6)
+Leggett 1/(kF a) = 0.0: mu/EF = 0.5906, Delta/EF = 0.6864, fraction condensée = 0.699 (résidu 2.7e-08)
+Leggett 1/(kF a) = 1.0: mu/EF = -0.8010, Delta/EF = 1.3319, fraction condensée = 0.963 (résidu 8.2e-10)
+Leggett 1/(kF a) = 3.0: mu/EF = -8.9295, Delta/EF = 2.2590, fraction condensée = 0.998 (résidu 6.5e-09)
+  attendu : unitarité 0,5906 / 0,6864 / 0,70 ; BEC mu -> -1/(kFa)^2 = -9 à 3, Delta -> sqrt(16/(3 pi kFa)) = 2.257
+
+=== (B) Longueurs : borne de Compton et taille réelle ===
+hbar/(m c) : m = 0,5 eV -> 0.395 µm ; m = 1 eV -> 0.197 µm
+Liaison possible eps_b, m_t = (m_p + eps_b)/2, a = hbar/sqrt(m_t eps_b) :
+  E0 = 0,56 meV             : m_t = 0.5003 eV, eps_b =     0.557 meV, a =   11.826 µm, eps_b/m_p c^2 = 5.57e-04
+  sqrt24 E0 = 2,7 meV       : m_t = 0.5014 eV, eps_b =     2.726 meV, a =    5.337 µm, eps_b/m_p c^2 = 2.73e-03
+  30 meV                    : m_t = 0.5150 eV, eps_b =    30.000 meV, a =    1.588 µm, eps_b/m_p c^2 = 3.00e-02
+  0,1 m_t c^2               : m_t = 0.5263 eV, eps_b =    52.632 meV, a =    1.186 µm, eps_b/m_p c^2 = 5.26e-02
+  m_t c^2 (liaison totale)  : m_t = 1.0000 eV, eps_b =  1000.000 meV, a =    0.197 µm, eps_b/m_p c^2 = 1.00e+00
+
+=== (C) Tableau par milieu (g = 2 états internes par trio) ===
+milieu | rho | distance entre paires | n_p a^3 (par liaison) | 1/(kF a) | pF/(m_t c) | eps_b min = 2 E_F
+fond aujourd'hui     rho=2.20e-27 d=   932.29 µm | 2.04e-06/20.2 | 1.88e-07/44.8 | 4.94e-09/151 | 2.06e-09/202 | 9.48e-12/1.21e+03 | pF/m_t c = 0.002 | eps_min = 2E_F = 0.00136 meV
+fond à z = 1100      rho=2.94e-18 d=     0.85 µm | 2.72e+03/0.0184 | 2.50e+02/0.0407 | 6.59e+00/0.137 | 2.74e+00/0.183 | 1.27e-02/1.1 | pF/m_t c = 1.817 | eps_min = 2E_F = 1.65e+03 meV
+Voie lactée à r_ex   rho=1.20e-24 d=   114.10 µm | 1.11e-03/2.48 | 1.02e-04/5.48 | 2.69e-06/18.4 | 1.12e-06/24.7 | 5.17e-09/148 | pF/m_t c = 0.013 | eps_min = 2E_F = 0.0909 meV
+1e-22 kg/m3          rho=1.00e-22 d=    26.12 µm | 9.28e-02/0.567 | 8.53e-03/1.26 | 2.24e-04/4.22 | 9.35e-05/5.65 | 4.31e-07/34 | pF/m_t c = 0.059 | eps_min = 2E_F = 1.73 meV
+voisinage solaire    rho=6.80e-22 d=    13.79 µm | 6.31e-01/0.299 | 5.80e-02/0.663 | 1.53e-03/2.23 | 6.36e-04/2.98 | 2.93e-06/17.9 | pF/m_t c = 0.112 | eps_min = 2E_F = 6.22 meV
+centre de naine      rho=6.80e-21 d=     6.40 µm | 6.31e+00/0.139 | 5.80e-01/0.308 | 1.53e-02/1.03 | 6.36e-03/1.38 | 2.93e-05/8.32 | pF/m_t c = 0.240 | eps_min = 2E_F = 28.9 meV
+(colonnes : E0, sqrt24 E0, 30 meV, 0,1 m_t c^2, liaison totale ; chaque case n_p a^3 / 1/(k_F a))
+
+=== (D) Densité maximale du côté BEC, 1/(k_F a) >= 1, rho_max = m_p (m_t eps_b)^(3/2)/(6 pi^2 hbar^3) x g/2 ===
+g =  2 : E0 = 0,56 meV: 1.82e-23 ; sqrt24 E0 = 2,7 meV: 1.98e-22 ; 30 meV: 7.52e-21 ; 0,1 m_t c^2: 1.81e-20 ; m_t c^2 (liaison totale): 3.92e-18 kg/m3
+g = 20 : E0 = 0,56 meV: 1.82e-22 ; sqrt24 E0 = 2,7 meV: 1.98e-21 ; 30 meV: 7.52e-20 ; 0,1 m_t c^2: 1.81e-19 ; m_t c^2 (liaison totale): 3.92e-17 kg/m3
+g = 64 : E0 = 0,56 meV: 5.82e-22 ; sqrt24 E0 = 2,7 meV: 6.34e-21 ; 30 meV: 2.41e-19 ; 0,1 m_t c^2: 5.78e-19 ; m_t c^2 (liaison totale): 1.25e-16 kg/m3
+  fond : n a^3 côté BEC perdu au-dessus de z = 201 (g = 2, 0,1 m_t c^2)
+  fond : n a^3 côté BEC perdu au-dessus de z = 1211 (g = 2, m_t c^2 (liaison totale))
+  fond : n a^3 côté BEC perdu au-dessus de z = 639 (g = 64, 0,1 m_t c^2)
+  fond : n a^3 côté BEC perdu au-dessus de z = 3847 (g = 64, m_t c^2 (liaison totale))
+
+=== (E) Leggett (champ moyen, non relativiste) dans les milieux galactiques, g = 2 ===
+Voie lactée à r_ex  : E0 = 0,56 meV: 1/kFa=2.475, mu/EF=-6.042, f_c=1.00 ; sqrt24 E0 = 2,7 meV: 1/kFa=5.485, mu/EF=-30.043, f_c=1.00 ; 30 meV: 1/kFa=18.440, mu/EF=-340.015, f_c=1.00
+1e-22 kg/m3         : E0 = 0,56 meV: 1/kFa=0.567, mu/EF=-0.020, f_c=0.90 ; sqrt24 E0 = 2,7 meV: 1/kFa=1.256, mu/EF=-1.414, f_c=0.98 ; 30 meV: 1/kFa=4.222, mu/EF=-17.772, f_c=1.00
+voisinage solaire   : E0 = 0,56 meV: 1/kFa=0.299, mu/EF=0.319, f_c=0.82 ; sqrt24 E0 = 2,7 meV: 1/kFa=0.663, mu/EF=-0.167, f_c=0.92 ; 30 meV: 1/kFa=2.228, mu/EF=-4.871, f_c=1.00
+centre de naine     : E0 = 0,56 meV: 1/kFa=0.139, mu/EF=0.478, f_c=0.76 ; sqrt24 E0 = 2,7 meV: 1/kFa=0.308, mu/EF=0.310, f_c=0.83 ; 30 meV: 1/kFa=1.034, mu/EF=-0.876, f_c=0.97
+
+=== (F) Températures (paires serrées, bosons de masse m_p) ===
+Voie lactée à r_ex  : T_BEC = 0.115 K ; m sigma^2/kB = 2.91e-03 K (sigma = 150 km/s) ; n lambda_T^3 = 6.50e+02
+1e-22 kg/m3         : T_BEC = 2.19 K ; m sigma^2/kB = 2.91e-03 K (sigma = 150 km/s) ; n lambda_T^3 = 5.42e+04
+voisinage solaire   : T_BEC = 7.87 K ; m sigma^2/kB = 2.91e-03 K (sigma = 150 km/s) ; n lambda_T^3 = 3.69e+05
+centre de naine     : T_BEC = 36.5 K ; m sigma^2/kB = 1.29e-05 K (sigma = 10 km/s) ; n lambda_T^3 = 1.24e+10

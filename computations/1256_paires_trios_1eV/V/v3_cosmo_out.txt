@@ -1,0 +1,44 @@
+=== (A) Inventaire ===
+n_paires aujourd'hui = 1.234e+09 m^-3 ; n_trios = 2.468e+09 ; n_gamma = 4.107e+08 ; n_trios/n_gamma = 6.01
+
+=== (B) Trios non appariés (ou paires recouvrantes) : gaz de Fermi relativiste, w = P/(rho c^2) ===
+z =      0 : g=2: pF/m_t c=0.00165, w=5.45e-07 ; g=20: pF/m_t c=0.000766, w=1.17e-07 ; g=64: pF/m_t c=0.00052, w=5.4e-08
+z =    100 : g=2: pF/m_t c=0.167, w=0.00546 ; g=20: pF/m_t c=0.0774, w=0.00119 ; g=64: pF/m_t c=0.0525, w=0.00055
+z =    600 : g=2: pF/m_t c=0.992, w=0.121 ; g=20: pF/m_t c=0.46, w=0.0372 ; g=64: pF/m_t c=0.312, w=0.0183
+z =   1100 : g=2: pF/m_t c=1.82, w=0.216 ; g=20: pF/m_t c=0.843, w=0.0976 ; g=64: pF/m_t c=0.572, w=0.054
+z =   3400 : g=2: pF/m_t c=5.61, w=0.314 ; g=20: pF/m_t c=2.6, w=0.262 ; g=64: pF/m_t c=1.77, w=0.212
+z =  10000 : g=2: pF/m_t c=16.5, w=0.331 ; g=20: pF/m_t c=7.66, w=0.323 ; g=64: pF/m_t c=5.2, w=0.311
+Avec appariement à l'unitarité (non relativiste) l'énergie cinétique est multipliée par xi ~ 0,4-0,6 : même ordre.
+
+=== (C) Régime ultrarelativiste (z >> 600) : énergie cinétique minimale (Fermi) contre un neutrino ===
+g=2: pF/kT_gamma = 3.51 ; eps_Fermi/rho_gamma = 5.86 ; Delta N_eff (équivalent) = 25.8
+g=20: pF/kT_gamma = 1.63 ; eps_Fermi/rho_gamma = 2.72 ; Delta N_eff (équivalent) = 12.0
+g=64: pF/kT_gamma = 1.11 ; eps_Fermi/rho_gamma = 1.85 ; Delta N_eff (équivalent) = 8.1
+Borne : Delta N_eff <~ 0,3 (Planck 2018, de mémoire) ; w(z_eq) < 1e-3 (critère de Li et al. 2014, vérifié).
+
+=== (D) Borne de taille dans le fond (paires serrées, 1/(k_F a) >= 1) ===
+0,1 m_t         g= 2 : a = 1.186 µm ; paires serrées seulement pour z < 201
+0,1 m_t         g=64 : a = 1.186 µm ; paires serrées seulement pour z < 639
+liaison totale  g= 2 : a = 0.197 µm ; paires serrées seulement pour z < 1211
+liaison totale  g=64 : a = 0.197 µm ; paires serrées seulement pour z < 3847
+(z_eq ~ 3400, recombinaison 1100)
+
+=== (E) Lyman-alpha et fond froid sur la répulsion paire-paire ===
+v27 : kappa_eq < 2e-9 kpc^2 -> a_pp < 6.47e-20 m à 1 eV (∝ m^3 ; 1,4e-26 à 6 meV)
+w(z_eq) = 2 pi G kappa rho/c^2 < 1e-3 -> kappa_eq < 2.60 kpc^2 -> a_pp < 8.42e-11 m
+Li-Rindler-Daller-Shapiro 2014 : lambda/(mc^2)^2 <= 4e-17 eV^-1 cm^3 <-> kappa_eq <= 2.53 kpc^2 (contrôle croisé)
+E0             : a_dd = 7.10e-06 m = 1.1e+14 a_max(Lya) ; kappa_eq = 2.19e+05 kpc^2 = 84280 x borne w(z_eq) ; w(1100) champ moyen = 2.9
+30 meV         : a_dd = 9.53e-07 m = 1.5e+13 a_max(Lya) ; kappa_eq = 2.94e+04 kpc^2 = 11314 x borne w(z_eq) ; w(1100) champ moyen = 0.38
+liaison totale : a_dd = 1.18e-07 m = 1.8e+12 a_max(Lya) ; kappa_eq = 3.66e+03 kpc^2 = 1406 x borne w(z_eq) ; w(1100) champ moyen = 0.048
+Suppression de Weinberg a = m/(16 pi f^2) : f >= 0.246 MeV à 1 eV (20,5-41 MeV à 12-6 meV en 1242 : f_min ∝ 1/m)
+  constituants M ~ f/0,277 (N=3) à f/0,716 (N=20) : 0.89-0.34 MeV ; taille ~ hbar/(M c) = 222-574 fm
+  GMOR (calibrage NJL de 1242, N = 3) : masse nue m0 ~ 2.2e-07 eV, m0/M ~ 2.4e-13 (1242 à 6-12 meV : ~1e-22)
+Estimation de Jeans grossière (k_J = 1/sqrt(kappa) physique, k_J comobile(z_eq) > 15 Mpc^-1) : kappa_eq < 3.8e-04 kpc^2 [ordre de grandeur]
+
+=== (F) Production Affleck-Dine (v27) à 1 eV ===
+T_osc = 15 TeV ; n/s = 0,44 ; distance entre quanta = 4.80e-21 m ; rayon de Hubble c/H = 6.24e-07 m
+taille minimale d'une paire de trios de 0,5 eV : 3.95e-07 m = 8.2e+13 distances ; 0.63 rayon de Hubble
+opérateur |Psi|^10 : n/s = 0,38 N_q (M_UV/M_Pl,red)^(3/2) = 0,44 -> M_UV = 4.30 M_Pl,red (N_q = 0.13)
+opérateur |Psi|^10 : n/s = 0,38 N_q (M_UV/M_Pl,red)^(3/2) = 0,44 -> M_UV = 2.10 M_Pl,red (N_q = 0.38)
+  contrôle fenêtre v27 m = 6 meV : M_UV = 64-130 M_Pl,red (v27 : 40-130)
+  contrôle fenêtre v27 m = 12 meV : M_UV = 40-82 M_Pl,red (v27 : 40-130)

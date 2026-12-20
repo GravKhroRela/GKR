@@ -1,0 +1,42 @@
+=== (A) Trios non appariés : pression de Pauli (gaz de Fermi relativiste idéal, borne inférieure) ===
+Voie lactée à r_ex   (sigma = 150 km/s): g=2: P_F/(rho sigma^2) = 1.45e+02 ; g=20: P_F/(rho sigma^2) = 3.13e+01 ; g=64: P_F/(rho sigma^2) = 1.44e+01
+1e-22 kg/m3          (sigma = 150 km/s): g=2: P_F/(rho sigma^2) = 2.77e+03 ; g=20: P_F/(rho sigma^2) = 5.97e+02 ; g=64: P_F/(rho sigma^2) = 2.75e+02
+voisinage solaire    (sigma = 150 km/s): g=2: P_F/(rho sigma^2) = 9.90e+03 ; g=20: P_F/(rho sigma^2) = 2.14e+03 ; g=64: P_F/(rho sigma^2) = 9.86e+02
+centre de naine      (sigma = 10 km/s): g=2: P_F/(rho sigma^2) = 1.02e+07 ; g=20: P_F/(rho sigma^2) = 2.23e+06 ; g=64: P_F/(rho sigma^2) = 1.03e+06
+
+=== (B) Tremaine-Gunn (maximum de l'espace des phases d'une maxwellienne <= g/h^3) ===
+Voie lactée à r_ex   (sigma = 150 km/s): g=2: m >= 4 eV ; g=20: m >= 2 eV ; g=64: m >= 2 eV
+1e-22 kg/m3          (sigma = 150 km/s): g=2: m >= 13 eV ; g=20: m >= 7 eV ; g=64: m >= 5 eV
+voisinage solaire    (sigma = 150 km/s): g=2: m >= 21 eV ; g=20: m >= 12 eV ; g=64: m >= 9 eV
+centre de naine      (sigma = 10 km/s): g=2: m >= 281 eV ; g=20: m >= 158 eV ; g=64: m >= 118 eV
+Alvey et al. 2021 (vérifié) : m >= 0,13 keV (95 %), indépendant du modèle ; trio de 0,5 eV : facteur 260 en dessous.
+
+=== (C) Paires serrées : la contrainte de Pauli devient (i) n a^3 < 1 et (ii) la répulsion dimère-dimère a_dd = 0,6 a ===
+E0       : a = 11.826 µm, a_dd = 7.096 µm, kappa_eq = hbar^2 a_dd/(G m_p^3) = 2.19e+05 kpc^2, rayon de Thomas-Fermi pi sqrt(kappa) = 1471 kpc ; P_dd/(rho sig^2) [Voie lactée à r_ex] = 4.67e+00 P_dd/(rho sig^2) [1e-22 kg/m3] = 3.89e+02 P_dd/(rho sig^2) [voisinage solaire] = 2.65e+03 P_dd/(rho sig^2) [centre de naine] = 5.95e+06
+sqrt24 E0: a = 5.337 µm, a_dd = 3.202 µm, kappa_eq = hbar^2 a_dd/(G m_p^3) = 9.89e+04 kpc^2, rayon de Thomas-Fermi pi sqrt(kappa) = 988 kpc ; P_dd/(rho sig^2) [Voie lactée à r_ex] = 2.11e+00 P_dd/(rho sig^2) [1e-22 kg/m3] = 1.76e+02 P_dd/(rho sig^2) [voisinage solaire] = 1.19e+03 P_dd/(rho sig^2) [centre de naine] = 2.69e+06
+30 meV   : a = 1.588 µm, a_dd = 0.953 µm, kappa_eq = hbar^2 a_dd/(G m_p^3) = 2.94e+04 kpc^2, rayon de Thomas-Fermi pi sqrt(kappa) = 539 kpc ; P_dd/(rho sig^2) [Voie lactée à r_ex] = 6.27e-01 P_dd/(rho sig^2) [1e-22 kg/m3] = 5.22e+01 P_dd/(rho sig^2) [voisinage solaire] = 3.55e+02 P_dd/(rho sig^2) [centre de naine] = 7.99e+05
+0,1 m_t  : a = 1.186 µm, a_dd = 0.711 µm, kappa_eq = hbar^2 a_dd/(G m_p^3) = 2.2e+04 kpc^2, rayon de Thomas-Fermi pi sqrt(kappa) = 466 kpc ; P_dd/(rho sig^2) [Voie lactée à r_ex] = 4.68e-01 P_dd/(rho sig^2) [1e-22 kg/m3] = 3.90e+01 P_dd/(rho sig^2) [voisinage solaire] = 2.65e+02 P_dd/(rho sig^2) [centre de naine] = 5.97e+05
+totale   : a = 0.197 µm, a_dd = 0.118 µm, kappa_eq = hbar^2 a_dd/(G m_p^3) = 3.66e+03 kpc^2, rayon de Thomas-Fermi pi sqrt(kappa) = 190 kpc ; P_dd/(rho sig^2) [Voie lactée à r_ex] = 7.79e-02 P_dd/(rho sig^2) [1e-22 kg/m3] = 6.49e+00 P_dd/(rho sig^2) [voisinage solaire] = 4.41e+01 P_dd/(rho sig^2) [centre de naine] = 9.93e+04
+Rappel v27 : kappa = 0,1 kpc^2 (cohésion des rotors) ; borne Lyman-alpha kappa_eq < 2e-9 kpc^2.
+
+=== (D) Brisure des paires ===
+eps_b = E0: sigma =    10 km/s : E_rel = 5.56e-10 eV, m_p sigma^2 = 1.11e-09 eV, eps_b/E_rel = 1.00e+06
+eps_b = E0: sigma =   150 km/s : E_rel = 1.25e-07 eV, m_p sigma^2 = 2.50e-07 eV, eps_b/E_rel = 4.45e+03
+eps_b = E0: sigma =  1000 km/s : E_rel = 5.56e-06 eV, m_p sigma^2 = 1.11e-05 eV, eps_b/E_rel = 1.00e+02
+eps_b = E0: sigma =  4500 km/s : E_rel = 1.13e-04 eV, m_p sigma^2 = 2.25e-04 eV, eps_b/E_rel = 4.94e+00
+eps_b = 30 meV: sigma =    10 km/s : E_rel = 5.56e-10 eV, m_p sigma^2 = 1.11e-09 eV, eps_b/E_rel = 5.39e+07
+eps_b = 30 meV: sigma =   150 km/s : E_rel = 1.25e-07 eV, m_p sigma^2 = 2.50e-07 eV, eps_b/E_rel = 2.40e+05
+eps_b = 30 meV: sigma =  1000 km/s : E_rel = 5.56e-06 eV, m_p sigma^2 = 1.11e-05 eV, eps_b/E_rel = 5.39e+03
+eps_b = 30 meV: sigma =  4500 km/s : E_rel = 1.13e-04 eV, m_p sigma^2 = 2.25e-04 eV, eps_b/E_rel = 2.66e+02
+(4500 km/s : ordre de grandeur des vitesses de collision d'amas, de mémoire)
+Le gaz est dégénéré (n lambda_T^3 >> 1, Q1-F) : la fraction brisée à l'équilibre est ~ exp(-E_gap/kT), E_gap ~ eps_b/2.
+  Voie lactée à r_ex  : E0/(2 m sigma^2) = 1.11e+03 -> fraction brisée ~ exp(-1.1e+03)
+  1e-22 kg/m3         : E0/(2 m sigma^2) = 1.11e+03 -> fraction brisée ~ exp(-1.1e+03)
+  voisinage solaire   : E0/(2 m sigma^2) = 1.11e+03 -> fraction brisée ~ exp(-1.1e+03)
+  centre de naine     : E0/(2 m sigma^2) = 2.50e+05 -> fraction brisée ~ exp(-2.5e+05)
+
+=== (E) Liaison minimale : max(taille n a^3, thermique, collisions) ===
+Voie lactée à r_ex  : 2E_F = 0.0909 meV (1/(kF a) = 1) ; 30 kT = 7.51e-03 meV ; collision 1.3e-04 meV
+1e-22 kg/m3         : 2E_F = 1.73 meV (1/(kF a) = 1) ; 30 kT = 7.51e-03 meV ; collision 1.3e-04 meV
+voisinage solaire   : 2E_F = 6.22 meV (1/(kF a) = 1) ; 30 kT = 7.51e-03 meV ; collision 1.3e-04 meV
+centre de naine     : 2E_F = 28.9 meV (1/(kF a) = 1) ; 30 kT = 3.34e-05 meV ; collision 5.6e-07 meV
