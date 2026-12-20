@@ -1,0 +1,10 @@
+(a) n_mec = sqrt(2 p Pi0 chi) = 4.9188e-01 kg/(m s) ; n/hbar = 4.664e+33 m^-3 (= chi omega/hbar = 4.664e+33)
+    par porteur a rho = 1.0 rho0 : n/(hbar rho/m) = 1.482e+23
+    par porteur a rho = 2.7556 rho0 : n/(hbar rho/m) = 5.379e+22
+(b) 3He-B, f_L = 0.5 MHz : E_F* = 1.75 K ; magnons par atome (beta=104 deg) ~ 6.4e-06  -> rapport GKR/He3 ~ 8e+27
+(b) 3He-B, f_L = 1.0 MHz : E_F* = 1.75 K ; magnons par atome (beta=104 deg) ~ 1.3e-05  -> rapport GKR/He3 ~ 4e+27
+(c) frequence orbitale = omega a r = 0.01 kpc (V_c = 2 km/s) ; a 8 kpc : Omega/omega = 0.049 ; a 172.5 kpc : 1.96e-03
+(d) T_inf = 0.087 omega = 1.483e-15 s^-1 ; periode associee 134 Myr ; variation lineaire equivalente sur 700 kpc : 2.12e-18 s^-1/kpc
+(d) T_inf = 0.0894 omega = 1.524e-15 s^-1 ; periode associee 131 Myr ; variation lineaire equivalente sur 700 kpc : 2.18e-18 s^-1/kpc
+    decalage de Tolman a R50 : omega g/c^2 = 3.49e-24 s^-1/kpc ; deficit vs seuil 3.26e-18 : x9.4e+05
+    Omega_K(R50) = 5.93e-18 s^-1 ; T_inf/Omega_K = 257 ; H0 = 2.18e-18 ; c/l = 6.185e-14 (T_inf = 0.0246 c/l)

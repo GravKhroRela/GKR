@@ -1,0 +1,27 @@
+profil D fige : R = -0.169550 (grad +0.05687, champ -0.22642), N = 1.314410, w_r = sqrt(p) = 1.10225
+
+(1) gradient lineaire du gain local, gamma = -L dp_loc/dr :
+  gamma=1e-07  R_trap=+0.00000  R_total=-0.16955
+  gamma=0.01   R_trap=+0.01503  R_total=-0.15452
+  gamma=0.05   R_trap=+0.07513  R_total=-0.09442
+  gamma=0.1    R_trap=+0.15025  R_total=-0.01930
+  gamma=0.2    R_trap=+0.30051  R_total=+0.13096
+  gamma=0.3    R_trap=+0.45076  R_total=+0.28121
+  pente dR/dgamma = 1.5025 -> seuil R_total=0 : gamma* = 0.1128
+
+(2) rampe de frequence nulle dans la matiere (r_a=200 kpc), T(r) = T_inf S3((r-200)/(r_b-200)) :
+  r_b=   700  T(R50)/w_r=0.10  R_trap=+0.34775  R_total=+0.17820
+  r_b=   700  T(R50)/w_r=0.30  R_trap=+0.85370  R_total=+0.68415
+  r_b=   700  T(R50)/w_r=0.50  R_trap=+1.10691  R_total=+0.93736
+  r_b=   700  T(R50)/w_r=1.00  R_trap=+0.63422  R_total=+0.46467
+  r_b=   900  T(R50)/w_r=0.10  R_trap=+0.45977  R_total=+0.29022
+  r_b=   900  T(R50)/w_r=0.30  R_trap=+1.09671  R_total=+0.92716
+  r_b=   900  T(R50)/w_r=0.50  R_trap=+1.35685  R_total=+1.18730
+  r_b=   900  T(R50)/w_r=1.00  R_trap=+0.35873  R_total=+0.18918
+  r_b=  1400  T(R50)/w_r=0.10  R_trap=+0.54010  R_total=+0.37055
+  r_b=  1400  T(R50)/w_r=0.30  R_trap=+1.25264  R_total=+1.08309
+  r_b=  1400  T(R50)/w_r=0.50  R_trap=+1.47496  R_total=+1.30541
+  r_b=  1400  T(R50)/w_r=1.00  R_trap=-0.11389  R_total=-0.28344
+
+(3) decalage gravitationnel (Tolman) : R_trap = +3.078e-07
+(4) Omega_T = c/r (sur profil fige, hors equilibre) : R_trap = +0.5339

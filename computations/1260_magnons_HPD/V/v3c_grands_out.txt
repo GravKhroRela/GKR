@@ -1,0 +1,11 @@
+rampe T(r) = T_inf S3((r-200)/(900-200)) ; amplitude donnee par T_inf/w_r(D)
+T_inf/w_D=0.000 res=1e-13 kkt=+1.9e-06 w_r=1.10225 (omega=1.7043e-14) p_coeur=1.2150 p(R50)=1.2150 d=0.8818 Rc=172.50 R90=390.9 R50=549.9 R10=699.6 lam(400)=0.8886 e_g=4.51% | R_base=-0.1695 R_piege=+0.0000 R_tot=-0.1695 min H1=-0.2149 t_croiss=6.25 Myr  Omega_T(R50)/omega=0.0000 e=-0.304914 dOmega_T/dr(R50)=0.000e+00 s^-1/kpc [4s]
+T_inf/w_D=0.089 res=4e-13 kkt=+2.0e-04 w_r=1.14999 (omega=1.7782e-14) p_coeur=1.3225 p(R50)=1.2139 d=0.9200 Rc=172.50 R90=391.7 R50=545.0 R10=692.5 lam(400)=0.8891 e_g=4.22% | R_base=-0.1744 R_piege=+0.2239 R_tot=+0.0494 min H1=+0.0001 t_croiss=inf Myr  Omega_T(R50)/omega=0.0420 e=-0.250146 dOmega_T/dr(R50)=3.264e-18 s^-1/kpc [25s]
+T_inf/w_D=-0.100 res=3e-13 kkt=+8.0e-05 w_r=1.04622 (omega=1.6177e-14) p_coeur=1.0946 p(R50)=1.2160 d=0.8370 Rc=168.75 R90=389.4 R50=555.8 R10=708.2 lam(400)=0.8875 e_g=6.78% | R_base=-0.1641 R_piege=-0.2565 R_tot=-0.4206 min H1=-0.4672 t_croiss=4.28 Myr  Omega_T(R50)/omega=-0.0540 e=-0.369055 dOmega_T/dr(R50)=-3.651e-18 s^-1/kpc [10s]
+T_inf/w_D=0.300 res=8e-02 kkt=-8.3e-02 w_r=1.21488 (omega=1.8785e-14) p_coeur=1.4759 p(R50)=1.1140 d=0.9719 Rc=168.75 R90=390.9 R50=543.2 R10=690.8 lam(400)=0.8879 e_g=6.47% | R_base=-0.1774 R_piege=+0.7226 R_tot=+0.5452 min H1=+0.5043 t_croiss=inf Myr  Omega_T(R50)/omega=0.1312 e=-0.126914 dOmega_T/dr(R50)=1.095e-17 s^-1/kpc [50s]
+/home/claude/gkr/dossier_1255/V/lib1255.py:64: RuntimeWarning: invalid value encountered in sqrt
+  z = np.sqrt(1 - w)
+/home/claude/gkr/dossier_1255/V/lib1255.py:69: RuntimeWarning: invalid value encountered in sqrt
+  z = np.sqrt(1 - w)
+T_inf/w_D=0.600 res=7e-01 kkt=-7.2e-01 w_r=1.33658 (omega=2.0667e-14) p_coeur=1.7864 p(R50)=1.0561 d=1.0693 Rc=168.75 R90=390.9 R50=534.0 R10=678.4 lam(400)=0.8867 e_g=6.47% | R_base=-0.1866 R_piege=+1.3856 R_tot=+1.1990 min H1=-40.6486 t_croiss=0.44 Myr  Omega_T(R50)/omega=0.2311 e=0.031227 dOmega_T/dr(R50)=2.187e-17 s^-1/kpc [48s]
+T_inf/w_D=1.000 res=2e+00 kkt=-1.6e+00 w_r=1.37819 (omega=2.1310e-14) p_coeur=1.8994 p(R50)=0.6752 d=1.1025 Rc=168.75 R90=389.2 R50=552.0 R10=703.8 lam(400)=0.8867 e_g=6.47% | R_base=-0.1699 R_piege=+1.9996 R_tot=+1.8297 min H1=-511.1992 t_croiss=0.08 Myr  Omega_T(R50)/omega=0.4038 e=0.277532 dOmega_T/dr(R50)=3.652e-17 s^-1/kpc [48s]

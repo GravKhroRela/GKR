@@ -1,0 +1,23 @@
+L=348.955 kpc  ell=157.085 kpc  t_c=0.51234 Myr
+omega_D = sqrt(ap)/t_c = 1.7043e-14 s^-1 ; periode interne 2pi/omega = 11.682 Myr
+|eta| m/hbar (1 eV) = 5.3791e+22
+chi = 2.8860e+13 kg/m ; chi*omega/hbar = 4.664e+33 m^-3 ; rho0/m = 3.147e+10 m^-3
+c/omega = 570.1 kpc  (R50 = 549.9 kpc ; R90 = 391, R10 = 700)
+profil D : p=1.214952 d=0.881799 b_f=2.7556 R_c=172.50 kpc
+  r=  10.00 kpc  lam=1.0000  b=6.4137e+03  Omega_eta/omega=2.3275e+03
+  r=  50.00 kpc  lam=0.9998  b=2.6963e+02  Omega_eta/omega=9.7865e+01
+  r= 100.00 kpc  lam=0.9989  b=6.8574e+01  Omega_eta/omega=2.4910e+01
+  r= 150.00 kpc  lam=0.9964  b=3.4108e+01  Omega_eta/omega=1.2419e+01
+  r= 170.00 kpc  lam=0.9946  b=2.7642e+01  Omega_eta/omega=1.0083e+01
+  r= 172.50 kpc  lam=0.9943  b=3.2060e+00  Omega_eta/omega=1.1697e+00
+  r= 180.00 kpc  lam=0.9934  b=0.0000e+00  Omega_eta/omega=0.0000e+00
+  r= 300.00 kpc  lam=0.9665  b=0.0000e+00  Omega_eta/omega=0.0000e+00
+  r= 399.19 kpc  lam=0.8897  b=0.0000e+00  Omega_eta/omega=0.0000e+00
+  r= 548.69 kpc  lam=0.5042  b=0.0000e+00  Omega_eta/omega=0.0000e+00
+  r= 702.20 kpc  lam=0.0965  b=0.0000e+00  Omega_eta/omega=0.0000e+00
+R=391.0 kpc : g=1.179e-12 m/s2 w=q/a0=0.0099 ; Omega_K=9.886e-18 (x1724) ; maree=1.398e-17 ; g/c=3.93e-21 ; c/R=2.485e-14 (omega/(c/R)=0.686) ; Phi/c2=-1.58e-07
+R=549.9 kpc : g=5.962e-13 m/s2 w=q/a0=0.0050 ; Omega_K=5.928e-18 (x2875) ; maree=8.383e-18 ; g/c=1.99e-21 ; c/R=1.767e-14 (omega/(c/R)=0.965) ; Phi/c2=-1.13e-07
+R=700.0 kpc : g=3.679e-13 m/s2 w=q/a0=0.0031 ; Omega_K=4.127e-18 (x4130) ; maree=5.837e-18 ; g/c=1.23e-21 ; c/R=1.388e-14 (omega/(c/R)=1.228) ; Phi/c2=-8.84e-08
+a0/c = 3.776e-19 s^-1 ; H0 = 2.184e-18 s^-1 ; c/L = 2.784e-14
+piege de decalage gravitationnel : gamma_redshift = 2 p L g/c^2 = 1.736e-07
+M_c = 1.23340e+12 Msun
