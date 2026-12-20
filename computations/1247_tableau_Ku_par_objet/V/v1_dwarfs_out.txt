@@ -1,0 +1,118 @@
+# K_u,v27 = 4e29 J/m ; V1 = V_inf(k=1) = 16.623 km/s ; L = sqrt(K_u,v27/eps_L) = 0.8739 kpc (protocol 0.873) ; kappa = 0.1 kpc^2
+# columns: k_crit (const K) | V_sp | f_crit candidate (polarisable under the candidate iff f_crit > 1) | r_dec (gain-weighted mode radius, kpc) | q/a0 at r_dec | q_max/a0 near | K_eff/K_v27 at q(r_dec)
+
+=== A. Read et al. 2019 dwarf irregulars (Read profile, edge 12.55 rhobar) ; 1237 V_sp in brackets ===
+name         model                        k_crit    V_sp   f_cand   r_dec q_dec/a0  qmax/a0  Keff(q)
+WLM          Read2019 (1237: 24.41)        2.157   24.41    1.459    5.77   0.0565   0.0974    1.088
+DDO52        Read2019 (1237: 27.26)        2.690   27.26    1.914    6.76   0.0607   0.0994    1.007
+DDO87        Read2019 (1237: 25.87)        2.421   25.87    1.414    7.28   0.0509   0.0822    1.216
+DDO154       Read2019 (1237: 28.26)        2.890   28.26    2.343    6.49   0.0679   0.1128    0.893
+Aquarius     Read2019 (1237: 10.79)        0.422   10.79    0.126    2.44   0.0259   0.0458    2.464
+NGC2366      Read2019 (1237: 31.66)        3.626   31.66    2.149   10.64   0.0530   0.0806    1.165
+CVnIdwA      Read2019 (1237: 14.36)        0.746   14.36    0.272    3.51   0.0321   0.0538    1.971
+DDO168       Read2019 (1237: 31.98)        3.700   31.98    2.827    8.68   0.0656   0.1046    0.926
+
+=== B. Local-Group isolated dwarfs, POLARISED hypothesis (law charge of the baryons) ===
+  data: depot isolated_855.csv (LVDB, logM* with M/L_V = 2, logMHI, r_h, sigma) ; overrides verified online:
+  Leo A, Aquarius, SagDIG: Kirby+2017 Table 4 (M* = 3.3e6/1.5e6/1.8e6, M_HI = 7.4e6/2.2e6/8.3e6, r_h = 517/312/277 pc);
+  Leo T: Vaz+2023 (M_HI = 4.1e5, M* ~ M_HI/2, r_h(3D) = 152 pc, sigma = 7.07 (+1.29,-1.12), D = 409 kpc)
+name         model                        k_crit    V_sp   f_cand   r_dec q_dec/a0  qmax/a0  Keff(q)
+AntliaB      law, gas 2 r_h, Mb=1.82e+06    0.388   10.36    0.221    3.10   0.0151   0.1106    4.260
+AntliaB      law, gas 1 r_h, Mb=1.82e+06    0.393   10.42    0.260    2.97   0.0158   0.1256    4.073
+AntliaB      law, gas 3 r_h, Mb=1.82e+06    0.385   10.31    0.207    3.20   0.0147   0.1073    4.392
+AntliaB      iso V_f=12.9 r_c=0.3          0.380   10.24    0.161    3.37   0.0140   0.0790    4.624
+Aquarius     law, gas 2 r_h, Mb=4.43e+06    0.594   12.81    0.339    4.12   0.0178   0.1077    3.614
+Aquarius     law, gas 1 r_h, Mb=4.43e+06    0.615   13.04    0.546    3.62   0.0202   0.1611    3.173
+Aquarius     law, gas 3 r_h, Mb=4.43e+06    0.578   12.64    0.264    4.49   0.0163   0.0930    3.945
+Aquarius     iso V_f=16.1 r_c=0.3          0.603   12.91    0.405    3.91   0.0188   0.1230    3.422
+Cetus        law, gas 2 r_h, Mb=5.13e+06    0.617   13.05    0.276    4.76   0.0164   0.0831    3.920
+Cetus        law, gas 1 r_h, Mb=5.13e+06    0.617   13.05    0.276    4.76   0.0164   0.0831    3.920
+Cetus        law, gas 3 r_h, Mb=5.13e+06    0.617   13.05    0.276    4.76   0.0164   0.0831    3.920
+Cetus        iso V_f=16.7 r_c=0.3          0.651   13.42    0.474    4.01   0.0197   0.1324    3.255
+IC1613       law, gas 2 r_h, Mb=2.73e+08    4.330   34.59    5.339   13.13   0.0431   0.2062    1.447
+IC1613       law, gas 1 r_h, Mb=2.73e+08    4.405   34.89    6.672   12.38   0.0457   0.2429    1.363
+IC1613       law, gas 3 r_h, Mb=2.73e+08    4.273   34.36    4.853   13.66   0.0415   0.1979    1.509
+IC1613       iso V_f=45.0 r_c=0.3          4.989   37.13  462.768    7.97   0.0726   0.9654    0.830
+LeoA         law, gas 2 r_h, Mb=1.31e+07    0.995   16.58    0.585    5.87   0.0215   0.1069    2.981
+LeoA         law, gas 1 r_h, Mb=1.31e+07    1.038   16.94    1.005    5.05   0.0249   0.1700    2.562
+LeoA         law, gas 3 r_h, Mb=1.31e+07    0.964   16.32    0.437    6.49   0.0194   0.0882    3.303
+LeoA         iso V_f=21.1 r_c=0.3          1.062   17.13    1.307    4.71   0.0269   0.2120    2.365
+LeoT         law, gas 2 r_h, Mb=7.50e+05    0.251    8.33    0.114    2.43   0.0124   0.0886    5.198
+LeoT         law, gas 1 r_h, Mb=7.50e+05    0.260    8.48    0.193    2.12   0.0143   0.1394    4.521
+LeoT         law, gas 3 r_h, Mb=7.50e+05    0.245    8.22    0.086    2.67   0.0113   0.0739    5.708
+LeoT         iso V_f=10.3 r_c=0.3          0.238    8.11    0.065    2.90   0.0104   0.0507    6.255
+NGC6822      law, gas 2 r_h, Mb=5.89e+08    6.261   41.60    9.399   15.93   0.0522   0.2412    1.184
+NGC6822      law, gas 1 r_h, Mb=5.89e+08    6.410   42.09   13.209   14.68   0.0565   0.3080    1.088
+NGC6822      law, gas 3 r_h, Mb=5.89e+08    6.145   41.21    8.040   16.88   0.0492   0.2247    1.258
+NGC6822      iso V_f=54.5 r_c=0.3          7.285   44.87 12122705679.442    9.18   0.0927   1.4193    0.634
+PegasusdIrr  law, gas 2 r_h, Mb=1.96e+07    1.209   18.28    0.811    6.52   0.0235   0.1232    2.718
+PegasusdIrr  law, gas 1 r_h, Mb=1.96e+07    1.236   18.48    1.062    6.04   0.0253   0.1526    2.515
+PegasusdIrr  law, gas 3 r_h, Mb=1.96e+07    1.189   18.12    0.719    6.87   0.0223   0.1163    2.865
+PegasusdIrr  iso V_f=23.3 r_c=0.3          1.306   19.00    2.045    5.04   0.0307   0.2590    2.064
+Phoenix      law, gas 2 r_h, Mb=1.67e+06    0.371   10.13    0.207    3.04   0.0148   0.1080    4.365
+Phoenix      law, gas 1 r_h, Mb=1.67e+06    0.373   10.15    0.222    2.98   0.0151   0.1139    4.283
+Phoenix      law, gas 3 r_h, Mb=1.67e+06    0.370   10.11    0.202    3.08   0.0146   0.1068    4.420
+Phoenix      iso V_f=12.6 r_c=0.3          0.363   10.01    0.147    3.32   0.0136   0.0756    4.764
+SagDIG       law, gas 2 r_h, Mb=1.28e+07    1.032   16.89    1.039    4.94   0.0252   0.1792    2.529
+SagDIG       law, gas 1 r_h, Mb=1.28e+07    1.069   17.19    1.970    4.30   0.0289   0.3013    2.194
+SagDIG       law, gas 3 r_h, Mb=1.28e+07    1.004   16.65    0.729    5.45   0.0228   0.1376    2.798
+SagDIG       iso V_f=21.0 r_c=0.3          1.049   17.03    1.273    4.69   0.0267   0.2095    2.384
+Tucana       law, gas 2 r_h, Mb=1.12e+06    0.307    9.21    0.172    2.66   0.0138   0.1085    4.674
+Tucana       law, gas 1 r_h, Mb=1.12e+06    0.307    9.21    0.172    2.66   0.0138   0.1085    4.674
+Tucana       law, gas 3 r_h, Mb=1.12e+06    0.307    9.21    0.172    2.66   0.0138   0.1085    4.674
+Tucana       iso V_f=11.4 r_c=0.3          0.294    9.02    0.098    3.10   0.0119   0.0619    5.453
+UGC4879      law, gas 2 r_h, Mb=1.45e+07    1.106   17.48    1.513    4.88   0.0270   0.2425    2.353
+UGC4879      law, gas 1 r_h, Mb=1.45e+07    1.110   17.51    1.594    4.82   0.0273   0.2515    2.325
+UGC4879      law, gas 3 r_h, Mb=1.45e+07    1.104   17.46    1.484    4.92   0.0268   0.2407    2.373
+UGC4879      iso V_f=21.6 r_c=0.3          1.117   17.57    1.457    4.79   0.0278   0.2227    2.287
+WLM          law, gas 2 r_h, Mb=1.88e+08    3.744   32.17    6.272   10.64   0.0443   0.2753    1.407
+WLM          law, gas 1 r_h, Mb=1.88e+08    3.823   32.50    9.143    9.84   0.0478   0.3575    1.298
+WLM          law, gas 3 r_h, Mb=1.88e+08    3.681   31.89    5.262   11.27   0.0419   0.2542    1.493
+WLM          iso V_f=41.0 r_c=0.3          4.138   33.82   58.321    7.45   0.0644   0.8008    0.945
+
+  summary B (law hypothesis): name, M_b, V_f(law), k_crit range, f_cand range, q_dec range, sigma_obs (LVDB)
+  AntliaB      M_b=1.82e+06 V_f= 12.9  k_crit = 0.380-0.393  (V_sp 10.2-10.4)  f_cand = 0.161-0.260  q_dec/a0 = 0.014-0.016  sigma=8.0
+  Aquarius     M_b=4.43e+06 V_f= 16.1  k_crit = 0.578-0.615  (V_sp 12.6-13.0)  f_cand = 0.264-0.546  q_dec/a0 = 0.016-0.020  sigma=7.8
+  Cetus        M_b=5.13e+06 V_f= 16.7  k_crit = 0.617-0.651  (V_sp 13.1-13.4)  f_cand = 0.276-0.474  q_dec/a0 = 0.016-0.020  sigma=8.3
+  IC1613       M_b=2.73e+08 V_f= 45.0  k_crit = 4.273-4.989  (V_sp 34.4-37.1)  f_cand = 4.853-462.768  q_dec/a0 = 0.041-0.073  sigma=10.8
+  LeoA         M_b=1.31e+07 V_f= 21.1  k_crit = 0.964-1.062  (V_sp 16.3-17.1)  f_cand = 0.437-1.307  q_dec/a0 = 0.019-0.027  sigma=9.0
+  LeoT         M_b=7.50e+05 V_f= 10.3  k_crit = 0.238-0.260  (V_sp 8.1-8.5)  f_cand = 0.065-0.193  q_dec/a0 = 0.010-0.014  sigma=6.0
+  NGC6822      M_b=5.89e+08 V_f= 54.5  k_crit = 6.145-7.285  (V_sp 41.2-44.9)  f_cand = 8.040-12122705679.442  q_dec/a0 = 0.049-0.093  sigma=23.2
+  PegasusdIrr  M_b=1.96e+07 V_f= 23.3  k_crit = 1.189-1.306  (V_sp 18.1-19.0)  f_cand = 0.719-2.045  q_dec/a0 = 0.022-0.031  sigma=12.3
+  Phoenix      M_b=1.67e+06 V_f= 12.6  k_crit = 0.363-0.373  (V_sp 10.0-10.2)  f_cand = 0.147-0.222  q_dec/a0 = 0.014-0.015  sigma=9.3
+  SagDIG       M_b=1.28e+07 V_f= 21.0  k_crit = 1.004-1.069  (V_sp 16.7-17.2)  f_cand = 0.729-1.970  q_dec/a0 = 0.023-0.029  sigma=9.4
+  Tucana       M_b=1.12e+06 V_f= 11.4  k_crit = 0.294-0.307  (V_sp 9.0-9.2)  f_cand = 0.098-0.172  q_dec/a0 = 0.012-0.014  sigma=6.2
+  UGC4879      M_b=1.45e+07 V_f= 21.6  k_crit = 1.104-1.117  (V_sp 17.5-17.6)  f_cand = 1.457-1.594  q_dec/a0 = 0.027-0.028  sigma=9.6
+  WLM          M_b=1.88e+08 V_f= 41.0  k_crit = 3.681-4.138  (V_sp 31.9-33.8)  f_cand = 5.262-58.321  q_dec/a0 = 0.042-0.064  sigma=17.5
+
+=== C. SPARC: lowest Hardy thresholds (1103 list), observed charge, relaxed penalty ===
+name         model                        k_crit    V_sp   f_cand   r_dec q_dec/a0  qmax/a0  Keff(q)
+UGC07577     SPARC obs (Vf=15.9)           0.471   11.40    0.068    6.95   0.0095   0.0276    6.821
+      law check (Y*=0.5): last 3 points r = [1.32 1.51 1.69] kpc ; Vobs = [14.1 15.9 17.8] ; Vlaw = [30.4 31.9 32.4] ; log(Vobs/Vlaw) = [-0.333 -0.302 -0.26 ] ; pulls = [-5.1 -5.  -4.6]
+      all points: median log(Vobs/Vlaw) = -0.349, rms = 0.338, n = 9 ; distance see SPARC table
+CamB         SPARC obs (Vf=16.8)           0.566   12.50    0.113    6.46   0.0121   0.0390    5.366
+      law check (Y*=0.5): last 3 points r = [1.22 1.47 1.79] kpc ; Vobs = [14.7 16.8 20.1] ; Vlaw = [31.9 33.4 33.1] ; log(Vobs/Vlaw) = [-0.336 -0.298 -0.217] ; pulls = [-11.5 -11.   -8.7]
+      all points: median log(Vobs/Vlaw) = -0.424, rms = 0.452, n = 9 ; distance see SPARC table
+D564-8       SPARC obs (Vf=24.0)           1.207   18.27    0.445    8.10   0.0200   0.0582    3.214
+      law check (Y*=0.5): last 3 points r = [2.04 2.56 3.07] kpc ; Vobs = [21.9 24.  25. ] ; Vlaw = [28.9 30.2 31.1] ; log(Vobs/Vlaw) = [-0.12  -0.1   -0.095] ; pulls = [-3.8 -3.3 -3. ]
+      all points: median log(Vobs/Vlaw) = -0.125, rms = 0.163, n = 6 ; distance see SPARC table
+UGC04483     SPARC obs (Vf=24.2)           1.258   18.65    0.898    7.15   0.0222   0.1514    2.877
+      law check (Y*=0.5): last 3 points r = [0.89 1.05 1.21] kpc ; Vobs = [22.9 24.3 24.2] ; Vlaw = [28.6 30.1 31.3] ; log(Vobs/Vlaw) = [-0.097 -0.093 -0.112] ; pulls = [-3.2 -2.6 -5.8]
+      all points: median log(Vobs/Vlaw) = -0.105, rms = 0.121, n = 8 ; distance see SPARC table
+UGC07559     SPARC obs (Vf=31.1)           1.917   23.02    0.950   11.17   0.0229   0.0961    2.792
+      law check (Y*=0.5): last 3 points r = [1.8  2.17 2.53] kpc ; Vobs = [29.7 31.1 32.1] ; Vlaw = [38.7 42.2 45.9] ; log(Vobs/Vlaw) = [-0.115 -0.133 -0.155] ; pulls = [-2.8 -3.5 -4.3]
+      all points: median log(Vobs/Vlaw) = -0.155, rms = 0.177, n = 7 ; distance see SPARC table
+UGC07866     SPARC obs (Vf=30.6)           1.963   23.29    1.242    9.74   0.0263   0.1258    2.423
+      law check (Y*=0.5): last 3 points r = [1.67 2.   2.32] kpc ; Vobs = [28.2 30.6 33.1] ; Vlaw = [37.8 41.2 43.3] ; log(Vobs/Vlaw) = [-0.127 -0.129 -0.116] ; pulls = [-2.4 -2.6 -2.5]
+      all points: median log(Vobs/Vlaw) = -0.122, rms = 0.117, n = 7 ; distance see SPARC table
+
+=== D. law-charge threshold vs baryonic mass (stars = gas/1, r_h from M* ~ (r_h/0.3 kpc)^... fixed r_h grid) ===
+  k_max(M_b): an isolated dwarf of baryonic mass M_b that follows the law is polarisable only if k < k_crit.
+  M_b       V_f(law)   r_h=0.15   r_h=0.3   r_h=0.6 kpc  (k_crit, gas = stars, gas half-mass 2 r_h)
+  3.0e+05    8.19      0.157     0.147     0.134      (k_crit/(V_f/V1)^2 = 0.55-0.65)
+  1.0e+06   11.07      0.293     0.276     0.256      (k_crit/(V_f/V1)^2 = 0.58-0.66)
+  3.0e+06   14.57      0.515     0.489     0.456      (k_crit/(V_f/V1)^2 = 0.59-0.67)
+  1.0e+07   19.69      0.948     0.909     0.857      (k_crit/(V_f/V1)^2 = 0.61-0.68)
+  3.0e+07   25.91      1.639     1.588     1.511      (k_crit/(V_f/V1)^2 = 0.62-0.67)
+  1.0e+08   35.01      2.950     2.892     2.786      (k_crit/(V_f/V1)^2 = 0.63-0.67)
+  1.0e+09   62.26      8.664     8.639     8.537      (k_crit/(V_f/V1)^2 = 0.61-0.62)

@@ -1,0 +1,19 @@
+# 1247 — PROTOCOLE : tableau de la raideur K_u demandée, objet par objet
+
+Écrit le 20 décembre 2026, avant tout calcul. Demande de l'auteur : « établir un tableau de valeurs où l'on liste la valeur K_u attendue en fonction de l'objet astronomique ; ainsi on pourra ajuster notre formule ». Contexte : dans la v27, K_u est une constante (≈ 4×10²⁹ J/m, notée K_u,v27, V_∞ ≈ 16,5 km/s ; K_u = πσ*²V_∞²/2G). L'auteur propose qu'en domaine polarisé « plus le vide est excité, plus il est difficile de l'exciter davantage » ; E en tire une forme candidate **K_eff(q) = ε_Λ κ/𝒱″(q) = ε_Λ ℓ_c(q)²**, ℓ_c = √(κ/𝒱″(q)) (longueur de 1245 ; 1,015 kpc à la paroi de la Voie lactée, q = 0,046 a₀), forme **postulée** [I] (1245 : le canal de la charge qui produit ℓ_c a le mauvais signe). But du dossier : **les données d'abord**, la formule ensuite. Vocabulaire : « charge temporelle » / « la charge » ; jamais « matière noire/sombre », « énergie sombre », « écrantage » ; **jamais « poser la paroi »**.
+
+## Références
+v27 (`V/gkr_v27_ref.tex`) : sélection des phases, tri des naines (seuil de Hardy, V_∞), parois, bascule galaxies/groupes, satellites, Grand Nuage, loi et 𝒱(q). Rapports `V/ref_V_*.md` : 1237 (tri par l'environnement ; Aquarius et CVnIdwA polarisés d'après Read et al. 2019 ; K_u ≳ 0,2), 1240 (Grand Nuage recalculé, K_u ≳ 0,12 K_u,v27 ; Voie lactée tient au-delà de 410–460 kpc ; naines), 1245 (ℓ_c(q), 𝒱″(q), lib1245.py), 1246 (V_∞ entre ≈ 5,8 et 11–14 km/s ; Read et al. 2017 tableau 2 ; seuil de refroidissement atomique 12–17 km/s). Code réutilisable : /home/claude/gkr/dossier_1240/V/, /home/claude/gkr/dossier_1245/V/lib1245.py, /home/claude/gkr/dossier_1246/V/lib1246.py.
+
+## Travail
+1. **Liste d'objets** (au moins) : fond cosmique ; naines isolées près du seuil (Aquarius/DDO 210, CVnIdwA, Leo A, Sag DIG, WLM, IC 1613, NGC 6822, Leo T si utile, et toute naine isolée légère des échantillons Read et al. 2017/2019, LITTLE THINGS, SPARC à basse vitesse) ; Grand Nuage ; M33 ; Voie lactée ; M31 ; une spirale massive ; galaxies centrales de groupes et d'amas (bascule) ; galaxies ultra-diffuses si pertinentes ; un objet à grand z si une contrainte existe. Données vérifiées en ligne (vitesse asymptotique ou maximale, masse baryonique, distance, isolement), sinon « de mémoire, non vérifié ».
+2. **Pour chaque objet**, dans le cadre de la v27, la **contrainte sur K_u** (valeur, borne inférieure ou supérieure, en unités K_u,v27) et **par quel mécanisme** elle vient (seuil de Hardy : polarisé ou non ; tenue du domaine ; position ou tenue de la paroi ; bascule ; satellite), avec le raisonnement chiffré. Distinguer ce que les données demandent de ce que la construction demande. Si un objet ne contraint pas K_u, le dire.
+3. **Le champ de soutien q** (en unités a₀) à l'endroit décisif pour chaque contrainte (paroi, rayon du seuil), et la masse baryonique et V : ce sont les abscisses pour ajuster une formule K(q) ou K(M).
+4. **Comparaison** : colonne K_eff(q)/K_u,v27 = (ℓ_c(q)/0,873 kpc)² (ε_Λ = 5,50×10⁻¹⁰ J/m³, κ = 0,1 kpc²) ; dire si une constante unique, une loi décroissante en q (ou en M), ou la forme candidate est compatible avec l'ensemble des contraintes ; ne pas forcer. Signaler le risque de confusion avec le seuil de refroidissement atomique.
+5. **Livrables** : `V/table_Ku.csv` (colonnes : objet, type, M_b [M☉], V [km/s], lieu décisif, q/a₀, contrainte (=, ≥, ≤), K_u/K_u,v27 (min, max), mécanisme, statut, référence) et `V/V_1247.md` (méthode, tableau commenté, verdict sur les formes possibles, limites).
+
+## Critères
+Statuts [D]/[N]/[C]/[Ca]/[I]/[O]/[P]/[A] ; chiffres vérifiés numériquement ; références et données vérifiées en ligne. Aucune coïncidence présentée comme dérivation.
+
+## V
+Agent indépendant, code propre dans V/, ne lit jamais E/. Temps limité : le rapport de V tient lieu d'analyse, relu par E.
