@@ -1,0 +1,9 @@
+normalisation critique Z = int N/eps = 2.78232 (N en unites de N_F, eps en Delta_P)
+s=1.0e-10  y=1.3800e-05  y^2/s=1.9043
+s=1.0e-09  y=4.2585e-05  y^2/s=1.8135
+s=1.0e-08  y=1.3359e-04  y^2/s=1.7847
+s=1.0e-07  y=4.2140e-04  y^2/s=1.7757
+s=1.0e-06  y=1.3317e-03  y^2/s=1.7734
+pente d ln y / d ln s = 0.4965
+pente normalisee N'(0) = 0.5646 ; prediction 'pente seule' y^2/s = 1/N'(0) = 1.7713
+(la derive de y^2/s aux plus petits s vient de la precision ~1e-5 de la normalisation critique Z, qui agit comme un petit ecart epsilon_G ; pour s >= 1e-8 on retrouve 1/N_prime(0) a 0,5 % pres)

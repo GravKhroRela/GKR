@@ -86,3 +86,4 @@
 | 1263 | computations/1263_axe_khronon | Accélération du khronon comme axe de K_⊥ : terme nouveau, propre, sans champ ajouté ; rétroaction sur le lapse d'ordre un (seuil k_⊥ 0,45 ; à k = 1, min H₁ = +0,12) ; saturation réglée ; centrage sur le Groupe Local |
 | 1265 | computations/1265_GKR_minimale | GKR minimale : criticalité + sélection thermodynamique sans parois ; marche à mc² ≈ 2,5–3 eV (tri des amas par condensation, frontière centrée 0,3–1,3 Mpc) ; inventaire et rotation héritée ouverts |
 | 1266 | computations/1266_origine_du_2 | Origine de la densité d'états linéaire : 2 = 1 (équateur de nœuds) + 1 (longueur du spin) ; cône de Dirac exact (18ξ) ; 5/8 = ½ + ⅛ ; 72 naturel seulement en d = 3 ; correction ρ′(0) = 0 |
+| 1267 | computations/1267_dictionnaire_Dirac | Dictionnaire graphène / ³He polaire / GKR : meilleur analogue = phase polaire ; loi de Milgrom = énergie de fermeture d'une ligne de nœuds ; gravitons = phonons du milieu ; Dvali–Gomez = parenté |
