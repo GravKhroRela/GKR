@@ -1,0 +1,52 @@
+(3) rho_c/s = 0.4373 eV (g_s0=3.909) ; avec g_s0=3.931 (N_eff=3.044) : 0.4349 eV
+    => K requis : 0.4373 eV/m  -> m=2 : 0.2187 ; 2.5 : 0.1749 ; 3 : 0.1458 ; 3.4 : 0.1286
+
+(5a) M_UV = M_Pl = 1.221e19 GeV : facteur (M_Pl/M_Pl,red)^(3/2) = 11.229 ; m_pred divise par 11.229
+     plage grille : 0.170 - 0.845 eV ; mediane 0.446 eV
+     M_UV requis (en M_Pl,red) pour m = 2 / 2.5 / 3 / 3.4 eV, par (c_H, A), mediane en theta :
+       1.0_0.1   K_med=0.0573 : 2.44 / 2.10 / 1.86 / 1.71
+       1.0_0.3   K_med=0.0594 : 2.38 / 2.05 / 1.82 / 1.67
+       1.0_1.0   K_med=0.0766 : 2.01 / 1.73 / 1.54 / 1.41
+       3.0_0.1   K_med=0.0817 : 1.93 / 1.66 / 1.47 / 1.35
+       3.0_0.3   K_med=0.0876 : 1.84 / 1.59 / 1.40 / 1.29
+       3.0_1.0   K_med=0.1090 : 1.59 / 1.37 / 1.21 / 1.12
+       10.0_0.1  K_med=0.1340 : 1.39 / 1.19 / 1.06 / 0.97
+       10.0_0.3  K_med=0.1423 : 1.33 / 1.15 / 1.02 / 0.93
+       10.0_1.0  K_med=0.1815 : 1.13 / 0.98 / 0.86 / 0.79
+
+(5b) g_* : la dynamique adimensionnee ne depend pas de g ; K = (...)/C_g, C_g ~ g_s g^(-3/4) -> m ~ g^(1/4) si g=g_s
+     g_* =  106.75 : C_g = 7.3989 ; m/m(106.75) = 1.0000
+     g_* =  120.00 : C_g = 7.6185 ; m/m(106.75) = 1.0297
+     g_* =  228.75 : C_g = 8.9519 ; m/m(106.75) = 1.2099
+
+(6a) T_osc (3H = m, g=106.75) :
+     m = 1.0 eV : T(3H=m) = 15.40 TeV ; T(H=m) = 26.68 TeV
+     m = 2.0 eV : T(3H=m) = 21.78 TeV ; T(H=m) = 37.73 TeV
+     m = 2.5 eV : T(3H=m) = 24.35 TeV ; T(H=m) = 42.18 TeV
+     m = 3.0 eV : T(3H=m) = 26.68 TeV ; T(H=m) = 46.21 TeV
+     m = 3.4 eV : T(3H=m) = 28.40 TeV ; T(H=m) = 49.19 TeV
+
+(6b) formule n/s ~ 0.38 N_q (M/M_Pl,red)^(3/2), N_q = 0.13-0.38 -> n/s = 0.049-0.144 (m = 3.0-8.9 eV)
+     Reecriture exacte (V) : K = 3 N_q (c_H/10)^(1/4) / C_g avec N_q = n a^3 / (m |Psi_att(H=m/3)|^2 a_osc^3), |Psi_att|^8 = c_H H^2 M^6/10
+     -> coefficient 3/C_g = 0.4055 (c_H=10) ; 3 (0.1)^(1/4)/C_g = 0.2280 (c_H=1) ; 3 (0.3)^(1/4)/C_g = 0.3001 (c_H=3)
+     N_q implicite (nombre de quanta, pas charge) et eps median par (c_H, A) :
+       1.0_0.1   N_q(def V) med 0.251 [0.244-0.256] ; K/0.38 med 0.151 ; eps med 0.060 ; 0.38*eps_med = 0.0229 vs K_med 0.0573
+       1.0_0.3   N_q(def V) med 0.261 [0.233-0.270] ; K/0.38 med 0.156 ; eps med 0.170 ; 0.38*eps_med = 0.0647 vs K_med 0.0594
+       1.0_1.0   N_q(def V) med 0.336 [0.202-0.346] ; K/0.38 med 0.202 ; eps med 0.230 ; 0.38*eps_med = 0.0872 vs K_med 0.0766
+       3.0_0.1   N_q(def V) med 0.272 [0.262-0.276] ; K/0.38 med 0.215 ; eps med 0.104 ; 0.38*eps_med = 0.0394 vs K_med 0.0817
+       3.0_0.3   N_q(def V) med 0.292 [0.250-0.297] ; K/0.38 med 0.231 ; eps med 0.248 ; 0.38*eps_med = 0.0943 vs K_med 0.0876
+       3.0_1.0   N_q(def V) med 0.363 [0.223-0.423] ; K/0.38 med 0.287 ; eps med 0.123 ; 0.38*eps_med = 0.0468 vs K_med 0.1090
+       10.0_0.1  N_q(def V) med 0.330 [0.312-0.335] ; K/0.38 med 0.353 ; eps med 0.197 ; 0.38*eps_med = 0.0749 vs K_med 0.1340
+       10.0_0.3  N_q(def V) med 0.351 [0.300-0.398] ; K/0.38 med 0.375 ; eps med 0.179 ; 0.38*eps_med = 0.0680 vs K_med 0.1423
+       10.0_1.0  N_q(def V) med 0.448 [0.338-0.566] ; K/0.38 med 0.478 ; eps med 0.073 ; 0.38*eps_med = 0.0277 vs K_med 0.1815
+
+(6c) rho_Psi/rho_rad a 3H = m (M = M_Pl,red) = 3 rho~ (m/M_Pl,red)^(1/2) ; rho~ = rho/(m^2 R*^2)
+     c_H=   1 A=0.3 m=2.5 eV : |u|=0.392, rho~=0.123, rho_Psi/rho_rad = 1.19e-14
+     c_H=   1 A=0.3 m=3.0 eV : |u|=0.392, rho~=0.123, rho_Psi/rho_rad = 1.30e-14
+     c_H=   3 A=0.3 m=2.5 eV : |u|=0.523, rho~=0.138, rho_Psi/rho_rad = 1.33e-14
+     c_H=   3 A=0.3 m=3.0 eV : |u|=0.523, rho~=0.138, rho_Psi/rho_rad = 1.45e-14
+     c_H=  10 A=0.3 m=2.5 eV : |u|=0.701, rho~=0.019, rho_Psi/rho_rad = 1.86e-15
+     c_H=  10 A=0.3 m=3.0 eV : |u|=0.701, rho~=0.019, rho_Psi/rho_rad = 2.04e-15
+
+(6d) aujourd'hui m=2.5 eV : |Psi|^2 ~ 1.55e-12 eV^2 ; |Psi|^8/(m^2 M^6) = 4.5e-213 ; A|Psi|^4/(m M^3) = 6.7e-107 (A=1)
+(6d) aujourd'hui m=3.0 eV : |Psi|^2 ~ 1.08e-12 eV^2 ; |Psi|^8/(m^2 M^6) = 7.2e-214 ; A|Psi|^4/(m M^3) = 2.7e-107 (A=1)

@@ -1,0 +1,11 @@
+rho_c/s = 0.4373 eV ; C_s = 7.3989
+c_H= 1.0 A=0.1 | K med 0.0528 [0.0513, 0.0539] | m med 8.281 eV [8.112, 8.523] | |eps| med 0.060 max 0.085 | Jstd max 1.2e-03 | ok True
+c_H= 1.0 A=0.3 | K med 0.0547 [0.0490, 0.0568] | m med 7.999 eV [7.693, 8.922] | |eps| med 0.172 max 0.242 | Jstd max 1.2e-03 | ok True
+c_H= 1.0 A=1.0 | K med 0.0710 [0.0430, 0.0731] | m med 6.164 eV [5.981, 10.176] | |eps| med 0.238 max 0.572 | Jstd max 1.2e-03 | ok True
+c_H= 3.0 A=0.1 | K med 0.0824 [0.0795, 0.0834] | m med 5.307 eV [5.243, 5.504] | |eps| med 0.105 max 0.149 | Jstd max 1.2e-03 | ok True
+c_H= 3.0 A=0.3 | K med 0.0881 [0.0761, 0.0897] | m med 4.966 eV [4.877, 5.744] | |eps| med 0.259 max 0.392 | Jstd max 1.2e-03 | ok True
+c_H= 3.0 A=1.0 | K med 0.1088 [0.0736, 0.1273] | m med 4.021 eV [3.435, 5.938] | |eps| med 0.107 max 0.569 | Jstd max 1.2e-03 | ok True
+c_H=10.0 A=0.1 | K med 0.1340 [0.1265, 0.1357] | m med 3.264 eV [3.223, 3.458] | |eps| med 0.189 max 0.285 | Jstd max 1.2e-03 | ok True
+c_H=10.0 A=0.3 | K med 0.1436 [0.1259, 0.1616] | m med 3.046 eV [2.707, 3.475] | |eps| med 0.201 max 0.567 | Jstd max 1.2e-03 | ok True
+c_H=10.0 A=1.0 | K med 0.1845 [0.1371, 0.2099] | m med 2.371 eV [2.083, 3.191] | |eps| med 0.057 max 0.526 | Jstd max 1.2e-03 | ok True
+TOUT : m de 2.083 à 10.176 eV, médiane 4.972 eV, rapport max/min 4.88

@@ -1,0 +1,15 @@
+c_H= 1.0 h_i=    10 : K med 0.0582  m 7.52 eV
+c_H= 1.0 h_i=    30 : K med 0.0538  m 8.13 eV
+c_H= 1.0 h_i=   100 : K med 0.0600  m 7.29 eV
+c_H= 1.0 h_i=   300 : K med 0.0621  m 7.05 eV
+c_H= 1.0 h_i=  1000 : K med 0.0549  m 7.97 eV
+c_H= 3.0 h_i=    10 : K med 0.0852  m 5.13 eV
+c_H= 3.0 h_i=    30 : K med 0.0863  m 5.07 eV
+c_H= 3.0 h_i=   100 : K med 0.0849  m 5.15 eV
+c_H= 3.0 h_i=   300 : K med 0.0876  m 4.99 eV
+c_H= 3.0 h_i=  1000 : K med 0.0841  m 5.20 eV
+c_H=10.0 h_i=    10 : K med 0.1529  m 2.86 eV
+c_H=10.0 h_i=    30 : K med 0.1511  m 2.89 eV
+c_H=10.0 h_i=   100 : K med 0.1495  m 2.93 eV
+c_H=10.0 h_i=   300 : K med 0.1486  m 2.94 eV
+c_H=10.0 h_i=  1000 : K med 0.1492  m 2.93 eV

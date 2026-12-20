@@ -1,0 +1,3 @@
+c_H= 1.0, A in [0.1,1] : toutes phases 5.543-9.493 eV (rapport 1.71) ; hors excl. 5.543-9.162 (rapport 1.65), mediane 7.484, fraction dans 2-3.4 eV 0.00 ; charge nette seule : 12.2-495 eV
+c_H= 3.0, A in [0.1,1] : toutes phases 3.443-6.542 eV (rapport 1.90) ; hors excl. 3.443-5.783 (rapport 1.68), mediane 4.992, fraction dans 2-3.4 eV 0.00 ; charge nette seule : 6.8-221 eV
+c_H=10.0, A in [0.1,1] : toutes phases 1.905-3.591 eV (rapport 1.89) ; hors excl. 2.261-3.446 (rapport 1.52), mediane 3.084, fraction dans 2-3.4 eV 0.97 ; charge nette seule : 5.0-940 eV

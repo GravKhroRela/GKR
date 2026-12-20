@@ -1,0 +1,5 @@
+(i) c_H=1.0 A=0.3 th=0.2: K(u, ln tau, Radau) = 0.05771 ; K(v, LSODA) = 0.05774 ; eps 0.24397 vs 0.24384
+(i) c_H=10.0 A=1.0 th=0.4: K(u, ln tau, Radau) = 0.18136 ; K(v, LSODA) = 0.18118 ; eps 0.07054 vs 0.07061
+(i) c_H=3.0 A=0.1 th=0.9: K(u, ln tau, Radau) = 0.07993 ; K(v, LSODA) = 0.08006 ; eps 0.12987 vs 0.12966
+(ii) A=0 : eps final = 1.04e-13 (attendu 0)
+(iii) champ libre : N(50)=1.00205794 N(400)=1.00205790 (invariant adiabatique)

@@ -1,0 +1,30 @@
+Reference : h_i=100, tau_end=400, LSODA rtol 1e-10 ; 5 couples (c_H,A) x 6 phases
+tolerance rtol=1e-8, atol=1e-11               max|dK/K| = 7.38e-06   max|d eps| = 2.44e-08
+tolerance rtol=1e-12, atol=1e-15              max|dK/K| = 6.59e-08   max|d eps| = 6.81e-10
+integrateur Radau rtol=1e-10                  max|dK/K| = 4.96e-08   max|d eps| = 6.83e-10
+integrateur DOP853 rtol=1e-11                 max|dK/K| = 4.96e-08   max|d eps| = 6.82e-10
+fin tau_end=100                               max|dK/K| = 8.03e-07   max|d eps| = 3.74e-05
+fin tau_end=1600                              max|dK/K| = 2.48e-07   max|d eps| = 2.32e-06
+depart h_i=300 (attracteur)                   max|dK/K| = 2.47e-02   max|d eps| = 1.78e-02
+depart h_i=30 (attracteur)                    max|dK/K| = 4.22e-02   max|d eps| = 5.87e-02
+depart h_i=100, R^8=c_H h^2/10, R'=0          max|dK/K| = 4.45e-01   max|d eps| = 9.71e-02
+depart h_i=30, R^8=c_H h^2/10, R'=0           max|dK/K| = 3.56e-01   max|d eps| = 2.32e-01
+depart h_i=10 (attracteur)                    max|dK/K| = 7.33e-02   max|d eps| = 2.22e-01
+
+Distribution sur 48 phases selon h_i (K med/min/max) :
+  c_H=  10 A=1.0 h_i=  30 : K med 0.1815 min 0.1356 max 0.2239
+  c_H=  10 A=1.0 h_i= 100 : K med 0.1815 min 0.1371 max 0.2296
+  c_H=  10 A=1.0 h_i= 300 : K med 0.1819 min 0.1359 max 0.2301
+  c_H=   1 A=1.0 h_i=  30 : K med 0.0767 min 0.0459 max 0.0786
+  c_H=   1 A=1.0 h_i= 100 : K med 0.0766 min 0.0461 max 0.0789
+  c_H=   1 A=1.0 h_i= 300 : K med 0.0768 min 0.0460 max 0.0790
+  c_H=   3 A=1.0 h_i=  30 : K med 0.1094 min 0.0663 max 0.1269
+  c_H=   3 A=1.0 h_i= 100 : K med 0.1090 min 0.0668 max 0.1270
+  c_H=   3 A=1.0 h_i= 300 : K med 0.1091 min 0.0671 max 0.1272
+
+rho a^3 moyenne sur une periode (repere u, terme c_H H^2 garde) : derive relative entre tau=200, 400, 800
+  c_H=   1 A=0.1 : <rho a^3> = 0.149858 0.149858 0.149857 ; derives 2.0e-06 3.0e-06
+  c_H=   1 A=1.0 : <rho a^3> = 0.205938 0.205938 0.205937 ; derives 3.3e-06 2.1e-06
+  c_H=  10 A=0.1 : <rho a^3> = 0.354849 0.354853 0.354855 ; derives 1.0e-05 6.9e-06
+  c_H=  10 A=1.0 : <rho a^3> = 0.498195 0.498203 0.498206 ; derives 1.6e-05 6.4e-06
+  c_H=   3 A=0.3 : <rho a^3> = 0.233247 0.233247 0.233247 ; derives 3.2e-06 1.2e-07
