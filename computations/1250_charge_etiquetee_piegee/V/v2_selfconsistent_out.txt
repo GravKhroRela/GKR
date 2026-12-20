@@ -1,0 +1,29 @@
+
+## k = 0.300 (ell = 191 kpc)
+  start: trial wall r0 = 180, w = 300
+   it  0: r_c =  180.0  q(r_c)/a0 = 0.046  shot R_h =  188.1  lam(r_c) = 0.689  max|du| = 8.201e-01  rho_min = 1.60e+04
+   it  1: r_c =  140.3  q(r_c)/a0 = 0.076  shot R_h =  152.4  lam(r_c) = 0.898  max|du| = 6.531e-01  rho_min = -4.20e+04
+   it  2: r_c =  125.9  q(r_c)/a0 = 0.094  shot R_h =  136.7  lam(r_c) = 0.924  max|du| = 5.034e-01  rho_min = -1.00e+05
+   it  3: r_c =  116.8  q(r_c)/a0 = 0.110  shot R_h =  126.5  lam(r_c) = 0.937  max|du| = 4.403e-01  rho_min = -9.79e+04
+   it  4: r_c =  110.2  q(r_c)/a0 = 0.123  shot R_h =  119.1  lam(r_c) = 0.945  max|du| = 3.930e-01  rho_min = -6.74e+04
+   it  5: r_c =  105.1  q(r_c)/a0 = 0.135  shot R_h =  113.4  lam(r_c) = 0.950  max|du| = 3.556e-01  rho_min = -2.72e+04
+   it  6: r_c =  101.0  q(r_c)/a0 = 0.146  shot R_h =  108.7  lam(r_c) = 0.953  max|du| = 3.254e-01  rho_min = 2.48e+04
+   it  7: r_c =   97.6  q(r_c)/a0 = 0.157  shot R_h =  104.8  lam(r_c) = 0.956  max|du| = 3.008e-01  rho_min = 9.82e+04
+   it  8: r_c =   94.8  q(r_c)/a0 = 0.167  shot R_h =  101.6  lam(r_c) = 0.958  max|du| = 2.808e-01  rho_min = 1.04e+05
+   it  9: r_c =   92.3  q(r_c)/a0 = 0.176  shot R_h =   98.7  lam(r_c) = 0.960  max|du| = 2.634e-01  rho_min = 1.08e+05
+   it 10: r_c =   90.0  q(r_c)/a0 = 0.185  shot R_h =   96.3  lam(r_c) = 0.962  max|du| = 2.523e-01  rho_min = 1.14e+05
+   it 11: r_c =   88.0  q(r_c)/a0 = 0.193  shot R_h =   94.0  lam(r_c) = 0.963  max|du| = 2.408e-01  rho_min = 1.19e+05
+   it 12: r_c =   86.2  q(r_c)/a0 = 0.201  shot R_h =   91.9  lam(r_c) = 0.963  max|du| = 2.289e-01  rho_min = 1.23e+05
+   it 13: r_c =   84.5  q(r_c)/a0 = 0.210  shot R_h =   90.0  lam(r_c) = 0.965  max|du| = 2.216e-01  rho_min = 1.28e+05
+   it 14: r_c =   83.0  q(r_c)/a0 = 0.217  shot R_h =   88.3  lam(r_c) = 0.965  max|du| = 2.116e-01  rho_min = 1.32e+05
+   it 15: r_c =   81.6  q(r_c)/a0 = 0.225  shot R_h =   86.8  lam(r_c) = 0.966  max|du| = 2.036e-01  rho_min = 1.36e+05
+   it 16: r_c =   80.3  q(r_c)/a0 = 0.232  shot R_h =   85.3  lam(r_c) = 0.967  max|du| = 1.967e-01  rho_min = 1.40e+05
+   it 17: r_c =   79.1  q(r_c)/a0 = 0.239  shot R_h =   83.9  lam(r_c) = 0.967  max|du| = 1.900e-01  rho_min = 1.44e+05
+   it 18: r_c =   78.0  q(r_c)/a0 = 0.246  shot R_h =   82.7  lam(r_c) = 0.967  max|du| = 1.824e-01  rho_min = 1.48e+05
+   it 19: r_c =   76.9  q(r_c)/a0 = 0.253  shot R_h =   81.5  lam(r_c) = 0.968  max|du| = 1.809e-01  rho_min = 1.52e+05
+   it 20: r_c =   75.9  q(r_c)/a0 = 0.260  shot R_h =   80.4  lam(r_c) = 0.968  max|du| = 1.763e-01  rho_min = 1.56e+05
+   it 21: r_c =   75.0  q(r_c)/a0 = 0.266  shot R_h =   79.3  lam(r_c) = 0.968  max|du| = 1.681e-01  rho_min = 1.60e+05
+   it 22: r_c =   74.1  q(r_c)/a0 = 0.272  shot R_h =   78.3  lam(r_c) = 0.969  max|du| = 1.648e-01  rho_min = 1.63e+05
+   it 23: r_c =   73.3  q(r_c)/a0 = 0.278  shot R_h =   77.4  lam(r_c) = 0.969  max|du| = 1.576e-01  rho_min = 1.66e+05
+   it 24: r_c =   72.5  q(r_c)/a0 = 0.285  shot R_h =   76.6  lam(r_c) = 0.969  max|du| = 1.552e-01  rho_min = 1.69e+05
+  end: R_h = 77.5 kpc ; r_c = 71.8 (law 180) ; q(r_c)/a0 = 0.290 ; V/V_law at [50, 80, 100, 150, 200] = 1.00 1.49 1.33 1.09 1.00 ; 399 s

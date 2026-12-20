@@ -1,0 +1,25 @@
+## 1. floor Pi0(z)/2 and ell(z) (k = 0.3)
+  z = 0.0 : E^2 =   1.00 ; floor =   0.50 PI0(0) ; ell =   191 kpc
+  z = 0.5 : E^2 =   1.75 ; floor =   0.87 PI0(0) ; ell =   145 kpc
+  z = 1.0 : E^2 =   3.21 ; floor =   1.60 PI0(0) ; ell =   107 kpc
+  z = 2.0 : E^2 =   9.19 ; floor =   4.60 PI0(0) ; ell =    63 kpc
+  z = 3.0 : E^2 =  20.84 ; floor =  10.42 PI0(0) ; ell =    42 kpc
+  z = 5.0 : E^2 =  68.72 ; floor =  34.36 PI0(0) ; ell =    23 kpc
+
+## 2. MW, k = 0.3, N fixed (1.214e+12): least-compressed zero of F_z along w (r0 = 5, 10, 20 kpc)
+  z = 0.0 : r0 = 5, w = 492, R_h = 251 ; r_c = 110.7 kpc (law 180) ; q(r_c)/a0 = 0.122 ; V/V_law(80,100,150) = 1.05 1.17 1.09
+  z = 0.5 : r0 = 5, w = 458, R_h = 234 ; r_c = 106.7 kpc (law 180) ; q(r_c)/a0 = 0.131 ; V/V_law(80,100,150) = 1.07 1.22 1.09
+  z = 1.0 : r0 = 5, w = 419, R_h = 215 ; r_c = 101.7 kpc (law 180) ; q(r_c)/a0 = 0.144 ; V/V_law(80,100,150) = 1.10 1.30 1.09
+  z = 2.0 : r0 = 5, w = 343, R_h = 177 ; r_c = 91.3 kpc (law 180) ; q(r_c)/a0 = 0.179 ; V/V_law(80,100,150) = 1.23 1.33 1.09
+
+## 3. trapped birth density vs the penalty of a later epoch: sig*^2 rho_nais(z_b)/Pi0(z) = E(z_b)^2/E(z)^2
+  born at z_b = 1 : today 3.2 ; at z = 1 1.0   (coexistence needs 1/2; latent heat is eliminated from the wall balance)
+  born at z_b = 2 : today 9.2 ; at z = 1 2.9   (coexistence needs 1/2; latent heat is eliminated from the wall balance)
+  born at z_b = 4 : today 40.1 ; at z = 1 12.5   (coexistence needs 1/2; latent heat is eliminated from the wall balance)
+  born at z_b = 7 : today 162.0 ; at z = 1 50.5   (coexistence needs 1/2; latent heat is eliminated from the wall balance)
+
+## 4. area law if only the charge present at birth is labelled (fraction f of N_MW)
+  f = 0.01 : R_A =   3.9 kpc ; V_c(R_A) = 186 km/s
+  f = 0.05 : R_A =   8.6 kpc ; V_c(R_A) = 216 km/s
+  f = 0.25 : R_A =  19.3 kpc ; V_c(R_A) = 278 km/s
+  f = 1.00 : R_A =  38.7 kpc ; V_c(R_A) = 375 km/s
