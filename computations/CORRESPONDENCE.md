@@ -83,3 +83,4 @@
 | 1260 | computations/1260_magnons_HPD | Domaine tournant comme HPD/Q-ball de magnons : η est un terme de Larmor nul dans la paroi ; un piège de fréquence (9 % de ω) stabiliserait le dipôle mais n'a pas d'origine connue |
 | 1258 | computations/1258_cout_transverse | ³He-A donne k_⊥ = 1 (min H₁ = +0,53) mais n'oriente pas l'axe vers q̂ ; seule forme cohérente : raideur lisant la direction du champ, saturée, métrique causale |
 | 1264 | computations/1264_rotation_heritee | Rotation héritée : l'alerte tient avec un moment réaliste (−4 à −38 % du champ à 100–150 kpc) ; interne à la v27 ; choix pour l'auteur |
+| 1263 | computations/1263_axe_khronon | Accélération du khronon comme axe de K_⊥ : terme nouveau, propre, sans champ ajouté ; rétroaction sur le lapse d'ordre un (seuil k_⊥ 0,45 ; à k = 1, min H₁ = +0,12) ; saturation réglée ; centrage sur le Groupe Local |

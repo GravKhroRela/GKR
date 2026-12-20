@@ -1,0 +1,48 @@
+checks: min H1(k=0) = -0.21485 (1255: -0.21485) ; R(k=0) = -0.16954 (note: -0.16955)
+
+(i) frozen axis (a-hat = q-hat = r-hat at frozen matter), F = 1:
+   k_perp=0.230: min H1 = -0.04184   R = +0.00090
+   k_perp=0.286: min H1 = +0.00008   R = +0.04239
+   k_perp=0.290: min H1 = +0.00307   R = +0.04536
+   k_perp=0.500: min H1 = +0.15954   R = +0.20098
+   k_perp=1.000: min H1 = +0.52783   R = +0.57149
+
+(ii) frozen axis, saturating F: threshold a_s (min H1 = 0), on |a| (charge+baryons) and on |q| (charge only):
+   F=s2/(1+s2)  k=0.29: stable for a_s < 5.433e-04 a0 (on |a|) ; q_s < 5.181e-04 a0 (on |q|)
+   F=s2/(1+s2)  k=0.50: stable for a_s < 4.461e-03 a0 (on |a|) ; q_s < 4.255e-03 a0 (on |q|)
+   F=s2/(1+s2)  k=1.00: stable for a_s < 8.931e-03 a0 (on |a|) ; q_s < 8.517e-03 a0 (on |q|)
+   F=1-exp(-s2) k=0.29: stable for a_s < 1.761e-03 a0 (on |a|) ; q_s < 1.679e-03 a0 (on |q|)
+   F=1-exp(-s2) k=0.50: stable for a_s < 5.712e-03 a0 (on |a|) ; q_s < 5.447e-03 a0 (on |q|)
+   F=1-exp(-s2) k=1.00: stable for a_s < 1.005e-02 a0 (on |a|) ; q_s < 9.585e-03 a0 (on |q|)
+   F=s/(1+s)    k=0.29: stable for a_s < 7.039e-05 a0 (on |a|) ; q_s < 6.712e-05 a0 (on |q|)
+   F=s/(1+s)    k=0.50: stable for a_s < 3.937e-03 a0 (on |a|) ; q_s < 3.754e-03 a0 (on |q|)
+   F=s/(1+s)    k=1.00: stable for a_s < 1.385e-02 a0 (on |a|) ; q_s < 1.321e-02 a0 (on |q|)
+
+(iii) lapse response, Newtonian stiffness (s = 1), F = 1:
+   k_perp=  0.29: min H1 = -0.05642   R = -0.01410
+   k_perp=  0.50: min H1 = +0.01455   R = +0.05586
+   k_perp=  1.00: min H1 = +0.12200   R = +0.16364
+   k_perp=  2.00: min H1 = +0.23588   R = +0.28507
+   k_perp=  5.00: min H1 = +0.37445   R = +0.46390
+   k_perp= 20.00: min H1 = +0.51786   R = +0.78535
+   k_perp=100.00: min H1 = +0.58390   R = +1.20523
+   stiffness multiplier s_c needed (min H1 = 0), F = 1:
+     k_perp=0.29: s_c = 2.737e+01
+     k_perp=0.50: s_c = 8.414e-01
+     k_perp=1.00: s_c = 4.395e-01
+     k_perp=2.00: s_c = 3.068e-01
+   with saturating F (s=1), k=1:
+     F=s2/(1+s2)  a_s=1.000e-03 a0: min H1 = +0.11711
+     F=s2/(1+s2)  a_s=1.732e-03 a0: min H1 = +0.10799
+     F=s2/(1+s2)  a_s=1.000e-02 a0: min H1 = -0.06119
+     F=s2/(1+s2)  a_s=1.500e-02 a0: min H1 = -0.11841
+     F=s2/(1+s2)  a_s=2.100e-02 a0: min H1 = -0.15455
+     F=s2/(1+s2)  a_s=5.000e-02 a0: min H1 = -0.20043
+     F=s2/(1+s2)  a_s=1.000e+00 a0: min H1 = -0.21481
+     F=s/(1+s)    a_s=1.000e-03 a0: min H1 = +0.09803
+     F=s/(1+s)    a_s=1.732e-03 a0: min H1 = +0.08261
+     F=s/(1+s)    a_s=1.000e-02 a0: min H1 = -0.02278
+     F=s/(1+s)    a_s=1.500e-02 a0: min H1 = -0.05634
+     F=s/(1+s)    a_s=2.100e-02 a0: min H1 = -0.08369
+     F=s/(1+s)    a_s=5.000e-02 a0: min H1 = -0.14304
+     F=s/(1+s)    a_s=1.000e+00 a0: min H1 = -0.21025

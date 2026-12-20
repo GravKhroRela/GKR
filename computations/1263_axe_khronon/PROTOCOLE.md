@@ -1,0 +1,17 @@
+# 1263 — PROTOCOLE : l'accélération du khronon comme axe de la raideur transverse
+
+Écrit le 20 déc. 2026 avant tout calcul. Lire V/CONTEXTE.md, V/CONTEXTE_HE3.md, V/synthese_he3_1258_1262.md, V/bilan_1255.md, V/bilan_1258.md, V/ref_V_1258.md, V/bilan_1261.md, la note V/note_rotation_auteur_v2.tex (§5, §14, §17–18, §41–44) et la v27 V/gkr_v27_ref.tex (bloc khronométrique éq. Lkh : 𝓛_kh = (P/2)(a_μ Ĉ a^μ − λ_kh K²), avec a_μ = n^ν∇_ν n_μ l'accélération des tranches ; section causalité ; degrés de liberté).
+
+## Idée d'E [I]
+Les dossiers 1255–1262 montrent que le centrage exige une raideur transverse de l'activité, E_⊥ = (K_⊥/2)∫|∇u − (n̂·∇u)n̂|², avec k_⊥ = K_⊥/K_u ≳ 0,29 (³He-A en couplage faible : k_⊥ = 1), et un axe n̂ qui pointe vers le centre de masse **sans être un champ dynamique libre** (sinon il suit la paroi, 1258). La khronodynamique possède déjà un tel vecteur, défini partout y compris hors de la matière : l'accélération des tranches a_μ (direction du champ de gravitation total, ∇Φ). Hypothèse : n̂ = â.
+
+## Questions
+1. **Littérature [références vérifiées en ligne].** Termes construits avec a_μ dans les théories khronométriques et d'éther : Blas–Pujolàs–Sibiryakov 2010 (extension saine de Hořava), Jacobson (éther d'Einstein, khronométrique), Blanchet–Marsat 2011 (MOND à feuilletage privilégié, fonctions non analytiques de a/a₀), Sanders 2011, Flanagan 2023, Blanchet 2024 (cités par la v27). Ces théories admettent-elles des couplages a_μ ∂^μ(champ) ou h^{μν}−â^μâ^ν dans le gradient d'un scalaire ? Avec quelles contraintes (PPN, ondes, stabilité) ?
+2. **Construction [P, D].** Écrire de façon covariante le terme E_⊥ = (K_u k_⊥/2) F(|a|/a_s) [h^{μν} − â^μ â^ν] ∂_μu ∂_νu (h = métrique des tranches), sans nouveau champ. Vérifier : nombre de degrés de liberté inchangé ; terme nul pour toute configuration sphérique ; contributions aux équations de l'horloge et de la métrique (ordre de grandeur, 𝒪(K_u G/c⁴ = 3×10⁻¹⁵)).
+3. **Dipôle [N].** En statique faible, â = direction de g_total = g_b + q (centre de masse baryons + charge). Montrer qu'au premier ordre le déplacement de la paroi vide ne change pas â (la paroi ne porte pas de masse), et recalculer 𝓡 et min H₁ sur le profil D (bibliothèques de dossier_1255/V et dossier_1258/V en lecture seule) pour k_⊥ = 0,29, 0,5, 1 et pour plusieurs F. Est-ce plus favorable ou moins que q̂ (1255, 1258) ?
+4. **Saturation [C, I].** |a| dans la paroi (400–700 kpc) vaut combien en a₀ (avec et sans la loi au-delà de la matière) ? Quelle échelle a_s permet la stabilité ? Une échelle de la théorie la fixe-t-elle naturellement (a₀, α a₀, cH, la limite non analytique de Blanchet–Marsat) ? Éviter la numérologie : écrire les candidats avant de comparer.
+5. **Filtres [N, C, D].** Loi 5–180 kpc (terme nul en sphérique ; et pour un disque aplati ?) ; fond FRW (a = 0 : terme nul ; perturbations) ; Système solaire et PPN (∇u = 0 hors des parois) ; binaires larges et « réflexe de la Voie lactée » de la v27 (le terme ne lit pas la loi sur le champ total, il ne touche que u) ; amas ; satellites (direction du champ de l'hôte, 1255 : marge ×1,2) ; principe d'équivalence ; causalité (vitesse du mode transverse √(1+k_⊥)c ; la structure khronométrique fournit-elle naturellement la métrique effective de 1258 ?).
+6. **Synthèse franche** et proposition d'écriture pour l'action de la v27 (à soumettre à l'auteur).
+
+## Critères
+Statuts [D] [C] [N] [P] [I] [O] [A] [Ca] ; code ; références vérifiées en ligne sinon « de mémoire, non vérifié ». Ne rien forcer.

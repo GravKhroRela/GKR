@@ -1,0 +1,9 @@
+saturated form: min Hess f = -c0/s^2 with c0 = 0.5000
+F=1 check at |w|=1, theta=pi/2: min Hess = -2.0000 (expected -2)
+max |u'| on profile D = 0.799 /L at r = 556 kpc
+k=0.5: saturated form elliptic for all misalignments iff a_s > 4.243e-03 a0
+      F=1: ellipticity lost (for theta > pi/4 .. pi/2) on 476-815 kpc of profile D
+k=1.0: saturated form elliptic for all misalignments iff a_s > 6.001e-03 a0
+      F=1: ellipticity lost (for theta > pi/4 .. pi/2) on 437-881 kpc of profile D
+k=2.0: saturated form elliptic for all misalignments iff a_s > 8.487e-03 a0
+      F=1: ellipticity lost (for theta > pi/4 .. pi/2) on 402-953 kpc of profile D

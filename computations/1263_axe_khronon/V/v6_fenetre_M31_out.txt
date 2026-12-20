@@ -1,0 +1,29 @@
+F=s2/(1+s2): c0 = 0.500
+   k=0.5: elliptic a_s > 4.24e-03 ; stable a_s < 1.74e-03 a0 -> window no
+   k=1.0: elliptic a_s > 6.00e-03 ; stable a_s < 6.68e-03 a0 -> window yes (ratio 1.11)
+   k=2.0: elliptic a_s > 8.49e-03 ; stable a_s < 1.21e-02 a0 -> window yes (ratio 1.43)
+   k=3.0: elliptic a_s > 1.04e-02 ; stable a_s < 1.61e-02 a0 -> window yes (ratio 1.55)
+   k=5.0: elliptic a_s > 1.34e-02 ; stable a_s < 2.21e-02 a0 -> window yes (ratio 1.65)
+F=1-exp(-s2): c0 = 0.891
+   k=0.5: elliptic a_s > 5.66e-03 ; stable a_s < 3.20e-03 a0 -> window no
+   k=1.0: elliptic a_s > 8.01e-03 ; stable a_s < 8.02e-03 a0 -> window yes (ratio 1.00)
+   k=2.0: elliptic a_s > 1.13e-02 ; stable a_s < 1.33e-02 a0 -> window yes (ratio 1.18)
+   k=3.0: elliptic a_s > 1.39e-02 ; stable a_s < 1.72e-02 a0 -> window yes (ratio 1.24)
+   k=5.0: elliptic a_s > 1.79e-02 ; stable a_s < 2.31e-02 a0 -> window yes (ratio 1.29)
+(b) convex F=(a/a_s)^2, k=0.5, a_s=7.80e-03 a0 (stability limit): anisotropy of G at the Sun ~ k u'^2/(B a_s^2) = 5.41e-03  (u'=-5.397e-02/L)
+(b) convex F=(a/a_s)^2, k=1.0, a_s=1.10e-02 a0 (stability limit): anisotropy of G at the Sun ~ k u'^2/(B a_s^2) = 5.44e-03  (u'=-5.397e-02/L)
+(b) convex F=(a/a_s)^2, k=2.0, a_s=1.56e-02 a0 (stability limit): anisotropy of G at the Sun ~ k u'^2/(B a_s^2) = 5.41e-03  (u'=-5.397e-02/L)
+    saturating forms at the Sun: k u'^2/(B w^2) with w = g_sun(1 AU)/a0 = 5.24e+07: 2.4e-22
+(c) MW total mass (profile D) = 1.293e+12 Msun ; M31 = 1.3e+12 Msun at 770.0 kpc (de memoire)
+   r=391 kpc, angle to M31   0 deg: |g_M31|/|g_MW| = 1.07, tilt of a-hat from MW radial =   0.0 deg, |a|/a0 = 7.27e-04
+   r=391 kpc, angle to M31  90 deg: |g_M31|/|g_MW| = 0.21, tilt of a-hat from MW radial =   9.5 deg, |a|/a0 = 1.15e-02
+   r=391 kpc, angle to M31 180 deg: |g_M31|/|g_MW| = 0.11, tilt of a-hat from MW radial =   0.0 deg, |a|/a0 = 1.16e-02
+   r=450 kpc, angle to M31   0 deg: |g_M31|/|g_MW| = 1.99, tilt of a-hat from MW radial =   0.0 deg, |a|/a0 = 7.77e-03
+   r=450 kpc, angle to M31  90 deg: |g_M31|/|g_MW| = 0.26, tilt of a-hat from MW radial =  11.1 deg, |a|/a0 = 9.05e-03
+   r=450 kpc, angle to M31 180 deg: |g_M31|/|g_MW| = 0.14, tilt of a-hat from MW radial =   0.0 deg, |a|/a0 = 8.94e-03
+   r=550 kpc, angle to M31   0 deg: |g_M31|/|g_MW| = 6.28, tilt of a-hat from MW radial =   0.0 deg, |a|/a0 = 2.78e-02
+   r=550 kpc, angle to M31  90 deg: |g_M31|/|g_MW| = 0.34, tilt of a-hat from MW radial =  13.0 deg, |a|/a0 = 6.47e-03
+   r=550 kpc, angle to M31 180 deg: |g_M31|/|g_MW| = 0.17, tilt of a-hat from MW radial =   0.0 deg, |a|/a0 = 6.18e-03
+   r=700 kpc, angle to M31   0 deg: |g_M31|/|g_MW| = 100.51, tilt of a-hat from MW radial =   0.0 deg, |a|/a0 = 3.23e-01
+   r=700 kpc, angle to M31  90 deg: |g_M31|/|g_MW| = 0.45, tilt of a-hat from MW radial =  14.5 deg, |a|/a0 = 4.38e-03
+   r=700 kpc, angle to M31 180 deg: |g_M31|/|g_MW| = 0.23, tilt of a-hat from MW radial =   0.0 deg, |a|/a0 = 3.99e-03

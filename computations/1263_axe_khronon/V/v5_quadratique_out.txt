@@ -1,0 +1,20 @@
+F=(|a|/a_s)^2, k=0.29: stable for a_s < 6.641e-03 a0 (axis frozen) ; < 5.928e-03 a0 (lapse response)
+F=(|a|/a_s)^2, k=0.50: stable for a_s < 8.720e-03 a0 (axis frozen) ; < 7.784e-03 a0 (lapse response)
+F=(|a|/a_s)^2, k=1.00: stable for a_s < 1.233e-02 a0 (axis frozen) ; < 1.101e-02 a0 (lapse response)
+F=(|a|/a_s)^2, k=2.00: stable for a_s < 1.744e-02 a0 (axis frozen) ; < 1.557e-02 a0 (lapse response)
+k=1.0, a_s=5e-03 a0: min H1 (response) = +0.2858 ; local k_eff = k (w_t/a_s)^2 and back-reaction k u'^2/(B a_s^2):
+     r=  10 kpc: k_eff = 4.615e+04 ; back-reaction = 2.557e-02
+     r=  50 kpc: k_eff = 1.430e+03 ; back-reaction = 4.356e-02
+     r= 100 kpc: k_eff = 3.297e+02 ; back-reaction = 9.037e-02
+     r= 180 kpc: k_eff = 9.664e+01 ; back-reaction = 2.570e-01
+     r= 391 kpc: k_eff = 4.319e+00 ; back-reaction = 1.759e+00
+     r= 550 kpc: k_eff = 1.119e+00 ; back-reaction = 5.740e+00
+     r= 700 kpc: k_eff = 4.173e-01 ; back-reaction = 2.144e+00
+k=1.0, a_s=1e-02 a0: min H1 (response) = +0.0298 ; local k_eff = k (w_t/a_s)^2 and back-reaction k u'^2/(B a_s^2):
+     r=  10 kpc: k_eff = 1.154e+04 ; back-reaction = 6.391e-03
+     r=  50 kpc: k_eff = 3.574e+02 ; back-reaction = 1.089e-02
+     r= 100 kpc: k_eff = 8.242e+01 ; back-reaction = 2.259e-02
+     r= 180 kpc: k_eff = 2.416e+01 ; back-reaction = 6.424e-02
+     r= 391 kpc: k_eff = 1.080e+00 ; back-reaction = 4.397e-01
+     r= 550 kpc: k_eff = 2.798e-01 ; back-reaction = 1.435e+00
+     r= 700 kpc: k_eff = 1.043e-01 ; back-reaction = 5.361e-01
