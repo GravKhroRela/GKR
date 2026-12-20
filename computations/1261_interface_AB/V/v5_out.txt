@@ -1,0 +1,19 @@
+c=0.0: E-E(0) = +0.00000 E_u ; terme E_s = 0.00000 E_u ; gradient 0.66091 ; E_s/(marge 0,011405) = 0.00 ; (E-E0)/marge = +0.00
+c=0.5: E-E(0) = +0.03288 E_u ; terme E_s = 0.03109 E_u ; gradient 0.68317 ; E_s/(marge 0,011405) = 2.73 ; (E-E0)/marge = +2.88
+c=1.08: E-E(0) = +0.06753 E_u ; terme E_s = 0.06234 E_u ; gradient 0.70356 ; E_s/(marge 0,011405) = 5.47 ; (E-E0)/marge = +5.92
+c=2.0: E-E(0) = +0.11853 E_u ; terme E_s = 0.10698 E_u ; gradient 0.73151 ; E_s/(marge 0,011405) = 9.38 ; (E-E0)/marge = +10.39
+c=5.2: E-E(0) = +0.27570 E_u ; terme E_s = 0.23773 E_u ; gradient 0.81166 ; E_s/(marge 0,011405) = 20.84 ; (E-E0)/marge = +24.17
+E_u = 5.4124e+52 J
+V=  10.0 km/s : cout max du terme / chaleur latente locale = c x 0.0004  (c=1,08 : 0.0004 ; c=5,2 : 0.0021)
+V=  16.5 km/s : cout max du terme / chaleur latente locale = c x 0.0011  (c=1,08 : 0.0012 ; c=5,2 : 0.0058)
+V=  30.0 km/s : cout max du terme / chaleur latente locale = c x 0.0037  (c=1,08 : 0.0040 ; c=5,2 : 0.0190)
+V=  50.0 km/s : cout max du terme / chaleur latente locale = c x 0.0102  (c=1,08 : 0.0110 ; c=5,2 : 0.0528)
+V= 100.0 km/s : cout max du terme / chaleur latente locale = c x 0.0406  (c=1,08 : 0.0439 ; c=5,2 : 0.2114)
+V= 200.0 km/s : cout max du terme / chaleur latente locale = c x 0.1626  (c=1,08 : 0.1756 ; c=5,2 : 0.8455)
+V= 300.0 km/s : cout max du terme / chaleur latente locale = c x 0.3658  (c=1,08 : 0.3951 ; c=5,2 : 1.9023)
+V=1000.0 km/s : cout max du terme / chaleur latente locale = c x 4.0648  (c=1,08 : 4.3900 ; c=5,2 : 21.1368)
+L = 348.96 kpc ; Pi0*L = 3.715e+07 J/m^2 ; sqrt(K_u Pi0) = 3.715e+07 J/m^2
+   k=0.125: xi = L sqrt(k) = 123 kpc ; Delta = hbar c / xi = 5.18e-29 eV
+   k=0.42: xi = L sqrt(k) = 226 kpc ; Delta = hbar c / xi = 2.83e-29 eV
+   k=1.0: xi = L sqrt(k) = 349 kpc ; Delta = hbar c / xi = 1.83e-29 eV
+tension de paroi (profil D, equipartition, plane) : int u'^2 dx = 0.5050 Pi0 L ; int u'^2/2 = 0.2525

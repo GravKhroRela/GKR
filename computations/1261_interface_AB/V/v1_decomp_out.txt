@@ -1,0 +1,12 @@
+R = -0.16955 (grad +0.05687, champ -0.22642, cohesion -6.5e-07), N = 1.314410
+  champ, part v_prime (actif)       : -0.00256
+  champ, part w (inactif, -w^2/2)   : -0.32922
+  champ, part exces (1-2lam)w       : +0.10537
+  somme = -0.22642  (doit valoir -0.22642)
+  => difference de phases en volume (F_lin) : -0.33178 ; exces de paroi lam(1-lam)w^2/2 : +0.10537
+  r=181 kpc: lam=0.993 w=4.6359e-02 v'(w)=2.23e-03 w=4.64e-02 -> rapport v'/w = 0.048
+  r=300 kpc: lam=0.966 w=1.6875e-02 v'(w)=2.88e-04 w=1.69e-02 -> rapport v'/w = 0.017
+  r=391 kpc: lam=0.900 w=9.9340e-03 v'(w)=9.94e-05 w=9.93e-03 -> rapport v'/w = 0.010
+  r=550 kpc: lam=0.499 w=5.0206e-03 v'(w)=2.53e-05 w=5.02e-03 -> rapport v'/w = 0.005
+  r=700 kpc: lam=0.099 w=3.0995e-03 v'(w)=9.63e-06 w=3.10e-03 -> rapport v'/w = 0.003
+paroi mince a R50: d_r Delta f = -1.4249e-01 (Pi0/L) < 0 -> dE = (eps^2/6) R^2 d_rDf (unites E_u) = -5.8975e-02 eps^2
