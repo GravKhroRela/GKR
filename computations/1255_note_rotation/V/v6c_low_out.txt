@@ -1,0 +1,1 @@
+k=0.2518: no convergence (res=7.9e-04)

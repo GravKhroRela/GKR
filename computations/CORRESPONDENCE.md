@@ -76,3 +76,4 @@
 | 1251 | computations/1251_equation_etat_molle | Équation d'état molle (logotrope, Chaplygin, γ<1) : fermée ; apesanteur de la charge, budget de masse, masse de Jeans à la naissance ; synthèse 1251–1254 dans synthese_paroi_1251_1254.md |
 | 1257 | computations/1257_convergence_1eV | Convergence thermodynamique à mc² ≈ 1 eV : évaporation propre perdue (f_n ∝ m^8/5), contre-courant au centre seulement, perte d'inventaire 5–25 % |
 | 1256 | computations/1256_paires_trios_1eV | Paires de trios à mc² ≈ 1 eV : Compton levé dans les galaxies, mais fond relativiste (ΔN_eff 8–26) et répulsion de paires excluent des trios de 0,5 eV ; issue = constituants ≳ MeV |
+| 1255 | computations/1255_note_rotation | Vérification de la note de rotation de l'auteur : chiffres reproduits ; dipôle instable pour tout K_u ; seul un coût transverse d'alignement k_⊥ ≳ 0,29 le stabilise ; lentilles demandent ×7–10 de stock |

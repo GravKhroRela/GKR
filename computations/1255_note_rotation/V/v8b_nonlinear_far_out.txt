@@ -1,0 +1,12 @@
+ D=  400 kpc: dE = -7.2246e-02 E_u  (dEF -1.349e-01, dEb +4.111e-01, dEr -3.485e-01) lam_mean(carriers) min 0.783 max 0.889
+ D=  450 kpc: dE = -8.5878e-02 E_u  (dEF -2.066e-01, dEb +6.750e-01, dEr -5.543e-01) lam_mean(carriers) min 0.681 max 0.803
+ D=  500 kpc: dE = -7.2407e-02 E_u  (dEF -3.078e-01, dEb +1.032e+00, dEr -7.967e-01) lam_mean(carriers) min 0.565 max 0.670
+ D=  600 kpc: dE = +1.2511e-01 E_u  (dEF -5.865e-01, dEb +1.863e+00, dEr -1.152e+00) lam_mean(carriers) min 0.326 max 0.333
+ D=  700 kpc: dE = +3.7758e-01 E_u  (dEF -8.518e-01, dEb +2.453e+00, dEr -1.224e+00) lam_mean(carriers) min 0.099 max 0.148
+ D=  800 kpc: dE = +4.5902e-01 E_u  (dEF -1.007e+00, dEb +2.693e+00, dEr -1.227e+00) lam_mean(carriers) min 0.024 max 0.047
+ D= 1000 kpc: dE = +4.4674e-01 E_u  (dEF -1.104e+00, dEb +2.778e+00, dEr -1.227e+00) lam_mean(carriers) min 0.001 max 0.003
+  Er = self.zeta * Ih**2 / If
+  bf=Ih / If, p=self.zeta * (Ih / If)**2, d=2 * self.zeta * Ih / If)
+energy of the centred domain e_D = -0.30491 ; same frozen carriers with no domain (u=0): nan ; difference +nan E_u
+parts centred: {'Eg': np.float64(0.66091), 'EPi': np.float64(0.93998), 'EF': np.float64(-0.10756), 'Ek': np.float64(0.00011), 'Eb': np.float64(-3.02531), 'Er': np.float64(1.22696)}
+parts u=0    : {'Eg': np.float64(0.0), 'EPi': np.float64(0.0), 'EF': np.float64(-1.23757), 'Ek': np.float64(0.0), 'Eb': np.float64(-0.24245), 'Er': np.float64(nan)}

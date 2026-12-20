@@ -1,0 +1,12 @@
+stock x1.0: fixed point (kappa=0 law): Rc=173.0 R50=549.9 p=1.2150 e_g=4.65% ; KKT solve res=1.8e-13 kkt=+0.16 km2/s2
+   (full) p=1.2150 d=0.8818 Rc=173.0 lam(Rc)=0.994 R90=390.9 R50=549.9 R10=699.6 | e_g(5-180)=4.50% e_g(5-Rc)=4.5% | Vc/Vlaw: 300kpc 0.779, 500kpc 0.606, 1Mpc 0.429 | radial neg loc/full=1/0 ratio=-6.416 | R=-0.1690 (grad +0.0574 field -0.2264) minH1=-0.2149 growth 6.25 Myr [11s]
+stock x1.2: fixed point (kappa=0 law): Rc=203.0 R50=586.0 p=1.1740 e_g=3.29% ; KKT solve res=1.3e-13 kkt=+0.01 km2/s2
+   (full) p=1.1740 d=0.8668 Rc=203.0 lam(Rc)=0.995 R90=427.1 R50=586.0 R10=736.4 | e_g(5-180)=3.28% e_g(5-Rc)=6.0% | Vc/Vlaw: 300kpc 0.850, 500kpc 0.661, 1Mpc 0.468 | radial neg loc/full=1/0 ratio=-6.424 | R=-0.1799 (grad +0.0595 field -0.2394) minH1=-0.2272 growth 6.19 Myr [11s]
+stock x1.5: fixed point (kappa=0 law): Rc=246.0 R50=632.8 p=1.1307 e_g=1.41% ; KKT solve res=1.8e-13 kkt=+0.05 km2/s2
+   (full) p=1.1307 d=0.8507 Rc=247.0 lam(Rc)=0.995 R90=474.1 R50=632.8 R10=784.1 | e_g(5-180)=1.41% e_g(5-Rc)=8.7% | Vc/Vlaw: 300kpc 0.947, 500kpc 0.736, 1Mpc 0.522 | radial neg loc/full=1/0 ratio=-6.370 | R=-0.1912 (grad +0.0662 field -0.2574) minH1=-0.2444 growth 6.11 Myr [12s]
+stock x2.0: fixed point (kappa=0 law): Rc=314.0 R50=697.9 p=1.0852 e_g=0.43% ; KKT solve res=2.6e-13 kkt=+0.00 km2/s2
+   (full) p=1.0852 d=0.8334 Rc=312.0 lam(Rc)=0.996 R90=539.5 R50=697.9 R10=849.8 | e_g(5-180)=0.43% e_g(5-Rc)=14.1% | Vc/Vlaw: 300kpc 1.053, 500kpc 0.846, 1Mpc 0.600 | radial neg loc/full=1/0 ratio=-6.196 | R=-0.2059 (grad +0.0785 field -0.2844) minH1=-0.2695 growth 6.00 Myr [12s]
+stock x2.6: fixed point (kappa=0 law): Rc=380.0 R50=761.9 p=1.0535 e_g=0.13% ; KKT solve res=3.1e-13 kkt=+0.06 km2/s2
+   (full) p=1.0535 d=0.8211 Rc=381.0 lam(Rc)=0.996 R90=604.2 R50=761.9 R10=914.1 | e_g(5-180)=0.13% e_g(5-Rc)=21.4% | Vc/Vlaw: 300kpc 1.016, 500kpc 0.962, 1Mpc 0.682 | radial neg loc/full=1/0 ratio=-5.929 | R=-0.2165 (grad +0.0967 field -0.3132) minH1=-0.2955 growth 5.89 Myr [12s]
+stock x3.3: fixed point (kappa=0 law): Rc=448.0 R50=824.2 p=1.0329 e_g=0.04% ; KKT solve res=3.8e-13 kkt=+0.05 km2/s2
+   (full) p=1.0329 d=0.8130 Rc=449.0 lam(Rc)=0.996 R90=667.5 R50=824.2 R10=976.3 | e_g(5-180)=0.13% e_g(5-Rc)=30.5% | Vc/Vlaw: 300kpc 1.005, 500kpc 1.082, 1Mpc 0.767 | radial neg loc/full=1/0 ratio=-5.628 | R=-0.2272 (grad +0.1163 field -0.3435) minH1=-0.3221 growth 5.80 Myr [14s]

@@ -1,0 +1,4 @@
+case D: free vars u:1119 cells:410-1 ; negative modes local=1 full=0 ; det ratio full/local = -6.4156 (slogdet -6.4156) ; lowest local [-0.02473315  0.00034067] lowest full [0.00034067 0.00176129]
+case A: free vars u:1119 cells:306-1 ; negative modes local=1 full=0 ; det ratio full/local = -5.4389 (slogdet -5.4389) ; lowest local [-0.02527728  0.00042703] lowest full [0.00042703 0.00270993]
+case B: free vars u:1159 cells:358-1 ; negative modes local=1 full=0 ; det ratio full/local = -3.7009 (slogdet -3.7009) ; lowest local [-0.01942445  0.00033414] lowest full [0.00033414 0.00166137]
+F_s closed form max rel diff: 5.65647528816271e-12  min F_s >0: True

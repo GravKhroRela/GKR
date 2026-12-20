@@ -1,0 +1,27 @@
+/home/claude/gkr/dossier_1255/V/lib_thermal.py:32: RuntimeWarning: overflow encountered in exp
+  f2 = lambda d: a(d) / (np.exp(a(d)) + 1)
+--- (1) cold limit: v_0 from Legendre vs closed form
+  w=0.001: v0=3.335209052178e-10 closed=3.335209584245e-10  v0'=1.0007506258e-06 closed=1.0007506255e-06
+  w=0.0063: v0=8.364561427850e-08 closed=8.364561429103e-08  v0'=3.9878525268e-05 closed=3.9878525268e-05
+  w=0.047: v0=3.555229447970e-05 closed=3.555229447966e-05  v0'=2.2900480181e-03 closed=2.2900480181e-03
+  w=0.3: v0=1.090925196217e-02 closed=1.090925196217e-02  v0'=1.1713716560e-01 closed=1.1713716560e-01
+--- (2) Theta_99
+  q0/a0 at g_b/a0=4e-5: 0.006309565215 (note 0.006309565215)
+  Theta_99 = 2.624551657e-07 (note 2.62455166e-7)
+  q_Theta/q_0 at Theta=3e-7: 0.9873194 (note 0.9873194)
+  chi_R(Theta=2.442e-7) = 0.998876; 1-chi_R vs 3 sqrt(Th) int(1-tanh z^2): 1.12392e-03 vs 1.12392e-03
+  E_c >= m s_T^2/Theta_99 for m c^2=10 meV, s_T=200 km/s: 16.958 meV (note 16.96)
+--- (3) common temperature on the frozen cold D profile
+  e_cloud=-0.293482 e_D=-0.304914 budget = 0.011432 E_u (note 0.011405) = 6.1873e+50 J
+  m c^2=0.01 eV, E_c=0.017 eV: T=1.6584 mK  s_T=1133.3 km/s  Theta=8.4066e-06  normal fraction=5.745e-05  fugacity(box)=0.9879  E: gas 0.256 pot 0.003 layers 0.740  q_Th/q_0(deep)=46.89%  dR_th=-2.45e-03  T dS(eps=1e-3)=2.039e+45 J  dS/kB=8.907e+70
+/home/claude/gkr/dossier_1255/V/lib_thermal.py:10: RuntimeWarning: invalid value encountered in sqrt
+  dt = np.sqrt((-y * y + np.sqrt(y**4 + 4 * Th * Th)) / 2) if Th > 0 else 0.0
+      normal mass half-radius 3161 kpc, 90%: 3849 kpc ; E_c needed for Theta<=Theta_99 at this T: 0.545 eV
+  m c^2=0.01 eV, E_c=1 eV: T=2.8368 mK  s_T=1482.2 km/s  Theta=2.4446e-07  normal fraction=1.333e-04  fugacity(box)=0.9929  E: gas 0.990 pot 0.008 layers 0.002  q_Th/q_0(deep)=99.12%  dR_th=-4.65e-05  T dS(eps=1e-3)=2.011e+45 J  dS/kB=5.134e+70
+      normal mass half-radius 3162 kpc, 90%: 3849 kpc ; E_c needed for Theta<=Theta_99 at this T: 0.931 eV
+  m c^2=1 eV, E_c=1 eV: T=0.5218 mK  s_T=63.6 km/s  Theta=4.4962e-08  normal fraction=1.416e-02  fugacity(box)=0.0207  E: gas 0.324 pot 0.676 layers 0.000  q_Th/q_0(deep)=99.97%  dR_th=-2.45e-06  T dS(eps=1e-3)=2.010e+45 J  dS/kB=2.791e+71
+      normal mass half-radius 2655 kpc, 90%: 3778 kpc ; E_c needed for Theta<=Theta_99 at this T: 0.171 eV
+  m c^2=1 eV, E_c=0.017 eV: T=0.5093 mK  s_T=62.8 km/s  Theta=2.5818e-06  normal fraction=1.269e-02  fugacity(box)=0.0189  E: gas 0.282 pot 0.597 layers 0.121  q_Th/q_0(deep)=75.27%  dR_th=-8.72e-04  T dS(eps=1e-3)=2.021e+45 J  dS/kB=2.874e+71
+      normal mass half-radius 2616 kpc, 90%: 3773 kpc ; E_c needed for Theta<=Theta_99 at this T: 0.167 eV
+  m c^2=1 eV, E_c=3 eV: T=0.5218 mK  s_T=63.6 km/s  Theta=1.4988e-08  normal fraction=1.416e-02  fugacity(box)=0.0207  E: gas 0.324 pot 0.676 layers 0.000  q_Th/q_0(deep)=100.00%  dR_th=-2.91e-07  T dS(eps=1e-3)=2.010e+45 J  dS/kB=2.791e+71
+      normal mass half-radius 2655 kpc, 90%: 3778 kpc ; E_c needed for Theta<=Theta_99 at this T: 0.171 eV

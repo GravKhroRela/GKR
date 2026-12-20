@@ -1,0 +1,2 @@
+k=0.7711 (zeta, zeta=0.1600, L=306.4): p=1.1138 d=0.8443 Rc=172.50 R90=413.9 R50=554.8 R10=688.3 e_g=4.22% | radial neg loc/full=1/0 ratio=-6.871 | R=-0.16445 (grad +0.0310, field -0.1954) | minH1=-0.18823 growth 6.10 Myr [31s]
+k=0.5946: no convergence (res=5.1e-03)

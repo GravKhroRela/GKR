@@ -1,0 +1,10 @@
+stock x1.0 (1.233e+12 Msun): p=1.2150 d=0.8818 Rc=173.0 lam(Rc)=0.994 R90=390.9 R50=549.9 R10=699.6 | e_g(5-180)=4.50% e_g(5-Rc)=4.5% | Vc/Vlaw: 300kpc 0.779, 500kpc 0.606, 1Mpc 0.429 | radial neg loc/full=1/0 ratio=-6.416 | R=-0.1690 (grad +0.0574 field -0.2264) minH1=-0.2149 growth 6.25 Myr [14s]
+/home/claude/gkr/dossier_1255/V/lib1255.py:64: RuntimeWarning: invalid value encountered in sqrt
+  z = np.sqrt(1 - w)
+/home/claude/gkr/dossier_1255/V/lib1255.py:69: RuntimeWarning: invalid value encountered in sqrt
+  z = np.sqrt(1 - w)
+stock x1.2: no convergence res=1.3e+01 kkt=-3693.53 km2/s2
+stock x1.5: no convergence res=5.7e+01 kkt=-15676.92 km2/s2
+stock x2.0: no convergence res=2.0e+02 kkt=-56018.11 km2/s2
+stock x2.6: no convergence res=3.2e+02 kkt=-86749.58 km2/s2
+stock x3.3: no convergence res=2.6e+02 kkt=-71263.25 km2/s2

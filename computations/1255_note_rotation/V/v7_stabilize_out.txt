@@ -1,0 +1,20 @@
+min H_1 (note model) = -0.21485
+(a) transverse stiffness: min H_1 = 0 at k_perp = 0.286 (K_perp = 1.14e+29 J/m); note displacement: R = -0.16955 + 0.7410 k_perp -> R=0 at k_perp = 0.229
+     k_perp=0.5: min H_1 = +0.15954
+     k_perp=1.0: min H_1 = +0.52783
+     k_perp=2.0: min H_1 = +1.24772
+(b) baryon-field gain -c B lam y_b^2 (= -(c/4piG) lam g_b^2): first-order R = R0 + 1.5573e-03 c -> R = 0 at c ~ 108.9
+     gain c B y_b^2 at lam=1 = 2.501e+00 Pi0   (MW at 180 kpc, y_b=2.278e-03)
+     gain c B y_b^2 at lam=1 = 2.875e-02 Pi0   (MW at R50=550 kpc, y_b=2.442e-04)
+     gain c B y_b^2 at lam=1 = 2.389e+05 Pi0   (MW at 8 kpc, y_b=7.039e-01)
+     gain c B y_b^2 at lam=1 = 1.205e+03 Pi0   (cluster, g_b ~ 0.05 a0, y_b=5.000e-02)
+     gain c B y_b^2 at lam=1 = 1.929e+04 Pi0   (cluster, g_b ~ 0.2 a0, y_b=2.000e-01)
+     for scale: Pi0 = sig*^2 rho_nais, rho_nais = 6.57 rho_crit ; latent heat of the charge at R500 of a cluster (rho~500/3 rho_crit) ~ 25 Pi0
+     self-consistent, c = 1.0 x c_est: p = 1.1670, R50 = 556 kpc, min H_1 = -0.02818, R(note xi) = -0.1529 (+ baryon term +0.1695)
+     self-consistent, c = 2.0 x c_est: p = 1.1230, R50 = 556 kpc, min H_1 = +0.12939, R(note xi) = -0.1441 (+ baryon term +0.3391)
+(c) long-ramp displacements (position-blind stiffness only enters through xi'):
+     ramp width 0.5 L (174 kpc): R = -0.1696 (grad +0.0568, field -0.2264)
+     ramp width 1.0 L (349 kpc): R = -0.0069 (grad +0.2125, field -0.2194)
+     ramp width 2.0 L (698 kpc): R = +0.7726 (grad +0.9517, field -0.1791)
+     ramp width 3.0 L (1047 kpc): R = +1.1618 (grad +1.3223, field -0.1606)
+(d) gyroscopic stabilisation of the x-y pair needs Omega > sqrt(|H1|) c/L = 0.464 c/L = 3.982e+05 km/s/kpc ; wall speed at R50: 0.73 c ; MW orbital Omega ~ 200 km/s / 20 kpc = 10 km/s/kpc

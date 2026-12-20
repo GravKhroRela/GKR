@@ -1,0 +1,6 @@
+inner ramp 181-356 kpc: R = -0.1695  (gradient +0.0569, field -0.2264)
+inner ramp 181-269 kpc: R = -0.1815  (gradient +0.0467, field -0.2282)
+inner ramp 181-216 kpc: R = -0.1491  (gradient +0.0802, field -0.2293)
+inner ramp 181-192 kpc: R = +0.0089  (gradient +0.2389, field -0.2300)
+inner ramp 244-349 kpc: R = -0.0848  (gradient +0.1410, field -0.2258)
+inner ramp 314-419 kpc: R = +0.2963  (gradient +0.5188, field -0.2225)

@@ -1,0 +1,21 @@
+case D: N=1.314410 grad=+0.05687 field=-0.22642 cohesion=-6.52e-07 R_analytic=-0.169550
+   R_fd(eps=0.001) = -0.169550
+   R_fd(eps=0.002) = -0.169549
+   min H_1 = -0.21485 (next +4.72366) ; s = 0.18211 ; growth time L/(c s) = 6.2499 Myr ; without phase coupling 1/sqrt(-H1): 2.455 Myr
+   (f regularisation 1e-09: s = 0.18211, t = 6.2499 Myr)
+   (f regularisation 1e-06: s = 0.18211, t = 6.2498 Myr)
+   unstable mode peaks at r = 556 kpc ; half-max range 377-730 kpc  [12s]
+case A: N=0.689084 grad=+0.30342 field=-0.65688 cohesion=-7.65e-07 R_analytic=-0.353456
+   R_fd(eps=0.001) = -0.353455
+   R_fd(eps=0.002) = -0.353453
+   min H_1 = -0.59952 (next +2.19705) ; s = 0.26278 ; growth time L/(c s) = 4.3312 Myr ; without phase coupling 1/sqrt(-H1): 1.470 Myr
+   (f regularisation 1e-09: s = 0.26278, t = 4.3312 Myr)
+   (f regularisation 1e-06: s = 0.26279, t = 4.3310 Myr)
+   unstable mode peaks at r = 470 kpc ; half-max range 222-702 kpc  [13s]
+case B: N=0.659690 grad=+0.73271 field=-1.06139 cohesion=+6.85e-07 R_analytic=-0.328682
+   R_fd(eps=0.001) = -0.328680
+   R_fd(eps=0.002) = -0.328673
+   min H_1 = -1.06662 (next +4.06611) ; s = 0.42145 ; growth time L/(c s) = 2.7005 Myr ; without phase coupling 1/sqrt(-H1): 1.102 Myr
+   (f regularisation 1e-09: s = 0.42145, t = 2.7005 Myr)
+   (f regularisation 1e-06: s = 0.42147, t = 2.7004 Myr)
+   unstable mode peaks at r = 391 kpc ; half-max range 220-556 kpc  [14s]

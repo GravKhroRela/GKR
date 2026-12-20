@@ -1,0 +1,16 @@
+k=1.0 (fixed point only, KKT res 1.3e-04) (zeta, zeta=0.1600, L=349.0): p=1.2150 d=0.8818 Rc=172.25 R90=390.9 R50=549.9 R10=699.6 e_g=4.72% | radial neg loc/full=1/0 ratio=-6.416 | R=-0.16955 (grad +0.0569, field -0.2264) | minH1=-0.21487 = -1.765e-6/kpc^2 growth 6.25 Myr [78s]
+k=0.7 (fixed point only, KKT res 4.1e-04) (zeta, zeta=0.1600, L=292.0): p=1.0807 d=0.8317 Rc=174.50 R90=421.6 R50=556.4 R10=684.3 e_g=3.17% | radial neg loc/full=1/0 ratio=-7.038 | R=-0.16115 (grad +0.0242, field -0.1854) | minH1=-0.17966 = -2.108e-6/kpc^2 growth 6.04 Myr [78s]
+k=0.42 (fixed point only, KKT res 5.9e-04) (zeta, zeta=0.1600, L=226.1): p=0.9385 d=0.7750 Rc=178.00 R90=456.3 R50=563.0 R10=664.8 e_g=1.09% | radial neg loc/full=1/0 ratio=-7.947 | R=-0.13682 (grad +0.0056, field -0.1424) | minH1=-0.14120 = -2.761e-6/kpc^2 growth 5.75 Myr [70s]
+Traceback (most recent call last):
+  File "/home/claude/gkr/dossier_1255/V/v6d_Ku_fp.py", line 21, in <module>
+    mm, AS, u, M, res, Mtot = solve_case('D', k=k, zeta=zeta, grid=x, init=(u0, np.diff(Mfp)[:J]))
+                              ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/gkr/dossier_1255/V/v2_profile.py", line 57, in solve_case
+    u, dM, M, act, Lam, res = AS.solve(u, dM, verbose=verbose)
+                              ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/gkr/dossier_1255/V/lib1255.py", line 393, in solve
+    M = self.M_of(dM)
+  File "/home/claude/gkr/dossier_1255/V/lib1255.py", line 364, in M_of
+    M[1:self.J + 1] = np.cumsum(dM)
+    ~^^^^^^^^^^^^^^
+ValueError: could not broadcast input array from shape (760,) into shape (761,)

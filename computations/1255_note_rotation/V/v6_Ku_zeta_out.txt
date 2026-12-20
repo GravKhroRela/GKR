@@ -1,0 +1,10 @@
+k=0.125: no convergence (res=1.0e+01)
+k=0.3 (zeta, zeta=0.1600, L=191.1 kpc): p=0.8680 d=0.7453 Rc=179.50 R90=474.6 R50=566.2 R10=653.6 e_g=0.33% | radial neg local/full=1/0 ratio=-8.575 | R=-0.11909 (grad +0.0018, field -0.1209) | minH1=-0.12059 [1/L^2] = -0.0330 e-4/kpc^2, growth 5.59 Myr [28s]
+k=0.42 (zeta, zeta=0.1600, L=226.1 kpc): p=0.9385 d=0.7750 Rc=179.00 R90=456.2 R50=563.0 R10=664.8 e_g=0.96% | radial neg local/full=1/0 ratio=-7.947 | R=-0.13681 (grad +0.0056, field -0.1424) | minH1=-0.14119 [1/L^2] = -0.0276 e-4/kpc^2, growth 5.75 Myr [8s]
+k=1.0 (zeta, zeta=0.1600, L=349.0 kpc): p=1.2150 d=0.8818 Rc=172.50 R90=390.9 R50=549.9 R10=699.6 e_g=4.51% | radial neg local/full=1/0 ratio=-6.416 | R=-0.16955 (grad +0.0569, field -0.2264) | minH1=-0.21485 [1/L^2] = -0.0176 e-4/kpc^2, growth 6.25 Myr [14s]
+/home/claude/gkr/dossier_1255/V/lib1255.py:64: RuntimeWarning: invalid value encountered in sqrt
+  z = np.sqrt(1 - w)
+/home/claude/gkr/dossier_1255/V/lib1255.py:69: RuntimeWarning: invalid value encountered in sqrt
+  z = np.sqrt(1 - w)
+k=2.0: no convergence (res=2.4e+00)
+k=4.0: no convergence (res=1.9e+00)
