@@ -1,0 +1,2 @@
+(Copie du bilan 1136 du Projet, 11 déc. 2026)
+# 1136 — m_max ≈ 3,4–4,5 eV (lentilles à 300 kpc : la loi n'est portée que si m < 4,59 / 3,97 / 3,44 eV pour M_b = 1e9 / 1e10 / 1e11 M☉). Part des points SPARC où la loi ne peut pas être portée (σ = V/√2) : 0 à 1,8 eV ; 0,077 à 10 eV. La statistique de Bose sépare condensat et composante normale, mais la composante normale polarise aussi ; le condensat doit porter ρ_ph − ρ_n ≥ 0 (D_ph ≥ 2,612). Cœurs d'amas : charge entièrement normale au-dessus de ~6–48 eV ; sans effet.

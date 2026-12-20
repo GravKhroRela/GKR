@@ -74,3 +74,4 @@
 | 1254 | computations/1254_sans_paroi_donnees | Données (lentilles Brouwer 2021, Mistele 2024) : sélection exigée, paroi vers 400 kpc non ; λ ≥ 0,85–0,93 jusqu'à 1 Mpc ; λ = 1 partout et λ(champ) exclus ; variante asservie à la densité : bord à 0,64–1,22 Mpc, inventaire ×1,2–3,3 |
 | 1253 | computations/1253_rebroussement_sac | Rebroussement : caustique seule insuffisante ; « sac de poussière » de premier passage = première poussée de la bonne taille (0,3–1,07 Π₀) ; défauts : gaz chaud contre loi froide, naines non tenues |
 | 1251 | computations/1251_equation_etat_molle | Équation d'état molle (logotrope, Chaplygin, γ<1) : fermée ; apesanteur de la charge, budget de masse, masse de Jeans à la naissance ; synthèse 1251–1254 dans synthese_paroi_1251_1254.md |
+| 1257 | computations/1257_convergence_1eV | Convergence thermodynamique à mc² ≈ 1 eV : évaporation propre perdue (f_n ∝ m^8/5), contre-courant au centre seulement, perte d'inventaire 5–25 % |

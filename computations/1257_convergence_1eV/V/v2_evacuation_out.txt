@@ -1,0 +1,49 @@
+=== 0. Seuil de retention par la marche : eta = m eps_b / kT ; kT/m ~ m^-8/5 (a chaleur et volume fixes)
+ herite coeur r_ex=180 : eta(1 eV)=0.26 ; m(eta=1)=2.32 eV, m(eta=3)=4.60 eV, m(eta=5)=6.33 eV
+ herite coeur r_ex=360 : eta(1 eV)=0.45 ; m(eta=1)=1.64 eV, m(eta=3)=3.25 eV, m(eta=5)=4.48 eV
+ herite dom R_w=440    : eta(1 eV)=0.76 ; m(eta=1)=1.18 eV, m(eta=3)=2.35 eV, m(eta=5)=3.24 eV
+ paroi  coeur r_ex=180 : eta(1 eV)=0.15 ; m(eta=1)=3.21 eV, m(eta=3)=6.37 eV, m(eta=5)=8.77 eV
+ paroi  coeur r_ex=360 : eta(1 eV)=0.27 ; m(eta=1)=2.27 eV, m(eta=3)=4.51 eV, m(eta=5)=6.20 eV
+ paroi  dom R_w=440    : eta(1 eV)=0.45 ; m(eta=1)=1.64 eV, m(eta=3)=3.26 eV, m(eta=5)=4.49 eV
+
+=== a. Refroidissement par detente (adiabatique, gaz de Bose sature : S ~ V T^3/2, T ~ Vol^-2/3)
+ herite: e=0.75 V^2 -> e_tol=0.02 V^2 : detente en volume x230, en rayon x6.1
+ herite: e=0.75 V^2 -> e_tol=0.07 V^2 : detente en volume x35, en rayon x3.3
+ paroi: e=2.76 V^2 -> e_tol=0.02 V^2 : detente en volume x1620, en rayon x11.7
+ paroi: e=2.76 V^2 -> e_tol=0.07 V^2 : detente en volume x247, en rayon x6.3
+
+=== b. Rotors et horloge
+ Etage II : polarisations fixees par stationnarite sur chaque tranche (aucun terme cinetique) -> capacite calorifique nulle.
+ Modes transverses de la polarisation du vide (v27 l.569) : transverses ; la charge irrotationnelle est longitudinale (Gauss).
+ (m/M_Pl)^2 = 6.7e-57 ; perte relative par collision <~ (m/M_Pl)^2 (v/c)^4 / alpha = 2.1e-62 ; taux de collision <~ 2.6e-02 /s ; temps de refroidissement >~ 5.8e+46 Gyr
+
+=== c. Evaporation hors du domaine (deja chiffree en v1) : cout en masse e/(eps_b + 1.284 kT/m) [normale seule, borne basse] a e/eps_b [melange]
+ herite coeur: f_n=0.08, cout 0.04-0.25 ; scenario 1111-B (fuite des seuls quanta normaux) coute ~0.9 f_n = 0.08
+ herite dom  : f_n=0.25, cout 0.09-0.25 ; scenario 1111-B (fuite des seuls quanta normaux) coute ~0.9 f_n = 0.22
+ 1110   coeur: f_n=0.12, cout 0.06-0.47 ; scenario 1111-B (fuite des seuls quanta normaux) coute ~0.9 f_n = 0.11
+ 1110   dom  : f_n=0.36, cout 0.15-0.47 ; scenario 1111-B (fuite des seuls quanta normaux) coute ~0.9 f_n = 0.32
+ paroi  coeur: f_n=0.18, cout 0.10-0.92 ; scenario 1111-B (fuite des seuls quanta normaux) coute ~0.9 f_n = 0.17
+ paroi  dom  : f_n=0.54, cout 0.24-0.92 ; scenario 1111-B (fuite des seuls quanta normaux) coute ~0.9 f_n = 0.49
+ Fenetre de section efficace qui rouvrirait 1111-B a 1 eV (tau_coeur>=1 et fuite diffusive <= 13.8 Gyr) :
+   1.5e+03 <= sigma/m <= 1.9e+05 cm2/g, contre 1.5e+15 (contact v27) : facteur 7.8e+09 ; kappa_eff/kappa <= 1.1e-05 ; mais cout = f_n = 0.08 de toute facon
+
+=== c'. Contre-courant (la normale sort sans entrainer le condensat) : w < v_Landau ~ c_s = V sqrt(kappa)/r
+     t_cc ~ U/(4 pi r^2 * 2.5 P_n c_s) = r/(5 c_s) = r^2/(5 V sqrt(kappa))  (independant de m)
+   r=  10 kpc : c_s=5.53 km/s, t_cc=    0.35 Gyr
+   r=  20 kpc : c_s=2.77 km/s, t_cc=    1.41 Gyr
+   r=  50 kpc : c_s=1.11 km/s, t_cc=    8.83 Gyr
+   r= 100 kpc : c_s=0.55 km/s, t_cc=   35.34 Gyr
+   r= 180 kpc : c_s=0.31 km/s, t_cc=  114.49 Gyr
+   r= 300 kpc : c_s=0.18 km/s, t_cc=  318.02 Gyr
+     Au-dela : la normale entraine le condensat (frottement, lpm ~1e-10 kpc) -> ecoulement d'ensemble de la charge.
+   expansion d'ensemble non tenue, herite: t ~ r_ex/sqrt(e) = 1.16 Gyr
+   expansion d'ensemble non tenue, paroi: t ~ r_ex/sqrt(e) = 0.61 Gyr
+
+=== d. Phonons de Bogoliubov du condensat
+   r=  10 kpc : c_s=5.53 km/s, hbar k_c=m c_s, part de la chaleur dans les phonons ~ 1.1e-07, traversee r/c_s = 1.8e+00 Gyr
+   r=  50 kpc : c_s=1.11 km/s, hbar k_c=m c_s, part de la chaleur dans les phonons ~ 8.5e-10, traversee r/c_s = 4.4e+01 Gyr
+   r= 180 kpc : c_s=0.31 km/s, hbar k_c=m c_s, part de la chaleur dans les phonons ~ 1.8e-11, traversee r/c_s = 5.7e+02 Gyr
+   Les phonons ne quittent pas le condensat (c_s -> 0 au bord) : pas de canal de sortie.
+
+=== e. Auto-interaction lambda_4 a la borne Lyman-alpha (kappa_eq <= 2e-9 kpc^2) : ajoute des collisions, ne sort pas la chaleur
+   sigma/m(1 eV) <= 0.59 cm2/g

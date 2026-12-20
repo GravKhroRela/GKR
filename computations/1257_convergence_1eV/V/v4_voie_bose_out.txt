@@ -1,0 +1,8 @@
+m=0.006 eV : m n_T = 2.19e-07 Msun/kpc3 ; P_T = 4.49e-03 Msun(km/s)^2/kpc3 = 8.81e-11 Pi0
+m=0.012 eV : m n_T = 3.50e-06 Msun/kpc3 ; P_T = 7.19e-02 Msun(km/s)^2/kpc3 = 1.41e-09 Pi0
+m=1.0 eV : m n_T = 1.69e+02 Msun/kpc3 ; P_T = 3.47e+06 Msun(km/s)^2/kpc3 = 6.80e-02 Pi0
+Pi0 = 5.10e+07 Msun(km/s)^2/kpc3 ; 1.6 Pi0 = 8.15e+07
+M_UV(1 eV) a partir de M_UV(0.006 eV)=130.0 M_Pl^red : 4.29 M_Pl^red
+M_UV(1 eV) a partir de M_UV(0.012 eV)=40.0 M_Pl^red : 2.10 M_Pl^red
+M_UV(1 eV) a partir de M_UV(0.006 eV)=40.0 M_Pl^red : 1.32 M_Pl^red
+M_UV(1 eV) a partir de M_UV(0.012 eV)=130.0 M_Pl^red : 6.81 M_Pl^red
