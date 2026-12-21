@@ -28,4 +28,5 @@ L'énergie libre de couplage faible de l'hélium 3, restreinte à la famille pol
 
 - Dérivation indépendante de la loi profonde depuis une théorie établie [D] ; la condition de criticité a un sens de laboratoire, T_c⊥ = T_c∥/e [D].
 - a₀ comme saturation, l'égalité a_sat = a_prof et le ⅝ ne viennent pas de l'hélium 3 générique : ils demandent la troncature au gap, que les données favorisent [D, C]. La v28 devrait le dire dans le dictionnaire (point ii) : « la loi profonde est universelle ; sa forme complète exige une bande qui s'arrête au gap ».
-- Ouvert [O] : pourquoi la bande du vide s'arrête au gap ; protocole Q5 à refaire avec découpage et a₀ fixés d'avance si une borne fine sur W est voulue.
+- La troncature n'est pas une hypothèse de plus pour la GKR [D] : une couche a l'énergie Δ = |n·m|/3, qui ne peut dépasser 1/3 parce que |n·m| ≤ 1 ; la bande s'arrête au gap par géométrie. Ce qui diffère de l'hélium 3 est l'origine de la densité linéaire : angle et énergie cinétique ε dans l'hélium 3, direction et longueur du pseudo-spin dans la GKR (« 2 = 1 + 1 ») ; l'hélium 3 a, pour chaque direction, toute une échelle d'états en ε, que la GKR n'a pas [I]. Le modèle ne change pas ; le dictionnaire (point ii) doit le dire.
+- Ouvert [O] : protocole Q5 à refaire avec découpage et a₀ fixés d'avance si une borne fine sur W est voulue.
