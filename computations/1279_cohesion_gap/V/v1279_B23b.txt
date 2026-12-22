@@ -1,0 +1,15 @@
+B2 : effet du bord (kap=1, M=1e5, b=.02) ; loi(R) contre GM/2kap
+20 ratio/(borne/2)=1.09251 q(R)/(GM/2kap)=9.010
+60 ratio/(borne/2)=1.00797 q(R)/(GM/2kap)=3.004
+300 ratio/(borne/2)=0.99867 q(R)/(GM/2kap)=0.601
+1500 ratio/(borne/2)=0.99858 q(R)/(GM/2kap)=0.120
+10000.0 ratio/(borne/2)=0.99858 q(R)/(GM/2kap)=0.018
+B3 : minimisation directe a h fixe, d,z,Y libres ; attendu g=g_b+sqrt(a0 g_b) si g_b<a0, g_b+a0 au-dela
+g_b/a0 0.01 d,z,Y [0.99612 0.99612 0.0525 ] g=0.110000 attendu 0.110000 loi 0.106290
+g_b/a0 0.1 d,z,Y [0.95765 0.95765 0.18311] g=0.416228 attendu 0.416228 loi 0.380041
+g_b/a0 0.5 d,z,Y [0.73254 0.73254 0.47855] g=1.207107 attendu 1.207107 loi 1.035334
+g_b/a0 0.9 d,z,Y [0.33399 0.33399 0.69934] g=1.848683 attendu 1.848683 loi 1.550574
+g_b/a0 1.1 d,z,Y [-0.     0.     0.775] g=2.100000 attendu 2.100000 loi 1.790259
+g_b/a0 3.0 d,z,Y [0.   0.   1.25] g=4.000000 attendu 4.000000 loi 3.866025
+A1 : critere d unicite gamma*(s) : G(s)=4s^3(1-s)/(1+s^2)-2 gam s^4/(1-s^4) decroissante en s
+lambda*=g_b/V1 requis : max 0.7497492497495002 a s 0.001 ; s->0 0.7497492497495002 ; gamma* monotone (croit quand s decroit) dans la zone gamma*>0 : True zone s< 0.700719461

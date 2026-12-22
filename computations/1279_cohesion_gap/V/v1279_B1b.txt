@@ -1,0 +1,34 @@
+Seuil s_T (km/s) ; condensat si s_T < seuil
+10.0 {'N': 1500} seuil 352.758 | juste au-dessus rho0/rs 0.992 | 0,05 km/s sous: rho0/rs 200.1 rc 0.355 M 1.126e+06
+10.0 {'N': 3000} seuil 352.758 | juste au-dessus rho0/rs 0.991 | 0,05 km/s sous: rho0/rs 198.0 rc 0.353 M 1.096e+06
+10.0 {'N': 6000} seuil 352.758 | juste au-dessus rho0/rs 0.991 | 0,05 km/s sous: rho0/rs 197.5 rc 0.352 M 1.089e+06
+10.0 {'N': 3000, 'rc': 0.5} seuil 352.758 | juste au-dessus rho0/rs 0.991 | 0,05 km/s sous: rho0/rs 197.7 rc 0.353 M 1.092e+06
+10.0 {'N': 3000, 'kap': 0.03} seuil 352.758 | juste au-dessus rho0/rs 0.992 | 0,05 km/s sous: rho0/rs 645.0 rc 0.353 M 3.539e+06
+10.0 {'N': 3000, 'kap': 0.3} seuil 352.758 | juste au-dessus rho0/rs 0.991 | 0,05 km/s sous: rho0/rs 66.3 rc 0.351 M 3.679e+05
+10.0 {'N': 3000, 'kap': 1.0} seuil 352.757 | juste au-dessus rho0/rs 0.991 | 0,05 km/s sous: rho0/rs 20.6 rc 0.351 M 1.202e+05
+20.0 {'N': 1500} seuil 304.850 | juste au-dessus rho0/rs 0.993 | 0,05 km/s sous: rho0/rs 207.2 rc 0.827 M 9.490e+06
+20.0 {'N': 3000} seuil 304.850 | juste au-dessus rho0/rs 0.992 | 0,05 km/s sous: rho0/rs 205.6 rc 0.822 M 9.295e+06
+20.0 {'N': 6000} seuil 304.850 | juste au-dessus rho0/rs 0.992 | 0,05 km/s sous: rho0/rs 205.2 rc 0.820 M 9.247e+06
+20.0 {'N': 3000, 'rc': 0.5} seuil 304.850 | juste au-dessus rho0/rs 0.992 | 0,05 km/s sous: rho0/rs 205.4 rc 0.821 M 9.270e+06
+20.0 {'N': 3000, 'kap': 0.03} seuil 304.850 | juste au-dessus rho0/rs 0.992 | 0,05 km/s sous: rho0/rs 590.9 rc 0.808 M 2.539e+07
+20.0 {'N': 3000, 'kap': 0.3} seuil 304.850 | juste au-dessus rho0/rs 0.991 | 0,05 km/s sous: rho0/rs 69.9 rc 0.822 M 3.196e+06
+20.0 {'N': 3000, 'kap': 1.0} seuil 304.848 | juste au-dessus rho0/rs 0.992 | 0,05 km/s sous: rho0/rs 21.8 rc 0.825 M 1.055e+06
+b_P frontiere a 311 km/s
+1500 18.0625
+3000 18.0625
+6000 18.0625
+coeur a 311 : b_P, rc, M(<rc), M au-dessus de saturation
+5 rc 13.9353 M 1.17877e+11 Mex 1.1729e+11 rho0/rs 6763.1 q0/loi(rc/2) rc 13.8987 M 1.17872e+11 Mex 1.1729e+11 rho0/rs 6763.1 q0/loi(rc/2)
+8 rc 13.0359 M 9.85267e+10 Mex 9.8050e+10 rho0/rs 3299.8 q0/loi(rc/2) rc 13.0020 M 9.85236e+10 Mex 9.8050e+10 rho0/rs 3299.8 q0/loi(rc/2)
+10 rc 12.1099 M 8.15417e+10 Mex 8.1159e+10 rho0/rs 2304.3 q0/loi(rc/2) rc 12.0993 M 8.15401e+10 Mex 8.1159e+10 rho0/rs 2304.3 q0/loi(rc/2)
+12 rc 10.8996 M 6.19693e+10 Mex 6.1690e+10 rho0/rs 1706.6 q0/loi(rc/2) rc 10.8900 M 6.19681e+10 Mex 6.1690e+10 rho0/rs 1706.6 q0/loi(rc/2)
+14 rc 9.2744 M 4.06395e+10 Mex 4.0468e+10 rho0/rs 1318.7 q0/loi(rc/2) rc 9.2501 M 4.06377e+10 Mex 4.0467e+10 rho0/rs 1318.7 q0/loi(rc/2)
+15 rc 8.2022 M 2.96866e+10 Mex 2.9568e+10 rho0/rs 1173.7 q0/loi(rc/2) rc 8.1950 M 2.96858e+10 Mex 2.9567e+10 rho0/rs 1173.7 q0/loi(rc/2)
+16 rc 6.8818 M 1.88553e+10 Mex 1.8785e+10 rho0/rs 1052.0 q0/loi(rc/2) rc 6.8639 M 1.88546e+10 Mex 1.8785e+10 rho0/rs 1052.0 q0/loi(rc/2)
+17 rc 5.0709 M 8.58175e+09 Mex 8.5537e+09 rho0/rs 948.8 q0/loi(rc/2) rc 5.0665 M 8.58133e+09 Mex 8.5533e+09 rho0/rs 948.8 q0/loi(rc/2)
+17.5 rc 3.7892 M 3.94117e+09 Mex 3.9294e+09 rho0/rs 902.9 q0/loi(rc/2) rc 3.7859 M 3.94084e+09 Mex 3.9292e+09 rho0/rs 902.9 q0/loi(rc/2)
+18 rc 1.4429 M 1.69872e+08 Mex 1.6922e+08 rho0/rs 647.8 q0/loi(rc/2) rc 1.4416 M 1.69708e+08 Mex 1.6906e+08 rho0/rs 647.6 q0/loi(rc/2)
+18.5 rc 0.0000 M 0.00000e+00 Mex 0.0000e+00 rho0/rs 0.8 q0/loi(rc/2) rc 0.0000 M 0.00000e+00 Mex 0.0000e+00 rho0/rs 0.8 q0/loi(rc/2)
+20 rc 0.0000 M 0.00000e+00 Mex 0.0000e+00 rho0/rs 0.7 q0/loi(rc/2) rc 0.0000 M 0.00000e+00 Mex 0.0000e+00 rho0/rs 0.7 q0/loi(rc/2)
+unicite max|dq| 4.547473508864641e-13 5.934452929068357e-10
+min rho/rs (loin) 0.23483938840821575 q(R) 206.35734666600632 loi au bord sqrt(a0 gb) 71.74757521237014

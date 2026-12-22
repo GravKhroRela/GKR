@@ -1,0 +1,12 @@
+gamma=3.0 kap=0.1 m=1 bvp=0 ecart max |dq|/a0: N=400 4.00e-06  N=1600 2.50e-07  qmax 0.676
+gamma=3.0 kap=0.1 m=2 bvp=0 ecart max |dq|/a0: N=400 3.86e-06  N=1600 2.41e-07  qmax 0.604
+gamma=3.0 kap=0.1 m=3 bvp=0 ecart max |dq|/a0: N=400 3.05e-06  N=1600 1.91e-07  qmax 0.467
+gamma=3.0 kap=1.0 m=1 bvp=0 ecart max |dq|/a0: N=400 6.12e-06  N=1600 3.83e-07  qmax 0.529
+gamma=3.0 kap=1.0 m=2 bvp=0 ecart max |dq|/a0: N=400 3.63e-06  N=1600 2.27e-07  qmax 0.411
+gamma=3.0 kap=1.0 m=3 bvp=0 ecart max |dq|/a0: N=400 1.73e-06  N=1600 1.08e-07  qmax 0.290
+gamma=0.2 kap=0.1 m=1 bvp=0 ecart max |dq|/a0: N=400 1.78e-06  N=1600 1.11e-07  qmax 0.197
+gamma=0.2 kap=0.1 m=2 bvp=0 ecart max |dq|/a0: N=400 1.63e-06  N=1600 1.02e-07  qmax 0.184
+gamma=0.2 kap=0.1 m=3 bvp=0 ecart max |dq|/a0: N=400 1.14e-06  N=1600 7.14e-08  qmax 0.161
+gamma=0.2 kap=1.0 m=1 bvp=0 ecart max |dq|/a0: N=400 7.83e-07  N=1600 4.89e-08  qmax 0.089
+gamma=0.2 kap=1.0 m=2 bvp=0 ecart max |dq|/a0: N=400 6.78e-07  N=1600 4.24e-08  qmax 0.083
+gamma=0.2 kap=1.0 m=3 bvp=0 ecart max |dq|/a0: N=400 4.75e-07  N=1600 2.97e-08  qmax 0.072

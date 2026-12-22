@@ -1,0 +1,16 @@
+Trois departs, 2 kappa, 149 galaxies : ecart max |dq|/a0 = 2.7e-07, echecs 0 ; N = 300 contre 1200 : ecart max sur V 1.4e-03
+ajustements : 149 galaxies
+149 galaxies ; chi2 loi = 14456.5 ; dchi2 par kappa [0.03, 0.1, 0.3, 1.0, 3.0]
+  n=0      -273.0    -455.5    -501.8    -154.0    +551.1 | meilleur k=0.3 : naines -484.9, LSB -24.4, HSB +7.5
+  n=2      -612.7    -770.9    -546.8    +309.5   +1798.9 | meilleur k=0.1 : naines -397.3, LSB -50.7, HSB -323.0
+  GL-B     -339.0    -548.0    -635.7    -367.7    +362.4 | meilleur k=0.3 : naines -449.2, LSB -40.1, HSB -146.5
+  GL-B - n=0 : -133.9 ; pire dans 8.8 % des tirages ; 16-84 % [-231, -34] ; mieux/pire de plus de 4 : 25/15
+     extremes : IC4202 -48, UGC03580 -37, NGC5585 -20, F571-8 -19, UGC08286 +10, NGC2403 +15, NGC0247 +20, NGC6015 +45
+  GL-B - n=2 : +135.2 ; pire dans 87.6 % des tirages ; 16-84 % [+17, +254] ; mieux/pire de plus de 4 : 27/25
+     extremes : UGC02953 -46, NGC5907 -20, NGC6015 -16, D631-7 -14, UGC06787 +36, UGC02916 +37, IC4202 +43, UGC05253 +52
+  n=2 - n=0 : -269.1 ; pire dans 7.2 % des tirages ; 16-84 % [-458, -84] ; mieux/pire de plus de 4 : 30/32
+     extremes : IC4202 -91, UGC05253 -65, UGC03580 -52, UGC02916 -52, NGC0247 +21, NGC5907 +27, UGC02953 +36, NGC6015 +62
+  kappa libre n=0   : dchi2 -1943.4 ; N=60 ; rho=0.673 (p=3.8e-09) [0.56,0.77] ; naines rho=0.28, HSB 0.76 ; k 16/50/84 = [ 0.354  2.208 15.439] ; a 30 : 8
+  kappa libre n=2   : dchi2 -2524.4 ; N=83 ; rho=0.346 (p=0.0013) [0.23,0.45] ; naines rho=0.18, HSB 0.36 ; k 16/50/84 = [ 0.065  0.468 29.147] ; a 30 : 14
+  kappa libre GL-B  : dchi2 -2147.2 ; N=76 ; rho=0.582 (p=3.4e-08) [0.48,0.67] ; naines rho=0.28, HSB 0.54 ; k 16/50/84 = [ 0.246  1.528 18.643] ; a 30 : 11
+duree 130 s
