@@ -11,4 +11,4 @@
   - TRGB + Céphéides (42) : 65,5 ± 8,7 ;
   - flux de Hubble (83) : 75 ± 4 ;
   - riches en gaz : primaires (25) 70 ± 14, flux de Hubble (41) 83 ± 8.
-- **Sensibilité à Υ :** Υd = 0,4 donne 80 et 67 ; Υd = 0,6 donne 49 et 83. L'accord des deux sous-échantillons fixe Υd ≈ 0,45 et H₀ ≈ 71 ± 5 [N]. Il faut 3 % pour trancher [O].
+- **Sensibilité à Υ :** Υd = 0,4 donne 80 et 67 ; Υd = 0,6 donne 49 et 83. L'accord des deux sous-échantillons (Υd = 0,45 : 67,9 et 71,0) fixe Υd ≈ 0,46 et H₀ ≈ 70 ± 5 [N]. Il faut 3 % pour trancher [O].
